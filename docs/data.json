@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T06:55:44.246782+00:00",
+  "updated": "2026-11-28T12:47:15.159127+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -12,6 +12,22 @@
       "url": "https://doi.org/10.1142/s0129065727500262",
       "source": "MED",
       "doi": "10.1142/s0129065727500262",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43102782",
+      "topic": "AI Embeddings",
+      "title": "Hybridization-Based Library Preparation for Targeted Sequencing of Clinical Specimens.",
+      "authors": "Sargolzaeiaval F, James KN, Murray SS, Chousal JN.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Next-generation sequencing (NGS) is now widely implemented in clinical laboratories to profile tumors for diagnostic, prognostic, and therapeutically targetable genomic alterations, including sequence variants, copy number alterations, and gene fusions. The sequencing workflow begins with extraction of nucleic acids of sufficient quality and quantity from clinical specimens, followed by construction of libraries representing genomic or transcriptomic regions of interest, ranging from a few genes to the entire exome. Common specimen types include formalin-fixed, paraffin-embedded (FFPE) tissue and hematologic specimens such as peripheral blood and bone marrow, each presenting distinct preanalytical and analytical considerations that can affect nucleic acid integrity and downstream performance. Specimen-specific factors, particularly degradation associated with FFPE processing or decalcification, require careful quality assessment and may necessitate protocol optimization. Hybridization-based capture is one of the most commonly used approaches for targeted DNA and RNA sequencing in clinical practice. This multi-step process involves nucleic acid fragmentation (DNA) or cDNA synthesis (RNA), adapter ligation, hybridization with probe pools targeting regions of interest, enrichment of captured regions, and amplification to generate sequencing-ready libraries. In this chapter, we provide a practical guide to the preparation of hybrid-capture libraries from DNA derived from FFPE tissue and hematologic specimens for Illumina sequencing, with additional discussion of RNA-based workflows for fusion detection, and highlight key quality control considerations for clinical laboratory implementation.",
+      "url": "https://doi.org/10.1007/978-1-0716-5711-9_2",
+      "source": "MED",
+      "doi": "10.1007/978-1-0716-5711-9_2",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1042,22 +1058,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13810564",
-      "topic": "AI Embeddings",
-      "title": "Fish Oil Mitigates Ozone-Induced Lung Inflammation by Restoring Oxylipin Homeostasis",
-      "authors": "Liu S, Zeng Z, Zhang Y, He S, Wang X, Wei Y, Chen Q, Li R, Lu Y, Zou Y, Mao J, Smith L, Mu Y, Xu Y, Chen H.",
-      "journal": "",
-      "date": "2026-11-27",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13810564",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13809136",
       "topic": "AI Embeddings",
       "title": "A hybrid graph attention network and proximal policy optimization framework for adaptive fog-cloud offloading and frameproof-based secure IoT data transmission",
@@ -1090,22 +1090,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13809962",
-      "topic": "AI Embeddings",
-      "title": "Large language models for mental health",
-      "authors": "Triantafyllopoulos A, Terhorst Y, Tsangko I, Pokorny F, Bartl-Pokorny K, Seizer L, Klein A, Chim J, Atzil-Slonim D, Liakata M, Bühner M, Löchner J, Schuller B.",
-      "journal": "",
-      "date": "2026-11-27",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13809962",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13809570",
       "topic": "AI Embeddings",
       "title": "Comprehensive menstrual policy frameworks for an integrated future: bridging health, education, economic, and mental wellbeing gaps",
@@ -1119,6 +1103,54 @@
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13809499",
+      "topic": "AI Embeddings",
+      "title": "Mental health outcomes and intervention strategies for first responders exposed to disasters and occupational trauma: a scoping review",
+      "authors": "Hofer M, Reininghaus E, Thaller A, Häussl A, Stix K, Pehmer S, Pfannhofer A, Fellendorf F, Kircher J, Zatloukal K, Lenger M.",
+      "journal": "",
+      "date": "2026-11-27",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13809499",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43103419",
+      "topic": "Long-acting PrEP",
+      "title": "The prevention paradox: how can we scale pre-exposure prophylaxis to end the HIV pandemic?",
+      "authors": "Rosenberg NE, Carpino T, Gelderblom HC, Sullivan PS, Mancuso N, Ratevosian J, Phiri S, Corey L, Bekker LG, Beyrer C, HIV 2050 Working Group.",
+      "journal": "",
+      "date": "2026-11-27",
+      "abstract": "There has been considerable deliberation over how to optimise HIV pre-exposure prophylaxis (PrEP) distribution, both within and across populations. Should PrEP be restricted to people most likely to acquire HIV, or should it be promoted more broadly? We describe these deliberations and the different strategies that have been used to identify populations who would benefit most from PrEP in concentrated and generalised epidemics. We explain how HIV targeting, especially in generalised epidemics, can result in a prevention paradox-a situation in which a majority of people who acquire HIV are at low-to-moderate likelihood of HIV acquisition and are therefore not offered PrEP. Finally, we introduce the idea of an elimination paradox, a phase where epidemic control becomes increasingly inefficient precisely when elimination is within reach. Now, with highly effective long-acting prevention tools available, we must consider strategies with broader population-level reach to achieve epidemic control.",
+      "url": "https://doi.org/10.1016/s2352-3018(26)00228-6",
+      "source": "MED",
+      "doi": "10.1016/s2352-3018(26)00228-6",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43103418",
+      "topic": "Long-acting PrEP",
+      "title": "The path to an AIDS-free world by 2050: determinants of future success or failure.",
+      "authors": "Sullivan PS, Rosenberg NE, Ratevosian J, Beyrer C, Bekker LG, Carpino T, Corey L, Deeks SG, Gray GE, Grinsztejn B, Irungu EM, Mancuso N, Gelderblom HC, HIV 2050 Working Group.",
+      "journal": "",
+      "date": "2026-11-27",
+      "abstract": "The HIV response has moved from an era of despair to one of effective treatment and prevention, with realistic prospects of a vaccine and cure. Yet, in 2025, 1·2 million people acquired HIV and 570 000 died of AIDS-related causes, and the 2030 targets will be missed. Tools of unprecedented effectiveness, including long-acting injectable antiretrovirals for treatment and a maturing pipeline of prevention tools with options for route of administration and dosing intervals, have arrived as the financing and delivery architecture built over the past two decades is being dismantled. This Series asks whether epidemic control remains reachable in this context. In this first paper, we estimate what would be required to reduce global incidence by 1 million acquisitions annually and examine the barriers to achieving this goal. UNAIDS estimates suggest approximately one annual incident case per eight to ten people with HIV viraemia. Thus, suppressing HIV for 1 year in 10 million people with viraemia or providing pre-exposure prophylaxis (PrEP) to 100 million people at elevated risk of HIV could each avert about 1 million acquisitions. A mixed scenario to avert 1 million HIV acquisitions might include providing PrEP to 20-40 million people and providing an additional 6-8 million people living with HIV with treatment that results in viral suppression. Population-level data from high-income settings show that scaled PrEP and high viral suppression each independently reduce incidence; coverage rather than efficacy has been the binding constraint. Progress is also limited by geographical and population inequities, criminalisation, stigma, regulatory barriers, and funding disruptions. Epidemic control by 2050 requires treatment and prevention at scale, sustained investment in cure and vaccine research, and implementation science to convert efficacy into coverage. None of these alone is sufficient.",
+      "url": "https://doi.org/10.1016/s2352-3018(26)00238-9",
+      "source": "MED",
+      "doi": "10.1016/s2352-3018(26)00238-9",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -2205,38 +2237,6 @@
       "source": "MED",
       "doi": "10.3389/fgwh.2026.1817411",
       "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:42931443",
-      "topic": "Long-acting PrEP",
-      "title": "Advances in HIV-1 Envelope-Based Vaccine Development.",
-      "authors": "Chan KW, Jiang X, Wang AL, Kong XP, Wu X.",
-      "journal": "",
-      "date": "2026-10-21",
-      "abstract": "As the sole viral protein expressed on the surface of viral particles and infected cells, the HIV-1 envelope glycoprotein is the most important target for vaccine development. Structurally defined sites of vulnerability recognized by broadly neutralizing antibodies (bNAbs) serve as major targets for vaccine design, including V1V2 apex, V3 base glycan, CD4-binding site, fusion peptide, and membrane proximal external region. Although well-established for affinity-matured antibody binding and antigenicity, these sites are not necessarily immunogenic. Three approaches have been undertaken to work around this problem: stabilizing native-like trimers, targeting bNAb germlines, and developing booster immunizations based on envelope-bNAb coevolution. With these approaches, breakthroughs have been made in vaccine-elicited neutralization gaining breadth, thus supporting certain immunogens and regimens over others. Here, from the perspectives of HIV-1 envelope and antibody genetics as well as structures, we systematically review the most recent advances in envelope-based vaccines and their remaining barriers. We also summarize lessons learned about HIV-1 envelope immunogenicity and discuss potential strategies for future development.",
-      "url": "https://doi.org/10.3390/vaccines14100914",
-      "source": "MED",
-      "doi": "10.3390/vaccines14100914",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PPR:PPR1346974",
-      "topic": "Long-acting PrEP",
-      "title": "Brief Communication: Oral pre-exposure prophylaxis history and willingness to use injectable HIV prevention among clients at two Ugandan clinics",
-      "authors": "Olet SC, Muluga WU, Musoki D, Kihumuro BR, Farid M, Ssebandeke I, Among F, Nait C, Mulyowa A, Stecher CD, Kiwanuka SN, Musoke D.",
-      "journal": "",
-      "date": "2026-10-21",
-      "abstract": "<title>Abstract</title>  <p>We compared hypothetical willingness to use injectable pre-exposure prophylaxis among 116 HIV prevention-service clients at two Ugandan clinics. Willingness was 81.8% among current oral users, 42.4% among former users and 50.0% among never users. Compared with current users, age- and sex-adjusted prevalence ratios were 0.52 (95% confidence interval 0.34–0.78) and 0.60 (0.39–0.92), respectively. Neutral responses were common among former and never users. These findings support assessing information needs across oral-use histories and testing whether counselling and a real product offer translate stated willingness into initiation and continued use.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11233807/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11233807/v1",
-      "is_preprint": true,
       "topics": [
         "Long-acting PrEP"
       ]
