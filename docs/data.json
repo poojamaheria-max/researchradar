@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:47:15.159127+00:00",
+  "updated": "2026-11-28T18:36:51.543816+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -28,6 +28,22 @@
       "url": "https://doi.org/10.1007/978-1-0716-5711-9_2",
       "source": "MED",
       "doi": "10.1007/978-1-0716-5711-9_2",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43102021",
+      "topic": "AI Embeddings",
+      "title": "Do we Need a Pan-Canadian Approach to Advancing and Sustaining Innovations in Cancer Care? Making a Case for Implementation Science.",
+      "authors": "Sampalli T, Tomblin Murphy G, Peacock S, Domm D, Navaratnam S, MacKenzie K.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Canadian health systems, including cancer care, are facing mounting challenges with rising patient complexity, workforce shortages, and increasing pressure to improve care equity, access, and outcomes. At the same time, innovations in cancer care are accelerating in the post-pandemic era with virtual care, AI and digital innovations, expanded team-based models and closer to home strategies emerging in response equitable access and workforce shortage issues. However, these innovations can often take an isolated approach becoming limited to a pilot exploration due to many factors including a lack of structured evaluation that can inform scalability and sustainability. This commentary argues that implementation science is critical to closing the gap between innovation, scalability and sustainable transformation. A review of cancer care innovations led by the Canadian Association of Provincial Cancer Agencies (CAPCA) that is putting an emphasis on implementation science and a pan-Canadian approach. The findings from the CAPCA review that span over 30 implemented innovations highlight the need for implementation details including examination of key enablers and barriers for implementation and scaling at a pan-Canadian level. The review also highlights the need for a pan-Canadian approach and for implementation science to support innovations and transformations in cancer care. Two case examples-Denmark's home infusion model of care and AI scheduling tools and predictive analytics- have been included to help illustrate the central role of implementation science in addressing workforce shortages and improving equitable access to care. The CAPCA work is enabling cross-jurisdictional learning, coordinated evaluation to inform scalable adoption of promising cancer care models.",
+      "url": "https://doi.org/10.1002/hpm.70138",
+      "source": "MED",
+      "doi": "10.1002/hpm.70138",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -300,6 +316,118 @@
       "url": "https://doi.org/10.1002/gps.70272",
       "source": "MED",
       "doi": "10.1002/gps.70272",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43100000",
+      "topic": "AI Embeddings",
+      "title": "When Human Nature and AI Collide: Identifying Emergent Biases in Risk Management Through Netnography.",
+      "authors": "Issa H.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "As artificial intelligence (AI) systems increasingly support expert judgment in risk management, the interaction between human and machine generates unintended consequences in the form of emergent biases that distort decision-making and undermine risk assessments. Taking human-AI teaming as the unit of analysis, this study investigates how collaborative judgment produces biases that neither human error nor software failure alone can explain. Through a netnographic analysis of publicly available podcasts, complemented by three documented case studies, it identifies a cascading, self-reinforcing cycle of emergent biases (AI Washing [macro-organizational], Validation [meso-behavioral], and Off-Loading [micro-cognitive]) and the structural interventions (independent benchmarking, temporal separation, and vendor/resource decentralization) positioned at each juncture of that cycle. In doing so, the study defines a new category of risk arising specifically from the relationship between human and AI systems, responds to urgent calls in the risk management literature, and offers organizations a preliminary calibration mechanism for interrupting the bias cascade in AI-augmented decision environments.",
+      "url": "https://doi.org/10.1111/risa.70417",
+      "source": "MED",
+      "doi": "10.1111/risa.70417",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43099980",
+      "topic": "AI Embeddings",
+      "title": "Artificial Intelligence in Digital Depression Care: Current Applications, Challenges, and Future Directions.",
+      "authors": "Wang W, Shen Y, Huang S, Jin C, Hu G.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Background</h4>Artificial intelligence (AI) is increasingly being investigated for depression screening, diagnosis, treatment prediction, and digital intervention.<h4>Objective</h4>This review aimed to synthesize current evidence on AI-assisted applications in depression care and to examine their clinical value, limitations, and future directions.<h4>Methods</h4>PubMed and APA PsycNet were searched for peer-reviewed English-language publications through May 2026. Eligible studies examined machine learning, deep learning, large language models (LLMs), chatbots, digital therapeutics, virtual reality, or other AI-supported tools for depression screening, diagnosis, prediction, treatment, or management. Fifty-three studies were included and thematically synthesized.<h4>Results</h4>AI models using behavioral, voice, text, neuroimaging, electroencephalographic, biomarker, and clinical data showed potential for depression risk stratification and auxiliary diagnosis. AI-enabled chatbots and digital therapeutics may support symptom monitoring and low-intensity intervention, whereas conventional digital interventions such as online cognitive behavioral therapy, virtual reality, and serious games are feasible and acceptable but derive their effects from therapeutic content and delivery format rather than from AI, and no included study isolated an AI-specific contribution. However, current evidence is limited by small samples, retrospective designs, insufficient external validation, limited interpretability, privacy and ethical concerns, and poor integration into routine clinical workflows, and heterogeneity of designs and outcome measures that precluded pooled estimates.<h4>Conclusions</h4>AI-supported tools may complement clinician-guided depression care but should not replace professional clinical judgment. Future research should prioritize multicenter prospective validation, explainable models, culturally adaptive datasets, robust data governance, and integration into routine care.",
+      "url": "https://doi.org/10.1002/brb3.71965",
+      "source": "MED",
+      "doi": "10.1002/brb3.71965",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43099881",
+      "topic": "AI Embeddings",
+      "title": "Identification of MAM-Related Biomarkers NBEAL2 and TNIP1 in Osteoporosis: Evidence From Bioinformatics and Experimental Validation.",
+      "authors": "Liu Z, Tang Y, Tang J, Zhang Z, Hai Y, Huang H, Meng K.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Background</h4>Osteoporosis (OP) is a chronic skeletal disorder characterized by decreased bone mass and microarchitectural deterioration, leading to an increased risk of fractures. Mitochondria-associated endoplasmic reticulum membranes (MAMs) are critical hubs for inter-organelle communication, regulating calcium homeostasis, lipid metabolism, and apoptosis; however, their role in OP remains largely unexplored. This study aimed to investigate the potential mechanisms of MAMs in OP using bioinformatics approaches.<h4>Methods</h4>Publicly available low- and high-BMD monocyte datasets (GSE56815 and GSE56814) and MAM-related genes were analyzed. DEGs between low- and high-BMD groups and between MAM-related clusters were intersected to obtain candidate genes. The Boruta algorithm and expression validation were used to screen for potential biomarkers. A back-propagation (BP) neural network was constructed to distinguish low- from high-BMD samples. Additionally, functional enrichment analysis, immune cell infiltration profiling, molecular regulatory network construction, and compound prediction were performed. The expression levels of candidate biomarkers were validated by reverse transcription quantitative polymerase chain reaction (RT-qPCR). In addition, an ovariectomy-induced osteoporosis model was established in female C57BL/6 J mice, and tibial NBEAL2 and TNIP1 expression was assessed by immunohistochemistry (IHC).<h4>Results</h4>NBEAL2 and TNIP1 were retained as candidate biomarkers and showed lower expression in the low-BMD group than in the high-BMD group. The BP neural network showed discriminative ability across the training and validation datasets. Pathways co-enriched by NBEAL2 and TNIP1 included the ribosome, chemokine signaling pathway, and regulation of the actin cytoskeleton. xCell analysis identified five differential cell-type signatures, including a CD8 + T-cell signature. Transcription factors (TFs) shared by both biomarkers in the TF-mRNA regulatory network included JUN, GATA2, and SRF. CTD analysis identified two compounds associated with NBEAL2 upregulation and six associated with TNIP1 upregulation. RT-qPCR results confirmed that both biomarkers were significantly downregulated in the OP group. IHC showed significantly lower NBEAL2 expression in OVX bone tissue than in sham controls (p < 0.05), whereas TNIP1 expression did not differ significantly between the groups.<h4>Conclusion</h4>NBEAL2 and TNIP1 were identified as candidate biomarkers associated with low BMD and OP, providing hypotheses for further mechanistic investigation. Animal-model validation further supported the tissue-level relevance of NBEAL2 in OP.",
+      "url": "https://doi.org/10.1002/iid3.70616",
+      "source": "MED",
+      "doi": "10.1002/iid3.70616",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43098974",
+      "topic": "AI Embeddings",
+      "title": "Tumor Organoid-Immune Co-Culture Guided Personalized and Precision Immunotherapy.",
+      "authors": "Yue M, Yu J, Dong X, Zheng Z, Liu J.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Background</h4>Traditional biomarkers (e.g., programmed death-ligand 1 (PD-L1), tumor mutational burden (TMB), deficient mismatch repair (dMMR), and microsatellite instability (MSI)) are limited by spatiotemporal heterogeneity and insufficient tumor-immune interactions, leading to suboptimal treatment efficacy prediction. Patient-derived tumor organoids (PDTOs) and immune co-culture models partially mitigated these limitations by mimicking tumor biology.<h4>Methods</h4>This review systematically summarizes the construction strategies of PDTOs and the advantages and limitations of different tumor organoid-immune co-culture models. It further explores the applications of microfluidic technology, 3D bioprinting technology, and organ-on-a-chip technology in constructing a more biomimetic tumor organoid-immune co-culture system. In addition, the review outlines the systematic evaluation scheme for tumor organoid-immune co-cultures. Meanwhile, the review evaluates the performance of tumor organoid-immune co-culture models in drug sensitivity testing, prediction of immunotherapy responses, and evaluation of cell therapies.<h4>Results</h4>Cell/tissue source heterogeneity impacts model success rates. Native models (such as air-liquid interface culture models and patient-derived organotypic tumor spheroids) and reconstituted models (such as tumor sphere models) can simulate the tumor immune microenvironment and support the complex interactions between immune cells and tumor cells. Selection depends on tumor origin for more accurate simulation. These models show promise in evaluating immune checkpoint inhibitors (ICIs), chimeric antigen receptor (CAR)-T/NK therapies, and chemotherapy-immunotherapy combinations via integrated detection methods (flow cytometry, imaging, cytokine profiling).<h4>Conclusion</h4>PDTOs retain selected histological and genomic features of the sampled tumor to a certain extent. When combined with immune components, they provide an experimental approach for personalized and precise immunotherapy. However, their clinical predictive utility requires further validation in larger prospective studies.",
+      "url": "https://doi.org/10.1002/cam4.72529",
+      "source": "MED",
+      "doi": "10.1002/cam4.72529",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43098963",
+      "topic": "AI Embeddings",
+      "title": "Treatment with tigilanol tiglate induces immunogenic cell death markers and immune cell infiltration into human head and neck cancer patient tumours.",
+      "authors": "Boyle GM, Ferguson B, Handoko HY, Wilson ES, Gordon VA, Reddell PW, Cullen JK.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Background</h4>Tigilanol tiglate (TT) is a small molecule under development for the treatment of solid tumours. Preclinical studies have demonstrated that intralesional injection of TT leads to rapid ablation of injected tumours via a multifactorial mode of action that incorporates vasculature disruption, pro-inflammatory cytokine production, tumour cell pyroptosis and release of damage-associated molecular patterns; characteristics of immunogenic cell death (ICD). T cell infiltration into murine tumours has also been observed following TT treatment, with improved responses to immunotherapy.<h4>Methods</h4>We assessed immune cell infiltration and markers of ICD in tumours following TT administration in biopsies taken as part of a Phase Ib/IIa clinical trial in human head and neck squamous cell carcinoma (HNSCC) patients. A total of 19 patients were treated in two cohorts. Pre-treatment biopsies were taken 7 days prior to treatment. Post-treatment biopsies were taken 1, 8 or 24 h following treatment, and at tumour excision between 14 and 21 days after treatment.<h4>Results</h4>We demonstrate significant CD8+ and CD68+cells suggestive of T cell and monocyte/macrophage infiltration 14-21 days following TT treatment (n = 11), as well as the presence of tertiary lymphoid structure-like aggregates in a subset (n = 4) of patient tumours. Consistent with our preclinical findings, we show loss of nuclear HMGB1 staining, increased phosphorylation of eIF-2α, and calreticulin externalisation in tumour cells following treatment (n = 4), suggesting TT may induce ICD in HNSCC patients.<h4>Conclusion</h4>These findings support the preclinical data and demonstrate TT treatment induces immune cell recruitment to HNSCC tumours, with the potential to combine with immunotherapy for improved patient outcomes.",
+      "url": "https://doi.org/10.1002/ctm2.70916",
+      "source": "MED",
+      "doi": "10.1002/ctm2.70916",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43098953",
+      "topic": "AI Embeddings",
+      "title": "Single-cell RNA sequencing reveals antigen-presenting-like adipose stromal cells associated with a skewed stromal-immune axis in human lymphedema.",
+      "authors": "Nam H, Choi U, Ha EH, Lee BH, Ko J, Kim HJ, Hong KY.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "",
+      "url": "https://doi.org/10.1002/ctm2.70918",
+      "source": "MED",
+      "doi": "10.1002/ctm2.70918",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43098950",
+      "topic": "AI Embeddings",
+      "title": "Implementing a Coordinated Translational Research Framework for Addressing Cardiometabolic Health Disparities: Insights From the Forge AHEAD Center.",
+      "authors": "Cherrington AL, Baskin ML, Gutiérrez OM, Compretta CE, Mugavero MJ, Agne AA, Hebert-Henderson L, Horton TV, Tanner RM, Carson AP, Katzmarzyk PT, Turner T, Gamble A, Garla V, Kinsey AW, Mehta T, Presley C, Price-Haywood E, Sayer D, Dutton GR.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Cardiometabolic conditions such as obesity, diabetes, and hypertension frequently co-occur and are driven by multilevel determinants. However, translational research is often segmented across single diseases, settings, and phases of care, limiting population impact. There is a need for coordinated frameworks that integrate multilevel intervention design, implementation science methods, and harmonized measurements across studies. We developed a coordinated translational research framework within the Forge AHEAD Center, a multi-institutional, community-engaged research center focused on cardiometabolic health disparities in the Deep South. The framework integrates five design principles: multilevel intervention design, hybrid effectiveness-implementation orientation, coordinated portfolio-based study structure across the care continuum, prospective harmonization of common data elements, and sustained community engagement. We operationalized this framework across seven studies spanning prevention, treatment, and management of cardiometabolic disease. Implementation science frameworks were incorporated across the studies, with cost-effectiveness evaluations included where appropriate, and a \"roadmap\" model was developed to illustrate cross-study coordination within the Center. The framework facilitated alignment of various interventions, including digital health, community-based, and health system-embedded strategies within a unified structure. Harmonized measures and shared implementation metrics will support cross-study synthesis and comparative analyses. The Center infrastructure facilitates bidirectional translation of findings across studies through coordinated governance and community engagement. The Forge AHEAD Center demonstrates a generalizable translational research framework that integrates multilevel intervention design, implementation science, and data harmonization across a coordinated set of studies. This approach supports scalable, contextually adaptable research and may accelerate translation of cardiometabolic interventions into practice and policy.",
+      "url": "https://doi.org/10.1111/cts.70779",
+      "source": "MED",
+      "doi": "10.1111/cts.70779",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -994,134 +1122,6 @@
       ]
     },
     {
-      "id": "MED:42562773",
-      "topic": "AI Embeddings",
-      "title": "A phosphorylation‑independent monoclonal antibody improves detection of TDP‑43 pathology across frontotemporal lobar degeneration, amyotrophic lateral sclerosis, and limbic predominant age related TDP‑43 encephalopathy neuropathological change.",
-      "authors": "Zheng X, Zhang N, Wang L, Zhao H, Liu C, Wang J, Zhao W, Zhao J, Yang P, Robinson L, Hunt L, Lokken A, Lin L, Nelson PT, Kofler J, Xie H, Xia H, Mao Q.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "TDP-43 proteinopathies encompass frontotemporal lobar degeneration with TDP-43 pathology (FTLD-TDP), amyotrophic lateral sclerosis (ALS-TDP), and limbic predominant age related TDP-43 encephalopathy neuropathological change (LATE-NC). These proteinopathies exhibit subtype-specific aggregate architectures that may constrain epitope accessibility in situ. We compared a phosphorylation-independent monoclonal antibody targeting a C-terminal epitope (MAb No. 9) with the phospho-specific pSer409/410 antibody to determine whether its signal relates to regional neurodegeneration in a multicenter autopsy cohort spanning FTLD-TDP types A-C, ALS-TDP, and Alzheimer disease neuropathologic change (ADNC) with or without LATE-NC. Immunolabeling with MAb No. 9 detected pathological TDP-43 across all diagnostic groups with enhanced labeling of dystrophic neurites and thread/dot-like pathology in FTLD-TDP types A/B and in ALS-TDP. MAb No. 9 performance was equivalent to p409/410 in FTLD-TDP type C. In ADNC with stage 3 LATE-NC, MAb No. 9 revealed a greater limbic burden and labeled both α type and β type inclusions. Dual label immunofluorescence demonstrated strong spatial overlap with p409/410 but additionally highlighted fine punctate pathology. MAb No. 9 burden in FTLD-TDP type A correlated strongly with cortical neurodegeneration but showed weaker and variable associations, particularly in severely atrophic cortex. These findings indicate that filament architecture governs C-terminal epitope accessibility and that MAb No. 9 may be a complementary tool for subtype refinement, clinicopathologic correlation and translational biomarker development in TDP-43 proteinopathies.",
-      "url": "https://doi.org/10.1093/jnen/nlag085",
-      "source": "MED",
-      "doi": "10.1093/jnen/nlag085",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:41973735",
-      "topic": "AI Embeddings",
-      "title": "Nonmedical Factors That Influence Diabetes Complications and Multilevel Strategies to Reduce Disparities and Improve Outcomes in the U.S.",
-      "authors": "San Diego ERN, Aceves B, Gallo LC, McCurley JL, Philis-Tsimikas A.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "The development of diabetes complications is complex and multifactorial. Although advances in pharmacologic interventions and technology have improved diabetes management, nonmedical factors continue to drive persistent disparities in complications across the U.S. Using a socioecological framework, we examine how nonmedical factors operating at individual, organizational, community, and policy levels contribute to rising complications rates. We synthesize multilevel evidence-based interventions, real-world examples, and emerging opportunities that address these drivers. Approaches include culturally and linguistically tailored, digitally delivered diabetes education; systematic screening and documentation of social drivers within health care systems; use of health information systems technology; training for health care providers; multisector community partnerships that leverage social care resources; and policy incentives that integrate medical and social care. Coordinated interventions across socioecological levels are essential to move beyond traditional clinical approaches toward equitable, sustainable diabetes care that reduces complications.",
-      "url": "https://doi.org/10.2337/dci25-0091",
-      "source": "MED",
-      "doi": "10.2337/dci25-0091",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:41774667",
-      "topic": "AI Embeddings",
-      "title": "ICP-WAVES: Intracranial Pressure Waveform Analysis and Visualization for Enhanced Signal Processing.",
-      "authors": "Megjhani M, Li Y, Grassi G, Alalqum T, Kwon SB, Zhou Z, Lau B, Connolly ES, Velazquez A, Ghoshal S, Roh DJ, Agarwal S, Claassen J, Park S.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Objective</h4>Intracranial pressure (ICP) waveform morphology reflects brain compliance and cerebrospinal fluid dynamics. Existing monitoring methods fail to fully capture complex temporal patterns nor enable real-time interactive analysis to improve clinical decision-making.<h4>Methods</h4>We trained a transformer-based foundation model to capture temporal dynamics and generate embeddings from physiological data. The model was fine-tuned on physiological waveform data from patients with intracerebral hemorrhage (ICH) admitted to Columbia University Irving Medical Center (CUIMC) and validated on two non-overlapping datasets: a) patients with cerebral external ventricular drainage (EVD) at CUIMC and b) a synthetic ICP dataset. The embeddings generated from the foundation model were used to train a support vector machine (SVM) classifier to classify different morphologies. Model performance was evaluated using area under the receiver operating curve (AUC) and confusion matrices, by splitting the dataset into training and testing. We developed a graphical user interface to enable ad-hoc analysis, fine-tune models, and visualize ICP trends.<h4>Results</h4>A total of 190 patients between March 2009 and August 2013 with ICH were included to fine-tune the foundation model with a median length of stay (LOS) of 5 [4-9.25] days, and a Glasgow Coma Scale (GCS) score of 11 [7-15]. 6s2 of these patients had ICP waveform data. A total of 23 other patients (train: 11, test 12) from January 2021 to August 2023 with EVD were used to train the SVM model to classify different ICP morphologies; with median LOS 17 [12-23] days, and GCS 7 [5-13]. Two trained experts (YL, GG) labeled 8406 ICP (train:3613, test: 4793) pulses. The model achieved AUCs of 0.90 for 3-peak compliant, 0.93 for single-peak non-compliant, and 0.78 for multi-peak non-compliant waveforms. On simulated ICP data, the AUCs were 1.00 for all the waveform classes. However, the confusion matrix analysis revealed that 1-peak compliant waveforms were classified with 77.5% accuracy while all other categories had 100% accuracy.<h4>Conclusion</h4>A deep learning-based foundation model optimized for analyzing invasive ICP waveforms can extract clinically relevant information about cerebral compliance. The performance was best for distinguishing compliant from non-compliant waveforms.",
-      "url": "https://doi.org/10.1109/tbme.2026.3669377",
-      "source": "MED",
-      "doi": "10.1109/tbme.2026.3669377",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13810576",
-      "topic": "AI Embeddings",
-      "title": "Oleanolic Acid Liposomes Mitigate Knee Osteoarthritis by Remodeling Inflammatory Signaling and Cartilage Matrix Homeostasis",
-      "authors": "Wang L, Xiang Y, Chen X, Li Z, Xie Z, Li R, Zhao F, Wu J, Li Z, Yu X, Liang G, Huang R.",
-      "journal": "",
-      "date": "2026-11-27",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13810576",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13809136",
-      "topic": "AI Embeddings",
-      "title": "A hybrid graph attention network and proximal policy optimization framework for adaptive fog-cloud offloading and frameproof-based secure IoT data transmission",
-      "authors": "Sudalai D, Pandi T.",
-      "journal": "",
-      "date": "2026-11-27",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13809136",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13809100",
-      "topic": "AI Embeddings",
-      "title": "Consistency-regularized graph-tabular evidence fusion for cold-start drug-drug interaction prioritization",
-      "authors": "Hashir Q, Asfand E Yar M, Asadullah, Kamal S, Hassan M, Ullah F, Alobaedy M.",
-      "journal": "",
-      "date": "2026-11-27",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13809100",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13809570",
-      "topic": "AI Embeddings",
-      "title": "Comprehensive menstrual policy frameworks for an integrated future: bridging health, education, economic, and mental wellbeing gaps",
-      "authors": "Rajaselvi J, Kumar N.",
-      "journal": "",
-      "date": "2026-11-27",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13809570",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13809499",
-      "topic": "AI Embeddings",
-      "title": "Mental health outcomes and intervention strategies for first responders exposed to disasters and occupational trauma: a scoping review",
-      "authors": "Hofer M, Reininghaus E, Thaller A, Häussl A, Stix K, Pehmer S, Pfannhofer A, Fellendorf F, Kircher J, Zatloukal K, Lenger M.",
-      "journal": "",
-      "date": "2026-11-27",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13809499",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "MED:43103419",
       "topic": "Long-acting PrEP",
       "title": "The prevention paradox: how can we scale pre-exposure prophylaxis to end the HIV pandemic?",
@@ -1148,6 +1148,22 @@
       "url": "https://doi.org/10.1016/s2352-3018(26)00238-9",
       "source": "MED",
       "doi": "10.1016/s2352-3018(26)00238-9",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43099225",
+      "topic": "Long-acting PrEP",
+      "title": "Development of a physiologically based pharmacokinetic model for HIV-1 integrase inhibitor MK-2048 delivered via intravaginal rings and films in nonhuman primates.",
+      "authors": "Adams K, Patel S, Straubinger T, Zheng R, Kay K, Hillier SL, Patton D, Dobard CW, Heneine W, Anderson PL, Shah DK, Rohan LC, Bies R.",
+      "journal": "",
+      "date": "2026-11-26",
+      "abstract": "This work describes the development and validation of a physiologically based pharmacokinetic (PBPK) model for MK-2048, a second-generation HIV-1 integrase inhibitor, delivered via intravaginal rings (IVRs) and films in nonhuman primates (NHPs). The model was constructed to simulate drug distribution within the vaginal space, systemic circulation, and target tissues in pig-tailed macaques, a species selected for its anatomical similarity to humans. The model incorporates compartments for vaginal fluid, tissue, blood, and key systemic organs, along with drug-specific physicochemical properties, permeability data, and macaque-specific physiological parameters. Drug release kinetics were parameterized using residual IVR content and in vitro dissolution data from film formulations. Initial simulations were performed using data from an MK-2048 IVR (IVR-01) and calibrated against observed pharmacokinetic profiles in vaginal fluid, tissue, and plasma The calibrated framework was subsequently applied to simulate MK-2048 exposure from a co-formulated ring containing Vicriviroc (IVR-02) and multiple film formulations (FILM-01 to FILM-05) across varying doses, excipient compositions, and coital conditions. Simulated outputs generally reproduced observed exposure profiles for IVRs and captured overall trends in plasma and tissue concentrations for most films, though predictive performance declined for low-dose films with high luminal variability. The model revealed critical discrepancies between ex vivo-derived permeability rates and in vivo uptake, requiring adjustment of effective uptake rate constants. This suggests contributions beyond passive diffusion, including formulation-mediated enhancement or local microenvironmental effects. Overall, the model provides a translational framework to support human scaling and optimization of vaginal preexposure prophylaxis (PrEP) strategies.",
+      "url": "https://doi.org/10.1007/s10928-026-10074-3",
+      "source": "MED",
+      "doi": "10.1007/s10928-026-10074-3",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1437,6 +1453,22 @@
       "source": "PPR",
       "doi": "10.21203/rs.3.rs-11333171/v1",
       "is_preprint": true,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43101113",
+      "topic": "Long-acting PrEP",
+      "title": "HIV-1 Drug Resistance in Adults With HIV/TB on Rifampicin Receiving Bictegravir or Dolutegravir in South Africa: The INSIGHT Trial.",
+      "authors": "Chimukangara B, Li JZ, Mbhele N, Choga WT, Amusa LB, Osuala EC, Perumal R, Naidoo K, Dooley KE, Naidoo A.",
+      "journal": "",
+      "date": "2026-11-13",
+      "abstract": "<h4>Background</h4>Emergence of HIV-1 drug resistance (HIVDR) during bictegravir/emtricitabine/tenofovir alafenamide treatment with rifampicin-based tuberculosis (TB) treatment has not been studied.<h4>Method</h4>We analyzed plasma samples from INSIGHT (NCT04734652), a phase 2b, open-label, non-comparative, randomized trial in adults with HIV/TB (CD4 ≥ 50 cells/mm<sup>3</sup>, antiretroviral therapy (ART)-naïve or off ART for ≥3 months) receiving twice-daily bictegravir/emtricitabine/tenofovir alafenamide (BIC-arm) or twice-daily dolutegravir with once-daily tenofovir disoproxil fumarate and lamivudine (DTG-arm) during TB treatment in Durban, South Africa. This resistance sub-study used remnant samples to assess emergent HIVDR outcomes. Genotypic testing (Illumina MiSeq) was performed on baseline samples and longitudinally on samples with HIV-1 viral loads ≥50 RNA copies/mL at weeks 24, 40, and 48.<h4>Results</h4>Median baseline HIV-1 RNA was 4.89 log<sub>10</sub> copies/mL (IQR 4.40-5.60), and the median CD4 count was 151 cells/mm<sup>3</sup> (IQR 99-296). HIV-1 pol genotypes were obtained for 113 participants (74/80 BIC-arm; 39/42 DTG-arm). At baseline, 36/113 (32%) participants had HIVDR mutations at ≥20% frequency, most commonly K103N (61%, 22/36). No major integrase strand transfer inhibitor (INSTI) mutations were detected at baseline; however, 11% (4/36) harbored INSTI accessory mutations (L74M, Q95K, T97A). From week 24 onwards, 8 participants (7.1%) with viral non-suppression (≥50 RNA copies/mL) had follow-up genotypes available (5/8 BIC-arm; 3/8 DTG-arm). No emergent INSTI mutations were observed, and 1 participant (DTG-arm) developed emergent M184V/I mutations.<h4>Conclusions</h4>In this trial setting, twice-daily bictegravir/emtricitabine/tenofovir alafenamide during rifampicin treatment maintained high rates of viral suppression with no emergent INSTI resistance through 48 weeks. These findings support bictegravir as an alternative to dolutegravir among adults with HIV/TB and CD4 counts ≥50 cells/mm<sup>3</sup> receiving rifampicin-based treatment.",
+      "url": "https://doi.org/10.1093/ofid/ofag741",
+      "source": "MED",
+      "doi": "10.1093/ofid/ofag741",
+      "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
       ]
@@ -1842,22 +1874,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13809993",
-      "topic": "Long-acting PrEP",
-      "title": "HIV-1 Drug Resistance in Adults With HIV/TB on Rifampicin Receiving Bictegravir or Dolutegravir in South Africa: The INSIGHT Trial",
-      "authors": "",
-      "journal": "",
-      "date": "2026-11-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13809993",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
       "id": "MED:43100179",
       "topic": "Long-acting PrEP",
       "title": "Thirty years of HIV in &lt;i&gt;Eurosurveillance&lt;/i&gt; reflect progress yet persistent challenges remain.",
@@ -2221,22 +2237,6 @@
       "source": "PPR",
       "doi": "10.21203/rs.3.rs-11230065/v1",
       "is_preprint": true,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:42985652",
-      "topic": "Long-acting PrEP",
-      "title": "Pre-exposure prophylaxis awareness, interest, and modality preferences to prevent HIV among cisgender women in the Dominican Republic and the United States.",
-      "authors": "Kerrigan D, Davis W, O'Rourke A, Galai N, Mantsios A, Scott RK, Moriarty P, Metzner AA, Oglesby A, Karver TS, Taggart T, Barrington C, Uhrig Castonguay BJ, Yonamine K, Gomez H, Perez M, Donastorg Y.",
-      "journal": "",
-      "date": "2026-10-21",
-      "abstract": "<h4>Introduction</h4>Significant inequities in HIV incidence and prevalence exist among cisgender women (hereafter women), including a disproportionate burden of the epidemic among Black women in the United States and female sex workers globally. Women have limited awareness of and access to pre-exposure prophylaxis (PrEP) for HIV pharmacoprevention.<h4>Methods</h4>We explored PrEP awareness, interest, and modality preferences [daily oral vs. long-acting injectable (LAI) PrEP] in Santo Domingo, Dominican Republic (DR) and Washington, DC (DC) in the United States through in-depth interviews (IDIs) with women (<i>N</i> = 40) and healthcare providers (HCPs; <i>N</i> = 20) in 2021-2022 and surveys of women (<i>N</i> = 602) in 2022-2023. Thematic analysis andmultivariate regression were utilized.<h4>Results</h4>Across settings, women were aged ≥18 years and HIV-negative; most were Black or multiracial, single, in their 30s, with >1 child. In IDIs, women characterized PrEP as an empowerment tool and welcomed modality options; HCPs across sites relayed a lack of comfort and preparation to address the unique needs of women and discuss LAI PrEP. In surveys, women reported low PrEP awareness and use: 29% (DC) and 6% (DR) had heard of daily oral PrEP, <6% had heard of LAI PrEP across sites, and 3% (DC) and 1% (DR) had ever used PrEP. Strong interest in taking PrEP varied (DC, 5%; DR, 80%). Modality preferences were similar, with most preferring LAI vs. daily oral PrEP (DC, 73%; DR, 71%). Across sites, preference for LAI PrEP was inversely associated with concern for injection pain/tenderness. In DC, LAI preference was associated with a higher score on a PrEP optimization/ considerations scale. In the DR, LAI preference was associated with injectable medication/contraception experience and alcohol use and inversely associated with PrEP stigma and partner violence.<h4>Discussion</h4>Diverse groups of women have shared and unique drivers of PrEP modality preferences which should be considered when developing and tailoring multi-level interventions to promote PrEP awareness and uptake among women. These interventions should address social determinants and side effects and include HCP training and tools that promote shared decision-making.",
-      "url": "https://doi.org/10.3389/fgwh.2026.1817411",
-      "source": "MED",
-      "doi": "10.3389/fgwh.2026.1817411",
-      "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
       ]
