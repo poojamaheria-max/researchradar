@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:54:13.315608+00:00",
+  "updated": "2026-11-29T12:48:44.272436+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -1122,6 +1122,38 @@
       ]
     },
     {
+      "id": "MED:43103822",
+      "topic": "Long-acting PrEP",
+      "title": "Safety and Pharmacokinetics of the Long-Acting SARS-CoV-2 Antibody Combination AZD7442 in a Pediatric Population: Results From the TRUST Study.",
+      "authors": "Faust SN, Zhang H, Clegg L, Sadow S, Wei J, Dzutseva V, Kiazand A, Wickramarachchi D, Streicher K, Tang W, Cohen TS, Gibbs M.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "AZD7442 (tixagevimab-cilgavimab) has not previously been assessed in pediatric individuals. The open-label Phase I TRUST study (NCT05281601) evaluated single-dose AZD7442 in pediatric participants at high risk of severe COVID-19. Doses were assigned based on body weight to provide similar exposure to a 600-mg intramuscular adult dose, with planned participant weight bands encompassing 1.5 to < 5 kg, 5 to < 15 kg, 15 to < 40 kg, and ≥ 40 kg. Co-primary endpoints were safety and tolerability, and pharmacokinetics. Secondary endpoints included SARS-CoV-2 neutralizing antibodies (nAbs) and anti-drug antibodies (ADAs). Enrollment terminated early following the emergence of AZD7442-resistant SARS-CoV-2 variants. Of 100 participants planned for enrollment, 46 aged 1 to < 18 years received AZD7442 600 mg intramuscularly (n = 21), 300 mg intravenously (n = 19), 150 mg intramuscularly (n = 3), or 110 mg intravenously (n = 3). Adverse events occurred in 41 (89.1%) participants and were mild/moderate in 35 (76.1%) and severe in 6 (13.0%). There were no infusion-related or serious hypersensitivity reactions. Serum concentrations of AZD7442, tixagevimab, and cilgavimab were similar to observations in adults administered 600 mg intramuscularly and generally fell within 90% prediction intervals of an AZD7442 population pharmacokinetic model. nAbs remained elevated for ≥ 6 months. ADA incidence was low and similar regardless of administration route; treatment-emergent ADAs occurred in 2/41 (4.9%) evaluable participants who were SARS-CoV-2-negative at enrollment. AZD7442 safety and pharmacokinetics in pediatric individuals were generally consistent with expectations based on adult data. These results suggest that pharmacokinetics of SARS-CoV-2-neutralizing monoclonal antibodies in pediatric individuals can be predicted from population pharmacokinetic models of adult data, supporting the appropriateness of pharmacokinetics-based extrapolation in this scenario.",
+      "url": "https://doi.org/10.1111/cts.70791",
+      "source": "MED",
+      "doi": "10.1111/cts.70791",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43106217",
+      "topic": "Long-acting PrEP",
+      "title": "\"I Wish It Were Easier\": Pediatrician Perspectives on HIV Pre-exposure Prophylaxis Implementation Among Adolescents.",
+      "authors": "Guss CE, Venturelli N, Korkodilos R, Mayer K, Krakower D, Katz-Wise SL.",
+      "journal": "",
+      "date": "2026-11-28",
+      "abstract": "<h4>Purpose</h4>HIV pre-exposure prophylaxis (PrEP) is infrequently prescribed in pediatrics, leading to underutilization among adolescents and young adults. Our objectives were to explore barriers and facilitators to PrEP discussions and prescribing among pediatric primary care providers (PCPs) and nurses and to identify their PrEP educational needs.<h4>Methods</h4>Pediatric PCPs and nurses were recruited from primary care clinics affiliated with Boston Children's Hospital from July 2025 to December 2025 for a one-time semi-structured qualitative interview and demographic survey; all interviews were recorded and transcribed. Using thematic analysis, team members independently applied codes to data and collaboratively developed themes.<h4>Results</h4>Eighteen physicians, five nurse practitioners, and five nurses were interviewed. One participant had not previously heard of PrEP, seven PCPs (30.4%) had never prescribed PrEP, and five (21.7%) had never discussed PrEP with patients. Analyses resulted in four themes with five subthemes (1) positive views of PrEP alongside limited knowledge and experience, subtheme: perceptions of long-acting PrEP as potentially helpful for adolescents; (2) identification of multilevel barriers to prescribing PrEP; subthemes: patient level barriers, provider-clinic level barriers, health care system level barriers, and unique challenges related to injectable PrEP; (3) need for strategies to integrate PrEP into existing systems, subtheme: team-based approaches for PrEP counseling and prescribing; and (4) preferences to receive interactive PrEP education.<h4>Discussion</h4>Pediatric PCPs and nurses expressed interest in learning more about PrEP, though notable barriers exist, particularly surrounding injectable formulations. Future educational efforts should focus on prescribing and monitoring. Interventions that address barriers may meaningfully improve PrEP implementation in pediatric primary care settings.",
+      "url": "https://doi.org/10.1016/j.jadohealth.2026.10.014",
+      "source": "MED",
+      "doi": "10.1016/j.jadohealth.2026.10.014",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43103419",
       "topic": "Long-acting PrEP",
       "title": "The prevention paradox: how can we scale pre-exposure prophylaxis to end the HIV pandemic?",
@@ -2205,38 +2237,6 @@
       "source": "MED",
       "doi": "10.1007/s10461-026-05309-w",
       "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:42908419",
-      "topic": "Long-acting PrEP",
-      "title": "Corrigendum to \"Provider Perspectives on the Delivery of Long-Acting PrEP for HIV Prevention to Men Who Have Sex with Men and Who Use Methamphetamine\".",
-      "authors": "",
-      "journal": "",
-      "date": "2026-10-22",
-      "abstract": "",
-      "url": "https://doi.org/10.1177/10872914261495527",
-      "source": "MED",
-      "doi": "10.1177/10872914261495527",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PPR:PPR1347764",
-      "topic": "Long-acting PrEP",
-      "title": "Willingness to Use HIV Pre-exposure Prophylaxis among Community Pharmacy Users in Uganda",
-      "authors": "Nakate V, Odongpiny EAL, Hamill MM, Onzia AA, Melendez JH, Reynolds SJ, Castelnuovo B, Parkes-Ratanshi R, Manabe YC, Kiragga AN.",
-      "journal": "",
-      "date": "2026-10-22",
-      "abstract": "<title>Abstract</title>  <p>HIV Pre-Exposure Prophylaxis (PrEP) uptake is limited in Uganda. Participants were recruited from 18 Kampala community pharmacies (CP); 52.2% had sexually transmitted infection (STI) symptoms, and 62.2% were females. Of the 424 participants with negative or unknown HIV status, only 127 (30.0%) were aware of PrEP; 91.0% reported willingness to use oral and 58.5% injectable PrEP. Preferences for PrEP delivery were at a community pharmacy (44.8%), health facility (48.7%), and home (6.6%). Use of CPs for distribution could increase PrEP uptake.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11230065/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11230065/v1",
-      "is_preprint": true,
       "topics": [
         "Long-acting PrEP"
       ]

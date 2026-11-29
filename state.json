@@ -426,6 +426,8 @@
     "Long-acting PrEP|MED:43101113",
     "Long-acting PrEP|MED:43103418",
     "Long-acting PrEP|MED:43103419",
+    "Long-acting PrEP|MED:43103822",
+    "Long-acting PrEP|MED:43106217",
     "Long-acting PrEP|PMC:PMC13659095",
     "Long-acting PrEP|PMC:PMC13668828",
     "Long-acting PrEP|PMC:PMC13670316",
@@ -448,5 +450,5 @@
     "Long-acting PrEP|PPR:PPR1367669",
     "Long-acting PrEP|PPR:PPR1371321"
   ],
-  "updated": "2026-11-29T06:54:13.315608+00:00"
+  "updated": "2026-11-29T12:48:44.272436+00:00"
 }
