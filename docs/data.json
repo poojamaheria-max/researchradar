@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:50:11.868208+00:00",
+  "updated": "2026-11-30T07:15:27.859102+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -300,6 +300,22 @@
       "url": "https://doi.org/10.1097/phh.0000000000002227",
       "source": "MED",
       "doi": "10.1097/phh.0000000000002227",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43106704",
+      "topic": "AI Embeddings",
+      "title": "Machine Learning-Driven Rational Design of Pardaxin Variants With Selective Antibacterial Activity.",
+      "authors": "Harrison T, Zhang T, Parmar M, Praveen P, Menekse A, Darmawan KK, Sloan AJ, Xiang W, Hung A, Li W.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "As a consequence of overuse of antibiotics, there is currently an unprecedented increase in antibiotic resistance in pathogenic bacteria. This growing problem has led scientists to discover novel medications that could potentially reduce the usage of antibiotics, such as antimicrobial peptides (AMPs). A recent study has demonstrated that pardaxin could bind deeply into the surface of a lipid model membrane and inhibit the growth of pathogenic bacteria, including Staphylococcus aureus and Escherichia coli. In this work, the antibacterial efficacy of pardaxin was extended further by performing selective in silico substitution, driven by deep learning, Evolutionary-Scale Cambrian (ESMC) combined with conventional AMP design principles. Principal component analyses of the ESMC embeddings combined with conventional design models produced a set of single- and multiple-mutant analogs of pardaxin, which were predicted and validated with experimental data to exhibit selective antimicrobial properties against either E. coli or S. aureus, respectively. Atomistic molecular dynamics simulations further supported the notion that α-helical stability is a critical predictor of inner membrane activity, strongly correlated with their selective antimicrobial action tested in the lab. Overall, the findings highlighted a promising application of deep evolutionary machine learning techniques for screening a range of novel AMPs for selective antimicrobial agents.",
+      "url": "https://doi.org/10.1002/cmdc.70590",
+      "source": "MED",
+      "doi": "10.1002/cmdc.70590",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1100,22 +1116,6 @@
       "url": "https://doi.org/10.1093/jamia/ocag132",
       "source": "MED",
       "doi": "10.1093/jamia/ocag132",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42574419",
-      "topic": "AI Embeddings",
-      "title": "Toward Stronger 3D Human Action Representation Learning via Efficient Spatiotemporal Decoupling.",
-      "authors": "Wu C, Xu T, Feng Z, Wu XJ, Kittler J.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "3D human action understanding has attracted extensive attention in both academia and industry, yet designing an effective representation learning paradigm remains a significant challenge. In this work, we present Stronger Spatiotemporal Decoupling Network (Stronger-SCD-Net), an effective self-supervised framework for 3D human action representation that systematically redesigns key components of the contrastive learning paradigm, including data augmentation, encoder architecture, and optimisation objective. To improve robustness and training efficiency, we propose a structurally constrained mask-out strategy based on deformation-driven data augmentation. This strategy not only accelerates the training process substantially but also improves the model's generalisation ability. For encoder design, we redesign the spatiotemporal decoupling mechanism into a more compact dual-branch architecture, in which spatial and temporal cues are explicitly modelled via factorised operations. This design improves representation discrimination and provides more interpretable spatial and temporal clues. In terms of the optimisation objective, we construct a global anchor representation to interactively align spatial and temporal cues from positive pairs while separating negative pairs. Furthermore, we incorporate an offline knowledge distillation strategy based on cosine similarity to further boost performance and stabilise representation learning under strong augmentation. Extensive experiments on NTU-RGB+D (60&120) and PKU-MMD (I&II) datasets demonstrate that the proposed Stronger-SCD-Net achieves superior performance across multiple downstream tasks, including action recognition, action retrieval, transfer learning, and semi-supervised learning.",
-      "url": "https://doi.org/10.1109/tpami.2026.3722477",
-      "source": "MED",
-      "doi": "10.1109/tpami.2026.3722477",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
