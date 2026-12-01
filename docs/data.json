@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:14:16.766864+00:00",
+  "updated": "2026-12-01T13:54:04.710097+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -303,6 +303,22 @@
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43103822",
+      "topic": "Long-acting PrEP",
+      "title": "Safety and Pharmacokinetics of the Long-Acting SARS-CoV-2 Antibody Combination AZD7442 in a Pediatric Population: Results From the TRUST Study.",
+      "authors": "Faust SN, Zhang H, Clegg L, Sadow S, Wei J, Dzutseva V, Kiazand A, Wickramarachchi D, Streicher K, Tang W, Cohen TS, Gibbs M.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "AZD7442 (tixagevimab-cilgavimab) has not previously been assessed in pediatric individuals. The open-label Phase I TRUST study (NCT05281601) evaluated single-dose AZD7442 in pediatric participants at high risk of severe COVID-19. Doses were assigned based on body weight to provide similar exposure to a 600-mg intramuscular adult dose, with planned participant weight bands encompassing 1.5 to < 5 kg, 5 to < 15 kg, 15 to < 40 kg, and ≥ 40 kg. Co-primary endpoints were safety and tolerability, and pharmacokinetics. Secondary endpoints included SARS-CoV-2 neutralizing antibodies (nAbs) and anti-drug antibodies (ADAs). Enrollment terminated early following the emergence of AZD7442-resistant SARS-CoV-2 variants. Of 100 participants planned for enrollment, 46 aged 1 to < 18 years received AZD7442 600 mg intramuscularly (n = 21), 300 mg intravenously (n = 19), 150 mg intramuscularly (n = 3), or 110 mg intravenously (n = 3). Adverse events occurred in 41 (89.1%) participants and were mild/moderate in 35 (76.1%) and severe in 6 (13.0%). There were no infusion-related or serious hypersensitivity reactions. Serum concentrations of AZD7442, tixagevimab, and cilgavimab were similar to observations in adults administered 600 mg intramuscularly and generally fell within 90% prediction intervals of an AZD7442 population pharmacokinetic model. nAbs remained elevated for ≥ 6 months. ADA incidence was low and similar regardless of administration route; treatment-emergent ADAs occurred in 2/41 (4.9%) evaluable participants who were SARS-CoV-2-negative at enrollment. AZD7442 safety and pharmacokinetics in pediatric individuals were generally consistent with expectations based on adult data. These results suggest that pharmacokinetics of SARS-CoV-2-neutralizing monoclonal antibodies in pediatric individuals can be predicted from population pharmacokinetic models of adult data, supporting the appropriateness of pharmacokinetics-based extrapolation in this scenario.",
+      "url": "https://doi.org/10.1111/cts.70791",
+      "source": "MED",
+      "doi": "10.1111/cts.70791",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -1119,22 +1135,6 @@
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43103822",
-      "topic": "Long-acting PrEP",
-      "title": "Safety and Pharmacokinetics of the Long-Acting SARS-CoV-2 Antibody Combination AZD7442 in a Pediatric Population: Results From the TRUST Study.",
-      "authors": "Faust SN, Zhang H, Clegg L, Sadow S, Wei J, Dzutseva V, Kiazand A, Wickramarachchi D, Streicher K, Tang W, Cohen TS, Gibbs M.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "AZD7442 (tixagevimab-cilgavimab) has not previously been assessed in pediatric individuals. The open-label Phase I TRUST study (NCT05281601) evaluated single-dose AZD7442 in pediatric participants at high risk of severe COVID-19. Doses were assigned based on body weight to provide similar exposure to a 600-mg intramuscular adult dose, with planned participant weight bands encompassing 1.5 to < 5 kg, 5 to < 15 kg, 15 to < 40 kg, and ≥ 40 kg. Co-primary endpoints were safety and tolerability, and pharmacokinetics. Secondary endpoints included SARS-CoV-2 neutralizing antibodies (nAbs) and anti-drug antibodies (ADAs). Enrollment terminated early following the emergence of AZD7442-resistant SARS-CoV-2 variants. Of 100 participants planned for enrollment, 46 aged 1 to < 18 years received AZD7442 600 mg intramuscularly (n = 21), 300 mg intravenously (n = 19), 150 mg intramuscularly (n = 3), or 110 mg intravenously (n = 3). Adverse events occurred in 41 (89.1%) participants and were mild/moderate in 35 (76.1%) and severe in 6 (13.0%). There were no infusion-related or serious hypersensitivity reactions. Serum concentrations of AZD7442, tixagevimab, and cilgavimab were similar to observations in adults administered 600 mg intramuscularly and generally fell within 90% prediction intervals of an AZD7442 population pharmacokinetic model. nAbs remained elevated for ≥ 6 months. ADA incidence was low and similar regardless of administration route; treatment-emergent ADAs occurred in 2/41 (4.9%) evaluable participants who were SARS-CoV-2-negative at enrollment. AZD7442 safety and pharmacokinetics in pediatric individuals were generally consistent with expectations based on adult data. These results suggest that pharmacokinetics of SARS-CoV-2-neutralizing monoclonal antibodies in pediatric individuals can be predicted from population pharmacokinetic models of adult data, supporting the appropriateness of pharmacokinetics-based extrapolation in this scenario.",
-      "url": "https://doi.org/10.1111/cts.70791",
-      "source": "MED",
-      "doi": "10.1111/cts.70791",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
       ]
     },
     {
@@ -2242,5 +2242,7 @@
       ]
     }
   ],
-  "errors": []
+  "errors": [
+    "AI Embeddings: The read operation timed out"
+  ]
 }
