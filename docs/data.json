@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:55:46.003994+00:00",
+  "updated": "2026-12-01T01:14:16.766864+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -300,6 +300,22 @@
       "url": "https://doi.org/10.1097/phh.0000000000002227",
       "source": "MED",
       "doi": "10.1097/phh.0000000000002227",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43111360",
+      "topic": "AI Embeddings",
+      "title": "A Standardized Workflow for Multimarker Immunohistochemistry and Quantitative Fiber Analysis in Human Peripheral Nerve Tissue.",
+      "authors": "Lohmann R, Luque M, Knab A, Seifarth C, Hörmann R, Konschake M.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Advanced immunohistochemical approaches allow simultaneous visualization of distinct peripheral nerve fiber populations within human tissue. Such multiplexed staining strategies are essential for accurately characterizing the cellular composition of complex nerve branches and for probing potential interactions between autonomic, sensory, and motor pathways. Comprehensive quantification requires robust protocols capable of resolving multiple fiber types while maintaining specificity and reproducibility. In this study, we present a detailed methodology for human peripheral nerve tissue enabling the combined detection of five key neural markers: choline acetyltransferase (ChAT), neurofilament-200 (NF), calcitonin gene-related peptide (CGRP), tyrosine hydroxylase (TH), and vasoactive intestinal peptide (VIP). These antibodies are used in sequential single and double immunohistochemical stainings. During protocol development, significant challenges related to tissue adherence were encountered, especially under conditions of repeated heat and chemical exposure. We outline several effective strategies that were established to stabilize section adherence and preserve tissue integrity throughout the workflow while maintaining antigenicity for all five markers. The protocol includes tissue acquisition, fixation, embedding, sectioning, and standardized automated staining procedures, including antigen retrieval conditions optimized for each marker. We additionally describe a reproducible workflow for high-resolution imaging and quantitative fiber analysis across nerve fascicles using QuPath. Rather than reporting fixed numerical settings, which are specific to a given staining run and body donor, we describe how the relevant parameters are systematically determined and validated. This approach enables consistent multimarker characterization of human peripheral nerve architecture and supports broad applications in neuroanatomical mapping, clinical pathology, and translational research. © 2026 The Author(s). Current Protocols published by Wiley Periodicals LLC. Basic Protocol 1: Tissue preparation, paraffin embedding, and sectioning Basic Protocol 2: Single automated immunohistochemical staining of human peripheral nerves Basic Protocol 3: Sequential double immunohistochemical staining Basic Protocol 4: Whole-slide imaging and digital image acquisition Basic Protocol 5: Quantitative fiber analysis using QuPath.",
+      "url": "https://doi.org/10.1002/cpz1.70525",
+      "source": "MED",
+      "doi": "10.1002/cpz1.70525",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1100,22 +1116,6 @@
       "url": "https://doi.org/10.1093/jamia/ocag124",
       "source": "MED",
       "doi": "10.1093/jamia/ocag124",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42784704",
-      "topic": "AI Embeddings",
-      "title": "Artificial intelligence-based diagnostic decision support for primary care of older adults using collective intelligence and imitation learning.",
-      "authors": "Streiffer CD, Press MJ, Bishop NS, Schmid BE, Sliwa A, Vyas AL, Ungar LH, Peifer M, Weissman GE.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Objective</h4>Older adults face disproportionate risk of diagnostic errors in primary care, yet effective diagnostic decision support systems (DDSSs) remain lacking. Existing artificial intelligence (AI)-based DDSSs rely on gold-standard labels infeasible to obtain, have narrow diagnostic scope, and fail to reflect real-world uncertainty. We developed and validated a deep learning DDSS using imitation learning and collective clinician intelligence to generate diagnostic and order recommendations.<h4>Materials and methods</h4>We trained a multi-label neural network on structured and unstructured electronic health record data from primary care encounters of adults ≥65 years old to imitate clinician decisions. Models were evaluated using discrimination, calibration, threshold-based, and composite metrics on a temporally held-out test set. Clinical validity was assessed using a randomized, blinded equivalence study comparing model-generated recommendations with observed clinician decisions.<h4>Results</h4>The study included 707 598 primary care encounters, generating recommendations across 669 diagnoses and 1000 orders. The general model demonstrated excellent performance (micro c-statistic 0.995 [95% CI 0.995-0.996], macro c-statistic 0.896 [0.888-0.897], micro F1-score 0.904 [0.903-0.905], macro F1-score 0.384 [0.381-0.385], integrated calibration index (ICI) 0.0025 [0.0024-0.0026]). Order prediction was lower (micro c-statistic 0.812 [0.811-0.814], macro c-statistic 0.786 [0.777-0.786], micro F1-score 0.305 [0.303-0.307], macro F1-score 0.0286 [0.0277-0.0294], ICI 0.0145 [0.0141-0.0150]). In clinician-validation, diagnostic disagreements were statistically equivalent between model recommendations and observed practice while order disagreements were not.<h4>Conclusion</h4>Imitation learning and collective clinician intelligence provide a feasible framework for generating diagnostic and ordering recommendations that reflect real-world practice without expert-adjudicated training labels. Randomized, blinded clinician evaluation pragmatically establishes preliminary clinical validity beyond traditional retrospective metrics.",
-      "url": "https://doi.org/10.1093/jamia/ocag132",
-      "source": "MED",
-      "doi": "10.1093/jamia/ocag132",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
