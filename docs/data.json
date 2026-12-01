@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:54:04.710097+00:00",
+  "updated": "2026-12-01T19:47:48.769634+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -306,19 +306,35 @@
       ]
     },
     {
-      "id": "MED:43103822",
-      "topic": "Long-acting PrEP",
-      "title": "Safety and Pharmacokinetics of the Long-Acting SARS-CoV-2 Antibody Combination AZD7442 in a Pediatric Population: Results From the TRUST Study.",
-      "authors": "Faust SN, Zhang H, Clegg L, Sadow S, Wei J, Dzutseva V, Kiazand A, Wickramarachchi D, Streicher K, Tang W, Cohen TS, Gibbs M.",
+      "id": "MED:43114740",
+      "topic": "AI Embeddings",
+      "title": "Examining mediators of health professional behavior change in the Mosquito intervention: addressing barriers to cessation support in practice.",
+      "authors": "Barnes LAJ, Longman J, Paul C, Atkins L, Barker D, Stuart A, Bonevski B, Twyman L, Carmichael M, Adams C, Felsch J, Passey M.",
       "journal": "",
-      "date": "2026-12-01",
-      "abstract": "AZD7442 (tixagevimab-cilgavimab) has not previously been assessed in pediatric individuals. The open-label Phase I TRUST study (NCT05281601) evaluated single-dose AZD7442 in pediatric participants at high risk of severe COVID-19. Doses were assigned based on body weight to provide similar exposure to a 600-mg intramuscular adult dose, with planned participant weight bands encompassing 1.5 to < 5 kg, 5 to < 15 kg, 15 to < 40 kg, and ≥ 40 kg. Co-primary endpoints were safety and tolerability, and pharmacokinetics. Secondary endpoints included SARS-CoV-2 neutralizing antibodies (nAbs) and anti-drug antibodies (ADAs). Enrollment terminated early following the emergence of AZD7442-resistant SARS-CoV-2 variants. Of 100 participants planned for enrollment, 46 aged 1 to < 18 years received AZD7442 600 mg intramuscularly (n = 21), 300 mg intravenously (n = 19), 150 mg intramuscularly (n = 3), or 110 mg intravenously (n = 3). Adverse events occurred in 41 (89.1%) participants and were mild/moderate in 35 (76.1%) and severe in 6 (13.0%). There were no infusion-related or serious hypersensitivity reactions. Serum concentrations of AZD7442, tixagevimab, and cilgavimab were similar to observations in adults administered 600 mg intramuscularly and generally fell within 90% prediction intervals of an AZD7442 population pharmacokinetic model. nAbs remained elevated for ≥ 6 months. ADA incidence was low and similar regardless of administration route; treatment-emergent ADAs occurred in 2/41 (4.9%) evaluable participants who were SARS-CoV-2-negative at enrollment. AZD7442 safety and pharmacokinetics in pediatric individuals were generally consistent with expectations based on adult data. These results suggest that pharmacokinetics of SARS-CoV-2-neutralizing monoclonal antibodies in pediatric individuals can be predicted from population pharmacokinetic models of adult data, supporting the appropriateness of pharmacokinetics-based extrapolation in this scenario.",
-      "url": "https://doi.org/10.1111/cts.70791",
+      "date": "2026-12-02",
+      "abstract": "The MOHMQuit (Midwives and Obstetricians Helping Mothers to Quit smoking) intervention was developed using the Behaviour Change Wheel and Theoretical Domains Framework to target barriers to antenatal health professionals' provision of smoking cessation support. Eight potential mediators were identified during intervention development: capability, personal priority, tracking systems, work environment, effectiveness of Quitline referral, client relationship, lifestyle choice, and personal discomfort. The aims of this study were to assess whether the intervention addressed identified barriers and improved health professionals' readiness and capacity to provide guideline-recommended cessation care. Separate papers report the primary and secondary outcomes of MOHMQuit. MOHMQuit was implemented using a cluster-randomized, stepped-wedge design in eight maternity services in New South Wales, Australia. Health professionals completed questionnaires pre-training and 6 months post-training, assessing eight mediators. Regression models examined changes in mean mediator scores, adjusting for clustering and repeated measures. Semi-structured interviews with 19 maternity service leaders 6 months post-implementation were analyzed deductively to examine organizational processes and contextual influences. Quantitative and qualitative data were triangulated. Data from 229 health professionals pre-training and 80 at follow-up were analyzed. MOHMQuit reduced barriers, with significant improvement across 17/22 mediator items: 12/12 capability items, 1/3 personal priority items, and 4/5 work environment items. No significant change was observed for Quitline referral effectiveness or personal discomfort. Leader interviews highlighted the importance of training quality, leadership engagement, resource availability, workflow integration, and policy alignment. MOHMQuit addressed major barriers, strengthening capability, prioritization, and work environments. Mediator analysis demonstrated how targeted implementation strategies can support the embedding of smoking cessation care into routine antenatal practice. https://links.lww.com/IJEBH/A752.",
+      "url": "https://doi.org/10.1097/xeb.0000000000000680",
       "source": "MED",
-      "doi": "10.1111/cts.70791",
+      "doi": "10.1097/xeb.0000000000000680",
       "is_preprint": false,
       "topics": [
-        "Long-acting PrEP"
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43114898",
+      "topic": "AI Embeddings",
+      "title": "A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function.",
+      "authors": "Vasilevskaya A, Keller GB.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "There are several plausible algorithms for cortical function that are specific enough to make testable predictions of the interactions between functionally identified cell types. Many of these algorithms are based on some variant of predictive processing. Here, we set out to experimentally distinguish between two such predictive processing variants. A central point of variability between them lies in the proposed vertical communication between layer 2/3 and layer 5, which stems from the diverging assumptions about the computational role of layer 5. One assumes a hierarchically organized architecture and proposes that, within a given node of the network, layer 5 conveys unexplained bottom-up input to prediction error neurons of layer 2/3. The other proposes a non-hierarchical architecture in which internal representation neurons of layer 5 provide predictions for the local prediction error neurons of layer 2/3. We show that the functional influence of layer 2/3 cell types on layer 5 is incompatible with the hierarchical variant, while the functional influence of layer 5 cell types on prediction error neurons of layer 2/3 is incompatible with the non-hierarchical variant. Given these data, we can constrain the space of plausible algorithms of cortical function. We propose a model for cortical function based on a combination of a joint embedding predictive architecture (JEPA) and predictive processing that makes experimentally testable predictions.",
+      "url": "https://doi.org/10.7554/elife.110827",
+      "source": "MED",
+      "doi": "10.7554/elife.110827",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
       ]
     },
     {
@@ -1106,35 +1122,19 @@
       ]
     },
     {
-      "id": "MED:42826126",
-      "topic": "AI Embeddings",
-      "title": "Concordance of Microbiological and Histopathological Examination of Bone Biopsies in Diagnosing Diabetic Foot Osteomyelitis, a Systematic Review.",
-      "authors": "Kadiri L, Maher A, Bridgen A.",
+      "id": "MED:43103822",
+      "topic": "Long-acting PrEP",
+      "title": "Safety and Pharmacokinetics of the Long-Acting SARS-CoV-2 Antibody Combination AZD7442 in a Pediatric Population: Results From the TRUST Study.",
+      "authors": "Faust SN, Zhang H, Clegg L, Sadow S, Wei J, Dzutseva V, Kiazand A, Wickramarachchi D, Streicher K, Tang W, Cohen TS, Gibbs M.",
       "journal": "",
       "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Diabetic foot osteomyelitis (DFO) is a serious complication of diabetic foot ulcers and is associated with increased risk of amputation, morbidity, and mortality. Bone biopsy remains the most definitive diagnostic modality, yet controversy persists over its diagnostic utility This study reviews the diagnostic concordance of histopathology and microbiology in bone biopsy specimens from patients with DFO and examines the clinical implications of the findings.<h4>Methods</h4>A systematic review was conducted using PubMed, Medline, CINHAL, Cochrane Library, and Google Scholar. Studies included adult patients with DFO in whom bone biopsy specimens underwent both histopathological and microbiological analysis. Five core studies met the eligibility criteria. Data on study design, setting, population, diagnostic methods, concordance rates, and outcomes were extracted and synthesized utilising a quantitative narrative synthesis.<h4>Results</h4>Across the five studies (n = 308 patients), histopathology and microbiology showed modest concordance, with mean rates of concordant positive results of 43.4% and common discordant findings. Histopathology demonstrated higher specificity, while microbiology had higher sensitivity, ranging from 70% to 83.9% but greater susceptibility to contamination. Positive histopathology was more strongly associated with the need for revision surgery or extended antibiotic therapy.<h4>Discussion</h4>Histopathology appears to offer superior diagnostic specificity, whereas microbiology provides valuable information for antimicrobial management. Frequent discordance underscores the importance of interpreting results in a clinical context. Further robust, prospective studies are needed to clarify the optimal diagnostic approach and standardise definitions.",
-      "url": "https://doi.org/10.1002/jfa2.70223",
+      "abstract": "AZD7442 (tixagevimab-cilgavimab) has not previously been assessed in pediatric individuals. The open-label Phase I TRUST study (NCT05281601) evaluated single-dose AZD7442 in pediatric participants at high risk of severe COVID-19. Doses were assigned based on body weight to provide similar exposure to a 600-mg intramuscular adult dose, with planned participant weight bands encompassing 1.5 to < 5 kg, 5 to < 15 kg, 15 to < 40 kg, and ≥ 40 kg. Co-primary endpoints were safety and tolerability, and pharmacokinetics. Secondary endpoints included SARS-CoV-2 neutralizing antibodies (nAbs) and anti-drug antibodies (ADAs). Enrollment terminated early following the emergence of AZD7442-resistant SARS-CoV-2 variants. Of 100 participants planned for enrollment, 46 aged 1 to < 18 years received AZD7442 600 mg intramuscularly (n = 21), 300 mg intravenously (n = 19), 150 mg intramuscularly (n = 3), or 110 mg intravenously (n = 3). Adverse events occurred in 41 (89.1%) participants and were mild/moderate in 35 (76.1%) and severe in 6 (13.0%). There were no infusion-related or serious hypersensitivity reactions. Serum concentrations of AZD7442, tixagevimab, and cilgavimab were similar to observations in adults administered 600 mg intramuscularly and generally fell within 90% prediction intervals of an AZD7442 population pharmacokinetic model. nAbs remained elevated for ≥ 6 months. ADA incidence was low and similar regardless of administration route; treatment-emergent ADAs occurred in 2/41 (4.9%) evaluable participants who were SARS-CoV-2-negative at enrollment. AZD7442 safety and pharmacokinetics in pediatric individuals were generally consistent with expectations based on adult data. These results suggest that pharmacokinetics of SARS-CoV-2-neutralizing monoclonal antibodies in pediatric individuals can be predicted from population pharmacokinetic models of adult data, supporting the appropriateness of pharmacokinetics-based extrapolation in this scenario.",
+      "url": "https://doi.org/10.1111/cts.70791",
       "source": "MED",
-      "doi": "10.1002/jfa2.70223",
+      "doi": "10.1111/cts.70791",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42813619",
-      "topic": "AI Embeddings",
-      "title": "MADE: leveraging informative missingness and temporal evaluation for electronic health record-based deterioration prediction in general wards.",
-      "authors": "Mun Y, Ahn JH, Lee CY, Ahn B, Huh JW, Chung KS.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Objective</h4>Electronic health record (EHR) time series are irregularly sampled and frequently incomplete, with missingness potentially carrying clinically informative signals. We developed Masked-Attention-based timestamp-wise Data Embedding (MADE), a missingness-aware model for continuous prediction of deterioration in general wards, and evaluated it across heterogeneous hospitals.<h4>Materials and methods</h4>Observed variables were tokenized into feature-specific embeddings and processed by a masked-attention Transformer, followed by bi-LSTM temporal aggregation for risk prediction. MADE was evaluated for major adverse event (MAE) and sepsis in 1 internal (SVH) and 2 external cohorts (AMC, HUMC) against conventional and deep learning baselines. Ablation studies compared no imputation with last observation carried forward (LOCF) and multiple imputations by chained equations (MICE). Discriminative performance was assessed using the area under the receiver operating characteristic curve (AUROC) and precision-recall curve (AUPRC). Clinical utility and reliability were assessed using decision curve analysis, Brier score, and expected calibration error (ECE).<h4>Results</h4>MADE achieved strong discrimination for MAE (AUROC 0.966/0.902/0.825 for SVH/AMC/HUMC) and sepsis (AUROC 0.934/0.874/0.776). The no-imputation configuration generally outperformed LOCF and MICE, particularly for MAE and for sepsis AUPRC, supporting preservation of informative missingness. Decision curves showed favorable net benefit for MAE and competitive benefit for sepsis. Calibration indicated modest underestimation at higher risks, suggesting site-specific recalibration.<h4>Discussion</h4>MADE mitigates limitations of fixed grid and imputation-dependent EHR modeling by jointly leveraging observed values and missingness patterns under heterogeneous sampling.<h4>Conclusion</h4>MADE supports scalable observation-aligned risk monitoring, particularly for MAE, while sepsis prediction may require site-specific recalibration or feature-set adaptation under cross-institution domain shifts.",
-      "url": "https://doi.org/10.1093/jamia/ocag124",
-      "source": "MED",
-      "doi": "10.1093/jamia/ocag124",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
@@ -2242,7 +2242,5 @@
       ]
     }
   ],
-  "errors": [
-    "AI Embeddings: The read operation timed out"
-  ]
+  "errors": []
 }
