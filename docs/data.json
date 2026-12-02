@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:47:48.769634+00:00",
+  "updated": "2026-12-02T01:39:07.543400+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -312,10 +312,58 @@
       "authors": "Barnes LAJ, Longman J, Paul C, Atkins L, Barker D, Stuart A, Bonevski B, Twyman L, Carmichael M, Adams C, Felsch J, Passey M.",
       "journal": "",
       "date": "2026-12-02",
-      "abstract": "The MOHMQuit (Midwives and Obstetricians Helping Mothers to Quit smoking) intervention was developed using the Behaviour Change Wheel and Theoretical Domains Framework to target barriers to antenatal health professionals' provision of smoking cessation support. Eight potential mediators were identified during intervention development: capability, personal priority, tracking systems, work environment, effectiveness of Quitline referral, client relationship, lifestyle choice, and personal discomfort. The aims of this study were to assess whether the intervention addressed identified barriers and improved health professionals' readiness and capacity to provide guideline-recommended cessation care. Separate papers report the primary and secondary outcomes of MOHMQuit. MOHMQuit was implemented using a cluster-randomized, stepped-wedge design in eight maternity services in New South Wales, Australia. Health professionals completed questionnaires pre-training and 6 months post-training, assessing eight mediators. Regression models examined changes in mean mediator scores, adjusting for clustering and repeated measures. Semi-structured interviews with 19 maternity service leaders 6 months post-implementation were analyzed deductively to examine organizational processes and contextual influences. Quantitative and qualitative data were triangulated. Data from 229 health professionals pre-training and 80 at follow-up were analyzed. MOHMQuit reduced barriers, with significant improvement across 17/22 mediator items: 12/12 capability items, 1/3 personal priority items, and 4/5 work environment items. No significant change was observed for Quitline referral effectiveness or personal discomfort. Leader interviews highlighted the importance of training quality, leadership engagement, resource availability, workflow integration, and policy alignment. MOHMQuit addressed major barriers, strengthening capability, prioritization, and work environments. Mediator analysis demonstrated how targeted implementation strategies can support the embedding of smoking cessation care into routine antenatal practice. https://links.lww.com/IJEBH/A752.",
+      "abstract": "<h4>Introduction</h4>The MOHMQuit (Midwives and Obstetricians Helping Mothers to Quit smoking) intervention was developed using the Behaviour Change Wheel and Theoretical Domains Framework to target barriers to antenatal health professionals' provision of smoking cessation support. Eight potential mediators were identified during intervention development: capability, personal priority, tracking systems, work environment, effectiveness of Quitline referral, client relationship, lifestyle choice, and personal discomfort.<h4>Aims</h4>The aims of this study were to assess whether the intervention addressed identified barriers and improved health professionals' readiness and capacity to provide guideline-recommended cessation care. Separate papers report the primary and secondary outcomes of MOHMQuit.<h4>Methods</h4>MOHMQuit was implemented using a cluster-randomized, stepped-wedge design in eight maternity services in New South Wales, Australia. Health professionals completed questionnaires pre-training and 6 months post-training, assessing eight mediators. Regression models examined changes in mean mediator scores, adjusting for clustering and repeated measures. Semi-structured interviews with 19 maternity service leaders 6 months post-implementation were analyzed deductively to examine organizational processes and contextual influences. Quantitative and qualitative data were triangulated.<h4>Results</h4>Data from 229 health professionals pre-training and 80 at follow-up were analyzed. MOHMQuit reduced barriers, with significant improvement across 17/22 mediator items: 12/12 capability items, 1/3 personal priority items, and 4/5 work environment items. No significant change was observed for Quitline referral effectiveness or personal discomfort. Leader interviews highlighted the importance of training quality, leadership engagement, resource availability, workflow integration, and policy alignment.<h4>Conclusions</h4>MOHMQuit addressed major barriers, strengthening capability, prioritization, and work environments. Mediator analysis demonstrated how targeted implementation strategies can support the embedding of smoking cessation care into routine antenatal practice.<h4>Spanish abstract</h4>https://links.lww.com/IJEBH/A752.",
       "url": "https://doi.org/10.1097/xeb.0000000000000680",
       "source": "MED",
       "doi": "10.1097/xeb.0000000000000680",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43117263",
+      "topic": "AI Embeddings",
+      "title": "A Dynamic W-VO2/Nb2C Heterostructure-Integrated Scaffold for Photothermally Amplified Sonodynamic Osteosarcoma Therapy and Bone Regeneration.",
+      "authors": "Mi J, Jiang C, Zhu X, Li Y, Huang R, Tang L, Chen H, Ta D.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "The comprehensive clinical management of osteosarcoma requires an integrated approach to eradicate malignancies and subsequently reconstruct critical-sized bone defects. Herein, a spatiotemporally responsive therapeutic scaffold (WVM@GM) is engineered by embedding a tungsten-doped vanadium dioxide (W-VO2)/niobium carbide (Nb2C) Schottky heterojunction within a porous gelatin methacryloyl (GelMA). Upon near-infrared II (NIR-II) irradiation, the localized temperature rise triggers the metal-insulator phase transition (MIT) in W-VO2, narrowing the bandgap and strengthening the built-in electric field of the heterostructure. This dynamic electronic modulation effectively elevates the density of carriers under ultrasound (US) irradiation, thereby amplifying reactive oxygen species (ROS) production to achieve a highly efficient sonodynamic therapy (SDT). Following neoplastic clearance, modulating the external physical stimuli shifts the scaffold into a proregenerative mode. Specifically, the engineered biophysical microenvironment synergizes with the mechanical stimulation of low-intensity pulsed ultrasound (LIPUS) to drive bone tissue regeneration. Transcriptomic profiling reveals the activation of focal adhesion, Wnt, and PI3K-Akt signaling pathways, actively regulating the coupling of angiogenesis and osteogenic differentiation. In vivo evaluations validate that this platform effectively ablates tumors and successively rebuilds bone defects. Overall, this photothermally modulated heterojunction strategy establishes a rational and sequential paradigm for osteosarcoma therapy and bone tissue regeneration.",
+      "url": "https://doi.org/10.1021/acsnano.6c12964",
+      "source": "MED",
+      "doi": "10.1021/acsnano.6c12964",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43116912",
+      "topic": "AI Embeddings",
+      "title": "APA 2025, Division 40 symposium: Ethics in action: proactively addressing diversity and social determinants of health in neuropsychology.",
+      "authors": "Serrano Y, Barreto Abrams J, Saad A.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Ethical mandates requiring attention to diversity and social determinants of health (SDOH) in neuropsychology have not fully translated into consistent clinical and research neuropsychological practice, perpetuating risk for invalid assessments and unequal outcomes across diverse populations. This symposium introduces the Integrative Model of Neuropsychological Competencies (IMNC), a competency-based model and accompanying framework that operationalizes ethics, diversity, culture, and SDOH across four phases/stages of practice: preparation, reasoning, action, and after action review (AAR). Rather than treating equity considerations as peripheral, the model positions them as core to neuropsychological competence alongside foundational, functional, and metacognitive skill domains. The symposium demonstrates the utility of the IMNC model and framework in two applied domains where ethical intent often fails to translate into consistent practice. The first addresses interpreter-mediated neuropsychological services, offering clinicians a structured, step-by-step approach to language access, procedural adaptation, and interprofessional collaboration with interpreters, illustrated through a clinical case. The second addresses the growing use of machine learning in SDOH research, providing concrete recommendations for embedding transparency, fairness, and bias reduction into every stage of the research process, from training data selection to policy-facing interpretation of results. Together, the IMNC model and framework move the field beyond conceptual acknowledgment of equity toward a replicable, competency-anchored framework applicable across clinical practice, research, and training. IMNC empowers trainees and practitioners with concrete steps for ethical decision-making that foreground individual, social, and systemic considerations at every stage of neuropsychological work.",
+      "url": "https://doi.org/10.1080/13803395.2026.2701881",
+      "source": "MED",
+      "doi": "10.1080/13803395.2026.2701881",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43116877",
+      "topic": "AI Embeddings",
+      "title": "Machine-Learned Short-Range Repulsive Hamiltonian for Electrostatic QM/MM Embedding.",
+      "authors": "Cao M, Liu J.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Accurate description of short-range quantum effects between a quantum-mechanical (QM) region and its molecular-mechanical (MM) environment remains a central challenge in electrostatic embedding QM/MM methods. In conventional point-charge embedding, MM atoms polarize the QM wave function through electrostatics but lack an explicit electron density, resulting in an incomplete description of short-range Pauli repulsion and, in unfavorable configurations, electron spill-out and excessive QM-MM attraction. Here, we develop EmbR, a physically constrained machine learning framework that restores this missing short-range quantum response while retaining the simplicity of point-charge embedding. Rather than learning an energy correction alone, EmbR predicts environment-dependent MM-site contributions constrained by the spatial overlap between QM electron density and MM-centered density-like functions. These site contributions are then transformed into explicit atom-centered exponential repulsive potentials and incorporated directly into the QM Hamiltonian. A self-consistent energy-matching procedure further accounts for the density relaxation induced by the added repulsive operator without altering the learned spatial distribution. Across amino-acid-water and amino-acid-water/NaCl model systems, EmbR reduces the interaction-energy errors of conventional electrostatic embedding from 20.21-59.18 kcal/mol to 1.23-2.58 kcal/mol relative to counterpoise-corrected full-QM references, while maintaining strong agreement with the reference interaction energies (R2 = 0.9798-0.9912). Beyond energetic accuracy, EmbR suppresses electron spill-out near positively charged MM sites and reproduces the dominant electron-depletion features associated with interfacial Pauli repulsion. These results demonstrate that physically constrained machine learning can provide an efficient intermediate strategy between conventional point-charge embedding and fully electronic embedding approaches by introducing an environment-dependent short-range quantum operator into QM/MM Hamiltonians.",
+      "url": "https://doi.org/10.1021/acs.jpca.6c06222",
+      "source": "MED",
+      "doi": "10.1021/acs.jpca.6c06222",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -898,6 +946,22 @@
       ]
     },
     {
+      "id": "MED:42979943",
+      "topic": "AI Embeddings",
+      "title": "Liposome-based responsive MRI contrast agents.",
+      "authors": "Duncan AM, Ellis CM, Smith JP, Davis JJ.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Liposomes present a promising architecture for the design of responsive MRI CAs. The ability to co-encapsulate diagnostic and therapeutic payloads further allows for (targeted) imaging and treatment of disease <i>in vivo</i>. Tuneable control over embedded motifs, or modification of the bilayer phospholipids themselves, can support a programmable response to disease microenvironments. In this review we summarise the design and underpinning theoretical principles relevant to the production of next-generation diagnostically potent responsive liposome-based MRI CAs.",
+      "url": "https://doi.org/10.1039/d6cc05928g",
+      "source": "MED",
+      "doi": "10.1039/d6cc05928g",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:42979859",
       "topic": "AI Embeddings",
       "title": "A Qualitative Exploration of Patient and Public Involvement Experiences in Core Outcome Set Development: Insights From Public Partners and Research Stakeholders.",
@@ -1058,67 +1122,19 @@
       ]
     },
     {
-      "id": "MED:42902448",
-      "topic": "AI Embeddings",
-      "title": "Working Right Ways: Investigating Health Practitioners' Perspectives of Foot Health and Needs for Providing Good Foot Care With and for First Nations Peoples.",
-      "authors": "Gerrard J, Godwin Badimaya Yamatji S, Whiteley Wiradjuri K, Charles Kaurna J, Chuter V.",
+      "id": "MED:43117131",
+      "topic": "Long-acting PrEP",
+      "title": "Oral and Injectable HIV PrEP Use Among Commercially Insured Adolescents and Young Adults.",
+      "authors": "Ricklefs C, Brindis CD, Liu A.",
       "journal": "",
       "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>History of invasion, ongoing colonisation, and systemic racism excluding First Nations Peoples from healthcare are root causes of health inequalities including disparities in foot health outcomes. Sources of inquiry into current practice, learning, and experience, which may shape reform of providing good foot care with and for First Nations Peoples in the land now known as Australia are health practitioners working in the space. This work seeks to explore foot care service delivery by investigating First Nations and non-Indigenous health practitioners' perspectives regarding providing foot care with and for First Nations Peoples.<h4>Methods</h4>Ways of working are documented in previous work; 'Working right ways in foot health with and for First Nations Peoples: research method guided and governed by First Nations ways of knowing, being, and doing in cross-sectional qualitative study design'. First Nations and non-Indigenous health practitioners provided perspectives with culturally responsive semi-structured interviews guiding talking with consenting participants. Coding utilised constant comparison techniques to explore patterns across the dataset. Data were analysed using reflexive thematic analysis.<h4>Results</h4>Two talking points engaged health practitioners' perspectives of providing foot care with and for First Nations Peoples: (1) What does foot health mean to you as a First Nations or non-Indigenous health practitioner? (2) What are needs for providing good foot care with and for First Nations Peoples? Within responses, themes emerged of mobility and participation, overall health and wellbeing, clinical and biomedical perspective, and advocacy being related to the meaning of foot health. The requirements of cultural safety, workforce, and holistic care were perceived as needed for provision of good foot care with and for First Nations Peoples.<h4>Conclusion</h4>Participants described a meaning of foot health that is relational to physical and spiritual constructs, and central to reclamation of, and continuation of, First Nations cultures; amidst a project of ongoing colonisation. Needs for good foot care provision with and for First Nations Peoples included a workforce continually learning and unlearning to develop cultural capabilities to work with and for, and support, First Nations foot health. This study provides distinct and real first-hand accounts from health practitioners working in the space which the podiatry profession must listen to and receive direction and learning from.",
-      "url": "https://doi.org/10.1002/jfa2.70213",
+      "abstract": "",
+      "url": "https://doi.org/10.1001/jama.2026.26143",
       "source": "MED",
-      "doi": "10.1002/jfa2.70213",
+      "doi": "10.1001/jama.2026.26143",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42878733",
-      "topic": "AI Embeddings",
-      "title": "Reversal of T1D and Rapid Reduction of β-Cell Stress by IL-10-Dependent MDSCs Induced by TLR4-Ab.",
-      "authors": "Martin NK, Heuer LS, Urbano IM, Cohen SL, Rojas M, Zhang W, Bednar KJ, Cummings BP, Ridgway WM.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Type 1 diabetes (T1D) is caused by the autoimmune destruction of insulin-producing pancreatic β-cells. We published that an IgG3 Toll-like receptor 4 (TLR4)/myeloid differentiation factor 2 (MD2) agonistic antibody (TLR4-Ab) reversed acute T1D in NOD mice by induction of myeloid-derived suppressor cells (MDSCs), but the mechanism of MDSC induction was unclear. Here we show that TLR4-Ab reversal of acute T1D induced profound intraislet immune and endocrine changes in single-cell RNA sequencing compared with controls. Islet-infiltrating S100A9+ cells significantly upregulated 18 genes associated with MDSCs, including Nos2, the gene responsible for inducible nitric oxide synthase (iNOS) production. TLR4-Ab treatment induced significant changes in β-cell gene expression, with markedly reduced endoplasmic reticulum stress and reduced unfolded protein response. Bone marrow (BM) cells cultured with TLR4-Ab, but not granulocyte macrophage-colony-stimulating factor or lipopolysaccharide, induced MDSCs that suppressed T cells, and blockade of iNOS activity eliminated T-cell suppression. Blockade of interleukin 10 (IL-10) signaling during BM differentiation prevented T-cell suppression induced by TLR4-Ab-MDSC, demonstrating a central role for IL-10 in TLR4-Ab-mediated MDSC development. Reporter cell assays demonstrated predominant endosomal signaling with TLR4-Ab, and soluble (not plate-bound) TLR4-Ab was necessary for MDSC induction. TLR4-Ab treatment of T1D therefore induces an IL-10-dependent immunoregulatory MDSC response, which significantly downregulates β-cell stress.<h4>Article highlights</h4>Therapy with IgG3 Toll-like receptor 4 (TLR4)/myeloid differentiation factor 2 (MD2) agonistic antibody (TLR4-Ab) is a novel approach to type 1 diabetes (T1D) immunotherapy that targets the innate immune system by inducing immunoregulatory myeloid-derived suppressor cells (MDSCs). We sought to define the mechanisms by which TLR4-Ab induces MDSCs and how they reverse T1D. TLR4-Ab induction of MDSCs requires interleukin 10 signaling in the bone marrow, and MDSCs mediate suppression via inducible nitric oxide synthase. Induction of immunoregulatory MDSCs results in profound downregulation of β-cell endoplasmic reticulum stress and unfolded protein response associated with acute T1D. Establishing mechanisms by which TLR4-Ab reverses acute T1D defines new therapeutic pathways for human T1D that target innate immunity to restore immune tolerance.",
-      "url": "https://doi.org/10.2337/db26-0636",
-      "source": "MED",
-      "doi": "10.2337/db26-0636",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42865214",
-      "topic": "AI Embeddings",
-      "title": "An Explainable Self-Supervised Temporal Transformer for Participant-Level Classification of Depressive Symptoms From Resting-State EEG.",
-      "authors": "Ramaiah P, Nomani I, Asfour HI, Baig MR, Yuldashev M, Sapaev I, Bani Younes ZB, Sharma S, Manchanda M, Khasawneh MAS, Jabir MS.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Resting-state electroencephalography (EEG) has emerged as a promising non-invasive modality for investigating depressive symptoms; however, conventional deep-learning methods often require large labeled datasets and provide limited interpretability. We developed an Explainable Self-Supervised Temporal Transformer Network for participant-level classification of BDI-defined elevated depressive symptoms from resting-state EEG.<h4>Methods</h4>The framework employed masked temporal modeling for self-supervised pretraining followed by supervised fine-tuning. Model performance was evaluated using repeated nested participant-wise cross-validation and compared with conventional machine-learning and deep-learning baselines. Explainability was investigated through transformer attention maps and SHAP-based channel attribution.<h4>Results</h4>The proposed model achieved a receiver operating characteristic area under the curve (ROC-AUC) of 0.82 (95% CI: 0.73-0.90), a precision-recall AUC of 0.69, balanced accuracy of 0.75, sensitivity of 0.72, and specificity of 0.78. The positive predictive value was 0.57, indicating a substantial false-positive burden in the evaluated cohort. The proposed model showed the highest point-estimate ROC-AUC among the evaluated baselines, with a 0.07 improvement over EEGNet; however, the overlapping uncertainty intervals and the small elevated-symptom cohort warrant cautious interpretation of comparative superiority. Performance decreased from an ROC-AUC of 0.82 in Run 1 to 0.78 in Run 2 and to 0.72-0.73 under cross-condition transfer, supporting interpretation of these analyses as internal reproducibility and condition-shift assessments rather than independent external validation. Removing self-supervised pretraining reduced the ROC-AUC to 0.74. Explainability analyses identified distributed temporally relevant intervals and frontal-midline to centro-parietal channel contributions, with attribution interpreted as model-relevance evidence rather than causal biomarker evidence.<h4>Conclusion</h4>Overall, the findings provide preliminary internal evidence that self-supervised temporal representation learning can support participant-level classification of BDI-defined elevated depressive symptoms from resting-state EEG under the evaluated experimental conditions. The findings do not establish clinical diagnostic validity, screening readiness, or independent external generalizability.",
-      "url": "https://doi.org/10.1002/mpr.70112",
-      "source": "MED",
-      "doi": "10.1002/mpr.70112",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42843401",
-      "topic": "AI Embeddings",
-      "title": "Machine Learning in Causal Effect Estimation and Causal Evaluation of ML-Enabled Interventions in Nursing-Related Research: A Scoping Review.",
-      "authors": "Kosmidis D, Vlachopoulos G, Nashwan AJ, de Carvalho RLR, Araujo BS, Armeni D, Sertaridou E, Koutsouki S.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Machine learning (ML) informs nursing practice, but prediction cannot establish intervention or workflow effects. Aim To map ML use within causal effect estimation and causal evaluations of ML-enabled interventions in nursing and midwifery. Eight electronic sources were searched for reports published January 2015-June 2026, followed by backward citation searching. Eligibility required a causal estimand, corresponding identification strategy, substantive ML role, and nursing or midwifery relevance. Two reviewers independently screened records and full texts. Fifteen studies (17 reports) were included. Five addressed acute deterioration or sepsis; others covered care prioritization, falls, post-discharge care, and nurse- or midwife-led services. Five used ML within causal effect estimation to examine longitudinal and spillover effects, treatment-effect heterogeneity, and targeting strategies. Ten evaluated ML-enabled interventions or workflows; reported favorable effects on mortality, care escalation, message-review time, and nursing processes, while several controlled estimates were null or imprecise. Evidence remains small and methodologically uneven. Future studies should align estimands, identification strategies, analytic methods, and workflows and evaluate model-plus-workflow effects on nursing processes and patient outcomes.",
-      "url": "https://doi.org/10.1111/nhs.70431",
-      "source": "MED",
-      "doi": "10.1111/nhs.70431",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
@@ -2220,22 +2236,6 @@
       "url": "https://doi.org/10.3390/v18111177",
       "source": "MED",
       "doi": "10.3390/v18111177",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:42911346",
-      "topic": "Long-acting PrEP",
-      "title": "\"I Feel Like I Am a Winner:\" High Levels of Autonomous Decision-Making Among Women Receiving HIV Pre-Exposure Prophylaxis (PrEP) Choice Counselling in Sub-Saharan Africa.",
-      "authors": "Segawa I, Sisel H, Kyampire C, Wilcher R, Charles KL, Jeckonia P, McGuire C, Kekana A, Naidoo N, Mahaka I, Kadama H, Irungu E, Fonner V, CATALYST study (Catalyzing access to new prevention products to stop HIV).",
-      "journal": "",
-      "date": "2026-10-22",
-      "abstract": "As pre-exposure prophylaxis (PrEP) options expand, providers play a critical role in supporting clients to select the method that best meets their needs. We examined how client-provider interactions during PrEP choice counselling influenced women's autonomous decision-making and early continuation on PrEP. CATALYST was a mixed-methods study that delivered an informed choice of oral PrEP, the dapivirine vaginal ring, and injectable cabotegravir among women attending 28 public-sector facilities in Kenya, Lesotho, South Africa, Uganda, and Zimbabwe. We analysed cohort data collected between June 2024 and January 2025 and adapted a family planning Autonomous Decision-Making (ADM) scale into a six-item PrEP-specific measure (PrEP-ADM scale). Factor analysis assessed scale structure, and logistic regression identified factors associated with fully autonomous decision-making (PrEP-ADM score of 18/18) and refilling PrEP within three months. Twenty-six in-depth interviews explored counselling experiences. Among 2,488 women, 92% reported fully autonomous decision-making. Two subscales were identified: \"communicating information\" and \"supporting informed choice\". Women in sero-different partnerships had higher odds of reporting fully autonomous decision-making (adjusted odds ratio [aOR]: 1.63, 95% CI: 1.11-2.39), whereas pregnant (aOR: 0.29, 95% CI: 0.17-0.47) and breastfeeding women (aOR: 0.46, 95% CI: 0.28-0.76) had lower odds. Autonomous decision-making was not associated with PrEP refill. Qualitative findings confirmed clear information exchange and supportive counselling, although pregnant and breastfeeding women described more constrained choices. High levels of perceived autonomous decision-making were observed, though further work is needed to refine these measures and identify the essential elements of informed PrEP choice counselling.",
-      "url": "https://doi.org/10.1007/s10461-026-05309-w",
-      "source": "MED",
-      "doi": "10.1007/s10461-026-05309-w",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
