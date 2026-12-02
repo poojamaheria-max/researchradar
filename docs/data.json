@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:05:52.625491+00:00",
+  "updated": "2026-12-02T13:51:12.103817+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -306,6 +306,22 @@
       ]
     },
     {
+      "id": "MED:43120101",
+      "topic": "AI Embeddings",
+      "title": "Controlled benchmarking of active learning for low-label ADME classification under scaffold split.",
+      "authors": "Wu S, Zhang S, Wu X.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Absorption, distribution, metabolism, and excretion (ADME) properties influence whether a drug candidate can achieve and maintain suitable exposure in the body. Because experimental ADME measurements can be costly and limited, predictive models are often developed in low-label settings, where measured assay labels are available for only a small fraction of candidate compounds. Active learning addresses this setting by iteratively selecting compounds for labeling, but comparisons can be difficult to interpret when acquisition rules are evaluated with different representations, label budgets, or data partitions. We compared random selection, predictive-entropy sampling, Bayesian Active Learning by Disagreement (BALD), Batch Active learning by Diverse Gradient Embeddings (BADGE), and Calibrated Diversity-BALD Active Learning (CDB-AL) on seven public binary ADME tasks using fixed Bemis-Murcko scaffold splits, five seeds, and matched multilayer perceptron (MLP) predictors based on extended-connectivity fingerprints (ECFP-MLP) or frozen ChemBERTa embeddings (ChemBERTa-MLP). No acquisition rule dominated the 14 dataset-representation slices. BADGE had the lowest mean rank and the best area under the learning curve (AULC) in 7 slices, although the five-method Friedman test did not reach the 0.05 threshold (P = 0.076), and none of the reported directional pairwise comparisons of predictive performance remained significant after Holm correction. Across low-, mid-, and high-budget schedules of 2, 10, and 16 query rounds, respectively, BADGE retained the highest overall mean AULC gain, while ChemBERTa-MLP favored BADGE and ECFP-MLP favored BALD. A clean ablation showed a modest contribution from selection-time calibration to CDB-AL (mean AULC difference + 0.0056), but this difference was not significant after multiplicity correction, and CDB-AL did not outperform calibrated BALD overall. Nevertheless, CDB-AL covered more nonempty Bemis-Murcko scaffolds and selected compounds with lower nearest-labeled Morgan/Tanimoto similarity than BALD in all 14 slices. A three-task sensitivity analysis using fingerprint-grouped, label-count-matched Tanimoto partitions showed that acquisition gains also varied with the definition of chemical separation. Extensions to a trainable directed message-passing neural network (D-MPNN), light ChemBERTa fine-tuning, and two toxicity tasks changed several acquisition rankings. The results support protocol-matched benchmarking and representation-aware method selection rather than a single default acquisition rule.",
+      "url": "https://doi.org/10.1007/s10822-026-00986-0",
+      "source": "MED",
+      "doi": "10.1007/s10822-026-00986-0",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43114740",
       "topic": "AI Embeddings",
       "title": "Examining mediators of health professional behavior change in the Mosquito intervention: addressing barriers to cessation support in practice.",
@@ -316,6 +332,166 @@
       "url": "https://doi.org/10.1097/xeb.0000000000000680",
       "source": "MED",
       "doi": "10.1097/xeb.0000000000000680",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43120097",
+      "topic": "AI Embeddings",
+      "title": "Young athletes with repetitive head injury show neuropathological predictors of neuropsychiatric and cognitive symptoms using deep learning.",
+      "authors": "Koenigsberg DG, Farrell K, Kauffman J, Marx GA, McKenzie AT, Richardson TE, Walker JM, Kandoi S, Campanella G, Stein TD, Alvarez VE, Cherry JD, Mez J, Alosco ML, Abdolmohammadi B, Stern RA, Dwyer B, Daneshvar DH, Nowinski CA, Fuchs TJ, McKee AC, Crary JF.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Repetitive head impacts (RHI), such as the concussive and nonconcussive injuries sustained by contact sports athletes, can lead to a progressive neurodegenerative disorder termed chronic traumatic encephalopathy (CTE). Neuropsychiatric symptoms, including depression, apathy, and impulsivity, may develop many years prior to tau neurofibrillary degeneration, which quantitatively correlates with dementia. We sought to characterize the earliest microstructural brain changes following RHI using a novel deep learning pipeline applied to a large collection of high-resolution digital whole slide images (WSIs) of human brain tissue sections (prefrontal cortex with LH&E staining n = 664) from an autopsy series of contact sports athletes, including adolescents and young adults. We utilized a cluster constrained attention multiple instance learning (aMIL) model that significantly predicted dementia and CTE (mean AUC: 0.83, 0.55, respectively). Using a guided attention approximation that identifies high saliency regions markedly improved prediction of CTE in subjects under 55 years of age at death against all other donors (mean AUC: 0.792). Neuropathologist review of high-attention tiles identified perivascular hemosiderin-laden macrophages as an overrepresented feature. We used a novel AI-guided labeling approach to build a dataset of 340,000 tiles containing hemosiderin-laden macrophages, blood vessels, and other tissue. This dataset was then used to train a multilayered perceptron for en masse labeling across the entire cohort (thirty-one million tiles), revealing that perivascular hemosiderin burden was correlated with CTE stage in these subjects (p < 0.001). Our model, limited to AI derived hemosiderin and vessel wall tiles, was able to predict depression, behavioral regulation, and apathy in the subset aged 30 years at death and under (n = 82), even in the subgroup without neuropathological evidence of CTE (n = 42). Finally, we introduce SPHERE (Selective centroid Pooling with HDBSCAN and Embedding using Representative Extraction), a novel deep learning modality that enables prediction of CTE (mean AUC: 0.61, p < 0.001). It also predicts neuropsychiatric outcomes in RHI-exposed subjects aged 30 years and under at death using only the hemosiderin and vessel wall soft mask, even in the absence of CTE. Together, these findings support the hypothesis that microvascular injury is an early correlate of symptomatology following RHI even in the absence of CTE.",
+      "url": "https://doi.org/10.1007/s00401-026-03109-z",
+      "source": "MED",
+      "doi": "10.1007/s00401-026-03109-z",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43119170",
+      "topic": "AI Embeddings",
+      "title": "Peripheral inflammation-modulated visual dysconnectivity revealing suicide risk in mood disorder along AI-driven dimensions.",
+      "authors": "Wang T, Shen N, Xia MY, Shao J, Han Y, Zhang W, Rui Y, Tian S, Yao Z, Lu Q.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "The role of brain-immune interactions in modulating functional dysconnectivity underlying the distinction between suicidal ideation and attempt remains unclear, limiting targeted prevention. We included 1974 patients with current depressive episodes in two independent cohorts, comprising patients with suicide attempt during the current episode (SA), active suicidal ideation during the current episode but no lifetime history of suicide attempts (SI), and non-suicidal patients with neither current suicidal ideation nor a lifetime history of suicide attempts (NSI) (discovery cohort: 330 NSIs\\672 SIs\\495 SAs; replication cohort: 150 NSIs\\186 SIs\\141 SAs). Resting-state fMRI, neurocognitive assessments, and peripheral inflammatory/oxidative stress markers were integrated. In the discovery cohort, an NSI-referenced semi-supervised representation-learning generative adversarial network was applied to derive latent dimensions of functional dysconnectivity quantified by individual R-indices underlying suicidality, followed by neurocognitive characterizations. Along each dysconnectivity dimension, peripheral inflammatory markers associated with SA-SI differential responses were biologically decoded using public cortical microarchitectural maps and neurotransmitter systems. Reproducible pattern of inflammationally modulating region-specific SA-SI dysconnectivity was validated in replication study. Two reproducible dysconnectivity dimensions emerged. One centered on somatomotor network-B (SomMotB) linked to bottom-up sensory-driven impulses and impaired working memory. The other, centered on control network-C (ContC), was associated with top-down control circuits undermining cognitive flexibility. Although SIs and SAs shared both vulnerabilities, their regional manifestations diverged as dysconnectivity severity increased. In SA patients, a steeper decline in extra-striate visual cortex connectivity was observed along the SomMotB-dominant dimension. This reproducible SA-SI divergence was significantly moderated by Neutrophil-to-HDL ratio (NHR; adjusted p < .05, FDR-corrected). Amplified maladaptive neuronal communication changes in extra-striate visual cortex modulated by NHR made behavior more susceptible to bottom-up sensory-driven impulses and impaired working memory, in parallel with top-down cognitive control deficits, collectively characterizing the neurobiological divergence between suicidal ideation and attempt.",
+      "url": "https://doi.org/10.1016/j.pnpbp.2026.112035",
+      "source": "MED",
+      "doi": "10.1016/j.pnpbp.2026.112035",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43118605",
+      "topic": "AI Embeddings",
+      "title": "Comparing the performance of foundation model derived embeddings with traditional approaches for distant metastasis prediction in head and neck cancer.",
+      "authors": "Schmitz E, Chen M, Jing B, Wang J.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Early prediction of distant metastasis (DM) risk in head and neck cancer (HNC) can enable timely interventions that may improve treatment outcomes. Many current machine learning approaches rely on prior knowledge of the region of interest such as tumor segmentations, which require expert knowledge, are time-consuming, and introduce user-dependent variability. Medical image-based foundation models have recently been developed for specific imaging modalities to streamline downstream prediction tasks by extracting modality-relevant features. In this study, we evaluate the effectiveness of using a foundation model as the feature extractor from minimally processed image volumes to predict DM risk in HNC patients and compare its performance with traditional approaches.&#xD;&#xD;Approach: Pretreatment CT images from 2327 patients in the RADCURE dataset were used to predict 2-year DM risk. Four imaging feature configurations-CT Foundation embeddings, radiomics, vision transformer (ViT)-derived features, and combined radiomics-ViT features-were evaluated using multilayer perceptron (MLP) classifiers, with clinical features incorporated into each model. Support vector machine (SVM) classifiers were additionally evaluated using CT Foundation embeddings or radiomics together with clinical features. Model development used five-fold cross-validation, and final performance was evaluated on a held-out test set.&#xD;&#xD;Main Results: The MLP model using CT Foundation embeddings showed comparable performance to the other MLP-based models, achieving a Receiver Operating Characteristic Area Under the Curve (AUC) of 0.791, compared to AUC values of 0.772, 0.753, and 0.794 for the radiomics, ViT, and combined radiomics-ViT models, respectively. SVM-based models using these feature sets also showed comparable performance with AUCs of 0.791 and 0.792 for the CT Foundation embeddings and radiomics, respectively.&#xD; &#xD;Significance: Features based on foundation models offer a promising alternative to traditional radiomics while reducing the need for domain expertise and extensively annotated datasets. Their reduced preprocessing and training requirements also make them a more accessible and scalable option.",
+      "url": "https://doi.org/10.1088/1361-6560/aec8e2",
+      "source": "MED",
+      "doi": "10.1088/1361-6560/aec8e2",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43118576",
+      "topic": "AI Embeddings",
+      "title": "Clinical research nurses as the operational core of a national pragmatic trial: Lessons from the Diuretic Comparison Project.",
+      "authors": "Hynes C, Martinez-Rioux A, Sadatis C, Woods P, Flynn M, Leatherman S, Witherspoon J.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "The Diuretic Comparison Project (DCP) is the first large-scale pragmatic clinical trial (PCT) conducted within the Veterans Affairs (VA) Point of Care research program. A central innovation was embedding the trial into routine care through a Clinical Research Nurse Team (CRNT), replacing traditional site-based staffing with a unified operational model. To describe the structure, implementation, operational challenges, and adaptations of this nursing model to support a national PCT. A four-member CRNT coordinated provider engagement, eligibility review, randomization, and documentation across 72 VA health systems using electronic health record (EHR)- integrated workflows and a custom workflow tool. Procedures were refined through application of the nursing process and iterative assessment. The DCP experience demonstrates that a CRNT can serve as the operational core of large PCTs. Implementation across a geographically dispersed healthcare system required adaptation to challenges in EHR access, provider engagement, fluctuating eligibility, and workflow limitations, highlighting the opportunities and complexities of embedding research into clinical care while expanding the role of research nurses as systems-level leaders. A centralized, nurse-led operational design represents a scalable innovation for embedding large PCTs into routine care within integrated health systems that share comparable EHR infrastructure to the VA.",
+      "url": "https://doi.org/10.1016/j.outlook.2026.102964",
+      "source": "MED",
+      "doi": "10.1016/j.outlook.2026.102964",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43118498",
+      "topic": "AI Embeddings",
+      "title": "Patient-Disjoint Evaluation of Deep Image Features and Mask-Derived Morphometrics for Field-Level Reticulin Grading of Bone Marrow Trephine Images.",
+      "authors": "Yanık H.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Whether mask-derived morphometric descriptors add information to deep image features for grading reticulin fibrosis in bone marrow trephine image fields is unresolved. This question was examined on the BoMBR resource (251 fields, 29 patients). The evaluation used a locked patient-disjoint test set (50 fields, 10 patients), repeated patient-grouped cross-validation (CV) and one downstream pipeline for every comparison. An audit of the data showed that the reticulin and bone mask indices had been interchanged in the baseline pipeline configuration, and that development and test fields differed in pixel scale and staining; all mask-dependent analyses use the verified encoding. Adding 12 descriptors to a 2,048-dimensional ResNet50 embedding changed at most two of the 50 test predictions (accuracy 0.820 and quadratic weighted kappa, QWK, 0.909 without descriptors). The descriptors carried only about 0.5% of the retained principal-component variance. The end-to-end ResNet50 network and the SVM on its embedding graded all five F1 (MF-1) test fields as F0. Descriptors from reference masks reached QWK 0.851 on their own. Descriptors from predicted masks reached at most 0.458, even after segmentation was corrected (reticulin Dice 0.381 to 0.499). Frozen DINOv2 and Phikon features of whole fields reached QWK 0.948 and 0.953 and recognised two F1 fields each, but development CV favoured a different protocol. Patient leakage within the development cohort changed CV QWK by at most 0.029. The results do not support an incremental benefit of predicted-mask morphometrics or clinical use. Reticulin segmentation on new cohorts is the limiting step.",
+      "url": "https://doi.org/10.1088/1873-4030/aec882",
+      "source": "MED",
+      "doi": "10.1088/1873-4030/aec882",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43117877",
+      "topic": "AI Embeddings",
+      "title": "Zero-shot Prediction of Novel Drug-Target Interactions via Multi-task Joint Graph Representation Learning Framework.",
+      "authors": "Cui Z, Li D, Yang Y, Yin H, Hu P, Hu L.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Drug-target interaction (DTI) prediction plays a critical role in efficiently identifying novel therapeutic indications for existing drugs through the discovery of potential drug-target interactions. However, existing methods often struggle in zeroshot scenarios, where they must generalize from available interactions to entirely unseen DTIs. To address this challenge, we propose Multi-task Joint Graph Representation Learning (MJGRL), a method specifically designed to enable zero-shot DTI prediction by jointly optimizing multiple distinct yet interrelated learning tasks, without relying on any known DTI data. Given a heterogeneous biomedical network that includes various types of biomolecular interactions but excludes DTIs, MJGRL first learns interaction representations by incorporating biological knowledge of the associated biomolecules through a link representation learning task. It then introduces a type-invariant learning task to capture shared features that are consistent and generalizable across diverse interaction types. Concurrently, a type-specific learning task is employed to extract unique features using a Mixture of Experts framework combined with contrastive learning. To enhance feature disentanglement, MJGRL explicitly amplifies the differences between type-invariant and type-specific representations via an orthogonality constraint, thereby enabling effective zero-shot DTI prediction. Extensive experiments demonstrate that MJGRL outperforms existing state-of-the-art methods in zero-shot DTI prediction on benchmark datasets.",
+      "url": "https://doi.org/10.1109/tcbbio.2026.3758926",
+      "source": "MED",
+      "doi": "10.1109/tcbbio.2026.3758926",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43117876",
+      "topic": "AI Embeddings",
+      "title": "Disease-Gene Association Prediction via Biologically Informed Multimodal Heterogeneous Graph.",
+      "authors": "Wang S, Quan L, Mao Y, Chen X, Zhang G, Li S, Jiang Y, Nie L, Wu T, Wu J, Lyu AQ.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Identifying disease-gene associations is significant for understanding disease mechanisms and enabling precision therapeutics. However, most graph-based approaches rely on a single data modality, such as interaction networks, and overlook key biological signals including tissue-specific gene expression. In addition, semantic representations of diseases usually depend on MeSH hierarchies, which provide limited characterizations. To overcome these limitations, we propose M2HGNN, Multimodal and Multi-relational Heterogeneous Graph Neural Network designed to integrate complementary biological information sources. M2HGNN leverages gene expression features to represent functional genomic context and utilizes large language model-derived disease embeddings to encode semantic and clinical relevance. These node-level representations are combined using a multimodal fusion strategy, while a heterogeneous graph neural network with residual connections enables cross-modal information propagation and association prediction. We trained M2HGNN on DisGeNET v7.0 and evaluated generalization under realistic distribution shifts via three partial-support inductive cold-start settings on the DISEASES database. The model further demonstrated strong interpretability, enabling disease classification and biologically meaningful candidate gene discovery, as validated by gene ontology enrichment analysis. Additional ablation, confidence-threshold, biomedical disease-encoder comparison, Top-K ranking, imbalanced evaluation with validation-selected thresholds, and GE/DL representation-separability analyses further confirmed the robustness of M2HGNN and the complementary contribution of multimodal features. Overall, M2HGNN provides an effective and biologically informed approach for discovering novel disease-gene associations and enhancing mechanistic understanding in complex diseases.",
+      "url": "https://doi.org/10.1109/tcbbio.2026.3759165",
+      "source": "MED",
+      "doi": "10.1109/tcbbio.2026.3759165",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43117864",
+      "topic": "AI Embeddings",
+      "title": "Enhancing Brain Age Prediction with Neuroscientific Priors: A Brain State-oriented Representation Learning Method.",
+      "authors": "Guan Y, Li Y, Li P, Huang H.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Brain age prediction has emerged as a powerful tool for understanding individual aging trajectories and identifying age-related neurological conditions. However, existing spatiotemporal predictive methods primarily rely on data-level information and are insufficient to capture the intrinsic complexity of brain activity. To address this limitation, we introduce the brain state as a neuroscientific prior to guide the construction of the predictive model, aiming to enhance the representation of complex brain activity patterns. In this study, we propose a novel Brain-State-Guided Framework (BSGF), which leverages brain state modeling as a core mechanism for fMRI-based age prediction. The BSGF refines brain activity into a set of states and captures both intra-state and inter-state dependencies. Specifically, a state generation network (SGN) has been deployed to extract a set of brain state representations from input data. Based on these states, we design an intra-state spatiotemporal integration network (ISIN) to capture fine-grained state patterns by jointly modeling spatial interactions and temporal dependency within each state. Furthermore, an inter-state transition network (ITN) is also developed to extract the dynamic interaction among multiple brain states. Experiments conducted on the movie-watching Cam-CAN, resting-state Cam-CAN, and NKI-RS datasets demonstrate that the BSGF can outperform existing state-of-the-art methods significantly. This study highlights the importance of incorporating neuroscience prior into deep learning models, offering a novel modeling perspective for neuroimaging-based prediction.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3759347",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3759347",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43117863",
+      "topic": "AI Embeddings",
+      "title": "COMET: Framework for EEG Short-Form Video Addiction Cross-Subject Classification.",
+      "authors": "Guo S, Zhang Z, Bai J, Zhou W, Li Z, Li Y, Dong L, Zhu Y, Li L.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "In recent years, the phenomenon of short-form video addiction (SFVA) has gradually increased. Current SFVA assessment largely relies on subjective questionnaires, motivating the development of more objective physiological approaches based on electroencephalogram (EEG). However, there is currently a lack of EEG datasets on SFVA, and the inherent large individual variability in EEG signals hinders the performance of classification models. In this study, we collected and organized the first EEG SFVA dataset, which included EEG data of 20 subjects in 6-minute resting-state and 30-minute task-state respectively. Based on this, we designed a framework for SFVA cross-subject classification, called the COntrastive Multidomain EEG feaTure fusion framework for SFVA (COMET). COMET integrates multi-band EEG decomposition, multiscale inter-channel spatial feature extraction, ResNet-based temporal feature extraction, and adaptive band fusion to obtain comprehensive EEG representations. More importantly, a dualstrategy contrastive learning scheme is introduced to preserve addiction-discriminative information while suppressing subjectspecific variability, thereby improving cross-subject robustness. We conducted subject-independent 10-fold cross-validation, comprehensive ablation studies, and external-dataset evaluations. COMET achieved an accuracy of 83.52% and an F1 score of 0.8521 in SFVA classification, outperforming the compared machine-learning, end-to-end deep-learning, and selfsupervised baselines. The learned frequency-band weights also exhibited patterns broadly consistent with established neurophysiological associations. Furthermore, COMET achieved accuracies of 79.84% and 82.58% on external pornographyaddiction and Parkinson's-disease EEG datasets, respectively, supporting its applicability across different EEG classification scenarios. These results demonstrate the potential of subjectinvariant EEG representation learning for objective SFVA assessment and robust cross-subject EEG analysis.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3759360",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3759360",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43117862",
+      "topic": "AI Embeddings",
+      "title": "Anatomy-Driven Compositional Representation for Myocardial Infarction Localization.",
+      "authors": "Ding J, Li R, Nakayama M.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Myocardial infarction (MI) localization from 12-lead electrocardiograms (ECGs) is commonly formulated as direct subtype prediction, treating MI phenotypes as separate targets despite their anatomical continuity and territorial overlap. In this study, we reconceptualize MI localization as an anatomy-driven compositional representation learning problem. The proposed pretraining-fine-tuning framework first learns anatomically grounded primary regional subspaces and then represents composite MI subtypes through anatomy-aware explicit subspace composition, while maintaining ECG-only inference. Compared with eight baseline models, the proposed framework achieved stronger performance when localization involved composite phenotypes. On MIMIC-6cls, Recall and F1-score exceeded the second-best baseline by 6.36 and 2.59 percentage points, respectively, while the corresponding improvements on PTB-XL were 3.14 and 2.34 percentage points. Representation analyses showed clear territorial organization, with composite patterns preserved as structured relationships rather than isolated classes. These findings support explicit organization and reuse of territorial representations for ECG-based MI localization, especially for phenotypes with overlapping territorial involvement.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3758846",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3758846",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -946,179 +1122,35 @@
       ]
     },
     {
-      "id": "MED:42999941",
-      "topic": "AI Embeddings",
-      "title": "Cultural safety as clinical practice: an evidence-informed model for general practice training.",
-      "authors": "Brumpton K, Evans R, Sen Gupta T, Ward R.",
+      "id": "MED:43117734",
+      "topic": "Long-acting PrEP",
+      "title": "Predictive Performance of World Health Organization PrEP Eligibility Guidelines in Southern Africa.",
+      "authors": "Wallach S, Lamb MR, Heck CJ, Wiant S, Quigee D, Low A, Justman J, Farley SM, Zucker J, Matse S, Nuwagaba-Biribonwoha H, Castor D.",
       "journal": "",
       "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Cultural safety is a core expectation of contemporary general practice and a critical component of high-quality care for Aboriginal and Torres Strait Islander peoples. It is defined by the Australian Health Practitioner Regulation Agency (Ahpra) as an ongoing, reflective practice that recognises power imbalances, addresses systemic racism, and is determined by the patient. Cultural safety remains difficult to operationalise within general practice education and assessment. Traditional training and assessment tools privilege observable behaviours and technical competence, offering limited capacity to evaluate reflexivity, power awareness, and relational trust. This study aimed to develop a community-informed framework and recommendations to guide the teaching, supervision, and assessment of cultural safety in general practice training.<h4>Methods</h4>A multi-phase qualitative and consensus-development study was undertaken in Australian general practice settings. Data were drawn from interviews with general practitioners (GPs), GP registrars, and Aboriginal and Torres Strait Islander participants; a modified nominal group technique incorporating yarning with Aboriginal and Torres Strait Islander participants; and a modified eDelphi process involving experts in Aboriginal and Torres Strait Islander health, education, and community leadership. Findings from all phases were synthesised and aligned with the Ahpra definition of cultural safety to develop a consolidated framework.<h4>Results</h4>The resulting framework articulates key knowledge domains, skills, and practising behaviours relevant to culturally safe general practice, while emphasising reflexivity, power awareness, and relational accountability. It identifies elements that may be meaningfully supported and assessed within training, highlights the central role of patient perspectives, and cautions against checklist-based approaches that risk undermining the relational nature of cultural safety.<h4>Conclusion</h4>This study presents a practical, evidence-informed framework and recommendations to support general practice training organisations, supervisors, and registrars in embedding cultural safety within clinical education and assessment. Grounded in Aboriginal and Torres Strait Islander perspectives and expert consensus, the framework offers guidance for moving beyond procedural approaches towards culturally safe practice as a relational, patient-determined process.",
-      "url": "https://doi.org/10.1071/py26112",
+      "abstract": "Since 2015, the World Health Organization (WHO) has recommended expanded access to HIV preexposure prophylaxis (PrEP) globally. In this context, empirical evidence assessing PrEP need and key steps in the PrEP cascade-knowledge, use, and willingness-in Africa is critical for rollout of novel long-acting PrEP. To examine changes in predictive performance and PrEP eligibility estimates under the WHO 2016 and 2021 guidance and estimate missed opportunities for PrEP among individuals with recent HIV infections (RHI) or new HIV diagnoses (NHD). Cross-sectional analysis of pooled, nationally representative data from population-based HIV impact assessment surveys in Eswatini, Lesotho, Malawi, Mozambique, and Zimbabwe from 2019 to 2022. Participants were individuals aged 15 to 69 years without prevalent HIV infection who were sexually active in the last year and who had complete data for the outcomes. Data were analyzed from January 2024 to December 2025. WHO PrEP 2016 and 2021 guidelines operationalized with the following indicators: substantial geographic HIV risk, men who have sex with men (MSM), and those in a serodifferent couple. Additionally, 2021 included adolescent girls and young women (AGYW), buying or selling sex, and high sexual risk. RHI, NHD, PrEP knowledge, ever and current use, and willingness to use PrEP. Among 44 137 participants, 22 001 (59.2%) lived in substantial geographic HIV risk areas, 7870 (18.1%) were AGYW, 5190 (11.1%) were in a serodifferent couple, 4234 (10.8%) had high sexual risk, 175 (0.4%) were MSM, 233 (0.7%) bought or sold sex; 1326 (3.3%) had NHD, and 75 (0.2%) had RHI. Under the WHO 2016 and 2021 criteria, 25 130 (65.6%) and 30 199 (74.9%) were PrEP eligible, respectively. The areas under the curve (SD) for 2016 and 2021 for those with RHI were 0.62 (0.03) and 0.56 (0.03), respectively, and 0.57 (0.03) and 0.54 (0.02) for those with NHD, respectively. Among those with RHI, 21 (18.6%) had heard of PrEP; none reported PrEP use; and 48 (71.4%) said they would take it. Odds of PrEP awareness were relatively low among MSM (odds ratio [OR], 0.44; 95% CI, 0.25-0.79) and AGYW (OR, 0.86; 95% CI, 0.77-0.96). Willingness to take PrEP was higher among those who reported buying or selling sex (OR, 1.77; 95% CI, 1.16-2.72) and high sexual risk (OR, 1.50; 95% CI, 1.34-1.69). In this cross-sectional study of pooled survey data, the translated criteria based on WHO PrEP eligibility guidelines had low predictive performance for PrEP need in the 5 included countries. Low awareness, limited uptake, and fairly high interest among in-need populations underscore persistent missed opportunities for HIV prevention. Strengthened community engagement, communication, and integration of PrEP into broader HIV testing and counseling services are needed to close these gaps.",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.46100",
       "source": "MED",
-      "doi": "10.1071/py26112",
+      "doi": "10.1001/jamanetworkopen.2026.46100",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
-      "id": "MED:42993636",
-      "topic": "AI Embeddings",
-      "title": "Supporting the Uptake of Evidence-Based Care for Degenerative Meniscal Tears and Early Knee Osteoarthritis: A Collaborative Approach to the Development of an Intervention Using Stakeholder Perspectives and Integrating Behaviour Change Theory.",
-      "authors": "O'Leary H, Toomey E, French HP, Glynn L, Robinson K, Ryan LG, Toomey C, Jenkins H, McCreesh K.",
+      "id": "MED:43117426",
+      "topic": "Long-acting PrEP",
+      "title": "TelePrEP in Public Health Settings: A Review of Health Department-Partnered Telehealth Programs for PrEP Care Delivery in the United States.",
+      "authors": "Bonett S, Hernandez B, Safa H.",
       "journal": "",
       "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Management of a degenerative meniscal tear (DMT) or symptoms consistent with early knee osteoarthritis (OA) frequently deviates from international clinical practice guidelines, which recommend education and exercise as first-line treatments and strongly advise against arthroscopic partial meniscectomy. There is a need for implementation strategies to support the uptake of evidence-based care.<h4>Methods</h4>A systematic, four-step intervention development process was used to guide development of a multi-faceted implementation intervention targeting both individuals with a DMT or early knee OA and their general practitioners (GPs). The process integrated behavioural theory, stakeholder perspectives and evidence on intervention effectiveness. Target behaviours were identified through a literature review and stakeholder consultation. Previously conducted qualitative interviews with 17 GPs and 11 people with DMT were re-analysed and mapped to the Theoretical Domains Framework (TDF) to identify behavioural barriers and enablers to the targeted behaviours. Behaviour change techniques (BCTs) and intervention components were then selected to address these determinants. Stakeholder input was incorporated to enhance acceptability and feasibility.<h4>Results</h4>The resulting intervention aims to promote guideline-concordant management of a DMT and early knee OA. A programme theory to guide implementation was developed to describe hypothesised mechanisms of action, and candidate outcome measures were identified to support future evaluation and assess the mediating mechanisms of behaviour change.<h4>Conclusion</h4>Using a systematic, theory-informed and stakeholder-engaged approach, we developed a multi-faceted intervention to support delivery and uptake of evidence-based care for DMT and early knee OA. The intervention comprised GP educational workshops and resources to support an 'enhanced consultation', alongside referral to an early 'best practice' physiotherapy session. Patients received both components. The intervention was designed to be feasible, acceptable and locally relevant, but requires further testing to assess implementation and potential for scale-up in clinical practice.<h4>Lived experience or public contribution</h4>Stakeholder contributions played a central role in this study. People with lived experience of degenerative meniscal tears and/or knee OA (n = 6) and healthcare professional stakeholders (n = 15) were consulted during group discussions and individual meetings. Stakeholders informed every step of the development process, aiming to ensure the final intervention was feasible, acceptable and adapted to the local context.",
-      "url": "https://doi.org/10.1111/hex.70940",
+      "abstract": "Pre-exposure prophylaxis (PrEP) remains underutilized in the United States, with persistent racial and geographic disparities in access. This review characterizes health department-partnered telePrEP programs, describing their structure, service delivery models, and opportunities for equitable PrEP expansion. We identified seven health department-partnered telePrEP programs operating across the United States. Programs varied in health department involvement, visit modality, laboratory specimen collection, and financing strategies. A near-universal feature was commitment to minimizing out-of-pocket costs for patients, including those without insurance. Financing mechanisms included 340B Drug Pricing Program revenue, various PrEP assistance programs, and federal HIV prevention funding. Health department-partnered telePrEP programs occupy a distinct niche in the HIV prevention landscape, combining public health infrastructure with telehealth's capacity to reduce logistical barriers. However, funding instability, limited reach to historically underserved communities, and growing demand for long-acting injectable PrEP pose ongoing challenges. Sustained investment and rigorous evaluation are needed to realize these programs' potential.",
+      "url": "https://doi.org/10.1007/s11904-026-00808-w",
       "source": "MED",
-      "doi": "10.1111/hex.70940",
+      "doi": "10.1007/s11904-026-00808-w",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42989482",
-      "topic": "AI Embeddings",
-      "title": "Biosafety level-3 cryo-electron tomography of active severe acute respiratory syndrome coronavirus 2 virions.",
-      "authors": "Fukuhara H, Dokainish HM, Kita S, Tabata K, Takasu A, Huiskonen JT, Anraku Y, Nomai T, Someya T, Senda T, Stuart DI, Sasaki M, Orba Y, Suzuki Y, Sawa H, Maenaka K.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Understanding the structural properties of pathogenic viruses in their native, infectious state is critical for rational vaccine and drug development. However, conducting cryo-electron microscopy (cryo-EM) under biosafety level 3 (BSL-3) containment presents significant challenges. Here, we established and validated a high-end cryo-EM workflow within a BSL-3 facility, comprehensively integrating facility design, containment measures, sample handling, cryo-transfer systems, and decontamination protocols. To demonstrate the utility and reproducibility of this workflow, we applied cryo-electron tomography to investigate severe acute respiratory syndrome coronavirus 2 in its native, active state. Our observations confirm that unfixed viral particles display pleomorphic features comparable to those previously reported in fixed or inactivated preparations, validating that these structural characteristics represent native features rather than artifacts of chemical fixation. Furthermore, spatial redistribution of surface spikes was observed. The establishment of this robust BSL-3 cryo-EM workflow provides a practical blueprint for the structural characterization of emerging high-consequence pathogens, supporting pandemic preparedness, vaccine development, and antiviral discovery.",
-      "url": "https://doi.org/10.1002/pro.70833",
-      "source": "MED",
-      "doi": "10.1002/pro.70833",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42985848",
-      "topic": "AI Embeddings",
-      "title": "How Can We Help People With Long-Term Health Conditions Understand and Engage in Physical Activity Maintenance From Healthcare to Community Settings? Perspectives of Patients, Carers and Professionals.",
-      "authors": "Gavin JP, Holt L, Chiu X, Dando C, McDonough S.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Introduction</h4>Physical activity (PA) is vital for managing long-term health conditions (LTCs), yet maintaining regular PA remains a global challenge. Partnerships between healthcare, leisure, and community services can provide accessible PA opportunities, but current pathways focus on initiating, rather than maintaining PA. Understanding factors influencing progression along PA pathways and engagement of professionals is essential.<h4>Methods</h4>Four focus groups of people with LTCs (n = 21; aged 39-82 years) were complemented by interviews with 19 professionals (aged 26-66) and five carers (aged 20-78 years). Inductive thematic analysis was used to generate understanding about recommendations for an integrated PA maintenance pathway, before mapping themes to the COM-B (Capability, Opportunity, Motivation, Behaviour) model.<h4>Results</h4>Key themes were: i) limited access to, and information about PA services; ii) a need for improved intersectoral collaboration; and iii) opportunities and barriers to developing a PA maintenance pathway. Primary care and community centres were deemed reliable and accessible locations to advertise local opportunities, but without digital platforms, lacked recency and condition-appropriate activities. Intermediaries emerged as community navigators, working intersectorally with knowledge of local communities, and behaviour change techniques to support maintenance. However, funding cuts limited intersectoral working.<h4>Conclusion</h4>Maintaining PA among people with LTCs and carers requires a coordinated, intersectoral pathway between healthcare and community services, which extends beyond initial consultation and referral. Investment in collaborative infrastructure, accessible digital systems, and sustainable funding is lacking. However, community-based intermediaries trained in digital tools, can play a pivotal role in supporting maintenance by connecting individuals with appropriate opportunities and providing ongoing behaviour change.",
-      "url": "https://doi.org/10.1111/hex.70961",
-      "source": "MED",
-      "doi": "10.1111/hex.70961",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42985800",
-      "topic": "AI Embeddings",
-      "title": "Parent Representatives' Experiences of Participating in Children's Disability Network Team Service Improvement Groups in Ireland: A Qualitative Study.",
-      "authors": "Moran G, O'Leary N, Robinson K, Christie H, Grant A, Garland A, Doyle E, Tomro-Hofmann R, Gallagher AL.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Effective patient and public involvement and engagement (PPIE) is an essential element of a quality healthcare system. In recent years, public health services for children with disabilities in Ireland have sought to include the voice of parent representatives in service improvement. Such initiatives provide important learning opportunities for comparable public health systems internationally.<h4>Objective</h4>This study aimed to explore parents' experiences of the representative role within Ireland's Children's Disability Network Teams. Understanding these experiences can inform the development and implementation of meaningful PPIE in service development in Ireland and beyond.<h4>Design</h4>A descriptive qualitative study was undertaken with guidance from a PPIE parent advisory group. Data were gathered via semi-structured online interviews, transcribed and analysed thematically. Findings were reviewed by the PPIE parent advisory group.<h4>Setting and participants</h4>Eleven participants were recruited to the study from a diverse range of health regions across Ireland. All participants had direct experience as a member of a parent representative forum related to children's disability services.<h4>Results</h4>Four themes were identified: (i) From the individual to the collective, parent motivations to become a representative; (ii) An ambiguous and informal role, with unintended consequences; (iii) The health system as a controlling and transactional organisation; and (iv) Unheard, unseen, and unsafe: The burden of representation.<h4>Conclusions</h4>Participants described experiences which reveal psychological, logistical and organisational barriers that limited the possibility of meaningful partnership and influence within service improvement processes. The findings demonstrate the importance of ensuring that the role of parent representative is clearly defined and formalised, and of the need to provide support and training around the role for parents. The study findings also highlight the importance of ensuring parents are properly recompensed for their time and efforts. Enabling parent representatives to connect informally with one another may mitigate the emotional burden of the role. More broadly, the findings suggest that meaningful partnership requires not only formal involvement structures but also transparency, trust and genuine opportunities to influence decision-making.<h4>Lived experience</h4>PPIE contributors collaborated in the study design and developed the interview guide, supported recruitment, contributed to interpretation and refinement of themes, informed the discussion of findings, and reviewed the final manuscript.",
-      "url": "https://doi.org/10.1111/hex.70962",
-      "source": "MED",
-      "doi": "10.1111/hex.70962",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42982428",
-      "topic": "AI Embeddings",
-      "title": "Focus Where It Matters: Design and Implementation of a Physiology-Based Care Pathway for Traumatic Shock.",
-      "authors": "Noonan M, Mathew J, Hendel S, Underhill A, Miller JP, Cass A, Thomson H, Bannon-Murphy H, Fitzgerald M.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Objective</h4>Traumatic shock lacks a consensus definition, and in blunt-predominant systems its causes are heterogeneous. Simple physiological parameters remain the most universally available basis for early recognition. We describe the design and staged implementation of a physiology-based care pathway for traumatic shock and evaluate its implementation through staff experience.<h4>Methods</h4>Single-centre quality-improvement and implementation project at an Australian Level 1 trauma centre, reported per SQUIRE 2.0. The pathway comprised physiology-based activation (systolic blood pressure ≤ 90 mmHg, shock index > 1, prehospital blood or senior clinician concern), structured pre-arrival preparation, trauma bay and equipment standardisation, task-based team roles, prioritised life-saving interventions and senior-led disposition, supported by simulation and embedded quality improvement. Components were implemented between June and November 2022. Evaluation comprised pre-intervention (2021) and post-implementation (2025) staff surveys, summarised as top-box favourability, with cross-sectional characterisation of the shocked cohort. Clinical effectiveness was not assessed.<h4>Results</h4>Of 3667 major trauma patients, 324 (8.8%) met shocked trauma criteria; these patients were younger, more severely injured and had markedly higher mortality (emergency department death 6.8% vs. 0.4%). Favourable ratings of trauma bay equipment and environment rose from approximately one-quarter to 87.0%. Post-implementation, staff reported high favourability for timely life-saving interventions (88.9%), pathway embedding (85.2%) and role confidence (86.5%). Leadership clarity, communication and reliable debriefing did not improve and were identified as ongoing targets.<h4>Conclusions</h4>A physiology-based traumatic shock pathway was feasibly implemented and embedded, with high staff-reported readiness and clear targets for refinement. Effectiveness remains to be established.",
-      "url": "https://doi.org/10.1111/1742-6723.70391",
-      "source": "MED",
-      "doi": "10.1111/1742-6723.70391",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42979943",
-      "topic": "AI Embeddings",
-      "title": "Liposome-based responsive MRI contrast agents.",
-      "authors": "Duncan AM, Ellis CM, Smith JP, Davis JJ.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Liposomes present a promising architecture for the design of responsive MRI CAs. The ability to co-encapsulate diagnostic and therapeutic payloads further allows for (targeted) imaging and treatment of disease <i>in vivo</i>. Tuneable control over embedded motifs, or modification of the bilayer phospholipids themselves, can support a programmable response to disease microenvironments. In this review we summarise the design and underpinning theoretical principles relevant to the production of next-generation diagnostically potent responsive liposome-based MRI CAs.",
-      "url": "https://doi.org/10.1039/d6cc05928g",
-      "source": "MED",
-      "doi": "10.1039/d6cc05928g",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42979859",
-      "topic": "AI Embeddings",
-      "title": "A Qualitative Exploration of Patient and Public Involvement Experiences in Core Outcome Set Development: Insights From Public Partners and Research Stakeholders.",
-      "authors": "Hsu S, Phadraig CMG, Scott T, Daly M, Akintola C, Geddis-Regan A.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Introduction</h4>Patient and public involvement (PPI) in research engages patients and the public in all aspects of the research process, ensuring that the perspectives of those directly affected by healthcare systems are integral to decision-making processes. PPI is recognised as central to the development of Core Outcome Sets (COS), standardised collections of outcomes that should be reported in all clinical trials. Despite agreement on the importance of PPI, limited evidence exists on the experience of PPI across partners and research stakeholders. This study explored experiences of PPI during the development of a Core Outcome Set (COS) for dental behaviour support (DBS), with recommendations for better practice.<h4>Methods</h4>Qualitative data were collected through semi-structured group discussions and individual interviews with PPI partners and key research stakeholders who designed, coordinated, or worked alongside the PPI process. Transcripts were analysed using iterative reflexive thematic analysis. Themes were developed and refined through continuous engagement with PPI partners, who provided feedback to shape interpretation and ensure authenticity. Data management and coding were conducted using NVivo (QSR International Pty Ltd, Version 12).<h4>Results</h4>Four themes captured partners' experiences of PPI within COS development. These highlighted the importance of managing expectations, creating a supportive and inclusive environment, and fostering opportunities for shared learning and reflection. Ten participants were interviewed, including PPI partners and key research stakeholders. Partners described how meaningful involvement changed their understanding of research and strengthened the partnership between researchers and the public. Practical recommendations were shared for future PPI engagement in COS studies.<h4>Conclusion</h4>Effective PPI in COS development requires clear role definition, inclusive collaboration, and ongoing reflexivity. A dedicated PPI Coordinator plays a vital role in supporting communication, trust, and PPI partner empowerment, ensuring participants are valued as co-developers rather than passive reviewers.<h4>Patient and public contribution</h4>PPI partners initiated this study, participated as interviewees, supported data interpretation, and co-authored this paper.",
-      "url": "https://doi.org/10.1111/hex.70882",
-      "source": "MED",
-      "doi": "10.1111/hex.70882",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42973438",
-      "topic": "AI Embeddings",
-      "title": "From Transnational Training to Local Capacity: The Sultanate of Oman-South Africa Split-Funnel Model for Genetic Counseling Workforce Development.",
-      "authors": "van Wyk C, Bruwer Z, Al-Kharusi K, Laing N, Wessels TM.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "As genomic technologies become increasingly integrated into healthcare worldwide, the demand for culturally and linguistically competent genetic counselors is rapidly expanding. In many regions, however, demand for these professionals far exceeds the availability of local training programs. Traditional solutions, reliance on non-local expatriate professionals or sending trainees abroad, are often costly, logistically complex, and poorly aligned with local sociocultural contexts. In the Sultanate of Oman, where high rates of consanguinity contribute to a disproportionately elevated burden of genetic and congenital disorders, the need for a locally trained workforce is particularly urgent. This descriptive professional issue report critically reflects on a transnational training model developed through a partnership among Sultan Qaboos University Hospital (SQUH), Sultan Qaboos Comprehensive Cancer Care and Research Center (SQCCCRC) in the Sultanate of Oman, and the University of Cape Town (UCT) in South Africa to address these structural gaps. The model, conceptualized as a \"Split-Funnel Model,\" integrates international academic training with sustained, supervised in-country clinical practice. Trainees completed intensive academic blocks and clinical training at UCT while delivering clinical care in Oman, an arrangement intended to support the development of clinical expertise and culturally grounded practice. A central feature of this model is \"system code-switching,\" defined as the adaptation of Western-derived counseling frameworks to culturally responsive, collectivist, and family-centered healthcare contexts. During the model's operation, Oman's genetic counseling workforce and service capacity expanded from a single non-Omani-led clinic to three national centers staffed by five qualified Omani genetic counselors; however, the descriptive design does not establish that the training model caused this growth. This experience suggests that a distributed transnational approach may be feasible and potentially valuable for developing a culturally competent genetic counseling workforce without established local academic infrastructure. Even though the report is based on retrospective programmatic observations of five trainees within one partnership, it does not establish the model's effectiveness, scalability, or transferability. However, the model may still offer practical guidance for countries seeking to build a locally embedded genetic counseling workforce before establishing an independent domestic training program.",
-      "url": "https://doi.org/10.1002/jgc4.70315",
-      "source": "MED",
-      "doi": "10.1002/jgc4.70315",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42972217",
-      "topic": "AI Embeddings",
-      "title": "A linear-transformer hybrid for single-nucleotide polymorphism-based genotype-to-phenotype prediction in grapevine.",
-      "authors": "Wang Y, Jayakodi M, Kirubakaran S, Chandra A, Zahid A.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Robust genotype-to-phenotype (G2P) prediction is essential for accelerating grapevine (Vitis spp.) breeding decisions and genetic gain. However, it remains challenging to measure complex traits under variable field conditions and across years. In this study, we propose a linear-Transformer (LiT)-G2P, an automated predictive framework that integrates additive genetic variance effects with Transformer-based nonlinear interactions using genome-wide single-nucleotide polymorphisms (SNPs) data. We evaluated LiT-G2P on a panel of diverse grape accessions, genotyped with SNP markers and measured for phenotypes across three consecutive years. Target phenotypic traits include leaf hair density and trichome density of grapevines. Across both single-year and cross-year testing scenarios, LiT-G2P consistently improves prediction performance compared with baseline models. For leaf hair density, LiT-G2P achieved the lowest prediction errors in both single-year and cross-year evaluations, with root mean square error (RMSE) values of 0.475 and 0.460 and ± 0.5 accuracies of 78.6% and 72.9%, respectively. For trichome density, LiT-G2P achieved RMSE values of 0.637 and 0.766 and corresponding accuracies of 62.6% and 58.2%. In addition, we extracted model-prioritized SNPs from attention weights and applied genotype-stratified analysis to provide interpretable candidate marker for downstream validation. These results support practical SNP-based predictive modeling for genomic selection and identify the remaining need for more detailed field data, larger multi-year grapevine panels, and independent grapevine validation before broader deployment.",
-      "url": "https://doi.org/10.1002/tpg2.70335",
-      "source": "MED",
-      "doi": "10.1002/tpg2.70335",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42970703",
-      "topic": "AI Embeddings",
-      "title": "Digital Follow-Up After Total Knee Arthroplasty: An Interview Study Among Orthopaedic Surgeons.",
-      "authors": "Craamer C, Timmers T, van der Weegen W, Kool RB.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Traditionally, patients who undergo total knee arthroplasty (TKA) are scheduled for an in-person routine follow-up (RFU) regimen. Increasing pressure on orthopaedic services and growing acceptance of digital health technologies urge clinics to adopt more efficient RFU strategies. However, limited insight exists into how RFU after TKA is organised in clinical practice and under which conditions digital follow-up is acceptable to orthopaedic surgeons. This study explored current RFU practices after TKA and examined surgeons' perspectives on digital follow-up.<h4>Methods</h4>A qualitative study using semi-structured interviews was conducted with 21 orthopaedic surgeons from different healthcare institutions. Interviews were conducted digitally, transcribed verbatim, and analysed using qualitative analysis software. Two researchers independently coded the transcripts, after which the codes were compared, refined, and grouped into overarching themes.<h4>Results</h4>Four main themes emerged. (1) RFU after TKA was highly fragmented across institutions, with variation in timing, contact modality, responsible healthcare provider, and use of radiographic assessment. (2) Follow-up visits were primarily perceived as a means to confirm uncomplicated recovery and detect complications early. (3) Digital follow-up was viewed not as a replacement for in-person visits but as an additional triage strategy to support decisions on physical consultation. (4) Acceptance of digital follow-up depended on clear patient selection, predefined clinical recovery indicators, and preservation of professional and patient autonomy.<h4>Conclusion</h4>RFU after TKA is poorly standardized and institution dependent. Digital follow-up is considered acceptable mainly as a triage mechanism if patient safety, professional autonomy, and the surgeon-patient relationship are maintained.",
-      "url": "https://doi.org/10.1002/msc.70301",
-      "source": "MED",
-      "doi": "10.1002/msc.70301",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
@@ -2204,38 +2236,6 @@
       "url": "https://doi.org/10.1155/arat/4809477",
       "source": "MED",
       "doi": "10.1155/arat/4809477",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:42921681",
-      "topic": "Long-acting PrEP",
-      "title": "Aspects of Pre-Exposure Prophylaxis Empowerment and Pitfalls Among Racial and Ethnic Young Men Who Have Sex With Men.",
-      "authors": "Salazar R, Emetu RE, Missari S.",
-      "journal": "",
-      "date": "2026-10-24",
-      "abstract": "HIV continues to disproportionately affect men who have sex with men (MSM), particularly Black and Latino populations. With pre-exposure prophylaxis (PrEP) now central to HIV prevention efforts, understanding perceptions of safer sex practices among racial and ethnic minority MSM is essential. This qualitative study conducted three focus groups with 22 Asian, Black, and Latino MSM aged 18 to 29 in Los Angeles County between January and April 2022 to explore how safer sex has evolved since PrEP's Food and Drug Administration approval in 2012. Four themes emerged: (a) shifting definitions of safer sex, (b) sexual autonomy and empowerment, (c) peer perceptions and stigma surrounding PrEP use, and (d) provider judgment and limited knowledge. Participants described PrEP as a source of sexual agency but also highlighted ongoing stigma and discomfort when disclosing PrEP use or engaging with health care providers. Although all participants were active PrEP users, broader access disparities remain, particularly for MSM of color. The recent Food and Drug Administration approval of a biannual injectable PrEP offers a promising opportunity to expand uptake by reducing stigma, enhancing convenience, and improving adherence. These findings underscore the need for culturally responsive messaging, supportive clinical environments, and policy efforts to ensure equitable PrEP access for marginalized MSM. Public health practitioners and providers can use this insight to improve HIV prevention strategies and tailor interventions to the lived experiences of MSM of color.",
-      "url": "https://doi.org/10.1177/15248399261491326",
-      "source": "MED",
-      "doi": "10.1177/15248399261491326",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43093795",
-      "topic": "Long-acting PrEP",
-      "title": "From Daily Pills to Twice-Yearly Protection: A Narrative Review of Long-Acting Cabotegravir and Lenacapavir for HIV Prevention.",
-      "authors": "Mihai AR, Chisalita A, Herlo LF, Herlo A, Dina C, Gherghescu CG, Cut TG, Vlase I, Lazureanu VE, Dan RG, Ivanovic N, Dumache R, Marinescu AR.",
-      "journal": "",
-      "date": "2026-10-22",
-      "abstract": "Oral pre-exposure prophylaxis (PrEP) has been available for more than a decade, yet its population-level impact has been constrained by a single, persistent problem: adherence. Daily pill-taking, even among highly motivated populations, proves difficult to sustain, and the populations with the greatest unmet need for HIV prevention (adolescent girls and young women, transgender individuals, people who inject drugs, and men who have sex with men in the Global South) consistently show the lowest levels of protective drug exposure. Long-acting injectable agents were designed to remove adherence from the daily calculus. Cabotegravir, dosed every eight weeks, demonstrated superiority over daily oral tenofovir/emtricitabine in the phase 3 HPTN 083 and HPTN 084 trials, and lenacapavir, a twice-yearly subcutaneous capsid inhibitor, showed no infections during the primary analysis period of PURPOSE 1 (versus estimated background HIV incidence) and statistically significant superiority over the randomized active comparator F/TDF in PURPOSE 2. Based on a structured search of PubMed, ScienceDirect and ClinicalTrials.gov (January 2010-May 2026) and a tiered appraisal of 77 evidence sources, this narrative review synthesizes evidence on the evolution of PrEP, the pharmacology and clinical performance of cabotegravir and lenacapavir, the pharmacokinetic \"tail\" phenomenon and its implications for drug resistance and breakthrough infection, diagnostic challenges introduced by long-acting agents, safety and pharmacokinetics in pregnancy and adolescence, stigma and acceptability, and the economics and equity of global access. We also provide a brief overview of the pipeline of next-generation approaches (annual dosing candidates, biodegradable implants, broadly neutralizing antibodies, and multipurpose prevention technologies) that may further reshape HIV prevention over the coming decade; evidence for several of these candidates, particularly broadly neutralizing antibodies, remains early-stage and indirect. Long-acting PrEP is not a panacea; pharmacokinetic tails create resistance-selection windows, diagnostic algorithms must be adapted, and access remains stratified by geography and income. We integrate these findings into an evidence-to-service framework that maps each challenge, across the initiation, maintenance and discontinuation stages of long-acting PrEP use, to its evidence tier, a minimum service requirement for all settings, and adaptations for higher-resource and resource-limited settings. The requirements supported by trial-level evidence are HIV testing at every injection visit with a confirmatory algorithm, planned management of the pharmacokinetic tail with oral bridging, and genotypic resistance testing of every breakthrough infection.",
-      "url": "https://doi.org/10.3390/v18111177",
-      "source": "MED",
-      "doi": "10.3390/v18111177",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
