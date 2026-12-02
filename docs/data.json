@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:39:07.543400+00:00",
+  "updated": "2026-12-02T08:05:52.625491+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -317,6 +317,102 @@
       "source": "MED",
       "doi": "10.1097/xeb.0000000000000680",
       "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1382745",
+      "topic": "AI Embeddings",
+      "title": "Graph Representation Learning for Predicting Irinotecan Nanocarrier Therapeutic Efficacy: A Physics-Informed Computational Framework",
+      "authors": "Rahdar A, Fathi-Karkan S, Alencar S.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Background: </h4> Irinotecan nanocarrier design remains empirical due to complex structure-function relationships in multi-component systems. Conventional machine learning uses fixed descriptors that fail to capture hierarchical architectural differences between nanocarriers with similar physicochemical profiles. <h4>Aim:</h4> We developed a graph-based learning framework to predict irinotecan/SN-38 nanocarrier therapeutic efficacy from structural and physicochemical data. <h4>Methods:</h4> A curated dataset of 67 formulations was encoded as heterogeneous graphs (nodes: core, coating, drug, functional moieties; edges: spatial/functional relationships). A graph neural network (GNN) predicted a composite efficacy score (0 to 1 scale) derived from loading efficiency, encapsulation efficiency, toxicity selectivity, and release quality. Random Forest, support vector regression, and Ridge Regression served as baselines. <h4>Results:</h4> The GNN achieved MSE = 0.0234, R2 = 0.842, and MAE = 0.112, outperforming all baselines (p < 0.001). Cross-validation confirmed generalizability (LOOCV R2 = 0.79; 5-fold R2 = 0.81 +/- 0.04). Loading (r = 0.783) and encapsulation (r = 0.742) efficiencies were the dominant predictors; optimal size (100 to 200 nm) and zeta potential (-10 to -30 mV) also contributed. The GNN correctly classified clinical liposomal irinotecan as high-efficacy (predicted 0.82 vs. reference 0.78). <h4>Conclusions:</h4> Graph representation learning resolves nanocarrier structure-function relationships inaccessible to descriptor-based models, providing a scalable platform for computation-guided formulation optimization.",
+      "url": "https://doi.org/10.64898/2026.11.30.770286",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.30.770286",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1382722",
+      "topic": "AI Embeddings",
+      "title": "Predictive Design of High-Performance Paclitaxel Nanocomposites Using Physics-Informed Machine Learning",
+      "authors": "Fathi-karkan S, Rahdar A, Arab firozjae A, Alencar S.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Background: </h4> Paclitaxel nanocomposites address the drug's extreme hydrophobicity and instability, yet formulation performance varies sharply across carriers and processing conditions. No unified approach predicts loading and encapsulation efficiency while linking physicochemical constraints to formulation outcomes. <h4>Aim:</h4> To establish a physics-informed machine learning framework resolving how carrier chemistry and physicochemical descriptors govern paclitaxel loading and encapsulation. <h4>Methods:</h4> A curated dataset of literature-reported paclitaxel nanocomposites (n = 115), spanning polymeric, liposomal, inorganic and hybrid carriers, was augmented with engineered descriptors encoding mass balance, hydrophobic compatibility and colloidal stability. These constraints were embedded directly into a neural network and benchmarked against conventional machine learning models. <h4>Results:</h4> The physics-informed model achieved test-set R2 values of 0.94 for loading efficiency and 0.96 for encapsulation efficiency, reducing mean absolute error by approximately 30% relative to the best ensemble model (P < 0.01). Interpretability analysis showed that loading is dominated by drug-to-carrier ratio and hydrophobic mismatch, whereas encapsulation is governed by colloidal stability and surface charge. Using the trained model as a surrogate simulator, a high-efficiency zone was identified in which loading efficiency exceeds 20% and encapsulation efficiency exceeds 85% simultaneously. <h4>Conclusions:</h4> Embedding physicochemical constraints into machine learning provides a predictive and interpretable framework for nanocomposite design, enabling model-guided optimization of paclitaxel nanomedicines beyond empirical trial-and-error.",
+      "url": "https://doi.org/10.64898/2026.11.30.770314",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.30.770314",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1382691",
+      "topic": "AI Embeddings",
+      "title": "Contrastive Dual Encoders Enable Ultrafast Proteome-Wide Antigen Presentation Prediction across Population-Scale HLA Diversity",
+      "authors": "Zeng B, Yang N, Wang S, Choi JW, Kim D, Liu B, Baker D, Yu B, Liu R.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Nearly every human cell displays short peptides on cell surface for T cell recognition by human leukocyte antigen class I (HLA-I), the most polymophic gene in human genome. Predicting which peptide are presented at proteome-scale across populational-wide HLA diversity remains challenging because existing models repeatedly evaluate peptide-HLA pairs and experimental data are limited for many alleles. Here we use encoders fine-tuned from ESM-2 protein language model to develop EPIC, a contrastive dual-encoder framework that learns reusable peptide and HLA representations and scores their compatibility through embedding similarity. EPIC achieves state-of-the-art accuracy while reducing large-scale screening times by 100-1000 fold. The learned HLA representation space recapitulated established supertypes, canonical binding motifs and cross-supertype relationships, enabling zero-shot generalization to unseen and rare HLA alleles. Across the HIV proteome and 795 HLA alleles that cover global population, EPIC identifies conserved epitopes with population-stratified coverage for equitable vaccine design. By scanning 3.5 million tumor somatic mutations, EPIC uncovers positional principles governing how point mutations reshape antigen presentation across distinct HLA alleles and stratifies patients who may benefit neoantigen vaccines by their HLA haplotype. By scanning the human proteome, EPIC nominates cross-reactive self-antigens for artificial intelligence (AI)-designed de novo pMHC binders that target tumor antigens WT1 and MART1. We experimentally validated them in a pooled T cell activity screen to uncover off-target self-antigens presented from vital healthy tissues. Together, EPIC establishes an ultrafast, scalable and interpretable foundation for proteome-wide and population-scale antigen-presentation analysis, facilitating vaccine design for cancer and infectious diseases, patient stratification and safety assessment of immunotherapy.",
+      "url": "https://doi.org/10.64898/2026.11.29.770000",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.29.770000",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1382686",
+      "topic": "AI Embeddings",
+      "title": "An AI Connector for Skyline Using the Model Context Protocol",
+      "authors": "MacLean BX, Shulman N, MacCoss MJ.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "We present an AI Connector for Skyline that enables large language model (LLM) applications to interact with running Skyline instances through the Model Context Protocol (MCP). Rather than embedding AI functionality directly into the Skyline user interface, which would require managing LLM API costs and locking users into a single provider, the AI Connector exposes Skyline capabilities as MCP tools that users reach through AI client applications they already subscribe to, such as Claude Desktop, OpenAI Codex, VS Code Copilot, and others. The Skyline MCP Server provides 66 tools spanning document queries, report generation with filtering and pivoting, target import, command execution with undo support, graph visualization, a generalized interface for operating Skyline forms and menus, and access to tutorial and command-line documentation. Distributed through the Skyline Tool Store, the AI Connector installs the server and registers it with detected AI clients in a single step. The server connects to Skyline through a JSON-RPC interface on named pipes, supports multiple simultaneous Skyline instances, and remains operational as instances start and stop. The same JSON-RPC interface serves conventional Skyline External Tools and is already used by published Tool Store tools. Skyline and the AI Connector are freely available at https://skyline.ms.",
+      "url": "https://doi.org/10.64898/2026.11.26.769389",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.26.769389",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1382071",
+      "topic": "AI Embeddings",
+      "title": "CardioFM: A Multimodal Foundation Model for Joint ECG and PPG Representation Learning",
+      "authors": "Hassanuzzaman M, Choudhary T, Gent A, Podgoreanu MV, Agarwal SM, Krishnamoorthy V, Bhavani S, Yang P, Esper A, Kamaleswaran R.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<title>Abstract</title>  <p>Electrocardiography (ECG) and photoplethysmography (PPG) arise from the same heartbeat and are recorded continuously by bedside monitors. Because models for these signals are often trained for a single task on expert-annotated data, much of the unlabeled physiological data in clinical repositories goes unused. We developed CardioFM, a self-supervised foundation model that learns a joint representation of temporally aligned Lead II ECG and PPG through cross-modal attention and adaptive residual vector quantization. CardioFM was pretrained on more than 500,000 hours of intensive care recordings from about 63,000 patients at multiple tertiary hospitals, with the objective of reconstructing both signals. We compared CardioFM with five publicly released foundation models (ECGFounder, D-BETA, PaPaGei, MOMENT and Chronos) across 20 clinical tasks from emergency-department visits in MC-MED. The tasks covered age, sex, eight laboratory values, emergency-department disposition and nine diagnosis groups. CardioFM had the highest point estimate on 13 of the 20 tasks. Its highest areas under the receiver operating characteristic curve (AUROC) were for a cardiac device (0.905, 95% CI, 0.869–0.935), atrial fibrillation or flutter (0.824, 95% CI, 0.785–0.859) and heart failure (0.811, 95% CI, 0.768–0.847). On training subsets of 1,000 positive labels per classification task or 3,000 visits per regression task, CardioFM had the highest mean performance of the six models on 15 of the 19 tasks evaluated. Beyond the 20 tasks, CardioFM had the highest AUROC for mortality and hypertension and the highest Pearson r for six physiological measurements recorded by the bedside monitor. These results make CardioFM a compact starting point for joint ECG–PPG models.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-9652631/v2",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-9652631/v2",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1382049",
+      "topic": "AI Embeddings",
+      "title": "Language-Grounded Drug Representations for Cold-Start Drug–Drug Interaction Prediction",
+      "authors": "Ajit A.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<title>Abstract</title>  <p>Graph-based drug–drug interaction (DDI) predictors are usually evaluated transductively, with every test drug seen during training, which does not reflect the clinically relevant case of a new drug without an interaction history. We ask whether fusing a molecular-graph encoder with a frozen biomedical language-model embedding of a drug’s textual description makes DDI prediction degrade less in this cold-start setting. On two datasets (DrugBank, 86 interaction types; BioSNAP ChCh-Miner, binary) and three regimes (transductive, and random drug-disjoint splits with one (S1) or both (S2) drugs unseen), fusion is never the best transductive model, but it has the smallest transductive-to-cold-start AUPRC gap and the highest cold-start AUPRC among the representations compared in every column, e.g. DrugBank S1 AUPRC 0.627 ± 0.008 vs. 0.583 ± 0.010 (graph-only). An ECFP-fingerprint baseline wins transductively and degrades the most. On DrugBank the advantage is concentrated on test drugs without close structural analogues in training, and text also improves fingerprint and GCN encoders at cold start. A leakage control qualifies it: removing explicit interaction wording from the descriptions changes little, but removing every sentence that names an interaction-type term, mostly pharmacological roles such as “anticoagulant”, erases the AUPRC gain (the filter also removes 31% of the text), suggesting the benefit comes from pharmacological-class information that DrugBank’s labels closely mirror. We also report an F1 thresholdcalibration artifact and an unclosed literature-baseline reproduction gap.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-10334947/v2",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-10334947/v2",
+      "is_preprint": true,
       "topics": [
         "AI Embeddings"
       ]
@@ -1020,102 +1116,6 @@
       "url": "https://doi.org/10.1002/msc.70301",
       "source": "MED",
       "doi": "10.1002/msc.70301",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42963864",
-      "topic": "AI Embeddings",
-      "title": "Nursing Student Led Blood Pressure Education in a Community Mental Health Setting: A Pre Post Test Study.",
-      "authors": "Stephen C, Yousiph T, Halcomb E, Jay EK, Smith B, Patterson C, Curtis E, Mullan J, Moxham L.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "People living with mental illness have greater cardiovascular risk, more lifestyle risk factors and lower health literacy than the general population. The high prevalence of hypertension among people living with mental illness places them at a significantly higher risk of premature morbidity and mortality. Identifying hypertension and empowering consumers to understand its significance are key to controlling elevated blood pressure. Student nurse led blood pressure education in community mental health settings may improve hypertension awareness while building nursing students' confidence and competence. This study sought to evaluate the impact of a preregistration nursing student led blood pressure education activity on consumer blood pressure knowledge and nursing students' health education competence. A single group pre post test intervention study was undertaken during a community mental health clinical placement (Recovery Camp, New South Wales, Australia). Nursing students delivered a brief blood pressure education activity to consumers living with mental illness. Consumer knowledge was assessed using the Hypertension Evaluation of Lifestyle and Management (HELM) scale, and student competence was assessed using the Nurse Health Education Competence Instrument (I-CEpSE). Twenty-one consumers completed paired assessments. Mean HELM scores increased from 5.0 (SD 2.65) pre activity to 6.9 (SD 2.69) post activity (p < 0.001). Forty-four students completed paired assessments, with I-CEpSE total scores increasing from 210.95 (SD 28.81) to 257.27 (SD 30.22) (p < 0.001). This study has demonstrated that a structured, student led blood pressure education activity embedded within a community mental health placement improved both consumer hypertension knowledge and student reported health education competence.",
-      "url": "https://doi.org/10.1111/inm.70385",
-      "source": "MED",
-      "doi": "10.1111/inm.70385",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42952345",
-      "topic": "AI Embeddings",
-      "title": "Research Priorities for Preconception Health in Scotland: A Multidisciplinary Call to Action.",
-      "authors": "Currie S, Brough EJ, Ryan L, Renwick K, Rose B, Ganguly A.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Introduction</h4>Health and behaviours prior to conception influence reproductive outcomes, lifelong health, and health inequalities across generations. While international attention to preconception health has increased, context-specific evidence to inform effective practice and policy in Scotland remains limited. This gap is concerning given declining birth rates, widening inequalities, and increasing prevalence of adverse maternal and infant outcomes.<h4>Methods</h4>A research prioritisation project was undertaken to identify key areas for preconception health research in Scotland. A narrative review of published literature reviews and relevant Scottish policy and public health guidance was conducted to identify evidence gaps and preliminary research themes. These informed a national online survey that captured views from members of the public and stakeholders with an interest in preconception health. Survey findings were subsequently refined through an in-person, multi-stakeholder workshop involving members of the public, researchers, healthcare professionals, third sector representatives, and policy stakeholders.<h4>Results</h4>Four overarching research priority themes were identified: (1) adopting a life-course approach to preconception health; (2) reducing neurodevelopmental risks and improving awareness of preconception behaviours; (3) addressing health inequalities and ensuring equitable access to care; and (4) enhancing the involvement of men, partners, and shared responsibility for preconception health. Cross-cutting principles emphasised the need for inclusive and consistent messaging, improved healthcare professional training, integration of preconception care within existing services, stakeholder involvement, and robust data collection.<h4>Conclusion</h4>This co-designed research prioritisation project identifies clear and actionable priorities for advancing preconception health research in Scotland. Addressing these priorities will support evidence-based policy and practice, improve reproductive and long-term health outcomes, and contribute to reducing health inequalities for current and future generations.<h4>Public contribution</h4>Members of the public and individuals with lived experience of preconception health were actively involved throughout this research prioritisation project. Public contributors participated in a national survey to identify and rank priorities for preconception health research in Scotland and attended a multi-stakeholder workshop to refine and finalise research themes and questions. The workshop included members of the public alongside researchers, healthcare professionals, third sector representatives, and policy stakeholders, ensuring that priorities reflected lived experience as well as professional perspectives. Public input directly informed the identification of research priorities, the interpretation of findings, and the development of future research directions (See the GRIPP2 short form checklist in the supplementary files).",
-      "url": "https://doi.org/10.1111/hex.70915",
-      "source": "MED",
-      "doi": "10.1111/hex.70915",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42949784",
-      "topic": "AI Embeddings",
-      "title": "Accessing and Navigating Gender-Affirming Hormone Therapy and Perspectives on Inclusive Pharmacy Care Among Transgender and Gender Diverse People: A Qualitative Study.",
-      "authors": "McCann J, Wilcock S, Dominy I, Davison K, Sharman S, Robinson-Barella A.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Introduction</h4>Transgender and gender diverse (TGD) people continue to experience inequities in access to gender-affirming care, including stigmatisation, delayed treatment and non-inclusive healthcare encounters. Community pharmacies may represent an accessible setting to support inclusive and affirming care; however, lived experiences of engaging with community pharmacy services in the context of gender-affirming hormone therapy (GAHT) remain underexplored, particularly among younger people who represent the greatest proportion of the TGD community. This study aimed to explore the lived experiences of accessing, navigating and receiving GAHT, alongside participants' perspectives on barriers and facilitators to accessing inclusive and affirming care within community pharmacy.<h4>Methods</h4>Semi-structured interviews were conducted between October and November 2025. Interviews explored participant experiences of accessing GAHT and perspectives on inclusive and affirming pharmacy practice. Interviews were audio-recorded, transcribed verbatim and analysed using reflexive thematic analysis. NVivo (Version 15) facilitated data management, and the COREQ and CCRF checklists informed reporting. Ethical approval was obtained from the Newcastle University Research Ethics Committee (reference: 66105/2023).<h4>Results</h4>Ten participants, representing a range of gender identities, were interviewed. Three overarching themes were developed: (1) reflecting on the challenges of navigating gender-affirming hormone therapy; (2) exploring the impact of healthcare barriers upon an individual and (3) accessing and receiving inclusive and affirming pharmacy care. Participants viewed community pharmacies as accessible and supportive environments for affirming care when underpinned by respectful communication, visible inclusivity, appropriate staff training and partnership working with TGD communities.<h4>Conclusion</h4>In this study, TGD individuals described significant structural and interpersonal barriers when accessing GAHT in the United Kingdom, negatively influencing trust, wellbeing and engagement with healthcare services. Community pharmacies may represent an underutilised, yet important, setting for inclusive and gender-affirming support. Embedding gender-affirming training and co-designed approaches within pharmacy services may strengthen accessibility, trust and equity in care for TGD communities.<h4>Lived experience or public contribution</h4>A person with lived experience from the TGD community (ID) acted as a co-author and patient champion in this study; they supported the design and conduct of the research, advised on inclusive and non-stigmatising approaches and supported preparation of the manuscript, contributing a lived-experience perspective throughout.",
-      "url": "https://doi.org/10.1111/hex.70951",
-      "source": "MED",
-      "doi": "10.1111/hex.70951",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42947663",
-      "topic": "AI Embeddings",
-      "title": "Implementation and Performance of a Clinical Debriefing Programme in a Paediatric Emergency Department: A Descriptive Qualitative Review.",
-      "authors": "Reeves KL, Batty A, Plummer K.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Objective</h4>Clinical debriefing should be standard practice in healthcare, but in most emergency departments implementation lags behind evidence. This post-implementation evaluation examined the performance of a clinical debriefing programme in a tertiary care paediatric emergency department, exploring implementation, key enablers and barriers to use.<h4>Methods</h4>This qualitative descriptive, post-implementation study used semi-structured interviews, with deductive analysis guided by a context-mechanism-outcome framework.<h4>Results</h4>Twenty-one multidisciplinary staff were interviewed. Debriefing became embedded in routine practice through organisational endorsement, structured facilitation and inclusive participation. Participants reported improved clinical reasoning, emotional regulation, psychological safety and interprofessional relationships. Debriefing strengthened support for junior staff, enhanced relational co-ordination across disciplines, facilitated more timely quality and safety actions and built nursing capacity to lead debriefs. Time was the principal barrier, but reframing debriefing as an integral component of clinical care enabled its routine delivery.<h4>Conclusions</h4>Clinical debriefing was embedded in routine practice through interactions between organisational context and implementation mechanisms, with successful implementation relying on both the intervention and the conditions enabling it. Benefits for clinical practice, staff well-being, teamwork, enhanced support for the junior workforce and timely quality improvement initiatives were described. This study advances current understanding and provides direction for teams seeking to implement or optimise debriefing within their own departments.",
-      "url": "https://doi.org/10.1111/1742-6723.70376",
-      "source": "MED",
-      "doi": "10.1111/1742-6723.70376",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42947530",
-      "topic": "AI Embeddings",
-      "title": "Time, Trust and Participation: A Nationwide Quantitative Study of Person-Centred Care in Forensic Mental Health Settings.",
-      "authors": "Vidaurrázaga Aras V, Wolf A, Nilsson T, Alexiou E, Olausson S.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Person-centred care emphasises the uniqueness of individuals through partnerships, the co-creation of care plans and coordinated health care. Its implementation in forensic mental health services is challenged by legal coercion and restrictive practices. Person-centred principles are embedded in legislation; however, national data on patients' perspectives on person-centred care are lacking. This study aimed to map person-centred care as perceived by patients and to identify areas for improvement. A nationwide survey included 329 patients across 13 forensic psychiatric hospitals in Sweden using the Generic Person-Centred Care Questionnaire supplemented with contextual background questions. The median Generic Person-Centred Care Questionnaire score was 70 (range 19-95). Length of stay was associated with perceived person-centred care; patients hospitalised for 2-5 years reported higher total scores than those hospitalised for more than 10 years, although the pairwise difference did not remain significant after correction for multiple comparisons. Trust in staff differed by length of stay, with patients hospitalised for > 10 years reporting significantly lower trust than those hospitalised for 0-1 and 2-5 years. Communicative safety showed a similar pattern, although pairwise differences were not significant after correction. No significant differences in total scores were found by gender, age, ethnicity, diagnosis, or hospital type. Overall, patients reported positive experiences of respect and emotional support. Among those who reported having a written care plan, involvement in and understanding of the plan were rated positively, whereas broader involvement in decision-making, use of patients' own resources and relatives' participation received lower ratings, indicating areas for further improvement in person-centred practice.",
-      "url": "https://doi.org/10.1111/inm.70383",
-      "source": "MED",
-      "doi": "10.1111/inm.70383",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42925125",
-      "topic": "AI Embeddings",
-      "title": "Astrocytic EAAT-2 Upregulation Supports Neuro-Axonal Homeostasis in Chronic Inflammatory CNS Lesions.",
-      "authors": "Reukauf L, Margineanu A, Muinjonov B, Chen J, Cui Y, Rosiewicz K, Radbruch H, Munro I, Alisch M, Siffrin V.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Neuronal loss in multiple sclerosis (MS) is a key factor in the progression of disability. Axonal degeneration within MS lesions is central to progressive MS pathology, yet its mechanisms are not fully understood. Excess extracellular l-glutamate (GLUT) is neurotoxic due to overstimulation of GLUT receptors. Excitotoxicity, driven by GLUT, is a suspected contributor to several central nervous system (CNS) diseases. Astrocytic glutamate transporters EAAT-1 and EAAT-2 play crucial roles in managing extracellular GLUT, yet their role in chronic MS remains underexplored. Using the animal model experimental autoimmune encephalomyelitis (EAE) and advanced microscopy in live anesthetized mice, we examined GLUT-mediated neurotoxicity and protective mechanisms in chronic CNS lesions. By employing genetically encoded fluorescent biosensors, we visualized extracellular GLUT levels and axonal Ca<sup>2+</sup> dynamics within the live mouse brain during EAE. In acute EAE, extracellular GLUT levels were high, while in chronic lesions, normalized GLUT levels together with sustained EAAT-2 upregulation were consistent with a protective astrocytic response. EAAT-2 inhibition in chronic lesions led to higher intra-axonal Ca<sup>2+</sup> levels and morphological changes consistent with neuroaxonal injury, indicating that EAAT-2 upregulation may counter excitotoxicity and support neuroprotection. Post-mortem MS brain tissue analysis provided complementary evidence, showing elevated EAAT-1 and EAAT-2 expression in chronic MS lesions with expression patterns varying according to lesion type and cellularity. This study highlights astrocytic mechanisms that may contribute to neuroaxonal protection in MS tissue and suggests targeting GLUT transporters as a promising strategy to limit neurodegeneration in progressive MS.",
-      "url": "https://doi.org/10.1002/glia.70243",
-      "source": "MED",
-      "doi": "10.1002/glia.70243",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
