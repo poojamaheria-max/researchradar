@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:57:55.104889+00:00",
+  "updated": "2026-12-03T08:11:02.972156+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -301,6 +301,70 @@
       "source": "MED",
       "doi": "10.1097/phh.0000000000002227",
       "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1384165",
+      "topic": "AI Embeddings",
+      "title": "Towards automated development of computational biology methods",
+      "authors": "Turcan A, Dorans E, Kwon J, Hou K, Siwek J, Das J, Chikina M, Pinello L, Li L, Price A, Huang K, Zhang MJ.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Computational method development is central to biological discovery, but struggles to keep pace with rapidly evolving and increasingly complex data types, as developing each new method requires extensive literature review, experimentation with diverse modeling and data integration strategies, and time-consuming software implementation. AI agents hold great promise for automating and accelerating method development, but existing approaches struggle to scale to large codebases and overlook substantial opportunities for integrating vast and diverse biological datasets. We introduce TusoAI, an agentic AI system that autonomously develops novel computational biology methods through a joint code-and-data-space optimization over repository scale codebases and dozens of auxiliary biological datasets. TusoAI emulates the research cycle by grounding the search space in scientific literature and iteratively experimenting with new modeling and data integration strategies while prioritizing efficiency and interpretability and requiring little in LLM API cost to run. We further integrate TusoAI's optimization strategy with the general-purpose biomedical AI agent Biomni to enable fully open-ended method development purely from natural language. We applied TusoAI to advance the state of the art across 14 problems in computational biology, spanning single-cell and spatial genomics, protein biology, and statistical and functional genetics. Across 9 single-cell and spatial genomics tasks with established benchmarks, TusoAI developed novel, domain-specific algorithms for just 10$ that achieve 4.3 - 40.6% improvements in predictive performance and 4.9 - 59.8x improvements in computational efficiency over the best published methods. In peptide-MHC interaction prediction, TusoAI substantially redesigns the machine learning model behind the leading method to improve cross-MHC-class prediction AUROC from 0.744 to 0.928. Applied to enhancer-gene linking,TusoAI parses dozens of functional genomics data sources to build a supervised framework with 23 new features that achieves up to 375.7% greater enrichment of distal enhancer-gene links compared to the next best methods. To enhance regulatory variant-effect prediction, TusoAI autonomously built a shared supervised framework on top of AlphaGenome integrating 42 complementary genomic features such as conservation and population-level information with cross-validation over thousands of candidate models to improve 14 separate prediction tasks by up to 45%. In missense variant-effect prediction, TusoAI develops a zero-shot, functionally informed method integrating 18 protein and genomic context priors to predict pathogenicity and functional fitness, outperforming on ClinVar and DMS benchmarks. Applied to unseen gene perturbation prediction, TusoAI develops a CPU-based machine learning framework integrating 9 carefully tuned gene embeddings with an ensemble of models each capturing perturbation-specific effects to achieve up to 32.17% higher performance across 27 distinct evaluation metrics. In summary, TusoAI represents a powerful and accessible foundation towards automating computational method development and accelerating biological discovery.",
+      "url": "https://doi.org/10.64898/2026.12.01.770660",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.01.770660",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1383928",
+      "topic": "AI Embeddings",
+      "title": "SHERLOCK: Scientific Hypothesis Exploration for Relations Learning Over Connected Knowledge",
+      "authors": "Tyagin I, Sikirzhytskaya A, Shtutman M, Safro I.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Turning fragmented biomedical evidence into useful research hypotheses requires connecting scientific findings across sources with different identifiers, relationship semantics, and temporal coverage. We present SHERLOCK, a new generation system for biomedical hypothesis generation that integrates scientific literature, experimental observations, and curated knowledge into a shared evidence representation. Combining MEDLINE, PubChem BioAssay and other PubChem resources, and Open Targets, SHERLOCK reconciles entity identities while retaining alternative mappings, provenance, and temporal information. Its semantic graph distinguishes asserted relationships from supporting context, enabling heterogeneous evidence to inform a common framework for candidate ranking. The integrated graph contains 109 million nodes and 3.7 billion edges and more than doubles the scoreable vocabulary of the structured evidence configuration, from 1.67 million to 3.61 million entities. To support repeated scientific queries, SHERLOCK separates offline representation learning from inference over retained embeddings and bounded neighborhood samples. Batched inference reaches almost 9 thousand scored pairs per second on a single NVIDIA A100 GPU. Retrospective temporal evaluation using later PubChem BioAssay and Open Targets records shows that literature-enriched representations improve aggregate ranking across three predictor families, with benefits varying across evidence sources. The complete system maintains competitive ranking on the shared vocabulary, while an expert-selected drug-disease case study illustrates queries enabled by the expanded evidence base. SHERLOCK provides a foundation for biomedical discovery that connects heterogeneous data integration, large scale graph learning, and efficient hypothesis ranking.",
+      "url": "https://doi.org/10.64898/2026.12.01.770678",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.01.770678",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1383920",
+      "topic": "AI Embeddings",
+      "title": "Associations Between Genomic DNA dynamics and Chromatin Density Features in Living Cells",
+      "authors": "Chen X, Zhu Y, Washington K, Chan T, Shamsher N, Zhang Z, Qi LS.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "The dynamics of 3-dimensional (3D) genomic DNA in living cells encodes rich information about the organization of chromatin and the cellular state. At the molecular level, the motion of individual chromatin loci is shaped by both the biophysical properties of chromatin and the organization of the surrounding nuclear environment. Recent advances in live-cell imaging technologies, including Oligo-LiveFISH, now enable high-resolution tracking of both repetitive and non-repetitive genomic loci across diverse cell types and cellular contexts. However, current image analysis pipelines remain low-throughput and require substantial manual effort, limiting large-scale computational analyses of chromatin dynamics.  Here, we developed an automated image analysis pipeline, CrisprTrack (CRISPR-mediated Chromatin Dynamics Tracking), for extracting chromatin trajectories from live-cell microscopy datasets and uncovering novel biological information encoded in genomic DNA motion. Using engineered trajectory features together with Random Forest and deep learning models, we found that genomic DNA movement measured in 2-dimension (2D) predicts global and local Hoechst intensity more reliably than the spatial position of the locus within its nucleus when training and test data came from different nuclei. This pattern was also supported by repeated train-test splits, although prediction of absolute Hoechst intensity was less reliable across experimental batches.  Together, our work establishes a scalable automated framework for quantitative analysis of chromatin dynamics and demonstrates that live-cell DNA trajectories may encode biologically meaningful information about chromatin organization, providing a foundation for future machine learning and representation learning approaches for 3D chromatin dynamics.",
+      "url": "https://doi.org/10.64898/2026.11.30.770378",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.30.770378",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1383876",
+      "topic": "AI Embeddings",
+      "title": "Tumours in their developmental context: the Central Nervous System Tumour Anatomy Database",
+      "authors": "Padevit L, Payer C, Zanon K, Lindemann VL, Kadali KR, Burri M, Serra F, Weltert J, Zanuttini L, Senn G, Chiang D, Liatsos A, Serra C, Krayenbuhl N, Beyersdorf B, Wicki E, Weller M, Regli L, Akeret K.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Tumours of the CNS appear to follow the developmental organisation of the brain, yet existing neuro-oncological databases capture tumour anatomy only coarsely and without reference to brain ontogeny. Here, we present the design and methodology of the CNS Tumour Anatomy Database (CTADb), a web-based longitudinal registry that documents each CNS tumour within the ontogenetic architecture of the brain. Established as an ambispective cohort at a tertiary neurosurgical referral centre and designed for multicentre international expansion, it includes patients with histopathologically confirmed cranial and spinal neuroepithelial tumours, metastases, primary CNS lymphomas, meningiomas and pituitary neuroendocrine tumours (pitNETs). Clinical, radiological, surgical, histomolecular and therapeutic data are recorded at each clinical encounter, capturing the course of disease. At its core, an ontogenetic parcellation of the brain provides a reference frame for granular topographic anatomy, anatomical staging of neuroepithelial tumours and therapeutic profiling of intra-axial tumours. Meningiomas are assigned to the embryological territory of the meninges at their dural attachment, and pitNETs to the developmental sectors of the adenohypophysis. Data integrity is maintained by a standardised, continuously refined acquisition manual, structured data entry, manual curation, fortnightly case discussions and independent secondary assessment. With this protocol, we submit the framework, acquisition manual, codebook and data dictionary to peer review before expanding the registry to further centres. By embedding each tumour within the developmental architecture of the brain, the CTADb offers a transferable blueprint for an ontogenetic understanding of CNS tumours and provides an observational basis for evaluating ontogenetically tailored treatment concepts.",
+      "url": "https://doi.org/10.64898/2026.11.30.26369305",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.30.26369305",
+      "is_preprint": true,
       "topics": [
         "AI Embeddings"
       ]
@@ -1052,70 +1116,6 @@
       "url": "https://doi.org/10.1111/hex.70969",
       "source": "MED",
       "doi": "10.1111/hex.70969",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43031312",
-      "topic": "AI Embeddings",
-      "title": "Exploring Capability, Opportunity and Motivation in Weight-Related Communication: Service User and Staff Experiences in a UK-Based Secure Mental Health Unit.",
-      "authors": "Mak NKN, Dibb B, Stokes N, Barley EA, Zasada M.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Excess weight and related health conditions are highly prevalent in secure mental health settings, yet engaging service users in weight-related discussions remains challenging. Nursing staff are well placed to lead these conversations, but must navigate competing priorities, role boundaries and concerns about negative responses, while service users may experience cognitive and motivational difficulties. This study examined barriers and enablers to weight-related discussions from the perspectives of service users and nursing staff within UK-based low- and medium-secure units. A qualitative design was used. Semi-structured interviews were conducted with 20 service users and 10 nursing staff. Data were analysed using framework analysis informed by behavioural theory to identify factors influencing engagement in weight-related communication. Findings showed that engagement was shaped by interacting individual, relational and organisational factors. Nursing staff identified communication skills, experience and access to resources as key enablers but reported barriers including limited training, competing demands and concerns about damaging therapeutic relationships. Service users described barriers including cognitive challenges, environmental restrictions and beliefs about medication-related weight gain, alongside motivational factors such as emotional eating. Across both groups, relational dynamics, including trust, power and communication style, were central in determining whether discussions were initiated and sustained. Within this unit context, weight-related discussions in secure mental health settings are not solely clinical tasks but relational practices. Improving engagement requires strengthening staff communication skills, creating supportive environments and embedding collaborative, personalised approaches within routine care. While findings reflect a single UK setting, the relational and structural mechanisms identified offer transferable insights for co-designing physical health communication strategies across similar secure mental health services.",
-      "url": "https://doi.org/10.1111/inm.70400",
-      "source": "MED",
-      "doi": "10.1111/inm.70400",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43007933",
-      "topic": "AI Embeddings",
-      "title": "Barriers to Addressing Sexual Health Needs of Adults With Chronic Kidney Disease: A Multidisciplinary Survey of Renal Healthcare Professionals.",
-      "authors": "McKeaveney C, Sun X, McMahon J, Bonner A, Donald M, Dumanski S, Elliott M, Finderup J.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Sexual dysfunction is common among adults with chronic kidney disease and can significantly affect health and well-being. Understanding healthcare professionals' attitudes, training experiences, and perceived barriers toward discussing sexual health needs with patients is essential to improving patient care.<h4>Methods</h4>A cross-sectional survey was conducted with healthcare professionals involved in the care of adults with chronic kidney disease. The survey comprised four sections aimed to uncover participants' attitudes and beliefs toward sexual health, experience of sexual health training and practice, and barriers to discussing sexual health. Recruitment and data collection were conducted through social media and professional renal networks between December 2022 and April 2023. Descriptive statistics (means, standard deviations, frequencies, and percentages) were employed to summarise responses. Bivariate analyses were conducted to examine differences in sexual health attitude and belief scores across participants' age, sex, and professional experience. Open-ended responses were summarised descriptively.<h4>Results</h4>A total of 135 participants completed the survey. Most were female nurses aged 35-54, working in haemodialysis, with more than 10 years' experience. Almost 80% had not received any sexual health training in their current or previous roles. The average attitude score was 35.49 ± 6.95, suggesting a relatively positive attitude. Ninety percent believed that addressing sexual health is essential for optimising patients' health outcomes. Key barriers included a lack of training, insufficient knowledge, and cultural or religious considerations.<h4>Conclusion</h4>Training for healthcare professionals on addressing sexual health in renal care is limited. Educational initiatives are required to improve professionals' confidence and competence in discussing sexual health.",
-      "url": "https://doi.org/10.1111/jorc.70087",
-      "source": "MED",
-      "doi": "10.1111/jorc.70087",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43006717",
-      "topic": "AI Embeddings",
-      "title": "Reliable identification of homodimers using AlphaFold.",
-      "authors": "Narrowe S, Elofsson A.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Protein-protein interactions are central to understanding biological processes. Predicting interaction partners is extremely valuable for avoiding costly, time-consuming experiments. AlphaFold has shown an unsurpassed ability to predict protein-protein interactions accurately. However, a protein can also form homomeric interactions, that is, interact with itself. When identifying homodimers, AlphaFold yielded a significantly higher false-positive rate than when identifying heterodimers. True Positive Rate (TPR) at 1% False Positive Rate (FPR) drops from 81% for heterodimers to 22% for homodimers. When we investigated the high-scoring false positives, that is, non-homodimers with high AlphaFold scores that were predicted as such, we found that their homologs were enriched for homomultimeric proteins, indicating that stoichiometry is not always conserved among homologs. We split our dataset into a training and test set and with a simple logistic regression model that combines AlphaFold scores with stoichiometry information among homologs and interface features from the predicted structures. This logistic regression model was able to increase the performance on the test set from 27% TPR (at 1% FPR) to 36%. Without homology stoichiometry information, no improvement was seen. The higher number of high-scoring false predictions for homodimers indicates that homodimer prediction still has significant room for improvement.",
-      "url": "https://doi.org/10.1002/pro.70873",
-      "source": "MED",
-      "doi": "10.1002/pro.70873",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43004761",
-      "topic": "AI Embeddings",
-      "title": "Exploring the Implementation Potential of Integrating Diabetes Care Into Tuberculosis Services in Pakistan: A Qualitative Case Study.",
-      "authors": "Afaq S, Jamal SF, Rehman A, Ashfaq U, Zala, Asim M, Khan FU, Gill S, Khan HL, Sarfraz M, Khan Z, Siddiqi K, Jennings H.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>The co-occurrence of diabetes and tuberculosis (TB) worsens outcomes for both conditions, increasing mortality risk and treatment failure. Despite the need for integrated care for the two conditions, evidence on feasible and context-specific implementation strategies remains limited. This study explored the implementation potential of contextually designed implementation strategies to integrate diabetes within TB care in Pakistan, using the Optimised TB and Diabetes (Opt-TBD) package.<h4>Methods</h4>This qualitative case study was conducted from October 2023 to June 2024, across four TB facilities representing primary, secondary and tertiary levels of care in Pakistan. Using a qualitative design, we conducted in-depth interviews with TB patients with comorbid diabetes (n = 12) at 3 and 6 months after implementation, while healthcare providers (n = 6) were interviewed towards the end of the implementation period. We applied the Consolidated Framework for Implementation Research (CFIR) alongside Proctor's implementation outcomes framework to explore implementation processes and six implementation outcomes: acceptability, appropriateness, feasibility, adoption, penetration and sustainability.<h4>Results</h4>Several contextually tailored implementation strategies, including structured staff training, standardised screening protocols and strengthened referral mechanisms, were employed to integrate diabetes care within routine TB services. Overall, the intervention aligned well with existing TB workflows, provided that adequate resources, clearly defined referral pathways and ongoing staff training were ensured. Despite logistical challenges-such as delays in obtaining HbA1c test results and patient privacy concerns-healthcare providers reported adopting diabetes screening and counselling practices beyond the initial study participants. Strong leadership engagement and consistent programmatic support facilitated early implementation; however, sustaining these efforts long-term will require securing dedicated financial resources and formal integration into policy frameworks.<h4>Conclusion</h4>This qualitative study indicates promising implementation potential for integrating the Opt-TBD care package within routine TB services in Pakistan. Participants generally perceived the package as acceptable and workable within routine TB services, while laboratory delays, referral challenges and dependence on external financing remained important barriers to wider implementation. These findings informed refinement of the Opt-TBD package and the subsequent broader RE-AIM evaluation.<h4>Lived experience or public contribution</h4>To develop a more inclusive and contextually relevant integrated TB-diabetes care pathway, we gathered input from both service providers and service users, including patients with TB-diabetes multimorbidity. The Opt-TBD care package was co-designed with relevant stakeholders, and this qualitative study was undertaken to capture the experiences and insights of patients and healthcare providers during implementation. Participation was sought across different genders, age groups, provinces and levels of care to ensure a broad range of perspectives. This approach helped ensure that the views of those directly affected by and involved in service delivery informed the refinement of the care package and its implementation strategies.",
-      "url": "https://doi.org/10.1111/hex.70923",
-      "source": "MED",
-      "doi": "10.1111/hex.70923",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
