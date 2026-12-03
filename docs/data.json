@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:11:02.972156+00:00",
+  "updated": "2026-12-03T13:53:53.616748+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -306,6 +306,230 @@
       ]
     },
     {
+      "id": "MED:43126703",
+      "topic": "Long-acting PrEP",
+      "title": "Optimizing Long-Acting Pre-exposure Prophylaxis and Medications for Opioid Use Disorder Interventions in Carceral Settings: A Patient-Preference Study Protocol.",
+      "authors": "Camp H, Stewart B, Thomas A, Santacruz S, Blue TR, Beckwith CG, Gordon MS, Brinkley-Rubinstein L.",
+      "journal": "",
+      "date": "2026-12-03",
+      "abstract": "The NOTRE study evaluates the implementation and effectiveness of paired regimens with phased service integration, comparing long-acting injectable (LAI) versus oral formulations of human immunodeficiency virus (HIV) pre-exposure prophylaxis (PrEP) and medications for opioid use disorder (MOUD). Utilizing a hybrid type 2, patient-preference design, this protocol examines strategies to optimize treatment adherence among people transitioning out of carceral settings.",
+      "url": "https://doi.org/10.1093/cid/ciag666",
+      "source": "MED",
+      "doi": "10.1093/cid/ciag666",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43126993",
+      "topic": "AI Embeddings",
+      "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care.",
+      "authors": "Ghanem M, Deverett B, Chung P, Han L, Goodell AJ, James T, Sadeghi MA, Seong D, Cobbinah B, Fang Y, Yan Y, Jain AC, Drusinsky M, Ariss ABE, Skaf R, Ando K, Angst MS, Bateman BT, Burbridge M, Carvalho B, Gaudillière B, Goodnough CL, Gross ER, Hong HJ, Kalra P, Kim RK, Kothari P, McAvoy J, Nasiri M, Nguyen T, Patel R, Pearl R, Rasouli MR, Rodbumrung T, Saffary R, Stockert E, Sultan P, Wong BJ, Xie J, Zhang Y, Aghaeepour N.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Modern anaesthesiology draws on a wide range of interventions to support surgical safety, yet maintaining physiologic stability remains a persistent challenge. We developed ORacle, a physiologic foundation model trained on 29 million intraoperative minutes from 168,000+ procedures that integrates continuous physiologic and medication data. The model accurately reconstructed canonical drug-response curves and outperformed alternative benchmark models in physiologic forecasting (Pearson r = 0.70-0.83). ORacle generalized to external validation data from an independent hospital (r = 0.72-0.87). When compared head to head with practicing anaesthesiologists on identical prediction tasks, ORacle achieved lower error in forecasting mean arterial pressure (MAEmodel = 13.3 ± 8.0% versus MAEclinician = 18.3 ± 11.5%, P < 0.001). The model also detected impending hypotension before onset (AUROC = 0.90; AUPRC = 0.46). Learned embeddings improved acute kidney injury prediction (AUROC = 0.74; AUPRC = 0.37) and enabled retrospective counterfactual vasopressor simulations that shifted 20.1% of high-risk patients to lower acute kidney injury risk strata. ORacle provides a basis for proactive, patient-specific intraoperative decision support, pending validation in randomized trials.",
+      "url": "https://doi.org/10.1038/s41551-026-01847-9",
+      "source": "MED",
+      "doi": "10.1038/s41551-026-01847-9",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43126976",
+      "topic": "AI Embeddings",
+      "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy.",
+      "authors": "Anthony B, Frédéric B, Julia C, Kamylle T, Andréanne D, Jean-Michel B, Koraly L, Renaud B, Paul K, Christian G, Flavie LC.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Foundation models (FM) have dramatically increased the potential and power of deep learning algorithms through general capacities over a variety of tasks; however, their application in specialized fields like biomedical imaging and fluorescence microscopy remains difficult due to distribution shifts, dataset size and annotation scarcity. To overcome these challenges, we introduce STED-FM, a foundation model tailored for super-resolution stimulated emission depletion (STED) microscopy. STED-FM uses a vision transformer architecture trained via masked autoencoding on a new dataset of nearly 1 million STED images. Without requiring extensive manual annotations, it learns expressive and discriminative latent representations that lead to strong performance across a wide array of downstream tasks. We demonstrate that STED-FM considerably reduces supervision requirements for fully supervised classification and segmentation. Furthermore, its representations enhance deep learning-based image denoising and improve generative quality in diffusion models, enabling latent attribute manipulation for the discovery of subtle nanostructures and phenotypes. Finally, we integrate STED-FM's powerful structure retrieval capabilities directly into automated STED acquisition pipelines, establishing a robust, scalable foundation for state-of-the-art algorithms in super-resolution microscopy.",
+      "url": "https://doi.org/10.1038/s41592-026-03358-6",
+      "source": "MED",
+      "doi": "10.1038/s41592-026-03358-6",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43125666",
+      "topic": "AI Embeddings",
+      "title": "Correction: Predicting Pediatric Urological Surgery Duration Through Multimodal Patient-Physician Feature Fusion: Deep Learning Framework Incorporating Clinical Text Embedding.",
+      "authors": "Zhao Y, Lin R, Sun Y, Chen L, Huang J, Chen G, Zhu Z, Yu G.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "",
+      "url": "https://doi.org/10.2196/112865",
+      "source": "MED",
+      "doi": "10.2196/112865",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43125639",
+      "topic": "AI Embeddings",
+      "title": "Inference of Visual Acuity and Postoperative Outcomes From Routine Biometry Images Using Pretrained Embedding Architectures and Machine Learning Techniques: Feasibility Study.",
+      "authors": "Arens S, Ngo QV, Reinhard T, Böhringer D.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Cataract surgery is one of the world's most frequently performed surgical procedures and is essential for restoring vision and quality of life. A key challenge in preoperative counseling is estimating a patient's visual potential when dense cataracts obscure the fundus or when comorbidities coexist. Current diagnostic workflows using optical biometry (IOLMaster 700, Carl Zeiss Meditec) generate standardized images that remain underused as diagnostic inputs. We aim to evaluate the feasibility of a deep learning framework for objectively inferring same-day visual acuity (VA) and forecasting postoperative VA improvement by leveraging latent anatomical features from routine biometry images. A retrospective feasibility study was performed at the University Eye Clinic of Freiburg using two cohorts: a same-day inference cohort (n=15,025 eyes, 7619 patients) and a longitudinal postoperative cohort (n=650 eyes, 447 patients). High-dimensional embeddings were extracted from 3 standardized IOLMaster 700 image types using 3 pretrained architectures: OpenAI CLIP (ViT-B/32; Contrastive Language-Image Pre-Training), Meta DINOv2 (ViT-S/14), and YOLO11n-cls (ultralytics). Six classical machine learning classifiers with balanced class weights mapped the concatenated embedding vectors onto 3 classes of same-day best-corrected VA and 3 classes of postoperative VA gain. A reference model based on numerical biometry parameters was built with the same protocol. Data were split 70/30 at the patient level. For each embedder, the classifier with the highest mean macro-averaged area under the receiver operating characteristic curve (AUC) in 10-fold patient-grouped cross-validation was preselected. Primary results are holdout estimates with 95% CIs from a patient-level cluster bootstrap. For same-day VA inference, holdout macro-AUCs were 0.809 (95% CI 0.799-0.820) for YOLO11n-cls, 0.801 (95% CI 0.791-0.812) for CLIP, and 0.814 (95% CI 0.804-0.825) for DINOv2, with accuracies of 61.7%-63.7% vs 38.7% for majority-class prediction. Eyes with low VA (≤0.30 decimal) were identified with per-class AUCs of 0.898-0.901. Differences between embedders were at most 0.013 AUC. For postoperative VA gain, holdout macro-AUCs were 0.675, 0.652, and 0.649, respectively, with 95% CIs above chance for all embedders. Large gains were identified best (per-class AUC 0.742-0.789), whereas moderate gains were difficult to distinguish (0.537-0.589). Accuracy (45.5%-46.4%) exceeded the majority-class baseline (40.3%). No embedder differed significantly from another in this task. A reference model using numerical biometry parameters alone performed worse than the image models in both tasks (macro-AUC 0.608 for same-day VA and 0.550 for postoperative gain). Routine biometry images contain a robust signal for current VA and a weaker but detectable signal for postoperative VA gain that exceeds the information in standard biometry parameters. These results demonstrate the feasibility of the approach. The postoperative model, trained on 650 eyes, is a proof of concept and not yet suitable for individual counseling. Larger cohorts and external validation on raw device data are needed.",
+      "url": "https://doi.org/10.2196/93240",
+      "source": "MED",
+      "doi": "10.2196/93240",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43123913",
+      "topic": "AI Embeddings",
+      "title": "KEMP-PIP: A feature-fusion based approach for pro-inflammatory peptide prediction.",
+      "authors": "Niloy SD, Juboraj MF, Shatabda S.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Pro-inflammatory peptides (PIPs) play critical roles in immune signaling and inflammation but are difficult to identify experimentally due to costly and time-consuming assays. To address this challenge, we present KEMP-PIP, a hybrid machine learning framework that integrates deep protein embeddings with handcrafted descriptors for robust PIP prediction. Our approach combines contextual embeddings from pretrained ESM protein language models with multi-scale k-mer frequencies, physicochemical descriptors, and modlAMP sequence features. Feature pruning and class-weighted logistic regression were employed to manage dimensionality and class imbalance, while ensemble averaging with optimized thresholds enhanced sensitivity-specificity balance. To ensure a fair evaluation, all baseline and proposed models were re-evaluated under a strictly unified evaluation strategy, and statistical significance tests (paired t-tests) were applied. Through ablation studies, we demonstrate that the integration of complementary feature sets consistently improves predictive performance. On benchmark datasets, KEMP-PIP achieved superior results compared to state-of-the-art methods, with an MCC of 0.505, accuracy of 0.752, and AUC of 0.762, outperforming ProIn-fuse, MultiFeatVotPIP, and StackPIP. Compared to StackPIP, our results represent relative improvements of 9.5% in MCC and 4.8% in accuracy and AUC, establishing KEMP-PIP as a robust advance over prior state-of-the-art approaches. The KEMP-PIP web server is freely available at https://nilsparrow1920-kemp-pip.hf.space/ and the implementation is available at https://github.com/S18-Niloy/KEMP-PIP.",
+      "url": "https://doi.org/10.1371/journal.pone.0363676",
+      "source": "MED",
+      "doi": "10.1371/journal.pone.0363676",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43123754",
+      "topic": "AI Embeddings",
+      "title": "Multi-view Asymmetric Self-Distillation: Bridging Spatial Context and Semantic Coherence for Chest Radiology Vision-Language Understanding.",
+      "authors": "Huang Z, Qiu M, Wu H, Cheung YM, Liu Q, Shi L, Xing W, Pang M.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Chest radiology vision-language models based on CLIP often process frontal (PA/AP) and lateral radiographs independently, are affected by varied clinical terminology, and inherit false negative bias from hard in-batch contrastive learning. This study aims to learn transferable chest X-ray representations by jointly addressing multi-view spatial integration, report standardization, and false negative bias. We propose Multi-view Asymmetric Self-Distillation (MASD), an asymmetric teacher-student framework for chest radiology vision-language pre-training. MASD aligns complementary frontal and lateral chest X-ray views through intra-modal image distillation, unifies varied reports using LLM-standardized text followed by intra-modal text alignment, and performs cross-modal contrastive learning across multi-view image-text combinations. To reduce false negative bias, we introduce Cross-modal Soft Label Alignment (CSLA), which promotes soft label consistency across views and aligns image-text affinity distributions without explicit negative mining. MASD was pre-trained on MIMIC-CXR and evaluated on five benchmarks. For zero-shot classification, MASD achieved AUROCs of 85.3% on VinDr-CXR, 85.2% on RSNA pneumonia detection, and 90.5% on SIIM pneumothorax classification. For image-to-text retrieval, MASD reached R@20 scores of 37.7% on Open-I and 40.8% on CheXpert 5×200. For SIIM pneumothorax segmentation, MASD achieved Dice scores of 71.0% with 10% labels and 73.9% with full labels. MASD learns stable and transferable chest radiology representations by integrating complementary spatial views, standardizing clinical semantics, and softening rigid contrastive supervision. This framework improves data-efficient biomedical image understanding and supports more reliable vision-language representation learning for chest radiology.",
+      "url": "https://doi.org/10.1109/tbme.2026.3759454",
+      "source": "MED",
+      "doi": "10.1109/tbme.2026.3759454",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43123747",
+      "topic": "AI Embeddings",
+      "title": "ProtoSynNet: An LLM-Enhanced Prototype Meta-Learning Framework for Few-Shot Drug Synergy Prediction in Data-Scarce Cell Lines.",
+      "authors": "Feng YH, Ji H, Yan XY, Zhang SW, Shi JY.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Drug combination therapy has demonstrated significant advantages over monotherapy in personalized oncology by reducing drug resistance and toxicity. However, existing methods predominantly rely on large datasets, leading to limited generalization to data-scarce cell lines. Furthermore, the few existing meta-learning methods often suffer from architectural complexity, optimization difficulty, and poor interpretability. Here, we propose ProtoSynNet, a prototype-driven episodic meta learning framework, designed to learn transferable discriminative embedding spaces and stable class representation mechanisms, enabling accurate drug synergy prediction in data-scarce cell lines through effective cross-cell-line knowledge transfer. First, drug semantic representations derived from BioBERT, a biomedical large language model (LLM), are combined with molecular structural features and cell-line features to construct enriched tri-modal representations. To enhance knowledge-level consistency between semantic and molecular drug information, a knowledge graph (KG) guided alignment mechanism is incorporated into feature learning. Since these heterogeneous modalities may exhibit different noise levels and missing patterns, a Reliability-aware Dynamic Tri-modal Gated Fusion Encoder (RDTGFE) is further proposed to learn sample specific modality weights, adaptively suppressing unreliable inputs during fusion. We further design a prototype network enhanced by intra-class distance reweighting (IDR) and a Prototype Margin Constraint (PMC): IDR refines prototype estimation by adaptively weighting support samples, mitigating outlier sensitivity and improving prototype representations, while PMC explicitly enforces a separation margin between class prototypes in the embedding space to strengthen discriminability. Consequently, for data-scarce cell lines, ProtoSynNet can rapidly construct prototypes and make predictions without task-specific fine-tuning, improving robustness to noise and distribution shifts. Experimental results demonstrate that ProtoSynNet outperforms existing baseline methods under few-shot and low similarity settings, while ablation studies verify the contribution of each core component. Additionally, interpretability analyses link performance differences to metric distances in the prototype space, providing a geometry-based explanation for cross-cell-line transfer efficacy. Furthermore, ProtoSynNet identifies novel synergistic drug combinations in several understudied malignancies, highlighting its practical value for precision oncology.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3759245",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3759245",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43123744",
+      "topic": "AI Embeddings",
+      "title": "Multi-Conditional Diffusion Model for Generating Diverse Synthetic Chest X-rays.",
+      "authors": "Hamidi H, Konate S, Hassani S, Sellergren A, Sadeghi-Naini A, Seyyed-Kalantari L.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Current generative methods for chest X-ray (CXR) synthesis often rely on fixed conditioning inputs, limiting their flexibility when those inputs are unavailable. These limitations are more problematic in medical imaging, where high fidelity and diversity are essential. Here, we introduce a multi-conditional approach that synthesizes high-fidelity medical images using a single trained model that supports any subset of disease labels, reference image embeddings, and radiology reports. Additionally, we employ a stochastic null-assignment strategy during training, allowing training with samples that lack specific conditioning modalities. The reference image embedding provides most of the observed performance benefit. We show that our approach outperforms baselines in both visual and pathological fidelity, and a classifier trained solely on our synthetic images achieves diagnostic performance comparable to models trained on real data. Furthermore, by integrating synthetic data with real data, our method improves diagnostic algorithms, yields performance gains in data-limited regimes, and better generalizes to out-of-distribution datasets.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3759807",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3759807",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43123743",
+      "topic": "AI Embeddings",
+      "title": "MedVista3D: Vision-Language Modeling for 3D CT Image Analysis in Disease Detection, Clinical Understanding and Automated Reporting.",
+      "authors": "Li Y, Chen Y, Lai Y, Zhong J, Wildman V, Luan T, Yang X.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Reducing radiologic diagnostic errors is challenging due to missed local abnormalities, limited global context, and inconsistent reporting. Accurate 3D CT analysis therefore requires precise lesion detection, whole-volume reasoning, and coherent language generation. However, existing 3D vision-language models are unable to meet all three needs jointly-lacking local-global understanding for spatial reasoning and struggling with the variability and noise of uncurated radiology reports. We introduce MedVista3D, a unified, semantic-enriched vision-language pretraining framework designed for 3D CT image analysis in disease detection, clinical understanding, and automated reporting. To enable joint disease detection and clinical interpretation, MedVista3D performs unified image-text alignment for fine-grained representation learning within full-volume context. To address report variability, we apply language model rewrites and introduce a Radiology Semantic Matching Bank for semantics-aware alignment. MedVista3D achieves state-of-the-art performance on zero-shot disease classification, report retrieval, and medical visual question answering, while transferring well to organ segmentation, lesion segmentation, nodule classification and prognosis prediction.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3758815",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3758815",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43123737",
+      "topic": "AI Embeddings",
+      "title": "SPM-DTI: improving drug-target interaction prediction with molecular local structures and pre-trained models.",
+      "authors": "Wang F, Chen Y, Li X, Chen H, Lei X, Wu FX, Su Y, Zheng C, Xia J.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Drug-target interaction (DTI) prediction is essential for drug development and drug repositioning. Existing computational methods often emphasize global drug and protein representations, whereas local structures around binding regions are less explicitly modeled. Here we propose SPM-DTI, a multimodal framework that combines global representations from ESM-2 and ChemBERTa with local drug motif representations, protein subpockets, and pocket-surface residue descriptors. A decoupled cross attention module integrates global embeddings, and a dual stream bilinear attention network models motif-subpocket and motif-surface interactions. We conduct comprehensive experiments on three benchmark datasets, including BioS NAP, Davis, and BindingDB. SPM-DTI achieves (AUROC, AUPR) values of (0.941, 0.940), (0.948, 0.529), and (0.926, 0.677) on the three datasets, respectively. Compared with the strongest competing baseline, SP-DTI, the proposed method improves AUROC and AUPR by 0.010 and 0.010 on BioSNAP, 0.014 and 0.067 on Davis, and 0.009 and 0.022 on BindingDB, respectively. Ablation indicates that both global and local representations contribute to performance on the evaluated benchmark splits. Additional literature supported case studies are provided in the online supplementary document, while molecular docking and molecular dynamics simulations provide complementary com putational evidence for representative predictions. These results support the use of SPM-DTI for DTI prediction and the prioritization of candidate interactions for drug repositioning.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3758863",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3758863",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43123734",
+      "topic": "AI Embeddings",
+      "title": "GatorDuo: Global-Consistency Dual-Graph Refinement With Pseudo-Label Agreement for Spatial Transcriptomics.",
+      "authors": "Zhang Z, Yepes AJ, Bian J, Li F, Liu Y.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Spatial transcriptomics (ST) measures gene expression together with spatial coordinates, enabling spatial domain identification of coherent tissue regions. Many recent approaches rely on graph-based modeling to combine spatial neighborhoods and transcriptomic (gene-expression) similarity, yet neighborhood construction is often unreliable under sparsity and technical noise. Consequently, spurious cross-domain shortcut edges can persist in static graphs and propagate misleading signals during message passing, ultimately blurring domain boundaries and weakening cluster separability. We propose GatorDuo, a topology-aware dual-graph contrastive self-supervised framework that couples gene-expression similarity with spatial proximity through complementary neighborhood graphs. GatorDuo introduces global-consistency-based graph refinement using a pseudo-label agreement mask to suppress cross-domain shortcut edges in both views. Because the appropriate refinement granularity varies across tissues and datasets, GatorDuo uses a contextual-bandit reinforcement-learning policy to adaptively select $K$ based on immediate, label-free clustering-quality feedback. The refined view-specific embeddings are integrated through a hybrid-routing Mixture-of-Experts (MoE) module and optimized with contrastive and MoE-alignment objectives. Across eight sequencing- and imaging-based ST benchmarks, GatorDuo achieved the highest mean score in 35 of 40 dataset-metric settings against ten representative baselines, while yielding informative unified embeddings that can support downstream biological analyses.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3759131",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3759131",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43123733",
+      "topic": "AI Embeddings",
+      "title": "DSOM: Dual-Space Optimization Via Test-Time Adaptation for Open-Set Activity Recognition.",
+      "authors": "Ye X, Zhang L, Chen G, Song C, Wang S, Wu H, Song A.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "Test-time adaptation (TTA) has emerged as a promising approach for sensor-based human activity recognition (HAR) in ubiquitous computing, particularly when applied to healthcare-related monitoring scenarios. However, existing TTA methods largely rely on the assumption of independently and identically distributed (i.i.d.) data with balanced class distributions, which rarely holds in practice. Real-world HAR data are typically non-stationary, temporally correlated, and person-dependent, which leads to severe performance degradation under cross-person and cross-category out-of-distribution (OOD) conditions, especially when monitoring different groups of patients with varying physical conditions. To address these challenges, we propose a Dual-Space Optimization Model (DSOM) that performs a two-stage adaptation process: first aligning the feature space via backbone normalization, and then refining prototype embeddings through energy-space optimization. DSOM leverages progressive pseudo-labeling to adapt normalization parameters online and employs energy regularization with prior-anchored prototypes to enhance class- wise discrimination and improve target-domain classification under distribution shifts. Extensive experiments on three public HAR datasets: UCI-HAR, OPPORTUNITY, and PAMAP2, as well as edge-device deployments, demonstrate that DSOM achieves robust adaptation under non-i.i.d., small-batch, and real-time conditions, confirming its effectiveness and practical applicability in real-world HAR scenarios. The code will be publicly available at https://github.com/JohnsonJeune/DSOM_TTA.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3759440",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3759440",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43123194",
+      "topic": "AI Embeddings",
+      "title": "Built environment and road characteristics impact on injury severity of vulnerable road users: a machine learning approach.",
+      "authors": "Nikhil, Rahul TM, Asija NK.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "This study examines the effect of built environment, medical availability, and road characteristics on the injury severity of vulnerable road users (VRUs) in Ludhiana, Punjab, India, using an interpretable embedding-based machine learning framework. The framework reduces the dimensionality of high-cardinality categorical variables through neural network embeddings, addresses class imbalance without altering the original data distribution, and captures spatial correlation using a spatially weighted crash severity index. Built-environment characteristics were derived from digital spatial data sources. Results indicate that overspeeding and heavy vehicles significantly increase the likelihood of fatal outcomes. In contrast, the presence of sidewalks or road shoulders, higher built-environment density, and proximity to hospitals or clinics are associated with reduced crash severity. These findings highlight the importance of context-specific interventions, including targeted speed management, regulation of heavy-vehicle movement, and improvements in pedestrian infrastructure and emergency accessibility, to effectively reduce injury severity among vulnerable road users.",
+      "url": "https://doi.org/10.1080/17457300.2026.2764362",
+      "source": "MED",
+      "doi": "10.1080/17457300.2026.2764362",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PPR:PPR1384165",
       "topic": "AI Embeddings",
       "title": "Towards automated development of computational biology methods",
@@ -399,6 +623,22 @@
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43126170",
+      "topic": "Long-acting PrEP",
+      "title": "Global trends and disparities in acceptance of HIV pre-exposure prophylaxis among key and other populations at increased risk of HIV acquisition: a systematic review and meta-analysis.",
+      "authors": "Zhao M, Tu Z, Zhao R, Gu Y, Liu H, Wei Y, Su S, Ong J, Ji F, Zhang L.",
+      "journal": "",
+      "date": "2026-12-02",
+      "abstract": "The UNAIDS target of 21·2 million pre-exposure prophylaxis (PrEP) users by 2025 remains unmet. We aimed to estimate acceptance of oral and injectable PrEP among key and other populations at increased risk of HIV acquisition and examine population-specific, economic, geographical, and temporal disparities. We searched PubMed, Embase, and Web of Science from Jan 1, 2003, to March 31, 2026, for studies reporting quantitative PrEP acceptance, willingness, intention, interest, or attitude among populations at increased risk of HIV acquisition and potentially eligible for PrEP. Eligible populations included gay, bisexual, and other men who have sex with men (GBMSM), transgender people, serodiscordant couples, sex workers, people who use drugs, adolescents and students, women, and other high-burden populations. Pooled acceptance was estimated with random-effects meta-analysis. Temporal trends were assessed using linear regression, and multilevel mixed-effects models were fitted to logit-transformed oral PrEP acceptance. We included 523 studies. Oral PrEP acceptance was reported in 484 studies across 122 countries or territories, and injectable PrEP acceptance in 73 studies across 47 countries or territories. Pooled acceptance was 60·4% (95% CI 58·5-62·3; I2=99·5%) for oral PrEP and 62·0% (57·0-67·0; I2=99·7%) for injectable PrEP. Oral PrEP acceptance was highest among male sex workers (84·1%, 65·8-96·4) and lowest among women (50·9%, 43·8-58·0). Injectable PrEP acceptance was highest among female sex workers (78·0%, 71·0-85·0), followed by women (68·0%, 51·0-83·0). In adjusted analyses, women had lower odds of oral PrEP acceptance than GBMSM (adjusted odds ratio 0·49, 95% CI 0·40-0·59; p<0·0001), whereas the odds were higher in upper-middle-income, lower-middle-income, and low-income countries than in high-income countries. Substantial but uneven PrEP acceptance among key and other populations at increased risk of HIV acquisition indicates unmet potential demand for prevention services. PrEP scale-up should prioritise context-specific strategies that translate stated acceptance into sustained protective use while ensuring equitable access to both oral and injectable options. National Natural Science Foundation of China; Ministry of Science and Technology of the People's Republic of China; National Key Research and Development Programme of China; Ministry of Education of the People's Republic of China; Natural Science Foundation of Shaanxi Province; Shaanxi Philosophy and Social Science Foundation; and Fundamental Research Funds for the Central Universities.",
+      "url": "https://doi.org/10.1016/s2352-3018(26)00237-7",
+      "source": "MED",
+      "doi": "10.1016/s2352-3018(26)00237-7",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -914,211 +1154,19 @@
       ]
     },
     {
-      "id": "MED:43096718",
-      "topic": "AI Embeddings",
-      "title": "Clinical Audits Implementation in LMICs: A Step-by-Step Practical Guide for Healthcare Providers.",
-      "authors": "Mohamedsharif A.",
+      "id": "MED:43126152",
+      "topic": "Long-acting PrEP",
+      "title": "Health and economic effects of geographically prioritised long-acting PrEP delivery in eastern and southern Africa: a modelling study.",
+      "authors": "Akullian A, Imai-Eaton JW, Sharma M, Subedar H, O'Brien M, Garnett GP.",
       "journal": "",
       "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Clinical audits are pivotal for enhancing healthcare quality, particularly in low-resource settings where standardising practice poses significant challenges.<h4>Objective</h4>To provide a practical, step-by-step guide for implementing clinical audits in low- and middle-income countries (LMICs) and other resource-constrained settings.<h4>Methods</h4>Drawing on existing literature and practical experience, this paper presents a structured approach to clinical audit implementation tailored to settings with limited resources.<h4>Results</h4>We propose a seven-step process for conducting clinical audits, including topic selection, selecting the guideline, setting criteria and standards, data collection, analysis, implementation of change, and re-audit strategies. The guide highlights the adaptability of the audit process to diverse healthcare contexts and emphasises the importance of stakeholder engagement and evidence-based practice in overcoming local barriers. It also identifies common pitfalls and offers pragmatic solutions for effective audit implementation.<h4>Conclusion</h4>This practical guide aims to foster a culture of continuous quality improvement and to bridge gaps in quality care delivery in low-resource settings by providing healthcare practitioners with a clear, step-by-step approach to clinical audit implementation.",
-      "url": "https://doi.org/10.1111/jep.70754",
+      "abstract": "Long-acting pre-exposure prophylaxis (PrEP), including lenacapavir, has the potential to accelerate HIV incidence declines in eastern and southern Africa. Strategies are needed to maximise impact and achieve cost-effectiveness with available health budgets. We aimed to identify where broad geographical prioritisation of lenacapavir would be cost-effective and where additional risk prioritisation is required. We conducted a mathematical modelling study and cost-effectiveness analysis from a health-system perspective, comparing geographically prioritised lenacapavir delivery with a no-lenacapavir counterfactual. We used district-level HIV incidence estimates (expressed as new infections per 1000 person-years) published by UNAIDS to assess scenarios prioritising lenacapavir delivery according to district, age, and sex across 837 districts in 11 countries in eastern and southern Africa with a high HIV burden. We assessed direct HIV acquisitions and disability-adjusted life-years (DALYs) averted, cost per DALY averted, and price thresholds for cost-effectiveness against a US$500-per-DALY-averted threshold, assuming $5000 discounted lifetime HIV treatment costs and 10 DALYs incurred per HIV acquisition. The time horizon was 1 year, with lifetime mapping of the costs and DALYs attributable to each acquisition averted. We conducted analyses by varying lenacapavir costs (commodities and delivery) per person per year (pppy; $125 vs $55), DALYs incurred per HIV acquisition, average lifetime HIV treatment costs, and the risk differentiation among individuals who take PrEP. HIV incidence varied substantially across eastern and southern Africa, with 50% of new acquisitions in districts containing less than 20% of the HIV-negative population. Lenacapavir cost-effectiveness was modelled to vary accordingly. In high-incidence districts (ie, ≥5 acquisitions per 1000 person-years among individuals aged 15-49 years), mostly concentrated in Botswana, Eswatini, Lesotho, Mozambique, and South Africa, lenacapavir would be cost-effective at prices as high as $50 pppy, with thresholds increasing with higher incidence. In South Africa, at $55 pppy, lenacapavir would be cost-effective in all 52 districts when provided to female individuals aged 15-24 years whose incidence exceeded twice the district average. That strategy could avert 18% of new acquisitions in people aged 15-49 years at a PrEP coverage of 4% of the population at risk (also among those aged 15-49 years). The number of HIV acquisitions averted at a given amount of coverage was highly sensitive to the relative HIV incidence among those who take PrEP compared with the district average. Cost-effectiveness was sensitive to both uptake and total lenacapavir delivery cost assumptions. HIV incidence and, consequently, the cost-effectiveness and number of HIV acquisitions averted by lenacapavir vary substantially across geographical settings. Simple incidence-based models can identify where universal provision would avert a large share of new HIV acquisitions and be cost-effective, particularly in high-incidence districts and age groups. Gates Foundation.",
+      "url": "https://doi.org/10.1016/s2352-3018(26)00220-1",
       "source": "MED",
-      "doi": "10.1111/jep.70754",
+      "doi": "10.1016/s2352-3018(26)00220-1",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43095914",
-      "topic": "AI Embeddings",
-      "title": "A Systems Level Logic Model of the Neuroinflammatory Response in Late Stage G93A SOD1 Mice.",
-      "authors": "Foster-Powell A, Mager DE, Rostami-Hodjegan A, Meno-Tetang G, Ogungbenro K.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Neuroinflammation is a pathological hallmark of amyotrophic lateral sclerosis (ALS) in both animal models and human patients, yet its systems-level behavior remains poorly characterized, due to sparse and heterogeneous data. To address this, a discrete Boolean logic model was developed comprising 33 nodes to qualitatively simulate neuroimmune interactions in the SOD1G93A mouse model of ALS, with a focus on RIPK1-mediated signaling. Cell-type specific sub-models for microglia, astrocytes, oligodendrocytes, T-cells, and motor neurons were constructed from literature-derived cytokine and phenotype data and integrated into a wider network of the neuroimmune response. Simulations in MaBoSS identified three stable states: homeostatic (82.9%), and two microglial dominated states (RIPK1 regulated inflammatory microglia (14.0%) and disease associated microglia (2.7%)). The model reproduced experimental perturbation outcomes, including TNF-α and IL6 knockouts on SOD1 backgrounds, and captured population-level trends in microglial and oligodendrocyte states. Unbiased node inhibition suggested oligodendrocyte death pathways regulated by pRIPK1 (p(Motor neuron survival) = 1.00) and pro-inflammatory phenotypes (A1, DAM; p(Motor neuron survival) = 0.58 and 0.36 respectively) as potent therapeutic targets, while cytokine-only strategies were less effective. Correlation analysis identified TNF-αHigh (r = -0.81), CCL2 (r = -0.72), IL6 (r = -0.71) and IFN-γ (r = -0.62) as candidate biomarkers of disease progression. Despite its qualitative nature, the model recapitulated known inflammatory dynamics and motor neuron trajectories, demonstrating the utility of logic-based modeling in translational ALS research. This framework provides a mechanistic platform for hypothesis generation, therapeutic prioritization, and biomarker evaluation in data-sparse neurodegenerative contexts.",
-      "url": "https://doi.org/10.1002/psp4.70357",
-      "source": "MED",
-      "doi": "10.1002/psp4.70357",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43094298",
-      "topic": "AI Embeddings",
-      "title": "Identifying Small Molecule-Nanobody Pairs via Yeast Surface Display.",
-      "authors": "Lin KM, Sun L, An H.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Nanobodies that recognize small molecule antigens (or haptens) hold significant potential for therapeutics, diagnostics, and basic research, yet fewer than 30 have been reported to date. Traditionally, their discovery involves covalent conjugation of small molecules to carrier proteins, followed by camelid immunization. The potential for animal-free platforms to replace this process remains largely untested. Here, we apply synthetic yeast surface display to produce functional anti-hapten (α-hapten) nanobodies. From a naïve library, we identified NbLK1, a nanobody targeting a sulfonamide-based small molecule, and improved its apparent affinity on the yeast surface from micromolar to 37 nM through directed evolution. We also applied this platform to an existing methotrexate-binding nanobody, yielding a nanobody with improved affinity. These nanobodies retain function when expressed in mammalian cells, demonstrating their compatibility with fluorescence-based detection and affinity capture applications. Under identical conditions, the same naïve library yielded diverse nanomolar binders for ubiquitin but only a single micromolar binder for the hapten, highlighting the sensitivity limit of α-hapten nanobody selection. Our data suggest that discovering α-hapten nanobodies without animals is achievable, with the main practical limitation being the naïve selection step rather than maturation.",
-      "url": "https://doi.org/10.1002/cbic.70619",
-      "source": "MED",
-      "doi": "10.1002/cbic.70619",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43079856",
-      "topic": "AI Embeddings",
-      "title": "Reducing Barriers to Patient Mobilization Through a Nurse-Led Mobility Programme: A Quasi-Experimental Study.",
-      "authors": "Ben Natan M, Karbas-Cohen Y, Cohen V, Feinblatt D, Elifaz EC.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Introduction</h4>Hospitalized older adults are at increased risk of functional decline due to immobility. Despite the availability of clinical guidelines and nurse-led mobility initiatives, the consistent implementation of mobilization practices remains limited. This study developed and evaluated a nurse-led mobility program designed to reduce perceived barriers to mobilization and improve nurses' knowledge, attitudes and reported behaviours toward mobility promotion.<h4>Methods</h4>A quasi-experimental study was conducted in four internal medicine departments at a tertiary medical centre in Israel. Two departments implemented a structured mobility program that included staff education, walking protocols, and routine mobility documentation, while two departments continued with usual care. A total of 135 registered nurses participated (71 intervention, 64 control). Nurses completed pre- and post-intervention surveys assessing knowledge, attitudes and reported behaviours using a validated tool. Full absorbent brief use among patients aged 65 and older was retrospectively monitored as a routinely available, care-sensitive proxy indicator and not as a direct measure of functional performance.<h4>Results</h4>The intervention group demonstrated significant improvements in self-reported knowledge, attitudes and behaviours related to patient mobilization. Full absorbent brief use declined by 62.7% in the intervention group versus 39.1% in the control group.<h4>Conclusion</h4>The nurse-led program was associated with improvements in nurses' self-reported knowledge, attitudes and behaviours related to patient mobilization, indicating fewer perceived barriers. Full absorbent brief use declined more in the intervention departments than in the control departments. However, these findings do not establish improvements in actual mobility practice or patient functional outcomes. Further evaluation using objective measures of clinical practice and patient mobility is needed.",
-      "url": "https://doi.org/10.1111/scs.70340",
-      "source": "MED",
-      "doi": "10.1111/scs.70340",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43078661",
-      "topic": "AI Embeddings",
-      "title": "YBX1-Enriched iPSC-Derived Exosomes Rejuvenate Senescent Airway Basal Stem Cells in Idiopathic Pulmonary Fibrosis.",
-      "authors": "Huang C, Zheng Q, Bai Y, Liu A, Zhou B, Ren T.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Idiopathic pulmonary fibrosis (IPF) is characterized by pronounced senescence of airway tissue stem cells, thereby accelerating disease progression and impairing endogenous repair. Although previous studies have shown that exosomes derived from pluripotent stem cells can attenuate adult tissue stem cell senescence in animal models, direct assessments of their impact on senescence and stemness in human IPF patient-derived tissue stem cells under pathophysiologically relevant conditions remain lacking. In this study, we used adult airway tissue stem cells (KRT5<sup>+</sup> basal stem cells) isolated from IPF patients as the primary model to systematically study the functional activities of iPSC-derived exosomes (iPSC-Exos) and MSC-derived exosomes (MSC-Exos). We found that iPSC-Exos robustly reversed the senescent phenotype and restored stemness in patient-derived KRT5<sup>+</sup> basal cells in 2D and 3D (precision-cut lung slices) IPF physiological models, whereas MSC-Exos showed minimal effects. Mechanistic analyses revealed several phenomena: YBX1 was enriched in iPSC-Exos, both YBX1 and NFYB increased in iPSC-Exo-treated basal cells, YBX1 overexpression in basal cells recapitulated part of the anti-senescence phenotype, and interference with NF-Y DNA binding partially attenuated the response. This study provides an ideal paradigm for elucidating how exosomes from high-stemness stem cells restore low-stemness cell function and presents a clinically translatable strategy for tissue regeneration in age-related pathologies.",
-      "url": "https://doi.org/10.1111/acel.70854",
-      "source": "MED",
-      "doi": "10.1111/acel.70854",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43078648",
-      "topic": "AI Embeddings",
-      "title": "Oxidative Stress-Induced Mitochondrial Translocation of NOX4 Activates PINK1/Parkin-Mediated Mitophagy in the Pathogenesis of Sarcopenia.",
-      "authors": "Wang XY, Xiao JX, Wang X, Han XH, Yao LH, Gong FP, Chen FX, Qu XH, Han XJ.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Sarcopenia is characterized by progressive loss of skeletal muscle mass and function, which seriously affects the health of the elderly. Although oxidative stress and mitophagy dysregulation have been confirmed to be involved in the disease process, the specific regulatory mechanism remains unclear. This study reveals that nicotinamide adenine dinucleotide phosphate oxidase 4 (NOX4) plays a core role in sarcopenia by regulating mitophagy. In the H<sub>2</sub>O<sub>2</sub>-induced oxidative stress C2C12 myotube model, NOX4 translocation from the cytoplasm to the mitochondria was triggered, accompanied by myotube atrophy and excessive activation of PINK1/Parkin-mediated mitophagy. Transmission electron microscopy revealed autophagosome formation and mitochondrial structural abnormalities. Gene knockdown by Nox4 siRNA significantly alleviated the decrease in mitochondrial membrane potential and reactive oxygen species accumulation caused by oxidative stress, inhibited abnormal mitophagy, and alleviated myotube atrophy. In in vivo experiments, mice with muscle atrophy induced by dexamethasone showed significant improvement in muscle mass and atrophy phenotype after intervention with the NOX4 inhibitor apocynin (Apo). Further studies found that Apo treatment effectively inhibited the level of mitophagy in muscle tissue and reduced the degree of co-localization of NOX4 and mitochondria. Mechanistically, oxidative stress-induced mitochondrial translocation of NOX4 drives excessive activation of PINK1/Parkin-dependent mitophagy, ultimately leading to muscle atrophy; inhibition of NOX4 can block this process. The findings of this study reveal a new regulatory mechanism in sarcopenia and suggest that NOX4 may be a potential therapeutic target for this disease.",
-      "url": "https://doi.org/10.1111/acel.70860",
-      "source": "MED",
-      "doi": "10.1111/acel.70860",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43049581",
-      "topic": "AI Embeddings",
-      "title": "Data-Driven EEG-fMRI Fusion: From Multimodal Integration to Latent Neural Inference.",
-      "authors": "Phadikar S, Li X, Geenjaar E, Hassanzadeh R, Wu L, Fouladivanda M, Baker B, Calhoun VD.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Simultaneous electroencephalography (EEG) and functional magnetic resonance imaging (fMRI) capture neural dynamics across complementary temporal and spatial scales, but analyzing them jointly is difficult: the two modalities differ in measurement mechanisms, temporal resolution, and neurovascular coupling. EEG-fMRI fusion can be framed as an inverse problem, where the goal is to recover latent neural processes only partially observed through electrophysiological and hemodynamic signals. Here, we review data-driven fusion methods published between 2000 and 2025, focusing on techniques that identify shared neural representations across modalities. We organize methods by fusion strategies (symmetric vs. asymmetric), methodological objectives (factorization vs. translation), and modeling assumptions (linear vs. nonlinear), and discuss evaluation metrics and visualization strategies in current use. A recurring finding is the absence of a universal validation standard and the difficulty of interpreting latent multimodal components. Across neurological, psychiatric, and cognitive applications, EEG-fMRI fusion has revealed distributed network dynamics not accessible through unimodal analyses, though temporal misalignment, noise-induced coupling, and model-dependent interpretation remain persistent challenges. We close by discussing directions including nonlinear modeling, flexible coupling frameworks, and large-scale group-level fusion, and situate the field within a broader view of EEG-fMRI fusion as a problem of latent neural inference.",
-      "url": "https://doi.org/10.1002/hbm.70696",
-      "source": "MED",
-      "doi": "10.1002/hbm.70696",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43043958",
-      "topic": "AI Embeddings",
-      "title": "Beyond the Binary: Pain as a Health-Disease Continuum - A Theoretical Framework Integrating Biomedical, Phenomenological and Salutogenic Perspectives.",
-      "authors": "Bornemann-Cimenti H.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Rationale</h4>Clinical practice continues to treat pain, once reported, as a symptom requiring elimination. This binary framing collapses a heterogeneous range of experiences into a single pathological category, obscures the extent to which pain is part of normal physiology, and fails to distinguish, within chronic pain, between patients whose lives remain intact and patients whose lifeworld has been dismantled.<h4>Aims and objectives</h4>To propose a theoretical framework, the Pain Continuum Model (PCM), that reconceptualises pain as a phenomenon occupying shifting positions between health and disease, and to derive from it criteria for clinical judgement and empirically testable predictions.<h4>Method</h4>Conceptual analysis integrating the philosophy of disease (Boorse, Nordenfelt and Canguilhem), contemporary pain science including the IASP concepts of nociplastic and chronic primary pain, the phenomenology of embodiment (Merleau-Ponty, Leder and Toombs) and Antonovsky's salutogenic theory.<h4>Results</h4>The PCM locates any pain experience along three axes: a neurophysiological axis describing the degree to which pain has become decoupled from tissue state; a phenomenological axis describing the transformation of embodied experience; and a salutogenic axis describing the sense of coherence with which the person meets the experience. The transition from physiological to pathological pain is characterised as a qualitative shift marked by the loss of a causal narrative, the exhaustion of manageability and discordance between the axes, rather than by a quantitative threshold. Five refutable predictions are formulated.<h4>Conclusions</h4>The PCM offers a conceptual basis for evaluating clinical reasoning about pain: for resisting the medicalisation of physiological pain, for reconceiving chronification as a multidimensional process that can be recognised before the temporal criterion of chronicity is met, and for reframing therapeutic goals at the pathological end of the continuum. It makes explicit, and therefore assessable, the grounds on which a pain experience is assigned to the side of health or of disease.",
-      "url": "https://doi.org/10.1111/jep.70750",
-      "source": "MED",
-      "doi": "10.1111/jep.70750",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43042787",
-      "topic": "AI Embeddings",
-      "title": "Current practice in paediatric occupational therapy in Australia: A descriptive study.",
-      "authors": "Gougousidis MC, Cooper A, Froude EH.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Introduction</h4>Australian paediatric occupational therapy has seen significant changes in the last 15 years, yet there have been no published studies in that time that explore current practice. This study aimed to examine and create a profile of current practices of Australian paediatric occupational therapists regarding application of theories and models, goal setting, assessment, intervention, professional development, and use of evidence.<h4>Methods</h4>In this descriptive study, a purpose-designed online survey was distributed via social media, occupational therapy organisations, and researcher contacts. The survey was open between March and September 2023. The survey was approximately 25 minutes long and included fixed choice and open-ended questions. Descriptive and content analysis were conducted.<h4>Consumer and community involvement</h4>An advisory group of paediatric occupational therapists was involved in survey design and testing.<h4>Results</h4>One-hundred and fifty-six surveys were fully completed. Participants predominantly worked in private practice (56.41%) and utilised National Disability Insurance Scheme (NDIS)/Early Childhood Intervention funding (71.15%). The most common diagnosis seen was autism spectrum disorder (84.62%). The most common theory used was developmental theory (80.00%). The most frequently used model was the Person, Environment, Occupation model (66.67%). The goal setting tool most used was the Canadian Occupational Performance Measure (81.15%). The most frequently used assessment was Sensory Profile 2 (71.23%). Participants identified that they most commonly focussed on fine motor training (77.93%), parent/caregiver education (69.66%), and goal directed training (68.28%) for intervention. Less than half (41.67%) reported being 'somewhat satisfied' with their access to professional development, but the majority reported being supported by their workplace in using evidence-based practice (90.38%).<h4>Conclusion</h4>Changes in current paediatric occupational therapy practice were identified, which were reflective of the change to funding via the NDIS and evidence supporting top-down interventions. An emphasis on measuring at the level of impairment remains a barrier to supporting and evaluating occupational performance and participation outcomes.",
-      "url": "https://doi.org/10.1111/1440-1630.70144",
-      "source": "MED",
-      "doi": "10.1111/1440-1630.70144",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43040055",
-      "topic": "AI Embeddings",
-      "title": "Initiatives to improve preclinical research quality: the road ahead.",
-      "authors": "Pearl EJ, Menon JML, Smith AJ.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://doi.org/10.1038/s41684-026-01834-2",
-      "source": "MED",
-      "doi": "10.1038/s41684-026-01834-2",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43036135",
-      "topic": "AI Embeddings",
-      "title": "A Narrative Review on the Recent Advances in Pseudomonas aeruginosa Transmission: Focus on Hospital Environments.",
-      "authors": "Vandu CD, Okon MB, Fasogbon IV, Musyoka AM, Makena W, Ikuomola EO, Swase DT, Agwu E, Aja PM.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Pseudomonas aeruginosa is a high-risk nosocomial pathogen responsible for severe hospital-acquired infections. Its persistence in hospital environments is supported by biofilm formation, extensive antimicrobial resistance, and the ability to colonize water systems and medical devices. Genomic technologies have enhanced the understanding of its complex transmission routes. A narrative review approach was used to synthesize evidence from 2015 to 2025. Searches across major databases identified studies focused on environmental persistence, biofilms, genomic surveillance, outbreak reports, and infection prevention and control (IPC) strategies. Data were grouped into thematic areas covering pathogen biology, environmental reservoirs, and control approaches. Water distribution systems, including sinks, drains, showers, and wastewater plumbing, emerged as important, setting-dependent sources of P. aeruginosa transmission. Biofilm-mediated survival allowed long-term colonization, resistance-gene exchange, and recolonization after disinfection. Comparative genomic tools, when combined with epidemiological evidence, supported environmental-patient links in several outbreaks, revealing multiple clones circulating simultaneously. Medical devices such as bronchoscopes and ventilators also served as additional reservoirs when reprocessing practices were inadequate. Outbreaks reported across continents highlighted recurring system-level gaps: poor plumbing design, limited environmental monitoring, inconsistent hand hygiene, and insufficient antimicrobial stewardship. Successful interventions included targeted plumbing replacement, waterless patient care, enhanced reprocessing protocols, real-time sequencing, and integrated IPC stewardship programs. Environmental reservoirs are critical drivers of P. aeruginosa transmission in hospitals. Genomic surveillance provides high-resolution evidence to support transmission hypotheses and timely interventions. Sustainable control requires robust environmental hygiene, engineering improvements, ongoing surveillance, rapid diagnostics, and stewardship, which is particularly vital in low-resource settings.",
-      "url": "https://doi.org/10.1002/mbo3.70455",
-      "source": "MED",
-      "doi": "10.1002/mbo3.70455",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43032919",
-      "topic": "AI Embeddings",
-      "title": "Comparative electrostatic mapping of ATP synthase reveals species-dependent axial asymmetry.",
-      "authors": "Matar IK, Fahimi P, Vigneau JN, Matta CF.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "ATP synthase operates within a highly structured electrostatic environment, but comparative information on its intrinsic protein electrostatics across species remains limited. To investigate species-dependent variations in ATP synthase electrostatics, 178 experimentally determined structures from 17 species are analyzed using a consistent Poisson-Boltzmann workflow. The calculations reveal reproducible species-dependent axial electrostatic asymmetries across the F<sub>o</sub>-F<sub>1</sub> complex, with axial electrostatic potential differences of approximately 10-20 mV between the proton-entry and proton-exit sides of the F<sub>o</sub> sector in several taxa. These differences are calculated by subtracting the axial-window average of the plane-averaged electrostatic potential over the entry-side window (z = -10 to +10 Å) from the corresponding average over the exit-side window (z = +50 to +70 Å). The z-coordinate specifies the position of a plane perpendicular to the rotational axis of the c-ring, which coincides with the long axis of ATP synthase; z = 0 defines the plane passing through the proton-entry site, with positive z directed toward the proton-exit side. The five available Homo sapiens structures display a consistent axial electrostatic orientation, whereas broader variation is observed across the full multi-species dataset; these two observations reflect within-species and across-species comparisons, respectively. Membrane-mimicking low-dielectric slabs amplify the profiles and demonstrate the sensitivity of the electrostatic landscape to dielectric environment. An opposing axial electrostatic orientation observed in human ATP synthase raises the possibility of a slight reduction in the fraction of proton-motive-force energy conserved as ATP, although this hypothesis remains to be tested experimentally. We interpret these quantities as static, structure-derived electrostatic descriptors, rather than demonstrated additive contributions to the proton-motive force. The results provide a comparative electrostatic atlas of ATP synthase and suggest testable hypotheses concerning local proton-pathway energetics, structural evolution, and inhibitor sensitivity.",
-      "url": "https://doi.org/10.1002/pro.70843",
-      "source": "MED",
-      "doi": "10.1002/pro.70843",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43031391",
-      "topic": "AI Embeddings",
-      "title": "Cultural Differences in Acceptance, Accessibility and Applicability of a Shared Decision-Making Intervention for Older Adults With Multiple Long-Term Conditions: A Feasibility Study Using Think Aloud Interviews.",
-      "authors": "Palmer AK, Richards S, Kadam UT, Mattick KL, Rogers F, Tatnell L, Summers B, Butterworth JE.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Shared decision-making between patient and clinicians is crucial for older adults with multiple long-term conditions, particularly those from culturally diverse, under-represented groups who face health inequalities.<h4>Objective</h4>This study evaluates the inter-cultural feasibility of patient-facing materials from a complex shared decision-making intervention among culturally diverse older adults living with multiple long-term health conditions.<h4>Method</h4>Qualitative think aloud interviews were conducted with 20 participants aged 65 and older from White British, Afro-Caribbean, and South Asian heritages across urban, rural, and coastal settings. We used thematic analysis to explore feasibility issues and inform the development of targeted approaches in the developing of intervention materials.<h4>Results</h4>Our results demonstrate a range of diverse perspectives with respect to our intervention materials, from how the presence of inclusive messaging may mediate initial acceptance to how pressures on the health care system can affect relational continuity, which in turn undermines the efficacy of this messaging. Our data also demonstrates the importance of point-of-care delivery and the potential risks associated with transitioning from analogue to digital. The role family and third parties in care coordination was also observed as important factors in the design of interventions and the process of shared decision-making more broadly.<h4>Conclusions</h4>Our study reinforces the importance of seeking diverse perspectives to improve patient-facing materials to ensure alignment between patients' lived realities and the healthcare provider's messaging. Reflecting the complexity of shared decision-making as an intervention, the suitability of our patient-facing materials centres around its visual acceptability, structural applicability, and intersectional accessibility. Targeted approaches are needed to involve diverse patients and carers in shared decision-making, particularly given current changes to UK healthcare policy, and the need to address health and care inequalities among older adults with multiple long-term conditions.<h4>Lived experience contribution</h4>A Patient and Public Involvement (PPI) group, including twelve individuals with multiple long-term conditions and/or carers, influenced all study stages from refining the research questions to interpreting results. A public representative and a PPI lead are listed as co-authors on this manuscript and our public-facing infographic, created with the help of these members, is available here: https://view.genially.com/6a9049b186120ca2ef1731db.",
-      "url": "https://doi.org/10.1111/hex.70969",
-      "source": "MED",
-      "doi": "10.1111/hex.70969",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
@@ -1228,6 +1276,22 @@
       "url": "https://doi.org/10.1016/s2352-3018(26)00238-9",
       "source": "MED",
       "doi": "10.1016/s2352-3018(26)00238-9",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43108555",
+      "topic": "Long-acting PrEP",
+      "title": "Digitally Enabled Hybrid Delivery of HIV Preexposure Prophylaxis in Gauteng Province, South Africa: Mixed Methods Feasibility and Acceptability Study.",
+      "authors": "Nyamuzihwa T, Oladimeji KE, Mkansi MA, Wonderlik T, Nyatela A, Seleka M, Collings T, Hendrickson C, Lalla-Edward ST, Tembo A.",
+      "journal": "",
+      "date": "2026-11-26",
+      "abstract": "<h4>Background</h4>Facility-based preexposure prophylaxis (PrEP) services often deter potential users through privacy and stigma concerns, travel requirements, waiting times, and restricted operating hours. Digital models may help address some of these barriers, but evidence on hybrid digital and telemedicine PrEP pathways for general adult populations in African settings remains limited.<h4>Objective</h4>This study aims to assess the feasibility and acceptability of a digitally enabled hybrid oral PrEP delivery pathway combining digital engagement and HIV self-testing (HIVST) with home-based nurse assessment, virtual physician prescribing, pharmacist dispensing, courier delivery of medication, and HIVST-supported follow-up in Gauteng province, South Africa.<h4>Methods</h4>We used a multiphase mixed methods design. In May 2023, 127 adults recruited through convenience sampling via an online platform and community pharmacies participating in the PPREPP-SA (Pharmacy-Delivered Preexposure Prophylaxis in South Africa) implementation project in Johannesburg and Cape Town completed a market survey. In June 2023, study staff invited adults who were available and willing to participate at pharmacies in both cities; 30 completed formative interviews, which were analyzed descriptively. During implementation (July 2023-July 2024), users self-enrolled through the online platform, and website analytics and programmatic data described progression to PrEP initiation (n=155). At 6 to 7 months-the midpoint of the 13-month follow-up period-criterion-based purposive sampling was used to select users from 3 engagement groups: active, missed appointment, and lost to follow-up. Seven users completed midline interviews. In addition, one senior manager from the online platform completed a key informant interview. Preimplementation interviews were analyzed descriptively, midline interviews were analyzed thematically, and findings were integrated using a joint display.<h4>Results</h4>Among the 127 market survey respondents, 96 (75.6%) preferred pharmacy-based PrEP, whereas 17 (13.4%) selected online access; 83 (65.4%) were willing to pay for PrEP-related services. During implementation, 567 users ordered an HIV self-test, 457 (80.6%) received it, 253 reported a nonreactive result, 192 requested a nurse visit, 157 completed the visit, and 155 initiated PrEP. Initiation represented 61.3% (155/253) of users reporting a nonreactive result and 27.3% (155/567) of all users who ordered a test. Among the 155 participants who initiated PrEP, 97 (62.6%) were assigned male at birth, 123 (79.4%) had tertiary education, and 110 (70.9%) were employed. Privacy, discretion, and convenience supported acceptability. The absence of clearly identifiable addresses, courier delivery and laboratory delays, scheduling difficulties, and communication breakdowns between participants and study staff affected progression through the pathway. Participants and the platform stakeholder also raised concerns about affordability, poststudy access, and financial sustainability.<h4>Conclusions</h4>The digitally enabled hybrid PrEP pathway supported PrEP initiation among users who valued privacy and convenience. Its feasibility was conditional on coordination among multiple service components. Wider implementation will require streamlined clinical and logistical processes, equitable digital access, flexible delivery or collection options, and sustainable financing that complements existing pharmacy- and facility-based PrEP services.",
+      "url": "https://doi.org/10.2196/88059",
+      "source": "MED",
+      "doi": "10.2196/88059",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2172,70 +2236,6 @@
       "url": "https://doi.org/10.2196/96586",
       "source": "MED",
       "doi": "10.2196/96586",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43011173",
-      "topic": "Long-acting PrEP",
-      "title": "Editorial: The prevention of HIV among adolescent girls and young women: leaving no one behind.",
-      "authors": "Moyo E, Dzinamarira T.",
-      "journal": "",
-      "date": "2026-10-27",
-      "abstract": "",
-      "url": "https://doi.org/10.3389/fpubh.2026.2005756",
-      "source": "MED",
-      "doi": "10.3389/fpubh.2026.2005756",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43011105",
-      "topic": "Long-acting PrEP",
-      "title": "Expanded polling booth surveys monitor HIV programme outcomes among female sex workers and men who have sex with men in Nairobi, Kenya.",
-      "authors": "Bhattacharjee P, Isac S, Kimani J, Emmanuel F, Kabuti R, Kinyua A, Ndukuyu VN, Musyoki H, Kiplagat A, Arimi P, Shaw SY, Gandhi M, Blanchard J, Becker ML, McClarty LM.",
-      "journal": "",
-      "date": "2026-10-27",
-      "abstract": "<h4>Introduction</h4>Nairobi County has the largest HIV prevention programme for female sex workers (FSW) and men who have sex with men (MSM) in Kenya. Routine monitoring of programme outcomes is critical for tracking progress toward programme targets. Monitoring approaches need to be rapid, affordable, and sufficiently robust to capture programme outcomes while meaningfully involving communities.<h4>Methods</h4>We conducted a cross-sectional outcome assessment among FSW and MSM (71% reporting sex work) in Nairobi County from April-July 2023 using an expanded polling booth survey (ePBS). The ePBS combined anonymous group-level polling booth survey (PBS) with an individual biobehavioural survey (BBS) to assess behavioural, structural and biological outcomes. Weighted descriptive analyses summarised programme outcomes.<h4>Results</h4>The target sample size for the study was 769 FSW and 420 MSM. Overall, 759 FSW (response rate 98.6%) and 398 MSM (response rate 94.7%) participated in 64 PBS sessions; 758 FSW completed the BBS, while 398 MSM completed the behavioural component and 396 completed the biological component. Condom use at last sex was reported by 80.8% of FSW with paying clients and by 72.7 and 68.9% of MSM with non-regular partners and paying clients, respectively. Recent peer educator contact was reported by 68.8% of FSW and 65.8% of MSM. Healthcare-related stigma was reported by 8.0% of FSW and 7.5% of MSM, and recent forced sex by 10.7% of FSW and 6.5% of MSM. HIV prevalence was 14.0% among FSW and 18.6% among MSM. Among participants living with HIV, 85.9% of FSW and 80.4% of MSM were virally suppressed. Among those reporting current oral PrEP use, tenofovir was detected in urine among 48.3% of FSW and 52.6% of MSM.<h4>Conclusion</h4>FSW and MSM in Nairobi remain priority populations for the HIV response. The findings suggest persistent gaps across behavioural, structural and biomedical outcomes that need to be addressed. The ePBS approach offers a practical and scalable method for generating actionable outcome data that can complement routine monitoring systems and support adaptive HIV programming. As countries face increasing pressure to optimise HIV programmes within constrained funding environments, approaches that generate timely and actionable outcome data will become increasingly important.",
-      "url": "https://doi.org/10.3389/fpubh.2026.1969489",
-      "source": "MED",
-      "doi": "10.3389/fpubh.2026.1969489",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43054479",
-      "topic": "Long-acting PrEP",
-      "title": "The Bidirectional Effects of Gender-Affirming Hormone Therapy and Preexposure Prophylaxis in Transgender Individuals.",
-      "authors": "Blumenthal J, Goyal R, Mischel A, Gianella S, Burke L, Dube MP, Hoenigl M, Chow K, Silva J, Moore D, Haubrich R, Corado K, Anderson PL, Bolan R, Morris S.",
-      "journal": "",
-      "date": "2026-10-26",
-      "abstract": "Transgender individuals both on and off gender-affirming hormone therapy (GAHT) had similar preexposure prophylaxis (PrEP) concentrations after 12 weeks of daily oral emtricitabine-tenofovir disoproxil fumarate (FTC/TDF) PrEP use. Hormone concentrations were not significantly different with or without FTC/TDF PrEP, and there were no changes in the perceived effect on GAHT in those taking PrEP.",
-      "url": "https://doi.org/10.1093/ofid/ofag628",
-      "source": "MED",
-      "doi": "10.1093/ofid/ofag628",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:42928809",
-      "topic": "Long-acting PrEP",
-      "title": "A Highly Sensitive and Specific Rapid Lateral Flow Assay for the HIV Integrase Strand Transfer Inhibitors Bictegravir, Cabotegravir, and Dolutegravir.",
-      "authors": "Wei X, Youngpairoj AS, Haaland R, Dinh C, Patel HK, Perez JJ, Brown K, Vanderford TH, Johnson JA.",
-      "journal": "",
-      "date": "2026-10-25",
-      "abstract": "<h4>Background</h4>Second-generation HIV-1 integrase strand transfer inhibitors (INSTIs)-bictegravir (BIC), cabotegravir (CAB), and dolutegravir (DTG)-are leading components of highly potent antiretroviral therapy, and CAB is also used for long-acting chemoprevention. Rapid detection of clinically relevant INSTI concentrations could support point-of-care assessment and real-time clinical decision-making. We developed a lateral flow assay (LFA) that detects BIC, CAB, and DTG in whole blood and plasma and evaluated its performance against predefined concentration thresholds and high-performance liquid chromatography-tandem mass spectrometry (LC-MS/MS).<h4>Methods</h4>A single LFA cassette design was developed using a monoclonal antibody to distinguish BIC, CAB, and DTG concentrations below trough, at minimal-to-moderate trough, and at ideal concentrations. LFA results were read visually at 20 min and were compared with LC-MS/MS-quantified INSTI concentrations for 124 clinical plasma specimens.<h4>Results</h4>For 24 plasma samples from US participants receiving treatment involving one of the three INSTIs, the LFA interpretations matched all LC-MS/MS results except for one DTG specimen, which was interpreted by LFA as 1.0-1.6 μg/mL but measured 2.1 μg/mL by LC-MS/MS. Among 100 plasma remnants from routine national surveillance in Eswatini, the LFA correctly interpreted DTG concentrations in 95 specimens. Four specimens had DTG LC-MS/MS concentrations slightly above the LFA-determined range, differing by ≤ 0.1 μg/mL, and one specimen measured at 1.20 μg/mL by LC-MS/MS was interpreted as ≥ 1.6 μg/mL by LFA. In total, 6 of 124 specimens (4.8%) had LFA-interpreted INSTI concentrations that varied slightly from the LC-MS/MS results, with no statistically significant difference in overall performance by Wilcoxon signed-rank test (<i>W</i> = 8.00, <i>p</i> = 0.94, one-tailed).<h4>Conclusions</h4>The LFA design successfully provided clinically useful interpretations of BIC, CAB, and DTG concentrations with minor discrepancies in < 5% of samples. Importantly, all low-concentration samples of < 1 μg/mL were correctly interpreted by LFA. The assay shows promise as a point-of-care tool for assessing clinically relevant INSTI concentrations.",
-      "url": "https://doi.org/10.1155/arat/4809477",
-      "source": "MED",
-      "doi": "10.1155/arat/4809477",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
