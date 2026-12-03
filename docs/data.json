@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:53:53.616748+00:00",
+  "updated": "2026-12-03T19:41:34.811238+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -12,6 +12,22 @@
       "url": "https://doi.org/10.1142/s0129065727500262",
       "source": "MED",
       "doi": "10.1142/s0129065727500262",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43109314",
+      "topic": "AI Embeddings",
+      "title": "Is Agentic Artificial Intelligence the Future for Standard Settings in Assessment?",
+      "authors": "Wassef R, Harty H, Meehan D, Malek R.",
+      "journal": "",
+      "date": "2027-02-01",
+      "abstract": "<h4>Background</h4>Healthcare professions assessments should be designed to determine attainment of the required level of knowledge or competencies for a candidate to progress to their next level. The passing scores are often determined by standard setting approaches with the Angoff method being the most widely used one. With increasing demands on faculty time and the need for robust standard setting processes, there is a pressing need to explore alternative approaches that support the process without undermining expert judgement.<h4>Approach</h4>We developed an artificial intelligence (AI) agent to generate Angoff estimates for 50 items used in a physician associate single best answer examination. The agent was configured using historical Angoff scores and blueprints from previous assessments enabling adjustment to local standard setting norms.<h4>Evaluation</h4>Six different runs using only blueprints were conducted, and the output was compared to human Angoff ratings for the same questions in terms of internal consistency, reliability, agreement and difference. Across six repeated runs, AI-generated ratings showed high consistency with a mean passing score similar to that obtained from human SMEs (65.42% vs. 65.18%). On item level, there was good agreement and minimal differences between virtual and human SME with mean difference of 0.24 (95% CI -2.36 to 2.84).<h4>Implementation</h4>The preliminary findings suggest that a configured AI agent may be able to approximate SME judgements and could potentially support Angoff standard setting. Further validation studies are required to propose a novel potential role for AI in assessments as an additional contributor to standard setting.",
+      "url": "https://doi.org/10.1111/tct.70584",
+      "source": "MED",
+      "doi": "10.1111/tct.70584",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -300,6 +316,22 @@
       "url": "https://doi.org/10.1097/phh.0000000000002227",
       "source": "MED",
       "doi": "10.1097/phh.0000000000002227",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13786384",
+      "topic": "AI Embeddings",
+      "title": "Governing migration and health: actors, instruments, norms, and accountability deficits",
+      "authors": "Kapilashrami A, Aziz R, Saha D, Vearey J, Dau R.",
+      "journal": "",
+      "date": "2026-12-03",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13786384",
+      "source": "PMC",
+      "doi": "",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -642,6 +674,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13819396",
+      "topic": "AI Embeddings",
+      "title": "Using Cover Art from Emerging Infectious Diseases to Inspire Microbiological Education1",
+      "authors": "",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13819396",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43120097",
       "topic": "AI Embeddings",
       "title": "Young athletes with repetitive head injury show neuropathological predictors of neuropsychiatric and cognitive symptoms using deep learning.",
@@ -946,6 +994,54 @@
       ]
     },
     {
+      "id": "MED:43116555",
+      "topic": "AI Embeddings",
+      "title": "Secreted tryptophanyl-tRNA synthetase levels predict severe systemic and neurological toxicities following CAR T therapy.",
+      "authors": "Li J, Zhang Y, Jia H, Wang C, He J, Liu X, Qian W, Lei W, Wang Y, Yang Y, Wang W, Fu YX, Lin X, Lin Y, Han W, Hu X.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Chimeric antigen receptor (CAR) T therapy is constrained by life-threatening cytokine release syndrome (CRS) and immune effector cell-associated neurotoxicity syndrome (ICANS), which are interrelated toxicities with poorly defined upstream triggers. While both toxicities involve aberrant myeloid activation, their shared initial drivers remain elusive. Through proteomics profiling of patient samples, we identified secreted tryptophanyl-tRNA synthetase (WRS) as a key signature of these adverse events. Cohort analyses revealed plasma WRS as a biomarker for high-grade toxicities. Mechanistically, aggregated WRS, not the diffused form, is pathogenic under the low-sodium microenvironment. Aggregated WRS was detected in both the plasma and CNS under pathological conditions and functionally validated as a potential driver of both toxicities. Therapeutic targeting of the WRS circuit in humanized mouse models attenuated both systemic and neurological toxicities. Our bedside-to-bench investigative pipeline establishes WRS as a molecular nexus linking CRS and neurotoxicity, offering an integrated strategy to improve CAR T treatment safety.",
+      "url": "https://doi.org/10.1172/jci207142",
+      "source": "MED",
+      "doi": "10.1172/jci207142",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43116406",
+      "topic": "AI Embeddings",
+      "title": "Machine Learning for Predicting Mortality and Angiographic Outcomes in STEMI Patients Undergoing Primary PCI: A Systematic Review and Meta-Analysis.",
+      "authors": "Bagheri A, Bagheri J, Bakhshi A, Hashem SM, Parand F, Zabihi N, Mohsenizadeh SA, Deravi N, Gholami-Chahkand MS.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Background</h4>ST-segment elevation myocardial infarction (STEMI) remains a leading cause of death despite primary percutaneous coronary intervention (PCI). Machine learning (ML) may improve risk prediction beyond conventional scores, but its performance has not been quantitatively synthesized.<h4>Methods</h4>Following PRISMA 2020, PubMed and Web of Science were searched until July 25, 2025 for studies applying ML to predict mortality or angiographic outcomes in STEMI patients undergoing PCI. Areas under the ROC curve (AUCs) were pooled using random-effects models (REML with Hartung-Knapp adjustment). Within-study AUC differences (ΔAUC) between ML models and GRACE, TIMI and CADILLAC scores were pooled.<h4>Results</h4>Thirty studies (2017-2025; 16 countries) were included; 12 contributed to meta-analyses, and only 5 (16.7%) reported external validation. For in-hospital/30-day mortality (9 studies), the pooled AUC was 0.877 (95% CI 0.832-0.911; I<sup>2</sup> = 86%), robust across sensitivity analyses. Pooled AUCs were 0.846 for 1-year mortality and 0.818 for no-reflow. ML models outperformed GRACE (ΔAUC 0.053, 95% CI 0.024-0.082; p = 0.005) and TIMI (ΔAUC 0.089, 0.063-0.114; p = 0.002), but not CADILLAC (ΔAUC 0.046; p = 0.120).<h4>Conclusions</h4>ML models show high discrimination for short-term mortality after PCI for STEMI and modestly outperform GRACE and TIMI. Substantial heterogeneity and scarce external validation warrant prospective validation before clinical adoption.",
+      "url": "https://doi.org/10.1002/clc.70552",
+      "source": "MED",
+      "doi": "10.1002/clc.70552",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43115798",
+      "topic": "AI Embeddings",
+      "title": "Public health round-up.",
+      "authors": "",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "",
+      "url": "https://doi.org/10.2471/blt.26.011226",
+      "source": "MED",
+      "doi": "10.2471/blt.26.011226",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43114898",
       "topic": "AI Embeddings",
       "title": "A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function.",
@@ -956,6 +1052,38 @@
       "url": "https://doi.org/10.7554/elife.110827",
       "source": "MED",
       "doi": "10.7554/elife.110827",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43114689",
+      "topic": "AI Embeddings",
+      "title": "Improving Access to Virtual Emergency Care for People Experiencing Homelessness: A Mixed Methods Co-Design Study.",
+      "authors": "Doherty C, Pepper H, Hutton J, Chan A, Currie J, Wood L, Talevski J, Sher L, Jessup RL.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Background</h4>People experiencing homelessness (PEH) or at risk of homelessness experience significant health disparities compared to the general population and have limited access to appropriate healthcare. The Victorian Virtual Emergency Department (VVED) is a virtual emergency care service that manages and treats over 800 patients with low acuity conditions per day. This study aims to use participatory research methods to co-design recommendations to improve access to the VVED for PEH.<h4>Methods</h4>Using co-design methods, a lived experience working group co-developed a patient experience survey administered to PEH presenting to the VVED between June 2024 and September 2024. A separate survey was developed for dissemination among staff working with PEH. Descriptive statistics summarised participants' characteristics and satisfaction. Thematic analysis of qualitative data captured barriers and facilitators to accessing VVED support for emergency care. Findings were discussed and co-interpreted with the lived experience working group.<h4>Results</h4>Seventeen participants who responded to contact from the research team met the eligibility criteria for study inclusion with 13 (of the 17) agreeing to receive a survey link. Eleven completed surveys were received. Patient and staff surveys indicated high levels of satisfaction with the VVED. All 11 patient survey respondents reported a positive experience and indicated they would use it again; however, respondents were a small, self-selected group of VVED users and may not reflect the experiences of all PEH. Five themes regarding access were identified in the data: access to timely care, communication, integrated care, equity and psychological safety. Access to a dedicated support person emerged consistently across all data sources as a key enabler of VVED access for this population.<h4>Conclusions</h4>Virtual healthcare is now a mainstream approach of healthcare delivery. A requisite of virtual care is access to appropriate technology and ability and capacity to use technology, which may prohibit people experiencing disadvantage. To ensure people experiencing or at risk of homelessness can access virtual healthcare appropriately, a focus on access to timely care, communication, integrated care, equity and ensuring psychological safety must be embedded into service planning and development.<h4>Lived experience or public contribution</h4>Patient and Public Involvement and Engagement (PPIE) was embedded throughout the study with the involvement of people with a lived or living experience of homelessness in survey design, analysis of survey findings and development of recommendations.",
+      "url": "https://doi.org/10.1111/hex.70968",
+      "source": "MED",
+      "doi": "10.1111/hex.70968",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43113570",
+      "topic": "AI Embeddings",
+      "title": "Dendritic cells in cardiovascular disease: Decoding their central role in immunopathogenesis.",
+      "authors": "Jiang Q, Li C, Peng F, Zhou C, Chen X, Ye Z, Xiao J, Shen L, Li C.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Dendritic cells (DCs) connect cardiovascular tissue injury with adaptive immune responses, yet their effects cannot be predicted from subset identity alone. Their functions change with the local microenvironment and disease stage, sometimes shifting from immune regulation to tissue-damaging inflammation. Across atherosclerosis, myocardial infarction, and myocarditis, DCs can promote inflammation and tissue injury or support immune regulation and repair, depending on disease-specific signals and stage of progression. We compare conventional type 1 DCs (cDC1), conventional type 2 DCs (cDC2), plasmacytoid DCs (pDCs), and monocyte-derived DCs (moDCs), linking their functional differences to microenvironmental sensing, intracellular signalling, and metabolic regulation. Particular attention is given to how these processes shape antigen presentation, cytokine production, T-cell responses, and immune tolerance. We also assess emerging therapeutic approaches, including tolerogenic DCs (tolDCs), DC-based vaccines, and nanomedicine delivery, with a focus on their potential to modulate disease-relevant DC functions. Finally, we propose a DC subset specialisation atlas that integrates cellular ontogeny, tissue location, disease stage, and functional phenotype. By relating these dimensions to disease-specific immune outcomes, the atlas offers a way to interpret DC activity beyond conventional subset classification and to guide the development of stage-adaptive, subset-selective immunomodulation in cardiovascular disease.",
+      "url": "https://doi.org/10.1002/ctm2.70925",
+      "source": "MED",
+      "doi": "10.1002/ctm2.70925",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -978,6 +1106,38 @@
       ]
     },
     {
+      "id": "MED:43110446",
+      "topic": "AI Embeddings",
+      "title": "Role of IbeA in the Virulence of Pathogenic Escherichia coli: From the Old Concept of Membrane-Bound Invasin to the New Paradigm in Redox Metabolism.",
+      "authors": "Paris T, Yatime L.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Escherichia coli pathogenicity remains a global threat to human and animal health, notably due to the alarming spread of antibiotic-resistant strains, which urges the discovery of novel targets for the design of efficient antibacterial therapeutics. Among the virulence arsenal of pathogenic E. coli, the IbeA protein is recognized as a bona fide virulence factor that contributes to numerous aspects of bacterial pathogenicity, including adhesion and invasion of host cells, intracellular survival and replication, and biofilm formation. IbeA overall promotes aggravated infectious and inflammatory burden in the colonized tissue, in disease contexts as diverse as neonatal meningitis, inflammatory bowel diseases, or avian colibacillosis. Despite such a role, and although the protein has been known for more than 30 years, its precise biological nature and the mechanisms by which it enhances E. coli's virulence traits remain poorly understood. In this review, we summarize the abundant knowledge accumulated on the protein's function, from the original model describing IbeA as a membrane-bound invasin permitting host cell entry, to the revisited description as a soluble redox enzyme which promotes increased survival within host cells by providing resistance to host defense mechanisms, including the newest insights demonstrating IbeA is a FAD-dependent oxidoreductase. We discuss how this latest model, in connection with the putative functions of the other GimA proteins, overall hints for a role in redox control and metabolic fueling during infection, and how this opens up novel avenues for the design of specific inhibitors targeting IbeA-dependent processes in order to reduce E. coli pathogenicity.",
+      "url": "https://doi.org/10.1002/mbo3.70471",
+      "source": "MED",
+      "doi": "10.1002/mbo3.70471",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43109741",
+      "topic": "AI Embeddings",
+      "title": "Y-box binding protein 1 in myeloid cells protects against arsenic trioxide-induced cardiotoxicity by repressing cyclin-dependent kinase inhibitor 1A.",
+      "authors": "Hu J, Guo C, Luo S, Zhou L, Ma Y, Zhang Y, Yang J, Lu S, Wang R.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Background</h4>Arsenic trioxide (ATO) is curative for acute promyelocytic leukaemia, but its clinical use is frequently limited by dose-dependent cardiotoxicity. Although current research has primarily focused on direct cardiomyocyte injury, the upstream regulatory networks, especially the influence of the cardiac immune microenvironment on myocardial stress, remain insufficiently characterized. This study investigates whether the RNA-binding protein YBX1 regulates how macrophages respond to ATO, and assesses whether targeting the YBX1-CDKN1A pathway can protect against arsenic-induced cardiac damage.<h4>Methods</h4>Human genetic association analyses were combined with in vivo and in vitro experiments. Myeloid-specific Ybx1 conditional knockout mice and macrophage models with genetic or pharmacological inhibition of YBX1 were used to assess cardiac injury, CDKN1A expression, and apoptosis-related responses following ATO exposure. The protective effects of UC2288 were evaluated in ATO-treated knockout mice.<h4>Results</h4>Human phenome-wide association (PheWAS) and Mendelian randomization (MR) analyses indicated a potential association between urinary monomethylated arsenic percentage (MMA%) and heart failure. Among the cell models tested, ATO selectively downregulated YBX1 in macrophages, while its expression remained stable in cardiomyoblasts and endothelial cells. Myeloid-specific Ybx1 knockout (cKO) significantly exacerbated ATO-induced systolic dysfunction, myocardial inflammation, and interstitial fibrosis. YBX1 depletion increased CDKN1A expression and enhanced apoptosis-related responses in ATO-treated macrophages. Notably, pharmacological attenuation of CDKN1A/p21 expression with UC2288 improved left ventricular ejection fraction, reduced structural remodelling, and suppressed inflammation in ATO-treated cKO mice.<h4>Conclusions</h4>The YBX1-CDKN1A signalling axis in cardiac macrophages serves as a pivotal regulator of ATO-induced cardiotoxicity. These findings implicate myeloid cells in ATO-induced heart failure within this experimental model and identify CDKN1A inhibition as a potential translational strategy to mitigate cardiovascular injury during arsenic-based chemotherapy.<h4>Highlights</h4>Arsenic trioxide reduces YBX1 expression in macrophages. Myeloid Ybx1 deletion increases CDKN1A expression and aggravates ATO-induced cardiac injury. UC2288 treatment attenuates cardiac dysfunction and fibrosis in ATO-treated Ybx1-deficient mice. Please italicize the mouse gene symbol Ybx1.",
+      "url": "https://doi.org/10.1002/ctm2.70914",
+      "source": "MED",
+      "doi": "10.1002/ctm2.70914",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43109265",
       "topic": "AI Embeddings",
       "title": "Surgical management of plexiform neurofibromas in NF1 patients in the era of MEK inhibitors.",
@@ -988,166 +1148,6 @@
       "url": "https://doi.org/10.1080/14737140.2026.2753641",
       "source": "MED",
       "doi": "10.1080/14737140.2026.2753641",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43106704",
-      "topic": "AI Embeddings",
-      "title": "Machine Learning-Driven Rational Design of Pardaxin Variants With Selective Antibacterial Activity.",
-      "authors": "Harrison T, Zhang T, Parmar M, Praveen P, Menekse A, Darmawan KK, Sloan AJ, Xiang W, Hung A, Li W.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "As a consequence of overuse of antibiotics, there is currently an unprecedented increase in antibiotic resistance in pathogenic bacteria. This growing problem has led scientists to discover novel medications that could potentially reduce the usage of antibiotics, such as antimicrobial peptides (AMPs). A recent study has demonstrated that pardaxin could bind deeply into the surface of a lipid model membrane and inhibit the growth of pathogenic bacteria, including Staphylococcus aureus and Escherichia coli. In this work, the antibacterial efficacy of pardaxin was extended further by performing selective in silico substitution, driven by deep learning, Evolutionary-Scale Cambrian (ESMC) combined with conventional AMP design principles. Principal component analyses of the ESMC embeddings combined with conventional design models produced a set of single- and multiple-mutant analogs of pardaxin, which were predicted and validated with experimental data to exhibit selective antimicrobial properties against either E. coli or S. aureus, respectively. Atomistic molecular dynamics simulations further supported the notion that α-helical stability is a critical predictor of inner membrane activity, strongly correlated with their selective antimicrobial action tested in the lab. Overall, the findings highlighted a promising application of deep evolutionary machine learning techniques for screening a range of novel AMPs for selective antimicrobial agents.",
-      "url": "https://doi.org/10.1002/cmdc.70590",
-      "source": "MED",
-      "doi": "10.1002/cmdc.70590",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43101890",
-      "topic": "AI Embeddings",
-      "title": "Family Carers' Experiences of Dementia Mental Health Wards: A Qualitative Study of Involvement, Communication, and Support Needs.",
-      "authors": "Wolverson E, Gillam J, Dunn R, Mwale S, Hoe J, Wyatt M, Underwood BR, Credland N, Lane R, Robertson M, Inpatient Dementia Experience Group, Featherstone K.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Objectives</h4>People with dementia can be admitted to specialist Mental Health Wards (MHWs) during periods of severe distress or elevated risk. Family carers play a vital role in supporting person-centred care yet are often marginalised during admissions, and there are currently no evidence-based interventions to support carers at this time. This study aims to explore carers' experiences of a relative's admission to a dementia MHW, their perspectives on involvement in decision-making and support needs.<h4>Methods</h4>A qualitative study was conducted using in-depth interviews with 24 family carers of people with dementia who had been discharged from one of three UK dementia MHWs. Interviews were analysed using Reflexive Thematic Analysis. Patient and public members supported study design and interpretation.<h4>Results</h4>Three themes were identified: (1) experiences of communication-central to how informed and included carers felt during admission and their sense of trust in the ward team; (2) involvement and empowerment-shaped by the extent to which carers were recognised as knowledgeable partners in care and (3) support and responsiveness-reflected in how staff acknowledged and responded to carers' emotional and practical needs. Carers' experiences and needs varied considerably and changed over the course of admission.<h4>Conclusions</h4>Embedding collaborative, relationally-informed approaches to involvement which are responsive to individual preferences and reviewed over the admission is essential. The novel findings identified in this study have been translated into to practical recommendations to guide MHW staff, improve carer experiences and better support person-centred dementia care.<h4>Trial registration</h4>National Institute for Health and Care Research Health and Social Care Delivery Research (NIHR HSDR) NIHR161439.",
-      "url": "https://doi.org/10.1002/gps.70272",
-      "source": "MED",
-      "doi": "10.1002/gps.70272",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43100000",
-      "topic": "AI Embeddings",
-      "title": "When Human Nature and AI Collide: Identifying Emergent Biases in Risk Management Through Netnography.",
-      "authors": "Issa H.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "As artificial intelligence (AI) systems increasingly support expert judgment in risk management, the interaction between human and machine generates unintended consequences in the form of emergent biases that distort decision-making and undermine risk assessments. Taking human-AI teaming as the unit of analysis, this study investigates how collaborative judgment produces biases that neither human error nor software failure alone can explain. Through a netnographic analysis of publicly available podcasts, complemented by three documented case studies, it identifies a cascading, self-reinforcing cycle of emergent biases (AI Washing [macro-organizational], Validation [meso-behavioral], and Off-Loading [micro-cognitive]) and the structural interventions (independent benchmarking, temporal separation, and vendor/resource decentralization) positioned at each juncture of that cycle. In doing so, the study defines a new category of risk arising specifically from the relationship between human and AI systems, responds to urgent calls in the risk management literature, and offers organizations a preliminary calibration mechanism for interrupting the bias cascade in AI-augmented decision environments.",
-      "url": "https://doi.org/10.1111/risa.70417",
-      "source": "MED",
-      "doi": "10.1111/risa.70417",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43099980",
-      "topic": "AI Embeddings",
-      "title": "Artificial Intelligence in Digital Depression Care: Current Applications, Challenges, and Future Directions.",
-      "authors": "Wang W, Shen Y, Huang S, Jin C, Hu G.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Artificial intelligence (AI) is increasingly being investigated for depression screening, diagnosis, treatment prediction, and digital intervention.<h4>Objective</h4>This review aimed to synthesize current evidence on AI-assisted applications in depression care and to examine their clinical value, limitations, and future directions.<h4>Methods</h4>PubMed and APA PsycNet were searched for peer-reviewed English-language publications through May 2026. Eligible studies examined machine learning, deep learning, large language models (LLMs), chatbots, digital therapeutics, virtual reality, or other AI-supported tools for depression screening, diagnosis, prediction, treatment, or management. Fifty-three studies were included and thematically synthesized.<h4>Results</h4>AI models using behavioral, voice, text, neuroimaging, electroencephalographic, biomarker, and clinical data showed potential for depression risk stratification and auxiliary diagnosis. AI-enabled chatbots and digital therapeutics may support symptom monitoring and low-intensity intervention, whereas conventional digital interventions such as online cognitive behavioral therapy, virtual reality, and serious games are feasible and acceptable but derive their effects from therapeutic content and delivery format rather than from AI, and no included study isolated an AI-specific contribution. However, current evidence is limited by small samples, retrospective designs, insufficient external validation, limited interpretability, privacy and ethical concerns, and poor integration into routine clinical workflows, and heterogeneity of designs and outcome measures that precluded pooled estimates.<h4>Conclusions</h4>AI-supported tools may complement clinician-guided depression care but should not replace professional clinical judgment. Future research should prioritize multicenter prospective validation, explainable models, culturally adaptive datasets, robust data governance, and integration into routine care.",
-      "url": "https://doi.org/10.1002/brb3.71965",
-      "source": "MED",
-      "doi": "10.1002/brb3.71965",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43099881",
-      "topic": "AI Embeddings",
-      "title": "Identification of MAM-Related Biomarkers NBEAL2 and TNIP1 in Osteoporosis: Evidence From Bioinformatics and Experimental Validation.",
-      "authors": "Liu Z, Tang Y, Tang J, Zhang Z, Hai Y, Huang H, Meng K.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Osteoporosis (OP) is a chronic skeletal disorder characterized by decreased bone mass and microarchitectural deterioration, leading to an increased risk of fractures. Mitochondria-associated endoplasmic reticulum membranes (MAMs) are critical hubs for inter-organelle communication, regulating calcium homeostasis, lipid metabolism, and apoptosis; however, their role in OP remains largely unexplored. This study aimed to investigate the potential mechanisms of MAMs in OP using bioinformatics approaches.<h4>Methods</h4>Publicly available low- and high-BMD monocyte datasets (GSE56815 and GSE56814) and MAM-related genes were analyzed. DEGs between low- and high-BMD groups and between MAM-related clusters were intersected to obtain candidate genes. The Boruta algorithm and expression validation were used to screen for potential biomarkers. A back-propagation (BP) neural network was constructed to distinguish low- from high-BMD samples. Additionally, functional enrichment analysis, immune cell infiltration profiling, molecular regulatory network construction, and compound prediction were performed. The expression levels of candidate biomarkers were validated by reverse transcription quantitative polymerase chain reaction (RT-qPCR). In addition, an ovariectomy-induced osteoporosis model was established in female C57BL/6 J mice, and tibial NBEAL2 and TNIP1 expression was assessed by immunohistochemistry (IHC).<h4>Results</h4>NBEAL2 and TNIP1 were retained as candidate biomarkers and showed lower expression in the low-BMD group than in the high-BMD group. The BP neural network showed discriminative ability across the training and validation datasets. Pathways co-enriched by NBEAL2 and TNIP1 included the ribosome, chemokine signaling pathway, and regulation of the actin cytoskeleton. xCell analysis identified five differential cell-type signatures, including a CD8 + T-cell signature. Transcription factors (TFs) shared by both biomarkers in the TF-mRNA regulatory network included JUN, GATA2, and SRF. CTD analysis identified two compounds associated with NBEAL2 upregulation and six associated with TNIP1 upregulation. RT-qPCR results confirmed that both biomarkers were significantly downregulated in the OP group. IHC showed significantly lower NBEAL2 expression in OVX bone tissue than in sham controls (p < 0.05), whereas TNIP1 expression did not differ significantly between the groups.<h4>Conclusion</h4>NBEAL2 and TNIP1 were identified as candidate biomarkers associated with low BMD and OP, providing hypotheses for further mechanistic investigation. Animal-model validation further supported the tissue-level relevance of NBEAL2 in OP.",
-      "url": "https://doi.org/10.1002/iid3.70616",
-      "source": "MED",
-      "doi": "10.1002/iid3.70616",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43098974",
-      "topic": "AI Embeddings",
-      "title": "Tumor Organoid-Immune Co-Culture Guided Personalized and Precision Immunotherapy.",
-      "authors": "Yue M, Yu J, Dong X, Zheng Z, Liu J.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Traditional biomarkers (e.g., programmed death-ligand 1 (PD-L1), tumor mutational burden (TMB), deficient mismatch repair (dMMR), and microsatellite instability (MSI)) are limited by spatiotemporal heterogeneity and insufficient tumor-immune interactions, leading to suboptimal treatment efficacy prediction. Patient-derived tumor organoids (PDTOs) and immune co-culture models partially mitigated these limitations by mimicking tumor biology.<h4>Methods</h4>This review systematically summarizes the construction strategies of PDTOs and the advantages and limitations of different tumor organoid-immune co-culture models. It further explores the applications of microfluidic technology, 3D bioprinting technology, and organ-on-a-chip technology in constructing a more biomimetic tumor organoid-immune co-culture system. In addition, the review outlines the systematic evaluation scheme for tumor organoid-immune co-cultures. Meanwhile, the review evaluates the performance of tumor organoid-immune co-culture models in drug sensitivity testing, prediction of immunotherapy responses, and evaluation of cell therapies.<h4>Results</h4>Cell/tissue source heterogeneity impacts model success rates. Native models (such as air-liquid interface culture models and patient-derived organotypic tumor spheroids) and reconstituted models (such as tumor sphere models) can simulate the tumor immune microenvironment and support the complex interactions between immune cells and tumor cells. Selection depends on tumor origin for more accurate simulation. These models show promise in evaluating immune checkpoint inhibitors (ICIs), chimeric antigen receptor (CAR)-T/NK therapies, and chemotherapy-immunotherapy combinations via integrated detection methods (flow cytometry, imaging, cytokine profiling).<h4>Conclusion</h4>PDTOs retain selected histological and genomic features of the sampled tumor to a certain extent. When combined with immune components, they provide an experimental approach for personalized and precise immunotherapy. However, their clinical predictive utility requires further validation in larger prospective studies.",
-      "url": "https://doi.org/10.1002/cam4.72529",
-      "source": "MED",
-      "doi": "10.1002/cam4.72529",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43098963",
-      "topic": "AI Embeddings",
-      "title": "Treatment with tigilanol tiglate induces immunogenic cell death markers and immune cell infiltration into human head and neck cancer patient tumours.",
-      "authors": "Boyle GM, Ferguson B, Handoko HY, Wilson ES, Gordon VA, Reddell PW, Cullen JK.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Tigilanol tiglate (TT) is a small molecule under development for the treatment of solid tumours. Preclinical studies have demonstrated that intralesional injection of TT leads to rapid ablation of injected tumours via a multifactorial mode of action that incorporates vasculature disruption, pro-inflammatory cytokine production, tumour cell pyroptosis and release of damage-associated molecular patterns; characteristics of immunogenic cell death (ICD). T cell infiltration into murine tumours has also been observed following TT treatment, with improved responses to immunotherapy.<h4>Methods</h4>We assessed immune cell infiltration and markers of ICD in tumours following TT administration in biopsies taken as part of a Phase Ib/IIa clinical trial in human head and neck squamous cell carcinoma (HNSCC) patients. A total of 19 patients were treated in two cohorts. Pre-treatment biopsies were taken 7 days prior to treatment. Post-treatment biopsies were taken 1, 8 or 24 h following treatment, and at tumour excision between 14 and 21 days after treatment.<h4>Results</h4>We demonstrate significant CD8+ and CD68+cells suggestive of T cell and monocyte/macrophage infiltration 14-21 days following TT treatment (n = 11), as well as the presence of tertiary lymphoid structure-like aggregates in a subset (n = 4) of patient tumours. Consistent with our preclinical findings, we show loss of nuclear HMGB1 staining, increased phosphorylation of eIF-2α, and calreticulin externalisation in tumour cells following treatment (n = 4), suggesting TT may induce ICD in HNSCC patients.<h4>Conclusion</h4>These findings support the preclinical data and demonstrate TT treatment induces immune cell recruitment to HNSCC tumours, with the potential to combine with immunotherapy for improved patient outcomes.",
-      "url": "https://doi.org/10.1002/ctm2.70916",
-      "source": "MED",
-      "doi": "10.1002/ctm2.70916",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43098953",
-      "topic": "AI Embeddings",
-      "title": "Single-cell RNA sequencing reveals antigen-presenting-like adipose stromal cells associated with a skewed stromal-immune axis in human lymphedema.",
-      "authors": "Nam H, Choi U, Ha EH, Lee BH, Ko J, Kim HJ, Hong KY.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://doi.org/10.1002/ctm2.70918",
-      "source": "MED",
-      "doi": "10.1002/ctm2.70918",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43098950",
-      "topic": "AI Embeddings",
-      "title": "Implementing a Coordinated Translational Research Framework for Addressing Cardiometabolic Health Disparities: Insights From the Forge AHEAD Center.",
-      "authors": "Cherrington AL, Baskin ML, Gutiérrez OM, Compretta CE, Mugavero MJ, Agne AA, Hebert-Henderson L, Horton TV, Tanner RM, Carson AP, Katzmarzyk PT, Turner T, Gamble A, Garla V, Kinsey AW, Mehta T, Presley C, Price-Haywood E, Sayer D, Dutton GR.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Cardiometabolic conditions such as obesity, diabetes, and hypertension frequently co-occur and are driven by multilevel determinants. However, translational research is often segmented across single diseases, settings, and phases of care, limiting population impact. There is a need for coordinated frameworks that integrate multilevel intervention design, implementation science methods, and harmonized measurements across studies. We developed a coordinated translational research framework within the Forge AHEAD Center, a multi-institutional, community-engaged research center focused on cardiometabolic health disparities in the Deep South. The framework integrates five design principles: multilevel intervention design, hybrid effectiveness-implementation orientation, coordinated portfolio-based study structure across the care continuum, prospective harmonization of common data elements, and sustained community engagement. We operationalized this framework across seven studies spanning prevention, treatment, and management of cardiometabolic disease. Implementation science frameworks were incorporated across the studies, with cost-effectiveness evaluations included where appropriate, and a \"roadmap\" model was developed to illustrate cross-study coordination within the Center. The framework facilitated alignment of various interventions, including digital health, community-based, and health system-embedded strategies within a unified structure. Harmonized measures and shared implementation metrics will support cross-study synthesis and comparative analyses. The Center infrastructure facilitates bidirectional translation of findings across studies through coordinated governance and community engagement. The Forge AHEAD Center demonstrates a generalizable translational research framework that integrates multilevel intervention design, implementation science, and data harmonization across a coordinated set of studies. This approach supports scalable, contextually adaptable research and may accelerate translation of cardiometabolic interventions into practice and policy.",
-      "url": "https://doi.org/10.1111/cts.70779",
-      "source": "MED",
-      "doi": "10.1111/cts.70779",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43096775",
-      "topic": "AI Embeddings",
-      "title": "Aged Macrophage-Derived Signaling Impairs Regulatory T Cell Induction and Is Associated With Persistent Intraocular Inflammation.",
-      "authors": "Yamamoto T, Hase K, Lin JB, Yamaguchi S, Misawa N, Li J, Kato K, Terao R, Cook C, Sohn BS, Du D, Yoshida M, Pfeifer CW, Lee TJ, Colasanti J, Santeford A, Walsh JT, Apte RS.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "Immune-mediated intraocular inflammation, called uveitis, is a leading cause of global blindness, with the highest burden of visual impairment falling on older individuals. Immunosenescence, the functional changes in immune cells with aging, impacts the age-associated immune response, but how immunosenescence and the molecular regulators of the age-associated immune response affect the clinical course of uveitis remains unclear. In the murine model of experimental autoimmune uveitis (EAU), aged mice demonstrated a delayed onset and peak of intraocular inflammation compared to young mice. In contrast to the canonical monophasic inflammation that rapidly resolves in young mice, aged mice developed persistent, chronic inflammation. Transcriptomic and flow-cytometric analyses of immune cells and the receptor-ligand interactome revealed a dominant macrophage-CD4<sup>+</sup> T cell signature. This signaling pathway was functionally altered on both ends: macrophages from aged mice had an impaired capacity to generate peripherally induced regulatory T cells (pTreg) through an IL-6 regulated pathway, while CD4<sup>+</sup> T cells co-cultured with aged macrophages demonstrated increased proliferation. Our study establishes aging as a key regulator of the effector immune response in uveitis. Regulatory T cells, specifically pTreg, are essential for resolving inflammation in uveitis and an impaired ability to induce pTreg led to a sustained, chronic inflammatory uveitis phenotype in old mice, thereby linking immunosenescence to persistent neuroinflammation. These findings highlight potential therapeutic avenues for vision-threatening uveitis, especially in older patients.",
-      "url": "https://doi.org/10.1111/acel.70862",
-      "source": "MED",
-      "doi": "10.1111/acel.70862",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1228,6 +1228,22 @@
       "url": "https://doi.org/10.1111/cts.70791",
       "source": "MED",
       "doi": "10.1111/cts.70791",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43108989",
+      "topic": "Long-acting PrEP",
+      "title": "An Under-Recognised Burden: A Systematic Review of Lower Urinary Tract Symptoms and Quality of Life in Men Aged 18-40 Years.",
+      "authors": "Ingawale S, Nasir O, Anand S.",
+      "journal": "",
+      "date": "2026-11-29",
+      "abstract": "Lower urinary tract symptoms (LUTS) have been studied predominantly in older men, and the patient-reported burden of these symptoms in young men remains poorly characterized. Ovid Medical Literature Analysis and Retrieval System Online (MEDLINE), Excerpta Medica database (Embase), and Google Scholar were searched for studies published in English between January 2016 and October 2026 that reported symptom severity, bother, or quality of life in men aged 18-40 years with non-neurogenic LUTS. Studies were eligible only if all participants were aged 18-40 years, or if results were reported separately for an age subgroup that lay entirely within this range. Two reviewers independently screened titles and abstracts, and all decisions were verified by a supervisor. Risk of bias was appraised by two reviewers using the Joanna Briggs Institute (JBI) Critical Appraisal Checklist for analytical cross-sectional studies, and findings were synthesized narratively following the Synthesis Without Meta-analysis (SWiM) guideline. Of 141 records identified, 134 unique records were screened after removal of seven duplicates; 16 reports were assessed for eligibility (14 in full text), and eight cohorts reported in 11 publications were included. In a national community survey, 8,342 of 29,072 (28.7%) men aged 19-39 years had at least mild LUTS, predominantly mild in severity; in two Taiwanese online samples of men aged 20-40 years, 762 of 3,127 (24.4%) and 712 of 2,894 (24.6%) had moderate-to-severe LUTS (IPSS ≥8). In a multicentre clinic cohort of 448 Indian men aged 18-40 years, nocturia, reported by 399 (89.1%), and a sensation of incomplete emptying, reported by 343 (76.6%), were the most prevalent symptoms, and 80 (17.8%) men reported severe or many severe problems on the Patient Perception of Bladder Condition (PPBC). Health-related quality of life declined progressively with symptom severity (EuroQol 5-Dimension 3-Level questionnaire (EQ-5D-3L) index 0.988 without LUTS vs 0.840 with severe LUTS). Depressive and somatic symptoms, pain, defecatory disorders and smoking were each associated with greater symptom burden. Symptom duration before assessment was reported in one cohort (median seven months), and no study measured diagnostic delay. LUTS are common in men aged 18-40 years and are accompanied by a severity-dependent reduction in quality of life. The evidence, however, is limited to eight cross-sectional or retrospective cohorts, all with some concerns or high concern for risk of bias, and five from East Asia, and the associations with low mood, pain and bowel dysfunction cannot be interpreted as causal. Routine age-specific reporting and prospective cohort studies are required.",
+      "url": "https://doi.org/10.7759/cureus.120428",
+      "source": "MED",
+      "doi": "10.7759/cureus.120428",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1372,6 +1388,22 @@
       "url": "https://doi.org/10.1186/s12919-026-00408-x",
       "source": "MED",
       "doi": "10.1186/s12919-026-00408-x",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43115342",
+      "topic": "Long-acting PrEP",
+      "title": "Florida AIDS Drug Assistance Program Cuts Will Increase HIV Transmission-And Will Be Costly.",
+      "authors": "Ostrer L, Little SJ, Schackman BR, Goyal R, Martin NK.",
+      "journal": "",
+      "date": "2026-11-21",
+      "abstract": "The federal Ryan White HIV/AIDS Program and its subprogram, the AIDS Drug Assistance Program (ADAP), have been essential in providing access to medications and HIV-related care for people with HIV (PWH) in the United States. Rates of viral suppression among ADAP recipients are substantially higher than among all PWH, reflecting the program's effectiveness in connecting vulnerable individuals to high-quality treatment. Florida, the state with the third highest rate of new HIV diagnoses, announced cuts to ADAP that removed first-line antiretroviral therapy from its formulary, restricted income eligibility requirements, and ended health insurance payment-assistance programs. As researchers studying HIV in Florida, we modeled the potential impact of these funding changes, projecting more than 1000 new infections over 5 years in Miami-Dade County alone and over $1 billion in additional lifetime healthcare costs. Funding cuts to ADAP in Florida and other states will lead to increased HIV transmission and healthcare costs.",
+      "url": "https://doi.org/10.1093/ofid/ofag755",
+      "source": "MED",
+      "doi": "10.1093/ofid/ofag755",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2018,6 +2050,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13817277",
+      "topic": "Long-acting PrEP",
+      "title": "Letter of Thanks for UEG Week 2026 Reviewers",
+      "authors": "",
+      "journal": "",
+      "date": "2026-11-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13817277",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43100179",
       "topic": "Long-acting PrEP",
       "title": "Thirty years of HIV in &lt;i&gt;Eurosurveillance&lt;/i&gt; reflect progress yet persistent challenges remain.",
@@ -2188,54 +2236,6 @@
       "url": "https://doi.org/10.1097/qad.0000000000004613",
       "source": "MED",
       "doi": "10.1097/qad.0000000000004613",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:42957300",
-      "topic": "Long-acting PrEP",
-      "title": "Implementation of long-acting injectable PrEP at a Latine community organization: protocol for a mixed-methods, hybrid type 3 implementation-effectiveness study.",
-      "authors": "Cutshaw MK, Navarro I, Barfield R, Krajewski T, Kilpatrick KW, McKellar MS, Poteat T.",
-      "journal": "",
-      "date": "2026-10-29",
-      "abstract": "",
-      "url": "https://doi.org/10.1136/bmjopen-2026-124658",
-      "source": "MED",
-      "doi": "10.1136/bmjopen-2026-124658",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:42951826",
-      "topic": "Long-acting PrEP",
-      "title": "Interpreting antiretroviral exposure and drug-drug interactions in pregnancy: A clinically anchored framework for HIV pharmacology.",
-      "authors": "Eke AC.",
-      "journal": "",
-      "date": "2026-10-28",
-      "abstract": "In pregnancy, antiretroviral drug-drug interactions must be interpreted against dynamic changes in gastrointestinal physiology, plasma-protein binding, renal elimination, hepatic enzyme activity and membrane transporter expression. Interaction studies quantify geometric mean exposure ratios relative to nonpregnant adults, but these measures describe relative pharmacokinetic change rather than whether effective exposure is preserved. For HIV treatment, validated exposure-response targets remain reasonable starting anchors when pregnancy-specific targets are unavailable. No evidence indicates that gestational immune adaptation alone requires a different intrinsic antiviral target. Pregnancy alters target attainment by altering drug disposition and variability, and it can modify the pharmacokinetics of both the victim antiretroviral and the perpetrator drug. For long-acting injectable PrEP, protective exposure, dosing interval and pharmacokinetic tail require separate consideration from treatment targets. This review evaluates candidate evidentiary anchors, including protein-adjusted in vitro inhibitory concentrations, exposure-response relationships, therapeutic drug-monitoring targets and model-informed probability of target attainment. Evidence from integrase inhibitors, protease inhibitors, non-nucleoside reverse transcriptase inhibitors, tenofovir formulations and long-acting agents demonstrates that similar proportional reductions in exposure can have different clinical implications depending on therapeutic margin, resistance barrier, interaction mechanism, formulation and pharmacologically relevant matrix. A newly proposed six-domain framework integrates clinical context, active analyte, exposure metric, evidentiary anchor, distributional target attainment and clinical outcomes. Physiologically based and population pharmacokinetic models provide evidence when pregnancy-specific data are unavailable, but their use should reflect model verification and uncertainty. The central objective is therefore not to define a universal pregnancy threshold but to determine whether pharmacologically effective exposure is maintained in the setting of gestational physiology and concomitant medicines.",
-      "url": "https://doi.org/10.1002/bcp.70863",
-      "source": "MED",
-      "doi": "10.1002/bcp.70863",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:42950349",
-      "topic": "Long-acting PrEP",
-      "title": "Awareness of and Hypothetical Willingness to Use Long-Acting Injectable Cabotegravir and Associated Factors Among Oral Pre-Exposure Prophylaxis Users Who Obtained the Medicine Online in China: Web-Based Cross-Sectional Study.",
-      "authors": "Li Q, Zhou J, Huang S, Zhang Y, Zheng J, Ruan C, Zou H, Ren X, Xu J, Tang H, Xu Y, Zhao Z, Xue H, Cheng F, Luo S.",
-      "journal": "",
-      "date": "2026-10-28",
-      "abstract": "<h4>Background</h4>Oral pre-exposure prophylaxis (PrEP) is highly effective for HIV prevention, but its real-world impact depends on sustained adherence. Long-acting injectable cabotegravir (CAB-LA) may reduce the burden of daily or event-driven pill use. In China, many oral PrEP users obtain medication online, but little is known about their prior CAB-LA awareness or willingness to consider it.<h4>Objective</h4>This study assessed prior CAB-LA awareness, hypothetical willingness to use CAB-LA, reported barriers and facilitators, and associated factors among oral PrEP users in China obtaining PrEP online.<h4>Methods</h4>This cross-sectional study analyzed baseline data from the Real-world E-consumer Cohort of Oral PrEP (RECOPE), a prospective cohort in China. Participants completed a self-administered web-based questionnaire assessing prior CAB-LA awareness, hypothetical willingness after standardized CAB-LA information, sociodemographic characteristics, recent sexual behaviors and sexually transmitted infection (STI) diagnosis, and oral PrEP-related characteristics. Modified Poisson regression with robust SEs estimated prevalence ratios (PRs) and adjusted prevalence ratios (aPRs) with 95% CIs. Primary regression analyses were restricted to sexually active participants.<h4>Results</h4>Among 621 oral PrEP users, the mean age was 29.9 (SD 6.4) years; all were assigned male sex at birth, and 608 (97.9%) identified as men. Overall, 216 of 621 (34.8%, 95% CI 31.1%-38.6%) participants reported prior CAB-LA awareness. After receiving standardized information, 428 of 621 (68.9%, 95% CI 65.2%-72.4%) participants expressed hypothetical willingness to use CAB-LA if it became available in China. Convenience was the most frequently reported facilitator among willing participants (395/428, 92.3%), whereas high cost was the most frequently reported barrier among those who did not express willingness (123/193, 63.7%). In adjusted analyses, event-driven PrEP users had a lower prevalence of prior CAB-LA awareness than daily PrEP users (aPR 0.66, 95% CI 0.50-0.86), whereas participants who had switched oral PrEP regimens in the past 3 months had higher prior awareness (aPR 1.34, 95% CI 1.07-1.68). Hypothetical willingness was more prevalent among participants reporting an STI diagnosis in the past 3 months (aPR 1.22, 95% CI 1.08-1.39) and chemsex (aPR 1.13, 95% CI 1.01-1.26), whereas higher PrEP-related stigma was associated with slightly lower willingness (aPR 0.99 per 1-point increase, 95% CI 0.98-0.99).<h4>Conclusions</h4>Among oral PrEP users in China obtaining PrEP online, prior CAB-LA awareness was limited, whereas hypothetical willingness was common after standardized information was provided. Prior awareness differed by oral PrEP regimen and recent regimen switching, whereas willingness was associated with recent STI diagnosis, chemsex, and PrEP-related stigma. Convenience was a major appeal, while cost remained an important barrier. These findings support improving access to balanced PrEP information and addressing practical barriers as long-acting PrEP becomes more widely available.",
-      "url": "https://doi.org/10.2196/96586",
-      "source": "MED",
-      "doi": "10.2196/96586",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
