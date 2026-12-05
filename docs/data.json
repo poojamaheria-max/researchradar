@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:00:08.593023+00:00",
+  "updated": "2026-12-05T06:56:18.753062+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -1106,19 +1106,35 @@
       ]
     },
     {
-      "id": "PMC:PMC13824457",
+      "id": "MED:43136253",
       "topic": "AI Embeddings",
-      "title": "Single-cell and immunotoxicogenomic analyses reveal epithelial-immune interactions and candidate hub genes potentially linking DEHP exposure with endometriosis",
-      "authors": "Xie C, Liu Y, Tang S.",
+      "title": "Leadership is not a module: embedding leadership development within professional identity formation through learning communities.",
+      "authors": "Benavides K, Dewsnap MA.",
       "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824457",
-      "source": "PMC",
-      "doi": "",
+      "date": "2026-12-04",
+      "abstract": "The literature on leadership training points to a lack of a consistent and structured approach in undergraduate medical education. Student and curricular time restraints make it difficult for undergraduate medical institutions to incorporate training in these areas. However, learning communities could be a potential option for leadership development with professional identity formation. A longitudinal learning community at Texas A&M University Naresh K. Vashisht College of Medicine provided opportunities to observe physician role models, discuss professional challenges, and reflect on clinical experiences. Four years of experience in this program showed how repeated interactions with physician mentors helped translate abstract professional values into behaviors that could be practiced and reassessed during clinical training. Experiences also illustrated how professional identity development can support leadership behaviors before students hold formal leadership positions. Learning communities may therefore provide a structured avenue for leadership development by combining mentorship, role modeling, reflection, and opportunities for students to construct their emerging professional identities.",
+      "url": "https://doi.org/10.1080/08998280.2026.2767450",
+      "source": "MED",
+      "doi": "10.1080/08998280.2026.2767450",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43122627",
+      "topic": "Long-acting PrEP",
+      "title": "The return of islatravir: lessons learned and new directions for NRTTI-based combination treatments for HIV.",
+      "authors": "Di Biagio A, Taramasso L.",
+      "journal": "",
+      "date": "2026-12-04",
+      "abstract": "<h4>Introduction</h4>Islatravir, a first-in-class nucleoside reverse transcriptase translocation inhibitor (NRTTI), initially showed strong antiviral activity and favorable pharmacokinetics, but development halted due to dose-dependent drops in CD4+ T-cell and total lymphocyte counts. Subsequent dose reassessment using exposure-response analyses and lower-dose studies has now enabled renewed clinical evaluation.<h4>Areas covered</h4>This review examines the pharmacological properties, resistance profile, drug-drug interactions, and clinical development of islatravir, with a focus on recent phase 3 trials, using a reduced daily dose (0.25 mg) in combination regimens. Evidence demonstrates that lower dose islatravir maintains antiviral efficacy while mitigating prior immunological safety concerns, with comparable virological suppression and CD4+ recovery to standard antiretroviral therapies.<h4>Expert opinion</h4>The renewed clinical evaluation of islatravir highlights the importance of careful dose reassessment after unexpected exposure-related safety signals in antiretroviral development. It can be argued that islatravir does not represent a failed compound. Rather, it is an example of how pharmacokinetic and pharmacodynamic refinement can restore clinical utility. Its unique mechanism of action, long intracellular half-life, and low interaction potential position it as a promising component of two-drug and long-acting regimens. Future development should prioritize its use in selected patient populations, including those with adherence challenges, intolerance to integrase inhibitors, or complex treatment histories.",
+      "url": "https://doi.org/10.1080/14656566.2026.2773832",
+      "source": "MED",
+      "doi": "10.1080/14656566.2026.2773832",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -1132,6 +1148,22 @@
       "url": "https://europepmc.org/article/PMC/PMC13822401",
       "source": "PMC",
       "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43133087",
+      "topic": "Long-acting PrEP",
+      "title": "Modelling the Cost-Effectiveness and Impact of Expanding PrEP Choices to Include Long-Acting Injectable Cabotegravir or Daily Oral PrEP for Women Engaged in Sex Work in Kampala, Uganda.",
+      "authors": "Katumba KR, Mayanja Y, Ruzagira E, Lamberti O, Indravudh P, Gafos M, Seeley J, Greco G, Gomez GB, Quaife M.",
+      "journal": "",
+      "date": "2026-12-03",
+      "abstract": "<h4>Background/objective</h4>Expanding pre-exposure prophylaxis (PrEP) choices to include the more expensive long-acting injectable cabotegravir (CAB-LA) alongside daily oral PrEP was recommended to address oral PrEP adherence challenges, but evidence on the impact of expanding PrEP choices is still growing. We aim to estimate the cost-effectiveness of expanding PrEP choices to either CAB-LA or oral PrEP compared with providing only oral PrEP for women engaged in sex work in Kampala, Uganda.<h4>Methods</h4>We modelled cost-effectiveness from the provider perspective using a decision tree model parameterised with data from an observational study, the HPTN084 trial and relevant literature. We projected 1-year impact (disability-adjusted life years [DALYs] and infections averted) and provider costs in 2023 US dollar (USD). We tested the robustness of estimates using sensitivity analysis and explored scenarios in which changes in women's PrEP uptake affected results.<h4>Results</h4>In our base model, expanding PrEP choices cost US $272,931 compared with US $143,902 for providing only oral PrEP. It averted 55 DALYs at US $2344 per DALY averted. Estimates were most sensitive to human immunodeficiency virus (HIV) incidence rate, CAB-LA efficacy and CAB-LA cost. While not cost-effective at a threshold of US $139 per DALY averted in our base model, expanding PrEP choices became cost-effective when providing CAB-LA cost at US $57.4 or less annually and when the HIV incidence rate was 16.7 per 100 person-years or more.<h4>Conclusions</h4>In this analysis representing a PrEP provider perspective over a 1-year horizon in Uganda, expanding PrEP choices for women engaged in sex work in Kampala reduced HIV acquisitions but was more expensive compared with providing only oral PrEP. We suggest that for it to be cost-effective, its rollout should target women at the highest risk of HIV acquisition, and existing CAB-LA cost reductions should be sustained.",
+      "url": "https://doi.org/10.1007/s41669-026-00708-0",
+      "source": "MED",
+      "doi": "10.1007/s41669-026-00708-0",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1160,7 +1192,7 @@
       "authors": "Lukubuya JD, Odongpiny EAL, Katana EB, Owori J, Segawa I, Kitutu FE, Rajab K, Muwonge TR, Ortblad KF, Mujugira A.",
       "journal": "",
       "date": "2026-12-03",
-      "abstract": "Community pharmacies could facilitate decentralised access to long-acting injectable PrEP (LAI-PrEP), addressing adherence, stigma, and access barriers; however, readiness remains unclear. This cross-sectional study randomly selected 150 of 539 community pharmacies and surveyed one professional staff member from each, using interviewer-administered questionnaires. Readiness was assessed as a composite variable (range: 8-40) using modified acceptability, appropriateness and feasibility measures rated on a 5-point Likert scale (1-5); higher scores indicated better readiness. Staff characteristics, pharmacy practices, and LAI-PrEP delivery views were assessed. Modified Poisson regression estimated PRs and 95%-CIs for high readiness (≥32/40). Mean acceptability (3.8, SD=0.6), appropriateness (3.7, SD=0.5), and feasibility (3.7, SD=0.6) scores were high; 57% (86/150) were ready to deliver LAI-PrEP. Injection experience was rare (99%; 148/150), but willingness to train on all PrEP formulations was high (99%, 149/150), particularly initiation and refill procedures (97%, 144/149). Few pharmacies administered injections (1.3%, 2/150), had injection resources (2.0%, 3/150), or were integrated into antiretroviral refill systems (1.3%, 2/150). Regulations limited injection delivery (55.6%, 35/63). Certificate-level staff showed higher readiness (aPR=4.58; 95%CI: 1.01-20.8; p=0.048). Most pharmacies expressed readiness; staff perceived this approach as feasible, appropriate, and acceptable, but regulatory, training, and infrastructure barriers require attention before scale-up.",
+      "abstract": "Community pharmacies could facilitate decentralised access to long-acting injectable PrEP (LAI-PrEP), addressing adherence, stigma, and access barriers; however, readiness remains unclear. This cross-sectional study randomly selected 150 of 539 community pharmacies and surveyed one professional staff member from each, using interviewer-administered questionnaires. Readiness was assessed as a composite variable (range: 8-40) using modified acceptability, appropriateness and feasibility measures rated on a 5-point Likert scale (1-5); higher scores indicated better readiness. Staff characteristics, pharmacy practices, and LAI-PrEP delivery views were assessed. Modified Poisson regression estimated PRs and 95%-CIs for high readiness (≥32/40). Mean acceptability (3.8, SD=0.6), appropriateness (3.7, SD=0.5), and feasibility (3.7, SD=0.6) scores were high; 57% (86/150) were ready to deliver LAI-PrEP. Injection experience was rare (99%; 148/150), but willingness to train on all PrEP formulations was high (99%, 149/150), particularly initiation and refill procedures (97%, 144/149). Few pharmacies administered injections (1.3%, 2/150), had injection resources (2.0%, 3/150), or were integrated into antiretroviral refill systems (1.3%, 2/150). Regulations limited injection delivery (55.6%, 35/63). Certificate-level staff showed higher readiness (aPR=4.58; 95%CI: 1.01-20.8; <i>p</i>=0.048). Most pharmacies expressed readiness; staff perceived this approach as feasible, appropriate, and acceptable, but regulatory, training, and infrastructure barriers require attention before scale-up.",
       "url": "https://doi.org/10.1080/09540121.2026.2766658",
       "source": "MED",
       "doi": "10.1080/09540121.2026.2766658",
@@ -2204,38 +2236,6 @@
       "url": "https://doi.org/10.1073/pnas.2632384123",
       "source": "MED",
       "doi": "10.1073/pnas.2632384123",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43092518",
-      "topic": "Long-acting PrEP",
-      "title": "Current Knowledge on the Pathophysiology of Tuberculosis and Potential of Inhaled Bacteriophage Therapy Against Tuberculosis.",
-      "authors": "Lin Y, Long Y, Chan HK, Garvey M.",
-      "journal": "",
-      "date": "2026-11-16",
-      "abstract": "Tuberculosis remains a major health burden around the world. With the emergence of multi-drug-resistant and extensively drug-resistant <i>Mycobacterium tuberculosis</i>, the need for alternative antimicrobial strategies has increased. Bacteriophages can specifically infect and lyse bacteria, thereby having the potential for the treatment of tuberculosis. Administration via pulmonary delivery may offer a means of concentrating viable bacteriophages at the infection site within the deep lung while reducing systemic exposure. This review examines the pathophysiological and intracellular barriers relevant to pulmonary TB and evaluates current strategies for aerosolized phage delivery, including nebulization, dry-powder formulations, and macrophage-targeted delivery systems. Preclinical studies demonstrate promising aerosol performance, intracellular delivery, and antimycobacterial activity, particularly through engineered dry powders and liposomal systems; however, direct clinical evidence in pulmonary TB remains limited. Major challenges include maintaining phage viability during aerosol generation and storage, penetrating granulomatous lesions, and delivering sufficient active phages to intracellular <i>M. tuberculosis</i> within alveolar macrophages. Future translation will depend on improving phage stability during aerosolization, achieving efficient alveolar and intracellular delivery, overcoming host and lesion barriers, and establishing standardized manufacturing, safety, and regulatory frameworks.",
-      "url": "https://doi.org/10.3390/microorganisms14112652",
-      "source": "MED",
-      "doi": "10.3390/microorganisms14112652",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43041595",
-      "topic": "Long-acting PrEP",
-      "title": "Visible Light-Active Hyaluronic Acid Dermal Fillers for User-Demand Quick Molding and Local Drug Delivery.",
-      "authors": "Jang S, Kang HG, Lee SO, Kim S, Seong KY, Choi HD, Song YS, An BS, Yang SY.",
-      "journal": "",
-      "date": "2026-11-16",
-      "abstract": "Injectable dermal fillers are increasingly used for tissue augmentation and local drug delivery, but conventional particulate fillers often require high injection forces, pose a risk of vascular occlusion, and offer limited moldability. Here, we report a visible light-responsive hyaluronic acid liquid dermal filler (HA photofiller) that enables on-demand molding and localized delivery of regenerative agents through biocompatible in-body photocrosslinking. The HA photofiller was prepared as a low-viscosity photocrosslinkable HA precursor that rapidly formed a mechanically stable hydrogel after short visible light exposure. Its liquid state allowed low-force injection (<3 N through a 27-gauge needle) and shaping before fixation, while the photocrosslinked hydrogels exhibited concentration-dependent mechanical tunability. Incorporation of α-ketoglutarate, selected as a regenerative agent that promotes collagen synthesis in dermal fibroblasts, enhanced dermal collagen deposition in vivo. The HA photofiller achieved rapid in situ fixation after molding, minimal initial swelling, excellent biocompatibility, and long-term volume maintenance (~90% retention over 28 d). In a rabbit ear intra-arterial injection model, the HA photofiller exhibited rapid vascular washout without visible signs of persistent vascular occlusion or ischemic tissue injury. By integrating on-demand moldability, improved vascular safety, and localized regenerative activity, this light-responsive HA photofiller provides a versatile platform for next-generation aesthetic and regenerative medicine applications.",
-      "url": "https://doi.org/10.34133/bmr.0429",
-      "source": "MED",
-      "doi": "10.34133/bmr.0429",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
