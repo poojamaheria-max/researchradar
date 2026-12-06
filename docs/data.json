@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:48:10.723678+00:00",
+  "updated": "2026-12-06T18:38:36.621665+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -380,6 +380,22 @@
       "url": "https://doi.org/10.1097/phh.0000000000002227",
       "source": "MED",
       "doi": "10.1097/phh.0000000000002227",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43142968",
+      "topic": "AI Embeddings",
+      "title": "A discriminative multi-correlation guided convolutional neural network for multi-view representation learning.",
+      "authors": "Gao L, Guo Z, Hong Phuoc T, Liu K, Guan L.",
+      "journal": "",
+      "date": "2026-12-05",
+      "abstract": "The increasing availability of advanced sensing technologies and high performance computing platforms has stimulated significant interest in multi-view learning. By exploiting rich information from different modalities and feature sources, multi-view representation learning has demonstrated considerable potential in diverse applications. The emergence of deep neural networks (DNNs) has further enabled the extraction of single-view features of high quality along with hierarchical representation learning. Consequently, a variety of multi-view learning approaches have been developed to exploit the rich information carried in multiple information sources and learn more complete representations. Among these DNN-based methods, score fusion and voting fusion have been widely employed for integrating multi-view representations. Simple and fitting well in end-to-end design, such approaches only consider view-specific scores or votes without explicitly modeling multi-view semantic relationships, leading to sub-optimal performance. To overcome the aforementioned limitations, this paper presents a cooperative learning framework, termed discriminative multiple-correlation guided convolutional neural network (DMC-CNN), together with its incremental implementation, named iDMC-CNN. The proposed framework integrates the strengths of neurocomputing and statistics-guided optimization (SGO), enabling effective learning of discriminative representations from datasets containing an arbitrary number of views. Experiments are conducted on four benchmark datasets of different scales and heterogeneous input feature representations, namely JAFFE, ETH-80, Caltech 256, and Tiny-ImageNet, demonstrating that the proposed method effectively exploits complementary information across multiple views and consistently outperforms state-of-the-art (SOTA) methods.",
+      "url": "https://doi.org/10.1016/j.neunet.2026.109990",
+      "source": "MED",
+      "doi": "10.1016/j.neunet.2026.109990",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1130,22 +1146,6 @@
       "date": "2026-12-03",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13824205",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824197",
-      "topic": "AI Embeddings",
-      "title": "To what extent do English local authorities measure the mental health co-benefits of local climate interventions? Findings of a policy analysis and stakeholder workshop",
-      "authors": "Anderson L, Jordan M, Whitmee S, Banks Gross Z, Garrott K, Albers P, Asker C, Wheeler B.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824197",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
