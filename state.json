@@ -229,6 +229,8 @@
     "AI Embeddings|MED:43139273",
     "AI Embeddings|MED:43140834",
     "AI Embeddings|MED:43142968",
+    "AI Embeddings|MED:43145008",
+    "AI Embeddings|MED:43145593",
     "AI Embeddings|PMC:PMC13748885",
     "AI Embeddings|PMC:PMC13751358",
     "AI Embeddings|PMC:PMC13751363",
@@ -666,5 +668,5 @@
     "Long-acting PrEP|PPR:PPR1367669",
     "Long-acting PrEP|PPR:PPR1371321"
   ],
-  "updated": "2026-12-07T07:18:31.502303+00:00"
+  "updated": "2026-12-07T12:58:56.813607+00:00"
 }
