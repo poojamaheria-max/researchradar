@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:57:49.459927+00:00",
+  "updated": "2026-12-08T00:54:50.813506+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -56,7 +56,7 @@
       "authors": "Tcharmtchi J, Coss-Bu JA, Tcharmtchi MH.",
       "journal": "",
       "date": "2027-01-01",
-      "abstract": "Caregiver experience in the paediatric intensive care unit (PICU) is commonly assessed through satisfaction surveys; however, narrative feedback is rarely analysed as experiential data capable of identifying system-level strengths and vulnerabilities. The Family Care Journal (FCJ) is a structured nursing intervention designed to enhance communication, transparency and partnership with families. To examine caregiver-reported experiences of communication and support in the PICU and identify actionable system-level targets for improving family-centred care through a secondary qualitative analysis of caregiver narratives following FCJ implementation. We conducted a secondary qualitative analysis of 172 caregiver narratives collected between 2016 and 2020 following implementation of the FCJ in a quaternary PICU. Narrative comments were obtained through Press Ganey free-text responses and REDCap. Data were analysed using inductive reflexive thematic analysis following Braun and Clarke's six-phase approach. Narratives were coded iteratively and organised into themes reflecting patterns in relational care, communication, coordination, environmental supports and operational system processes. Analysis of the 172 caregiver narratives identified five interrelated themes: (1) relational presence and clinically excellent care, (2) communication continuity and informational clarity, (3) coordination and continuity across teams, (4) environmental and practical supports and (5) language access and system-level throughput pressures. Caregivers consistently expressed trust in individual clinicians while identifying variability in communication and coordination, particularly during transitions and across teams. Positive experiences were associated with consistent communication and visible coordination, whereas negative experiences reflected delays, inconsistent messaging and structural constraints. Caregiver narratives provide early qualitative indicators of relational and operational reliability in the PICU. Beyond measuring satisfaction, structured narrative feedback can identify system-level vulnerabilities and support targeted improvements in communication, coordination and family-centred care. Embedding narrative analysis within quality improvement frameworks may enhance both caregiver experience and system performance. Nurses can use the Family Care Journal to identify caregiver questions and concerns, support meaningful participation in interdisciplinary rounds and communicate unresolved needs during shift handoffs. Using the Family Care Journal Clinical teams should provide clear, consistent family updates and timely interpreter access, with particular attention to changes in the care plan and transitions between teams or units. Regular review of caregiver feedback may help PICU teams identify recurring communication and coordination gaps, select priorities for quality improvement and assess whether families experience more consistent care.",
+      "abstract": "<h4>Background</h4>Caregiver experience in the paediatric intensive care unit (PICU) is commonly assessed through satisfaction surveys; however, narrative feedback is rarely analysed as experiential data capable of identifying system-level strengths and vulnerabilities. The Family Care Journal (FCJ) is a structured nursing intervention designed to enhance communication, transparency and partnership with families.<h4>Aims</h4>To examine caregiver-reported experiences of communication and support in the PICU and identify actionable system-level targets for improving family-centred care through a secondary qualitative analysis of caregiver narratives following FCJ implementation.<h4>Study design</h4>We conducted a secondary qualitative analysis of 172 caregiver narratives collected between 2016 and 2020 following implementation of the FCJ in a quaternary PICU. Narrative comments were obtained through Press Ganey free-text responses and REDCap. Data were analysed using inductive reflexive thematic analysis following Braun and Clarke's six-phase approach. Narratives were coded iteratively and organised into themes reflecting patterns in relational care, communication, coordination, environmental supports and operational system processes.<h4>Findings</h4>Analysis of the 172 caregiver narratives identified five interrelated themes: (1) relational presence and clinically excellent care, (2) communication continuity and informational clarity, (3) coordination and continuity across teams, (4) environmental and practical supports and (5) language access and system-level throughput pressures. Caregivers consistently expressed trust in individual clinicians while identifying variability in communication and coordination, particularly during transitions and across teams. Positive experiences were associated with consistent communication and visible coordination, whereas negative experiences reflected delays, inconsistent messaging and structural constraints.<h4>Conclusions</h4>Caregiver narratives provide early qualitative indicators of relational and operational reliability in the PICU. Beyond measuring satisfaction, structured narrative feedback can identify system-level vulnerabilities and support targeted improvements in communication, coordination and family-centred care. Embedding narrative analysis within quality improvement frameworks may enhance both caregiver experience and system performance.<h4>Relevance to clinical practice</h4>Nurses can use the Family Care Journal to identify caregiver questions and concerns, support meaningful participation in interdisciplinary rounds and communicate unresolved needs during shift handoffs. Using the Family Care Journal Clinical teams should provide clear, consistent family updates and timely interpreter access, with particular attention to changes in the care plan and transitions between teams or units. Regular review of caregiver feedback may help PICU teams identify recurring communication and coordination gaps, select priorities for quality improvement and assess whether families experience more consistent care.",
       "url": "https://doi.org/10.1111/nicc.70775",
       "source": "MED",
       "doi": "10.1111/nicc.70775",
@@ -396,6 +396,38 @@
       "url": "https://doi.org/10.1097/phh.0000000000002227",
       "source": "MED",
       "doi": "10.1097/phh.0000000000002227",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43114740",
+      "topic": "AI Embeddings",
+      "title": "Examining mediators of health professional behavior change in the MOHMQuit intervention: addressing barriers to cessation support in practice.",
+      "authors": "Barnes LAJ, Longman J, Paul C, Atkins L, Barker D, Stuart A, Bonevski B, Twyman L, Carmichael M, Adams C, Felsch J, Passey M.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "<h4>Introduction</h4>The MOHMQuit (Midwives and Obstetricians Helping Mothers to Quit smoking) intervention was developed using the Behaviour Change Wheel and Theoretical Domains Framework to target barriers to antenatal health professionals' provision of smoking cessation support. Eight potential mediators were identified during intervention development: capability, personal priority, tracking systems, work environment, effectiveness of Quitline referral, client relationship, lifestyle choice, and personal discomfort .<h4>Aims</h4>The aims of this study were to assess whether the intervention addressed identified barriers and improved health professionals' readiness and capacity to provide guideline-recommended cessation care. Separate papers report the primary and secondary outcomes of MOHMQuit.<h4>Methods</h4>MOHMQuit was implemented using a cluster-randomized, stepped-wedge design in eight maternity services in New South Wales, Australia. Health professionals completed questionnaires pre-training and 6 months post-training, assessing eight mediators. Regression models examined changes in mean mediator scores, adjusting for clustering and repeated measures. Semi-structured interviews with 19 maternity service leaders 6 months post-implementation were analyzed deductively to examine organizational processes and contextual influences. Quantitative and qualitative data were triangulated.<h4>Results</h4>Data from 229 health professionals pre-training and 80 at follow-up were analyzed. MOHMQuit reduced barriers, with significant improvement across 17/22 mediator items: 12/12 capability items, 1/3 personal priority items, and 4/5 work environment items. No significant change was observed for Quitline referral effectiveness or personal discomfort . Leader interviews highlighted the importance of training quality, leadership engagement, resource availability, workflow integration, and policy alignment.<h4>Conclusions</h4>MOHMQuit addressed major barriers, strengthening capability, prioritization, and work environments. Mediator analysis demonstrated how targeted implementation strategies can support the embedding of smoking cessation care into routine antenatal practice.<h4>Spanish abstract</h4>https://links.lww.com/IJEBH/A752.",
+      "url": "https://doi.org/10.1097/xeb.0000000000000680",
+      "source": "MED",
+      "doi": "10.1097/xeb.0000000000000680",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43146702",
+      "topic": "AI Embeddings",
+      "title": "Knowledge Graph-Enabled Explainable Agentic Artificial Intelligence for Transparent Big Data Learning Analytics in Higher Education.",
+      "authors": "Li Y, Le DT, Thanh Le L, Wang R.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "Large-scale learning analytics (LA) has been made possible by the adoption of big data technologies in higher education, but it also raises serious issues of transparency, interpretability, privacy, fairness, and trust in artificial intelligence (AI)-driven decisions. This article develops a conceptual system-design framework for knowledge graph (KG)-enabled explainable agentic AI in higher education; it does not report a deployed system or completed empirical trial. The framework connects heterogeneous educational data, an Educational Knowledge Graph, a graph-based reinforcement learning (RL) agent, an explanation service, a visual analytics layer, and human oversight in one end-to-end process. It specifies an RL state, action, transition, and multiobjective reward design that includes learning gains, efficiency, fairness, and hard safety constraints. RotatE is treated as a candidate embedding model whose practical value must be assessed against alternative embeddings rather than presumed. The degree of explainability (DoX) is discussed as a measure of the coverage and pertinence of answers to why, how, and what-if questions not as a substitute for factual correctness or explanation faithfulness. The framework further specifies provenance-aware graph construction, privacy and data-integrity controls, escalation and override procedures, and an evaluation protocol covering embedding benchmarks, expert-designed learning paths, ablation tests, safety testing, counterfactual scenarios, and human assessments. These are proposed design and evaluation elements; comparative performance, safety effectiveness, correlation between DoX and human ratings, and stakeholder trust remain empirical questions that must be tested before deployment.",
+      "url": "https://doi.org/10.1177/2167647x261507313",
+      "source": "MED",
+      "doi": "10.1177/2167647x261507313",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1114,38 +1146,6 @@
       "date": "2026-12-03",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13824228",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824244",
-      "topic": "AI Embeddings",
-      "title": "ERBB4 contributes to parathyroid cell dysfunction and progression of secondary hyperparathyroidism",
-      "authors": "Ji L, Hu Z.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824244",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824221",
-      "topic": "AI Embeddings",
-      "title": "Evidence-layered spatial and graph-AI framework for immune–vascular niches in adipose-derived stem cell repair",
-      "authors": "Weng X, Dai H, Zhou Y.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824221",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
