@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:54:50.813506+00:00",
+  "updated": "2026-12-08T07:01:37.296453+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -418,6 +418,22 @@
       ]
     },
     {
+      "id": "PPR:PPR1386821",
+      "topic": "AI Embeddings",
+      "title": "An Explainable Multi-Modal Transformer Framework for UAV-Based Gait Recognition with AeroGaitFormer",
+      "authors": "Johab MA, Ahmad AA, Sakib MA, Aman N, Mahmood S, Farid FA, Husen MN, Miah ASM.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "<title>Abstract</title>  <p>Drone-based gait recognition is a promising yet challenging area of UAV-based non-contact biometrics, where differences in aerial views, weather circumstances, and subject appearance significantly limit the performance of traditional unimodal recognition method. This paper proposes AeroGaitFormer, a transformer-driven multi-modal gait recognition framework integrating three complementary modalities skeletal sequences, silhouette frames, and motion heatmaps for effective closed-set gait recognition under controlled UAV acquisition conditions. A UAV-based gait dataset containing 50 subjects was collected, recorded using a DJI Air 3S UAV at dynamically adjusted altitudes of 3-10 meters under controlled outdoor conditions. Modality-specific feature extraction is performed using ResNet-50 for skeleton spatial features, 3D ResNet-18 (R3D-18) for silhouette spatio-temporal dynamics, and EfficientNet-B0 for heatmap-based motion encoding, each yielding a 512-dimensional embedding. The three L2-normalized embeddings are fused via channel-wise concatenation into a unified 1536-dimensional representation, subsequently processed by the proposed Multi-Modal Feature Transformer (MFT) to capture cross-modal dependencies through multi-head self-attention, before being forwarded to a fully connected Multi-Layer Perceptron (MLP) head for closed-set identity prediction. Experimental results demonstrate that the proposed Transformer + MLP Head achieved 99.08\\% accuracy, a macro-F1 score of 98.31\\%, and 99.08\\% precision on the UAV dataset, while attaining 96.50\\% accuracy in the external dataset evaluation on CASIA-B. To enhance interpretability, Explainable AI (XAI) techniques including LIME-based instance-level explanations, permutation-based feature and modality importance analysis, and t-SNE and UMAP visualizations are incorporated, revealing that motion heatmap features contribute most substantially to identity discrimination, followed by silhouette and skeletal cues. Compared with related studies further validates the framework's superiority. Ethical considerations regarding privacy, surveillance governance, and responsible deployment are also discussed. Future work will focus on lightweight architecture design, external dataset evaluation benchmarking, and integration of complementary sensing modalities for enhanced real-world applicability.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-11890554/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-11890554/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43146702",
       "topic": "AI Embeddings",
       "title": "Knowledge Graph-Enabled Explainable Agentic Artificial Intelligence for Transparent Big Data Learning Analytics in Higher Education.",
@@ -477,6 +493,22 @@
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1386330",
+      "topic": "AI Embeddings",
+      "title": "Therapeutic Advances in Nanoparticle-Integrated Contact Lenses for Infectious Keratitis",
+      "authors": "Alves AL, Barbosa DRM, Rosa AM, Campos EJ.",
+      "journal": "",
+      "date": "2026-12-04",
+      "abstract": "<h4>Background: </h4> /Objectives: Infectious keratitis (IK) is a corneal disease that threatens vision and can lead to serious illness or blindness if not properly treated. Conventional topical treatments are limited by poor eye absorption, quick drug loss, and low patient adherence. Contact lenses have become advanced tools for eye drug delivery, allowing longer drug contact time and targeted therapy. Adding nanoparticles to contact lens systems further improves antimicrobial effects, drug stability, and allows for controlled, steady release. This review offers a comprehensive overview of nanoparticle-integrated contact lenses for treating infectious keratitis. <h4>Results:</h4> Nanoparticle systems, including metallic, polymeric, and hybrid types, are categorized based on their unique physicochemical properties and therapeutic mechanisms. Strategies for nanoparticle integration, such as surface modification and matrix embedding, are carefully assessed in terms of drug release, antimicrobial effectiveness, and preservation of lens properties. Evidence from in vitro and in vivo studies demonstrates that nanoparticle-functionalized contact lenses significantly improve antimicrobial efficacy, reduce biofilm formation, and enhance therapeutic outcomes compared to conventional approaches. Hybrid and multifunctional systems show promise due to their ability to combine controlled drug delivery with intrinsic antimicrobial and antibiofilm properties. However, challenges remain regarding cytotoxicity, long-term stability, reproducibility, and the lack of clinical validation. <h4>Conclusions:</h4> Nanoparticle-integrated contact lenses provide a targeted solution to current treatment challenges for infectious keratitis by allowing controlled drug delivery, and increased safety. Focusing on design optimization, safety, standardized testing, and clinical translation will be essential to advancing their use.",
+      "url": "https://doi.org/10.20944/preprints202612.0574.v1",
+      "source": "PPR",
+      "doi": "10.20944/preprints202612.0574.v1",
+      "is_preprint": true,
       "topics": [
         "AI Embeddings"
       ]
@@ -1114,38 +1146,6 @@
       "date": "2026-12-03",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13823468",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823478",
-      "topic": "AI Embeddings",
-      "title": "Leveraging buffer and lookahead information for online 3D bin packing via deep reinforcement learning",
-      "authors": "Van Thien T, BUI N, Hasegawa H.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823478",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824228",
-      "topic": "AI Embeddings",
-      "title": "Multiple disease detection and prediction using advanced computing technologies: a comprehensive systematic review",
-      "authors": "Choudhary A, Mishra K, Lal R, Mishra A.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824228",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
