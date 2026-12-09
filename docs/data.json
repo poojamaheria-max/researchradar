@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:03:29.825737+00:00",
+  "updated": "2026-12-09T01:00:10.025197+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -44,6 +44,38 @@
       "url": "https://doi.org/10.1111/tct.70584",
       "source": "MED",
       "doi": "10.1111/tct.70584",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43147886",
+      "topic": "AI Embeddings",
+      "title": "Negotiating Responsibility and Participation in Cancer Care: A Critical Discourse Analysis of Patient and Oncology Staff Accounts.",
+      "authors": "Jørgensen K, Holmstrøm K, Hansen HEB, Heine KJ, Schuster S, Pappot H, Piil K, Rendtorff JD.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "People with concurrent cancer and mental health conditions face inequities in cancer care, yet less is known about how language shapes expectations of participation and responsibility. This study used Fairclough-informed critical discourse analysis (CDA) to re-analyse interview accounts from 11 patients with cancer and pre-existing mental health conditions and 12 oncology staff members. Patient and staff corpora were examined separately and then compared across textual, discursive-practice and social-practice levels. Five interacting discourses constructed participation and legitimate care in competing ways. Biomedical and managerial discourses foregrounded safety, attendance, symptom reporting and pathway completion, while psychiatric discourse could make vulnerability, capacity and credibility salient. Person-centred and relational discourses redistributed responsibility by presenting continuity, recognition, practical assistance and flexible communication as conditions for participation. Standardised pathways could therefore individualise disruption as non-compliance or incapacity when treatment workload exceeded patients' available capacity. Equitable oncology care requires making pathway demands visible and embedding continuity, coordination and adaptation as ordinary components of safe care rather than exceptional concessions. Trial Registration: Not applicable.",
+      "url": "https://doi.org/10.1111/nin.70196",
+      "source": "MED",
+      "doi": "10.1111/nin.70196",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43147748",
+      "topic": "AI Embeddings",
+      "title": "Co-Production of STEPS: A Training Package for Speech and Language Therapists Working With Caregivers and Their Children With Speech Sound Disorder to Support Effective Home Practice.",
+      "authors": "Pritchard K, Stojanovik V, Titterington J, Strutt C, Rueda SO, Pagnamenta E.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>Working with those who experience healthcare settings is central to health research policy in the UK. One way that this can be done is through co-production. People who have speech, language and communication needs are underserved in co-production, and the involvement of young children with these needs remains particularly limited. Previous research with parents and speech and language therapists (SLTs) has highlighted the need for the development of training for SLTs working with parents to increase the effectiveness and efficiency of intervention for children with speech sound disorder (SSD). This paper outlines how a training tool (STEPS-SLTs Empowering Parents and Carers for Speech) was co-produced with service users and SLTs.<h4>Aim</h4>To work with SLTs, parents, and children with SSD to co-produce a detailed specification and core content for a training package for SLTs to support them to work successfully with caregivers and their children with SSD to increase the cumulative intensity of intervention targeting increased dose frequency and the dose provided within each session.<h4>Methods and procedures</h4>Four paediatric SLTs, four parents of children with SSD, six children aged four to six years with SSD and three researchers, worked together to develop a detailed specification and core content for the STEPS training package. SLTs, parents and researchers attended three co-production workshops, five children attended four patient and public involvement (PPI) sessions, and one parent-child dyad worked with the lead researcher during two home visits to verify the work from the co-production and pilot key resources from STEPS. Drawings from the six children were analysed using focal point analysis. Findings were mapped onto the Theoretical Domains Framework to inform the development of the specification and content for STEPS.<h4>Outcomes and results</h4>Three key elements were co-produced: 1. Logic model detailing what is needed for the training to be a success. 2. Core content for STEPS. 3. Specification for the delivery method.<h4>Conclusions and implications</h4>This study demonstrates a rigorous method for co-production motivated and underpinned by theory highlighting the importance of involving all key stakeholders in the design of a complex intervention. Findings suggest that spending time building relationships, engaging children and parents in fun sessions and supporting parents to understand the rationale behind an intervention are all key to successful home practice. Capturing the users' voice through co-production and embedding it into the design of a training package for SLTs, improves the acceptability and applicability of STEPS. The paper highlights how innovative and creative methods can facilitate the meaningful inclusion of different stakeholders, including young children, in co-production and PPI.<h4>What this paper adds</h4>What is already known on this subject Co-production and patient and public involvement work are central to rigorous health research, intervention development and ongoing service improvement. Involving a range of stakeholders is seen as essential in health and research policies and priorities in the UK.What this study adds to existing knowledge This paper describes and evaluates a co-production methodology to develop a training package for Speech and Language Therapists (SLTs) supporting them to enable parents to work effectively at home with their child with speech sound disorder (SSD). Co-production works well when innovative approaches are used to support collaboration, power sharing and meaningful inclusion, especially when including young children. Spending time building relationships, engaging children and parents in fun sessions and supporting parents to understand the rationale behind an intervention are core elements in ensuring effective home practice for speech.What are the clinical implications of this study? SLTs supporting parents of children with SSD need to spend time building relationships and supporting parents to fully understand why they are completing home practice. Flexible methods for co-production, that are grounded in theory and include all key stakeholders allow for the sharing of power and decision making. The methods used to develop STEPS, as detailed in this paper could be utilised by researchers and clinicians to support them to make intentional and meaningful decisions that will have a lasting impact on the interventions that they are designing and service they work in.",
+      "url": "https://doi.org/10.1111/1460-6984.70376",
+      "source": "MED",
+      "doi": "10.1111/1460-6984.70376",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -402,6 +434,38 @@
       ]
     },
     {
+      "id": "MED:43152715",
+      "topic": "AI Embeddings",
+      "title": "The community specialist practitioner district nurse's role in recognising peripheral arterial disease and optimising leg ulcer care.",
+      "authors": "Dutton S.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Peripheral arterial disease is a common long-term condition that significantly contributes to reduced quality of life, increased use of healthcare services, and a higher risk of limb loss and mortality. One of the challenging complications of peripheral arterial disease is the development of arterial lower limb ulceration, with many patients being managed within community settings. The community specialist practitioner district nurse plays a vital role in early detection, assessment and coordinated management of arterial leg ulcers. This article explores the epidemiology of peripheral arterial disease and leg ulcers at both a national and local level, outlines the underlying pathophysiology, and reviews evidence-based assessment and management strategies guided by clinical guidelines. It also highlights the leadership role of the community specialist practitioner district nurse in delivering high-quality, person-centred care, coordinating multidisciplinary input and embedding guideline-driven practice to optimise patient outcomes. Challenges faced within the community setting in relation to leg ulcer assessment and management are examined, alongside recommendations to strengthen service delivery, enhance clinical effectiveness and support continuous improvement in patient care.",
+      "url": "https://doi.org/10.12968/bjcn.2026.0054",
+      "source": "MED",
+      "doi": "10.12968/bjcn.2026.0054",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43152339",
+      "topic": "AI Embeddings",
+      "title": "Governance for dementia-friendly eye care: uncovering barriers to change.",
+      "authors": "Erren A, van Tilborg M.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "BackgroundThe structural embedding of eye care within dementia care pathways in the Netherlands remains significantly underdeveloped, despite the known impact of visual impairment on cognitive decline. Meeting the complex needs of people with dementia poses distinct governance challenges for service providers and policymakers.ObjectiveThis article explores the views of Dutch stakeholders from professional organizations, advocacy groups, and academia, to identify the necessary governance structures, barriers, and facilitators for dementia-friendly eye care.MethodsUsing a mixed-methods Group Concept Mapping approach, experts engage in iterative phases of brainstorming, sorting, and rating.ResultsThe findings highlight six thematic governance clusters, ranging from person-centered care to systemic policy requirements. While stakeholders have a clear vision of facilitators, such as interprofessional collaboration, role clarity, and the involvement of informal caregivers, significant barriers persist at the structural level. These barriers, including fragmented information systems and a lack of sustainable financing, reveal a notable \"implementation gap\" between clinical importance and practical feasibility.ConclusionsThese findings extend the literature on integrated dementia care and provide a foundation for establishing a coherent governance framework for dementia-friendly eye care within the Dutch healthcare landscape. Ultimately, this exploratory study serves as an urgent call to action: integrating eye care into dementia pathways is not merely a clinical preference, but a structural necessity, highlighting the systemic challenges policymakers and healthcare leaders must address.",
+      "url": "https://doi.org/10.1177/13872877261511311",
+      "source": "MED",
+      "doi": "10.1177/13872877261511311",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43114740",
       "topic": "AI Embeddings",
       "title": "Examining mediators of health professional behavior change in the MOHMQuit intervention: addressing barriers to cessation support in practice.",
@@ -412,6 +476,150 @@
       "url": "https://doi.org/10.1097/xeb.0000000000000680",
       "source": "MED",
       "doi": "10.1097/xeb.0000000000000680",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43151592",
+      "topic": "AI Embeddings",
+      "title": "Advancing Suicide Prevention for US Veterans: Leveraging Learning Health Systems for Dynamic and Adaptive Care.",
+      "authors": "Mandavia AD, Coppersmith DDL, Talbot M, Kearns JC, Livingston NA, Bradley J, Marx BP.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "<h4>Background</h4>Suicide among US veterans represents a significant public health crisis, with rates increasing more rapidly than among nonveterans since 2000 and at least 6000 veterans dying by suicide annually. Veterans face unique risk factors, including higher rates of firearm ownership, combat-related trauma exposure, and elevated prevalence of PTSD, depression, and substance use disorders. Although the Veterans Health Administration (VHA) has designated suicide prevention as its top clinical priority and implemented robust programming, veteran suicide mortality has not declined commensurately with the scale of prevention activity; the intended population-level outcome has therefore not been achieved. This system-level result warrants explanation and corrective learning. Implementation activity and care-process improvement cannot be assumed to produce clinical benefit.<h4>Methods</h4>In this commentary, we propose the application of Learning Health Systems (LHS) principles to bridge this research-practice divide and enhance suicide prevention for veterans. LHS frameworks foster continuous improvement cycles that leverage real-time data, promote multidirectional information flow, and enable dynamic adaptation of interventions based on emerging evidence. When intended outcomes are not achieved, the result should trigger causal diagnosis, stronger evaluation, adaptation, narrower use, or, when supported by evidence, de-implementation rather than automatic expansion.<h4>Results</h4>We present two theory-generating case studies illustrating the transformative potential of LHS principles in veteran suicide prevention. The first demonstrates how the Safety Planning Intervention can evolve from a static document to a dynamic, personalized tool that continuously adapts based on usage patterns, effectiveness data, and changing risk factors. The second illustrates enhanced suicide risk monitoring during ongoing treatment, where integrated assessment and therapeutic tools create personalized risk algorithms that improve detection and intervention between sessions. These applications address critical limitations in current approaches, including limited real-time monitoring, insufficient understanding of intervention effectiveness, and provider burden. By embedding research directly into clinical systems, LHS can accelerate the implementation of effective prevention strategies while reducing suicide risk through more responsive, personalized care.<h4>Conclusions</h4>For successful implementation, VHA must prioritize veteran partnership, interoperable infrastructure, multidisciplinary teams, sustainable funding, data governance, and explicit criteria for continuing, modifying, narrowing, or retiring interventions. Broader adoption of LHS principles within veteran healthcare represents a promising pathway to reduce suicide rates and ultimately save the lives of those who have served our nation.",
+      "url": "https://doi.org/10.1002/lrh2.70144",
+      "source": "MED",
+      "doi": "10.1002/lrh2.70144",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43150555",
+      "topic": "AI Embeddings",
+      "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models.",
+      "authors": "Larey A, Dahan E, Bleiweiss A, Kellerman R, Leib G, Nayshool O, Ofer D, Zinger T, Dominissini D, Rechavi G, Bussola N, Lee S, O'Connell S, Hoang D, Wirth M, Charney AW, Shavit Y, Daniel N.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "<h4>Summary</h4>The rapid scaling of Genomic Foundation Models (GFMs) has created a critical need for standardized evaluation frameworks. Current benchmarking practices are often fragmented, relying on model-specific preprocessing and inconsistent metric implementations that hinder reproducible comparisons. We present GFMBench-API, a high-level Python interface designed to unify the evaluation lifecycle of GFMs. GFMBench-API provides a modular 'middleware' architecture that decouples model-specific tokenization and embedding logic from task-specific data streams and performance metrics. By standardizing the input/output schemas for common genomic tasks, such as regulatory element prediction, variant effect scoring, and long-range interaction mapping, GFMBench-API enables researchers to integrate new models or tasks with minimal 'glue code'. Our interface ensures mathematical consistency across evaluations, providing a robust foundation for the transparent and systematic benchmarking of GFMs.<h4>Availability and implementation</h4>GFMBench-API is implemented in Python and can be found on GitHub at https://github.com/NVIDIA/GFMBench-api, archived on Zenodo at https://doi.org/10.5281/zenodo.23299168, and released under the Apache License 2.0 for open-source use. The repository is actively maintained and accepts community contributions.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+      "url": "https://doi.org/10.1093/bioinformatics/btag919",
+      "source": "MED",
+      "doi": "10.1093/bioinformatics/btag919",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43148805",
+      "topic": "AI Embeddings",
+      "title": "Implementation of the American Physical Therapy Association Clinical Practice Guideline Related to the Physical Therapist Management of Parkinson's Disease in Inpatient Rehab.",
+      "authors": "Farro DL, Hardesty S, Irwin M, Manessis M.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "<h4>Background</h4>Bridging the gap between evidence and real-world practice is particularly complex in inpatient rehabilitation, where guidelines must be adapted for individuals with advanced and medically complex needs. This performance improvement project operationalized the Knowledge-to-Action (KTA) framework to systematically adapt, implement, and evaluate the clinical practice guideline (CPG) titled: Physical Therapy Management of Parkinson's Disease: A Clinical Practice Guideline from the American Physical Therapy Association (Osborne, et al., 2022), within a specialized Parkinson's Disease (PD) inpatient rehabilitation unit.<h4>Process & implementation</h4>Following the KTA Cycle, project leaders established baseline compliance via chart audits and synthesized local context literature to adapt five CPG intervention domains (aerobic, gait, balance, resistance, external cueing). Staff barrier assessments were categorized using the Consolidated Framework for Implementation Research (CFIR) and mapped to targeted interventions using Expert Recommendations for Implementing Change (ERIC). Process strategies included a staggered monthly rollout, tailored EMR templates, dedicated equipment procurement, peer \"PD Champions,\" asynchronous support networks, and continuous audit-and-feedback. Process fidelity and clinician perceptions were monitored longitudinally over two years.<h4>Outcomes & impact</h4>Systematic implementation led to sustained, multi-year gains in protocol fidelity across all target domains, achieving peak adoption in external cueing (95.2%), balance (93.3%), gait (84.4%), and resistance training (81.1%), alongside moderate uptake in aerobic parameters (55.6%). Clinician survey responses reflected a shift from self-reported experience-based practice to consistent evidence-based practice. Systemically embedding the protocol into clinical workflows directly supported the facility in securing healthcare quality benchmarks and accreditations.<h4>Implications</h4>The KTA cycle provides an effective roadmap for healthcare leaders to translate complex CPGs into sustained clinical habits, demonstrating how structured implementation science processes can drive institutional quality and practice change in specialized rehabilitation settings.",
+      "url": "https://doi.org/10.1016/j.apmr.2026.11.002",
+      "source": "MED",
+      "doi": "10.1016/j.apmr.2026.11.002",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43148504",
+      "topic": "AI Embeddings",
+      "title": "Perspectives on designing and evaluating trustworthy AI for consumer health: insights from interactive workshops.",
+      "authors": "Grando MA, Sittig SM, Marquard JL, Kim KK, Koppel R.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "<h4>Objectives</h4>To identify ethical challenges unique to consumer-facing artificial intelligence (AI) applications and examine how existing healthcare AI governance frameworks can be adapted to address tensions involving personalization, fairness, privacy, transparency, and human oversight.<h4>Materials and methods</h4>Informatics researchers, clinicians, industry experts, and graduate biomedical informatics students used a hypothetical direct-to-consumer mental health chatbot to evaluate ethical dimensions using the 6 FUTURE-AI principles and other governance frameworks.<h4>Results</h4>Key findings reveal significant tensions between hyperpersonalization and algorithmic fairness (unbiased decisions), heightened risks of AI over-trust and sycophancy among vulnerable users, and the complexities of balancing backend data traceability with strict user privacy. Participants concluded that existing clinical AI frameworks require substantial adaptation for consumer-facing applications.<h4>Conclusion</h4>Designing trustworthy consumer health AI necessitates shifting from traditional statutory privacy toward fiduciary confidentiality, embedding intuitive in-app governance, and establishing mandatory human-in-the-loop crisis fail-safes.",
+      "url": "https://doi.org/10.1093/jamia/ocag212",
+      "source": "MED",
+      "doi": "10.1093/jamia/ocag212",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43148186",
+      "topic": "AI Embeddings",
+      "title": "RIM-Former: Radiomics-Integrated Multimodal 2.5D Vision Transformer Framework for Pulmonary Nodule Malignancy-Risk Classification from CT Images.",
+      "authors": "Das L, Johnson J, Kumar S, Fransis S, P B J.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "Lung cancer is one of the main causes of cancer-related deaths globally. Timely and accurate diagnosis of lung cancer is essential, as tumor heterogeneity, drug resistance, and delayed detection continue to limit the effectiveness of even advanced treatments, highlighting the need for early detection and intelligent decision-support systems. We propose a novel Radiomics-Integrated Multimodal Vision Transformer Framework (RIM-Former) fusing hand-crafted radiomic features with deep semantic embeddings from a pre-trained medical Vision Transformer RAD-DINO in a 2.5D multi-slice paradigm. The proposed RIM-former model effectively combines these complementary feature sets to leverage the benefits of both radiomics and deep learning approaches. For each 3D lung nodule volume, five composite images at anchor depths of 16, 24, 32, 40, and 48 are processed by the frozen Vision Transformer, averaging their 768-dimensional class tokens into a global representation. This vector is concatenated with 1,218 radiomic features to form a 1,986-dimensional fused representation, which is fed into an ensemble of XGBoost and LightGBM classifiers trained via patient-level Stratified 5-Fold Cross-Validation. Evaluated on the publicly accessible LIDC-IDRI benchmark (1,393 nodules from 1,018 CT scans), the proposed model achieves an AUC of 0.9902, an Accuracy of 97.11%, a Sensitivity of 90.28%, and a Specificity of 99.37%. External validation on the LNDb dataset yields an AUC of 0.8971 and a Precision of 97.41%, demonstrating robust cross-scanner generalizability. Critically, unlike prior methods that delete ambiguous Score-3 nodules or perform slice-level splitting, the proposed pipeline retains all indeterminate nodules and prevents data leakage. The interpretability of the model was assessed using TreeSHAP-based feature attribution to check the predictions of the multimodal ensemble. The code and data underlying the conclusions of this study are publicly accessible at https://github.com/josephjohnson10/Radiomics.git.",
+      "url": "https://doi.org/10.1088/2057-1976/aecad7",
+      "source": "MED",
+      "doi": "10.1088/2057-1976/aecad7",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43148041",
+      "topic": "AI Embeddings",
+      "title": "Toward an Integrated Digital Platform for Attention-Deficit/Hyperactivity Disorder Care: Strategic Priorities for a Multistakeholder Ecosystem.",
+      "authors": "Price A, Elwick H, Bryant EF, Gudka R, French B, Kandola A, Alder E, Newlove-Delgado T, Reddy V, McGrath J, Groom MJ, Hollis C, Thapar A, Cortese S.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "<h4>Unlabelled</h4>Demand for attention-deficit/hyperactivity disorder (ADHD) assessment and care has accelerated across the United Kingdom and internationally, with digital innovation offering a promising part of identified solutions to reduce the demand on services and improve access to and delivery of care for patients. However, despite multiple recent innovations, both internationally and in the United Kingdom, the use of digital tools to support assessment, treatment, and management of ADHD remains fragmented and highly variable by geographic location. A coherent, coordinated approach to integrating digital technologies into ADHD pathways is urgently needed to generate system efficiencies and improve clinical decision-making and patient outcomes. This viewpoint synthesizes insights relevant to a multistakeholder UK landscape, with contributions from national leads in ADHD research, health service delivery, and evidence-informed digital health innovation, to outline requirements for working toward an integrated digital ADHD platform, aligned with national strategic priorities. These insights draw on experience in several roles, including serving as Chair of the NHS England Taskforce, directing the NIHR MindTech HealthTech Research Centre, collaborating with experts by lived experience on digital ADHD research, and leading specialist ADHD services. Building on findings from the NHS England ADHD Taskforce report, we draw on stakeholder mapping and scoping discussions across the United Kingdom and internationally, informed by current health policy frameworks and reports, to identify shared priorities for establishing a unified digital ADHD approach as an adjunct to usual care. Key strategic domains include co-design with lived-experience communities and clinicians, alignment with National Health Service (NHS) digital architecture, collaboration among research groups, integration of validated digital assessments and tools for shared decision-making, cross-jurisdictional coordination, and the establishment of a sustainable multisource funding model. Embedding these domains in the development of an integrated digital ADHD platform aligns with the priorities outlined in the 10-year health plan for England to shift to digital and provide personalized care for communities. Developing a coordinated UK national strategy in consultation with key stakeholders could provide a bridge between disparate digital ADHD innovations and a coherent ecosystem, improving health equity, scalability, and lifelong support. In this viewpoint, we aim to articulate a shared strategic agenda for integrated digital ADHD care. It is impossible for any single digital solution to meet all the diverse needs of the people with ADHD. Additionally, digital support should adopt a lifespan transdiagnostic approach to include other neurodevelopmental conditions. It should also align with the support offered through other systems and services, including education, the forensic or criminal justice system, and social care. It is likely that a digital platform with multiple modules will provide a more comprehensive solution.",
+      "url": "https://doi.org/10.2196/93677",
+      "source": "MED",
+      "doi": "10.2196/93677",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43147762",
+      "topic": "AI Embeddings",
+      "title": "Bayesian Evaluation of LLM-Derived Clinical Priors for Early rTMS Response Prediction.",
+      "authors": "Lai W, Xie H, Tao X, Qin SJ, Elangovan S, Xu G, Wang FL, Li Q.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "Early prediction of response to repetitive transcranial magnetic stimulation (rTMS) is important for adaptive treatment planning, timely protocol adjustment, and efficient use of brain stimulation resources. Existing rTMS response prediction studies typically rely on structured clinical variables and early symptom trajectories, while unstructured clinician notes remain underexplored despite their potential to capture contextual information from routine care. Recent advances in large language models (LLMs) enable clinically interpretable judgments to be derived from such notes, but whether these judgments provide calibrated and incremental evidence for rTMS response prediction remains unclear. This paper introduces an interpretable Bayesian framework for evaluating LLM-derived clinical priors in early rTMS response prediction using routine hospital data. Instead of using LLM outputs as direct predictions or text embeddings, we represent them as prior probabilities of treatment response inferred from structured clinical information and deidentified clinician notes. These priors are subsequently updated with baseline variables and early symptom trajectories, yielding a transparent prior-to-posterior decision support process. Experiments on routine hospital rTMS data show that early symptom trajectories provide consistent predictive value, while LLM-derived priors offer limited and unstable gains. Although LLMs can generate plausible impressions from unstructured notes, these impressions do not necessarily provide robust complementary evidence, underscoring the need for probabilistic calibration and empirical evaluation before their use in treatment decision support.",
+      "url": "https://doi.org/10.1109/tnsre.2026.3760939",
+      "source": "MED",
+      "doi": "10.1109/tnsre.2026.3760939",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43147757",
+      "topic": "AI Embeddings",
+      "title": "A Self-supervised Pretraining-based Transfer Learning Framework for Remote Physiological Measurement with Swin Transformer.",
+      "authors": "Jiang X, You Z, Wu P, Chen G, Mesghena DR, Xie Y, Li G, Diao Y, Zhao G.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "Heart rate is a vital health indicator, but traditional contact-based monitoring cannot support long-term, unobtrusive measurement in scenarios such as rehabilitation. Remote photoplethysmography (rPPG) offers a noncontact alternative, yet its performance in real-world settings is limited by varying light conditions. This work develops a Swin Transformer-based self-supervised pretraining and fine-tuning framework for rPPG waveform estimation from STMap inputs. In pretraining, masked reconstruction is used to learn structured spatio-temporal physiological representations, with masked patches excluded from encoder computation to reduce redundant computation; during fine-tuning, learnable temporal queries and a shared task embedding guide the aggregation of pretrained encoder features into rPPG waveforms. Experiments on VIPL-HR, MR-NIRP, PURE and UBFC-rPPG public datasets yield MeanAE values of 4.26, 1.13, 0.58 and 0.34. Furthermore, clinical transfer learning results achieve a MeanAE of 1.55 bpm, an RMSE of 3.44 bpm, and a Pearson correlation of 0.91. Overall, the proposed framework achieves performance comparable to state-of-the-art methods on public datasets, and the clinical-environment results provide further evidence for its applicability to practical rPPG measurement.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3760736",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3760736",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43147623",
+      "topic": "AI Embeddings",
+      "title": "Graph-based phenomapping for individualized antiplatelet treatment stratification in type 2 diabetes using electronic health records.",
+      "authors": "Lee S, Yun JS, Kim M.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "<h4>Objective</h4>We investigated whether graph-based electronic health record phenomapping could identify differential treatment-associated stroke outcomes between cilostazol and aspirin among Korean patients with type 2 diabetes mellitus receiving long-term antiplatelet monotherapy.<h4>Materials and methods</h4>We conducted a retrospective cohort study using electronic health record data from 16 620 patients treated at three hospitals within a single academic medical network (2011-2023). Eligible patients had received continuous aspirin or cilostazol monotherapy for at least 12 months. A graph attention network learned patient embeddings from an initial Gower distance-based graph, and neighborhood-specific Cox models estimated treatment-associated hazard ratios (HRs). Model development used the phenomapping cohort (n = 11 366), and evaluation used a 1:1 propensity score-matched validation cohort (n = 5254).<h4>Results</h4>Graph-based phenomapping identified clinically distinct high-benefit subgroups with different metabolic, cardiovascular, and renal profiles. In the matched validation cohort, observed treatment-associated outcomes were consistent with the predicted direction in both graph-based subgroups (HR for cilostazol vs aspirin, 0.70; 95% CI, 0.53-0.94; P = .016 for the cilostazol high-benefit subgroup; HR, 1.53; 95% CI, 1.08-2.18; P = .017 for the aspirin high-benefit subgroup). Traditional feature-based phenomapping showed concordance in the aspirin high-benefit subgroup, whereas evidence was less clear in the cilostazol high-benefit subgroup.<h4>Discussion</h4>Graph-based phenomapping identified clinically distinct patient subgroups with differential treatment-associated stroke outcomes. The subgroup profiles were broadly consistent with the known pharmacological characteristics of aspirin and cilostazol, supporting the clinical coherence of the identified phenotypes.<h4>Conclusion</h4>Graph-based phenomapping may support treatment stratification in established antiplatelet users with type 2 diabetes mellitus.",
+      "url": "https://doi.org/10.1093/jamia/ocag195",
+      "source": "MED",
+      "doi": "10.1093/jamia/ocag195",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -946,214 +1154,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13824128",
-      "topic": "AI Embeddings",
-      "title": "Editorial: The role and impact of field epidemiology training programs (FETPs) around the globe",
-      "authors": "Afifi S, Sidat M.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824128",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824016",
-      "topic": "AI Embeddings",
-      "title": "Lactobacillus acidophilus combined with Akkermansia muciniphila increased intestinal barrier with SOCS3 activation in drug-induced liver injury",
-      "authors": "Xiong Y, Ding Y, Gong Y, Wang D, Liu Z, Liu J, Lan M, Shi X.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824016",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824017",
-      "topic": "AI Embeddings",
-      "title": "Kaempferol attenuates angiotensin II-induced myocardial fibrosis in association with macrophage glycolytic and PKM2/HIF-1α signaling changes",
-      "authors": "Zhang M, Zhu Z, Zhou Q, Qi F, Li H.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824017",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823700",
-      "topic": "AI Embeddings",
-      "title": "Multi-omics integration reveals that gut dysbiosis and vitamin K cycle disruption underpin podophyllotoxin-induced coagulopathy in rats",
-      "authors": "Sun J, Jiang T, Ma X, Du P, Duan J, Liu C.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823700",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823679",
-      "topic": "AI Embeddings",
-      "title": "Single-nuclei mapping of immune and glial diversity in pediatric neuroinflammatory diseases: primary central nervous system vasculitis and Rasmussen encephalitis",
-      "authors": "Stojkic I, Garfinkle E, Navarro J, Koboldt D, Pierson C, Driest K, Poisson K, Ostendorf A, Bedrosian T, Mardis E, Miller K.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823679",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823642",
-      "topic": "AI Embeddings",
-      "title": "LSTM-assisted machine learning framework for low-data prioritization of CepI-targeted candidates: a focus on Burkholderia cenocepacia",
-      "authors": "Magizhvannan V, Veerappapillai S.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823642",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823653",
-      "topic": "AI Embeddings",
-      "title": "High motivation, poor practice: knowledge, attitudes and behaviors related to bone health and information needs in Chinese patients with solid tumors: a cross-sectional study",
-      "authors": "Shan J, Wang S, Zhao X, Zhao J, Zhao J, Zhang X, Liu C.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823653",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823677",
-      "topic": "AI Embeddings",
-      "title": "Acquisition and demographic factors shape pathology-related variability in respiratory sound analysis",
-      "authors": "Kim J, Koo H, Toikkanen M, Ahn J, Park T, Kwon D, Kim Y, Cho W, Kim K.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823677",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823674",
-      "topic": "AI Embeddings",
-      "title": "A shared acoustic core and culture-specific emotion words: a transfer-learning analysis of cross-cultural music emotion",
-      "authors": "Zhang H.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823674",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823672",
-      "topic": "AI Embeddings",
-      "title": "The limits of declarative authorship: the structural vulnerability of intellectual property in the age of generative AI",
-      "authors": "Kiskis M.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823672",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823632",
-      "topic": "AI Embeddings",
-      "title": "Psychological segmentation identifies a vulnerable subgroup of older cancer survivors and complements conventional geriatric screening",
-      "authors": "Mertens E, Broekharst D, Hanzen N, de Rooij K, van Agthoven M, Bloem S.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823632",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823472",
-      "topic": "AI Embeddings",
-      "title": "Spectrogram–scalogram fusion with CNN–BiLSTM– attention for record-derived ECG segment classification",
-      "authors": "Zeng T, Zeng Y, Li G, Zhang Z, Chipusu K, Huang J.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823472",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13823468",
-      "topic": "AI Embeddings",
-      "title": "A concept-guided multimodal mixture-of-experts framework for lung cancer diagnosis and prognosis prediction",
-      "authors": "Ye F, Weng L, Zheng R, Wang T, Li Y, Zhang H, Chen L.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13823468",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13822401",
       "topic": "Long-acting PrEP",
       "title": "In vitro evaluation of combination antibiotic therapy and resistance potential in Treponema pallidum",
@@ -1260,6 +1260,22 @@
       "url": "https://doi.org/10.1016/s2352-3018(26)00237-7",
       "source": "MED",
       "doi": "10.1016/s2352-3018(26)00237-7",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43150639",
+      "topic": "Long-acting PrEP",
+      "title": "Young Peer Navigators Fast-Tracking the PrEP Care Continuum: Rapid Task-Shifting and -Sharing to Support Healthcare Workers in South Africa.",
+      "authors": "Coakley C, Sindelo S, Toska E, Vundhla P, Rousseau E, Vanto O, Bekker LG.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Introduction</h4>In South Africa's HIV epidemic, adolescent girls and young women (AGYW) are disproportionately affected. Peer support has been shown to enhance pre-exposure prophylaxis (PrEP) uptake and adherence among AGYW by promoting trust, building resilience and providing motivation to sustain prevention behaviours. Fast-PrEP is evaluating the uptake and effectiveness of a youth-focused, decentralized district-wide PrEP programme. It integrates differentiated PrEP delivery into routine sexual and reproductive health services, leveraging young peer navigators (PNs) to improve service accessibility, efficiency and youth engagement. We describe how PNs positioned in public primary care clinics adapted to severe funding disruptions after January 2025, affecting public sector HIV service delivery, and the potential role of PNs in sustaining prevention services.<h4>Methods</h4>A qualitative process evaluation included: Phase I initial programme rollout (2022-2023)-six group debriefing sessions with PNs aged 18-29 (n = 24), informing iterative improvements to PN-led implementation strategies; and Phase II, following the January 2025 freeze on PEPFAR-funded services (February-June 2025)-focus group discussions with healthcare workers (n = 17) and semi-structured observations and debriefing interviews with PNs (n = 10). Recruitment into Phase II of data collection was ongoing, and we engaged in rapid thematic analysis to understand PNs' adaptive responses and impact.<h4>Results</h4>Pre-2025 data highlighted PNs' motivation and community commitment but also underscored PNs' experiences of fragmentation in PrEP delivery, limited professional recognition and emotional strain. After funding cuts drastically reduced clinic staff, PNs took on expanded roles, including HIV testing in some sites, thereby maintaining clinic efficiency and continuity of PrEP services. Healthcare workers valued this adaptation as it improved client flow and youth-centred service delivery. PNs viewed new responsibilities as opportunities for skill-building and career advancement, thereby demonstrating their capacity to respond to systemic shocks and service gaps.<h4>Conclusions</h4>PNs are an adaptable, cost-effective workforce essential to sustaining HIV prevention services under constrained resources. With appropriate training, supervision and psychosocial support, PNs can feasibly assume expanded roles such as HIV testing, in order to safeguard service continuity, and to support the rollout of long-acting PrEP options amidst funding volatility.",
+      "url": "https://doi.org/10.1002/jia2.70223",
+      "source": "MED",
+      "doi": "10.1002/jia2.70223",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2220,22 +2236,6 @@
       "url": "https://doi.org/10.1007/s10461-026-05321-0",
       "source": "MED",
       "doi": "10.1007/s10461-026-05321-0",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43049376",
-      "topic": "Long-acting PrEP",
-      "title": "Investigation of anti-SARS-CoV-2 multimeric bicyclic peptide inhibitors in a range of preclinical therapeutic settings.",
-      "authors": "Harman MAJ, Gaynor KU, Papa G, Pellegrino S, Bezerra GA, McGuinness B, Jeffrey P, Beswick P, Stanway S, Van Rietschoten K, Chen L, Albecka A, Drulyte I, Herriott J, Kijak E, Gallardo-Toledo E, Tatham L, Sharma P, Bentley E, Sharp J, Kirby A, James LC, Owen A, Stewart JP, Skynner MJ.",
-      "journal": "",
-      "date": "2026-11-18",
-      "abstract": "The spread of respiratory viruses, such as influenza and SARS-CoV-2, has presented significant challenges over the last 30 years, with few effective therapeutic options available to this day. Bicyclic peptides represent a unique, modular modality in the antiviral armamentarium against future pandemics. This study utilizes tool molecules to provide a deeper evaluation of multivalent bicyclic (Bicycle) molecule efficacy in several preclinical SARS-CoV-2 challenge settings. We explore both pre-exposure prophylaxis and post-exposure therapeutic settings via subcutaneous and intranasal routes of administration. We contextualize this further in bespoke scenarios where the immune system is compromised, as well as viral transmission. Promisingly, in all studies, we observe efficacy, significantly reducing infectious viral burden at each study endpoint. These data further support the candidacy of Bicycle molecules as a differentiated antiviral therapeutic class in the context of pandemic preparedness.<h4>Importance</h4>The COVID-19 pandemic triggered a rapid wave of innovation, accelerating the delivery of new vaccine technology and antiviral treatments. In our first paper, we described the discovery and molecular optimization of Bicycle molecules as a novel drug class for the potential treatment of SARS-CoV-2. Here, we have performed deeper characterization of these tool molecules in established animal models to evaluate scenarios for deployment, simulating SARS-CoV-2 transmission, testing more convenient delivery routes, such as intranasal, as well as looking at immunocompromised animals. The Bicycle molecules demonstrated positive outcomes in each of these studies and suggest that Bicycle molecules, as convenient and effective antiviral treatments, could be an important addition to help future preparedness against new viral pandemics.",
-      "url": "https://doi.org/10.1128/jvi.01224-26",
-      "source": "MED",
-      "doi": "10.1128/jvi.01224-26",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
