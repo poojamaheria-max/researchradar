@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:19:21.484093+00:00",
+  "updated": "2026-12-09T18:51:33.323688+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -434,6 +434,102 @@
       ]
     },
     {
+      "id": "MED:43156136",
+      "topic": "AI Embeddings",
+      "title": "TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug-Target Interaction and Potency Profiling.",
+      "authors": "Nada HH.",
+      "journal": "",
+      "date": "2026-12-09",
+      "abstract": "The accurate prediction of drug-target interactions (DTIs) is a key challenge in computational drug discovery which plays a central role in the identification of mutation-specific inhibitors and the systematic repurposing of existing therapeutic agents. For example, despite the importance of protein kinases as therapeutic targets, their complex polypharmacology and the emergence of resistance mutations resulted in the need for improved computational methods to assist with drug development. Herein, we present TargetTrace, a deep learning-based application capable of predicting potential target binding interactions and binding potency (pIC50). TargetTrace incorporates protein sequence information with a multiradius fingerprint encoding and a two-layer stacked cross-attention mechanism that allows molecular embeddings to directly query these residue-level protein representations. When TargetTrace was evaluated on a cluster-split BindingDB data set with zero target-ligand overlaps between splits, TargetTrace outperformed DrugBAN and MolTrans which were retrained from scratch on the same partitions under matched data and evaluation conditions. Subsequent evaluation of TargetTrace on a PDBbind test subset comprising 317 training-represented targets, after removing all compound/target overlaps with ChEMBL, demonstrated an AUC-ROC of 0.776. A residue-level attention-versus-binding-pocket analysis against real PDBbind crystal structures further showed that the model's attention weights are significantly enriched toward true binding-site residues. TargetTrace is open-source and provides a web interface that retrieves bioactivity data automatically from ChEMBL or by manual input, enabling retraining on new data sets.",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03271",
+      "source": "MED",
+      "doi": "10.1021/acs.jcim.6c03271",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43155856",
+      "topic": "AI Embeddings",
+      "title": "Bi-TEAM: A Unified Cross-Scale Representation Learning Framework for Chemically Modified Biomolecules.",
+      "authors": "Gu C, Gao Z, He M, Zhang J, Wen H, Luo Z, Wang X, Cao H, Bu J, Hsieh CY, Heng PA.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Representation learning for biomolecules faces a critical trade-off: protein language models capture long-range biological semantics but miss fine-grained chemical details, whereas chemical models encode atomic information but lack broader sequence context. We introduce Bi-TEAM, a framework that injects localized chemical variation into global protein contexts, ensuring robustness against perturbations like non-canonical amino acids, Post-Translational Modifications (PTMs), and topological constraints. Mechanistically, Bi-TEAM maps non-canonical residues to natural counterparts, injects atomic data via bi-gated residual fusion, and uses modification-aware prompts to propagate local changes globally without alphabet expansion. We evaluated Bi-TEAM on ten datasets spanning chemically modified peptides, PTMs, and natural proteins. Across these tasks, Bi-TEAM outperformed state-of-the-art baselines, achieving up to a 66% relative improvement in Matthews correlation coefficient (MCC) for modified-peptide membrane permeability prediction under rigorous scaffold-similarity splits and a 350% relative improvement for hemolysis prediction. Furthermore, when deployed as an oracle for generative modeling, Bi-TEAM nearly quadrupled the fraction of designs predicted to be cell-penetrating. By unifying biological semantics with chemical precision, Bi-TEAM offers a versatile foundation for the machine learning-driven exploration of peptide and protein biochemical space.",
+      "url": "https://doi.org/10.1002/advs.79010",
+      "source": "MED",
+      "doi": "10.1002/advs.79010",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43153558",
+      "topic": "AI Embeddings",
+      "title": "Triple-Signal Amplification Mechanism-Integrated Organic Photoelectrochemical Transistor Biosensor for Ultrasensitive Cortisol Analysis.",
+      "authors": "Wang LY, Wei YP, Chen JS, Zhu H, Liu XP, Mao CJ, Jin BK.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Organic optoelectrochemical transistor (OPECT) biosensors suffer from issues such as weak photoelectric conversion, low channel transconductance gain, and insufficient molecular signal output, which limit their ability to detect biomarkers with ultra-high sensitivity. In this study, a three-stage cascaded signal amplification OPECT biosensor was developed for the quantification of trace amounts of cortisol. An energy-level-matched In(HNTB)(BPA) (In-DA)@In2S3 heterojunction was fabricated using an in-situ sulfidation method to serve as the photoactive gate, which accelerated the separation of photogenerated charge carriers and enhanced the initial photocurrent. Ethylene glycol (EG) and 3-glyoxypropyltrimethoxysilane (GOPS) were co-introduced into PEDOT:PSS to construct a highly stable conductive channel, achieving a current gain of approximately 140 times and converting the microampere-level gate signal into a detectable drain current. A target-triggered hybrid chain reaction (HCR) was used to assemble a two-legged DNA framework, providing abundant embedding sites for methylene blue and further enhancing the photoresponse. Thanks to the synergistic amplification provided by the three layers, the sensor exhibits a linear detection window of 1 pg/mL to 1 μg/mL and a low limit of detection (LOD) of 0.63 pg/mL, outperforming conventional three-electrode photoelectrochemical platforms. This multi-layer amplification OPECT strategy offers a straightforward approach to developing high-performance clinical sensing devices.",
+      "url": "https://doi.org/10.1021/acs.analchem.6c05838",
+      "source": "MED",
+      "doi": "10.1021/acs.analchem.6c05838",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43153440",
+      "topic": "AI Embeddings",
+      "title": "Liquid Neural Networks with ODE-driven state evolution for dynamic UAV small-object detection.",
+      "authors": "Yang Y, Wan T, Guo L, Li Z, Feng Y, Zhang J, Hou H, Qian Y.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "UAV object detection remains challenging due to rapidly changing viewpoints, cluttered backgrounds, and motion-induced appearance variations. Most existing detectors employ static feedforward architectures that struggle to adapt feature representations under dynamic aerial conditions. To address this issue, we propose an ODE-driven liquid neural network (LNN) framework that models feature evolution as a continuous-time process. The proposed Liquid Neural Module performs Euler-based state updates with a learnable derivative function and adaptive time-step control, enabling dynamic feature refinement and context-aware representation learning. Based on this formulation, we further develop several liquid-enhanced components, including C2Liquid, C2Liquid_Lite, and C2Liquid_Adaptive, together with a LiquidSPPF module for dynamic multi-scale context aggregation. Experiments on AI-TOD, UAVDT, VisDrone, and VOC demonstrate that the proposed framework achieves competitive performance across different UAV detection benchmarks. In particular, the method consistently improves high-IoU metrics on several datasets and provides favorable localization accuracy for small and densely distributed targets. Additional ablation studies validate the effectiveness of dynamic state evolution, adaptive feature refinement, and the complementary contributions of the proposed liquid-enhanced modules. These results suggest that ODE-driven liquid dynamics provide an effective and flexible mechanism for enhancing feature representation and localization robustness in UAV object detection.",
+      "url": "https://doi.org/10.1371/journal.pone.0364136",
+      "source": "MED",
+      "doi": "10.1371/journal.pone.0364136",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43153292",
+      "topic": "AI Embeddings",
+      "title": "Physics-Aware Resolution Enhancement of Soft X-Ray Tomography With Measurement-Supervised Learning.",
+      "authors": "Chueh S, Gallagher E, de Ceuninck van Capelle C, Luo L, Ishikawa T, Evans C, Fletcher N, Lopez-Perez M, Rogers D, O'Connor S, McIntyre C, Donnellan M, Sheridan P, Simpson JC, Kapishnikov S.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Soft X-ray tomography (SXT) is an emerging modality for whole-cell 3D imaging in near-native states. However, the effective spatial resolution is limited by optical artifacts characterized by the point spread function (PSF). Standard reconstruction methods force a compromise between structural sharpness and noise, failing to fully resolve these depth-dependent artifacts. By embedding experimentally measured, depth-variant PSFs into a differentiable forward model, we demonstrate a physics-aware computational optimization that bypasses these limitations to recover high-frequency cellular ultrastructure. The structural fidelity was validated using split-tilt Fourier ring correlation (FRC), alongside an experimental bead phantom tomogram, providing supporting evidence that the recovered high-frequency features reflect genuine specimen structure rather than fabricated artifacts. Our method effectively increases FRC spatial resolution and recovers cellular ultrastructure. Furthermore, under sparse-angular subsampling, the framework maintained spatial resolution using half the projection angles, a computational proxy pointing toward the potential for reduced radiation exposure in future acquisitions. This hardware-free, computational approach offers a route toward mitigating the optical and dosimetric constraints that currently limit nanoscale SXT.",
+      "url": "https://doi.org/10.1093/mam/ozag144",
+      "source": "MED",
+      "doi": "10.1093/mam/ozag144",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43153169",
+      "topic": "AI Embeddings",
+      "title": "The next frontier of AI in radiology: current developments in large language models.",
+      "authors": "Nakaura T, Ito R, Ueda D, Hashimoto M, Kikuchi T, Kiyama M, Amagasaki M.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Since our previous review, the performance of large language models (LLMs) has improved rapidly, approaching or exceeding human performance on several structured language and knowledge benchmarks. However, the more consequential change over this interval is not benchmark performance alone but how LLMs are used: what began as a text-generation tool is rapidly becoming a general-purpose support infrastructure for clinical and research workflows. In radiology, this shift requires us to reconsider the effect of LLMs on reporting, image interpretation, and the workflow as a whole. This review surveys developments from 2024 to 2026 across seven areas: the changing commercial model ecosystem and the emergence of low-cost, high-performing competitors; native multimodal LLMs that jointly process images and text; reasoning models and the resulting shift in evaluation paradigms away from simple knowledge-recall benchmarks; the transition from LLM \"copilots\" to autonomous \"agents\" embedded in radiology workflows, together with the corresponding shift from human-in-the-loop to risk-adaptive human-on-the-loop supervision; open-weight, local, and small language models (SLMs) as alternatives to large commercial models, and privacy-preserving training approaches such as federated learning; retrieval-augmented generation (RAG), including embedding-based retrieval, grounding, safety, and regulatory perspectives, including recent US Food and Drug Administration (FDA) guidance on clinical decision support software; and future directions for safe clinical integration. We argue that the central task for radiologists is no longer simply adopting the highest-performing model, but building a safe framework for clinical integration in which radiologists act not only as users but also as evaluators, designers, and supervisors of these systems.",
+      "url": "https://doi.org/10.1007/s11604-026-02118-y",
+      "source": "MED",
+      "doi": "10.1007/s11604-026-02118-y",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PPR:PPR1387970",
       "topic": "AI Embeddings",
       "title": "Longitudinal AI-ECG for Monitoring Response to Intensive Blood Pressure Control: a Secondary Analysis of Two Randomized Clinical Trials",
@@ -559,6 +655,22 @@
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43153058",
+      "topic": "Long-acting PrEP",
+      "title": "What Low Uptake Among Trans Women Suggests About Injectable PrEP's Future.",
+      "authors": "Ricklefs C, Suprasert B, Archer N, McFarland W, Wilson EC.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Transgender women may benefit from long-acting injectable pre-exposure prophylaxis (PrEP) including cabotegravir (CAB-LA). Only 2.5% of all U.S. PrEP prescriptions were for CAB-LA, but uptake among transgender women is less understood. We analyzed 2023-2024 data from the NHBS-Trans study in San Francisco, California, two years after FDA approval of CAB-LA. We present descriptive statistics for transgender women living without HIV (n = 228), including those who took PrEP in the last year (n = 91). Of those taking PrEP, 11 (12%) used CAB-LA. As additional long-acting injectable options emerge, low uptake among transgender women may signal limitations of injectable PrEP.",
+      "url": "https://doi.org/10.1007/s10461-026-05368-z",
+      "source": "MED",
+      "doi": "10.1007/s10461-026-05368-z",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -978,6 +1090,22 @@
       ]
     },
     {
+      "id": "MED:43133557",
+      "topic": "AI Embeddings",
+      "title": "Umbilical cord mesenchymal stem cells induce PD-L1⁺ immunomodulatory neutrophils and attenuate viral-like acute lung injury.",
+      "authors": "Doan DTT, Jhuang HY, Liao YT, Liu KJ, Yen BL, Liu F, Wang LT.",
+      "journal": "",
+      "date": "2026-12-04",
+      "abstract": "Severe viral pneumonia can progress to acute lung injury (ALI) through dysregulated innate immunity, with polymorphonuclear neutrophils (PMNs) driving inflammation and tissue damage. Human umbilical cord-derived mesenchymal stem cells (UCMSCs) are scalable immunomodulatory therapeutics, but how they remodel PMN responses in viral ALI remains unclear. Here, we integrated public transcriptomics, lung-derived co-cultures, murine poly(I:​C)-induced ALI, and severe COVID-19 single-cell datasets to define a UCMSC-regulated PMN program. Poly(I:​C) activated viral RNA-sensing, PMN activation, oxidative stress, and cytokine pathways. Compared with bone marrow MSCs (BMMSCs), UCMSCs showed stronger immune-regulatory and tissue-reparative activities. In cultured lung cells, UCMSCs, but not BMMSCs, suppressed CXCL1 and TNF-α secretion under poly(I:​C) exposure. In vivo, intravenous infusion of UCMSCs prevented pulmonary PMN infiltration, decreased pulmonary inflammatory mediators, and attenuated histological injury. Moreover, UCMSCs promoted PD-L1⁺ PMN polarization, an immunoregulatory subset with reduced chemotaxis, activation, granulation, reactive oxygen species, and inflammatory programs but enhanced antioxidant and tissue-protective signatures during murine viral ALI. Analysis of human severe COVID-19 lung single-cell data indicated that PD-L1<sup>high</sup> PMNs associated negatively with tissue-damaging responses and positively with regenerative immunity. These findings identify a UCMSC-PD-L1⁺ PMN axis that potentially restrains PMN-driven lung injury and supports UCMSC-based therapy for severe viral pneumonia.",
+      "url": "https://doi.org/10.1186/s40364-026-01058-z",
+      "source": "MED",
+      "doi": "10.1186/s40364-026-01058-z",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43133299",
       "topic": "AI Embeddings",
       "title": "Occupational therapy assessment practice in German palliative care: a qualitative focus group study.",
@@ -1004,70 +1132,6 @@
       "url": "https://doi.org/10.1302/2633-1462.712.bjo-2026-0214.r1",
       "source": "MED",
       "doi": "10.1302/2633-1462.712.bjo-2026-0214.r1",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1385933",
-      "topic": "AI Embeddings",
-      "title": "Graph-Level Embedding of Tumor-Specific Networks Groups Mutationally Diverse Tumors",
-      "authors": "Duran İİ, Hatipoglu L, Tuncbag N.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "Tumors with heterogeneous mutation profiles can perturb similar pathways, presenting a challenge for patient stratification. Existing network-based approaches typically represent tumors as feature vectors over a shared reference network, while direct comparisons of tumor-specific networks are constrained by limited overlap in their constituent proteins and interactions. Here, we introduce a framework that compares tumor-specific networks through graph-level embeddings. Tumor-specific networks are reconstructed using random walk with restart and a degree-preserving null-model to account for the influence of interactome topology on network propagation scores. Graph-level representations are learned using InfoGraph, and clustering solutions are selected through multi-objective Pareto optimization. We applied our framework to 373 glioblastoma tumors from TCGA, selected because of their extensive intertumoral heterogeneity. The learned embeddings preserved tumor identity, successfully retrieving the original network for every structurally perturbed network in a held-out test set. Despite the absence of clinical information during modelling, the identified tumor subgroups exhibited differences in overall survival, with one subgroup displaying substantially longer median survival (26 months versus 8-12 months). Network proximity analysis further revealed subgroup-specific therapeutic candidates and potential drug combinations. By shifting the unit of comparison to graph-level representations of tumor-specific networks, our framework offers a new approach to resolving intertumoral heterogeneity.",
-      "url": "https://doi.org/10.64898/2026.12.02.770757",
-      "source": "PPR",
-      "doi": "10.64898/2026.12.02.770757",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1385558",
-      "topic": "AI Embeddings",
-      "title": "Auditable AI for Cross-Border Suspicious Transaction Detection:An Explainable and Traceable Framework for Anti-Money Laundering Monitoring",
-      "authors": "Meng S, Wang S, Hong Z, Liang S.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "<title>Abstract</title>  <p>  <italic>  <bold>-Cross-border transaction monitoring is a computationally</bold>  </italic>  <italic>  <bold>demanding task because financial events arrive from heterogeneous</bold>  </italic>  <italic>  <bold>systems, use different currencies and timestamp conventions, and form</bold>  </italic>  <italic>  <bold>evolving account-to-account networks. Rule-based thresholds often</bold>  </italic>  <italic>  <bold>assess transactions independently, while machine-learning alerts can be</bold>  </italic>  <italic>  <bold>difficult to reproduce when feature, graph, and model versions are not</bold>  </italic>  <italic>  <bold>retained. This study presents an auditable computing framework that</bold>  </italic>  <italic>  <bold>integrates event normalization, time-window feature extraction, temporal</bold>  </italic>  <italic>  <bold>graph representation learning, hybrid risk inference, paired model</bold>  </italic>  <italic>  <bold>explanations, and hash-chained evidence storage. A canonical</bold>  </italic>  <italic>  <bold>transaction schema converts 12 core fields into UTC-aligned events and</bold>  </italic>  <italic>  <bold>transaction-date USD values. A 30-day event-time graph represents</bold>  </italic>  <italic>  <bold>accounts as nodes and transfers as directed edges; exponentially decayed</bold>  </italic>  <italic>  <bold>neighbor aggregation in a two-layer GraphSAGE encoder captures</bold>  </italic>  <italic>  <bold>recent and multi-hop dependencies. Isolation Forest and XGBoost</bold>  </italic>  <italic>  <bold>outputs are normalized and fused with graph-based risk probabilities.</bold>  </italic>  <italic>  <bold>SHAP attribution and path-edge perturbation provide complementary</bold>  </italic>  <italic>  <bold>feature- and graph-level explanations, while deterministic serialization</bold>  </italic>  <italic>  <bold>and SHA-256 chaining bind each alert to source transaction IDs,</bold>  </italic>  <italic>  <bold>timestamps, feature and model versions, and review status. The</bold>  </italic>  <italic>  <bold>framework was evaluated on an IBM AMLSim-based synthetic network</bold>  </italic>  <italic>  <bold>containing 100,000 accounts and 10 million transactions. The fusion</bold>  </italic>  <italic>  <bold>model achieved 52.6% precision, 82.4% recall, 64.2% F1-score, 0.640</bold>  </italic>  <italic>  <bold>PR-AUC, and 0.223% FPR. The results indicate that combining</bold>  </italic>  <italic>  <bold>event-level learning with temporal graph computation can improve</bold>  </italic>  <italic>  <bold>detection performance and produce structured evidence for verification.</bold>  </italic>  <italic>  <bold>The system supports, rather than replaces, human compliance decisions.</bold>  </italic>  </p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11969058/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11969058/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1385264",
-      "topic": "AI Embeddings",
-      "title": "AI-Powered Resume Screening for Job Recruitment: A Fairness-Aware NLP and Machine Learning Approach",
-      "authors": "Hamza MA.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "<title>Abstract</title>  <p>Manual resume screening is slow, inconsistent, and vulnerable to implicit bias, particularly when a single vacancy attracts hundreds or thousands of applications. This paper presents the design of an AI-powered resume screening system that uses natural language processing (NLP) and machine learning (ML) to extract structured information from resumes, rank candidates against job requirements, and support fairer, more transparent hiring decisions. The work follows a Design Science Research approach: a critical review of ten related studies, a proposed NLP and ML pipeline using tokenisation, named entity recognition, TF-IDF and BERT embeddings with Random Forest, Support Vector Machine and logistic regression classifiers, and an evaluation plan covering accuracy, AUC, and fairness metrics including demographic parity, equal opportunity, and disparate impact. Explainable AI methods (SHAP and LIME), fairness audits, anonymisation, and audit trails are built into the design to address algorithmic bias and to support compliance with the General Data Protection Regulation (GDPR) and U.S. Equal Employment Opportunity Commission (EEOC) requirements. The paper reports a research proposal and system design, not a completed evaluation, and sets out expected benefits, risks, and future directions including integration with HR platforms and multilingual screening. AI hiring, NLP resume parsing, machine learning fairness, explainable AI, HR automation, bias mitigation, GDPR compliance</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11962641/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11962641/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43002790",
-      "topic": "AI Embeddings",
-      "title": "Prior-guided whole-slide survival prediction with soft histopathologic priors from vision-language foundation models.",
-      "authors": "Wang S, Chen Y, Zhang L, Li X, Huang Y, Li X, Feng Z.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "Whole-slide image (WSI) survival prediction is complicated by heterogeneous tumor morphology, where prognostic evidence is distributed across tumor, stroma, immune infiltration, necrosis, and residual tissue regions and often appears as mixed patch-level tissue evidence. Existing models commonly aggregate patch embeddings directly or convert tissue cues into hard pseudo-labels, which can discard uncertainty at tumor-microenvironment interfaces. We propose a prior-guided WSI survival framework that uses soft histopathologic priors derived from the CONCH vision-language foundation model. Prompt-similarity scores are normalized into patch-level tissue distributions and used to guide probability-weighted tissue-prototype initialization, entropy-weighted prior-consistency learning, and prototype-conditioned graph-context aggregation over a spatial-nearest-neighbor graph. The residual Others class is retained for representation learning but excluded from prognostic prior alignment. In patient-level 5-fold cross-validation on TCGA KIRC, KIRP, LUAD, STAD, and UCEC cohorts, the model achieved C-index values of 0.7307, 0.8153, 0.6375, 0.6744, and 0.7029, respectively, matching or exceeding the strongest baseline in every cohort. Independent CPTAC-LUAD validation yielded a C-index of 0.623, while CAMELYON16 tumor localization achieved an IoU of 0.356. Kaplan-Meier and ablation analyses further supported the contributions of soft priors, entropy weighting, the Others channel, and graph-context aggregation. These results show that retaining patch-level histopathologic uncertainty provides a consistent and interpretable signal for WSI-based survival risk stratification.",
-      "url": "https://doi.org/10.1088/2057-1976/aebfa5",
-      "source": "MED",
-      "doi": "10.1088/2057-1976/aebfa5",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1103,54 +1167,6 @@
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824457",
-      "topic": "AI Embeddings",
-      "title": "Single-cell and immunotoxicogenomic analyses reveal epithelial-immune interactions and candidate hub genes potentially linking DEHP exposure with endometriosis",
-      "authors": "Xie C, Liu Y, Tang S.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824457",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824456",
-      "topic": "AI Embeddings",
-      "title": "Predictive biomarkers for treatment response — the missing link in psoriatic arthritis clinical development",
-      "authors": "Ge L, Lu H.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824456",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824397",
-      "topic": "AI Embeddings",
-      "title": "CASP4 expression tracks fibrosis severity in metabolic dysfunction-associated steatotic liver disease and CASP4-targeting siRNA reduces inflammatory hepatocyte injury",
-      "authors": "Xie Y, Liang F, Gou J, Wang W, Shi M, Wang W.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824397",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
       ]
     },
     {
@@ -2220,22 +2236,6 @@
       "url": "https://doi.org/10.1097/qai.0000000000004003",
       "source": "MED",
       "doi": "10.1097/qai.0000000000004003",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43050029",
-      "topic": "Long-acting PrEP",
-      "title": "The Philadelphia TelePrEP Program: A Clinical-Public Health Partnership for Telehealth PrEP Delivery.",
-      "authors": "Safa H, Nassau T, Brady KA, Spiegel N, Hernandez B, Williams J, Bonett S.",
-      "journal": "",
-      "date": "2026-11-18",
-      "abstract": "Inequities in HIV acquisition and pre-exposure prophylaxis (PrEP) uptake persist in the United States. We present an innovative program that leverages telehealth to increase PrEP access through a unique public health and academic partnership. The Philadelphia TelePrEP Program (PTP) provides free, comprehensive, and accessible PrEP. Patients access the program through a public health sexual wellness website; patients are evaluated via telehealth, labs are completed using at-home testing kits or in-person at a local lab, and both oral and injectable PrEP modalities are prescribed through the program. Uninsured patients are covered through various patient assistance programs. We used patient data from the initial implementation of the PTP from October 2022 to December 2024 to describe the PrEP continuum to assess program reach and engagement by demographic groups. Of 576 unique individuals who scheduled appointments through the PTP website, 474 (82%) attended telehealth visits, 399 (69%) completed lab testing, and 386 (67%) were prescribed PrEP. Most patients who scheduled an appointment were cisgender men (85%), aged 18-34 (71%), and identified as non-Hispanic White (38%) or non-Hispanic Black (26%). Significant disparities in PrEP uptake emerged by gender (cisgender women: 39% vs. men: 70%), race/ethnicity (Black: 59% vs. White: 75%), and HIV risk group (MSM: 80% vs. heterosexual: 59%). The PTP successfully implemented a telehealth model for PrEP delivery, reaching a diverse cohort of Philadelphians. However, significant challenges to expanding access to telePrEP and PrEP more broadly remain, including lower rates of PrEP prescription for Black and Hispanic/Latine populations as well as cisgender women in the program.",
-      "url": "https://doi.org/10.1007/s10461-026-05321-0",
-      "source": "MED",
-      "doi": "10.1007/s10461-026-05321-0",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
