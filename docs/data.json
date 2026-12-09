@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:00:10.025197+00:00",
+  "updated": "2026-12-09T13:19:21.484093+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -434,6 +434,86 @@
       ]
     },
     {
+      "id": "PPR:PPR1387970",
+      "topic": "AI Embeddings",
+      "title": "Longitudinal AI-ECG for Monitoring Response to Intensive Blood Pressure Control: a Secondary Analysis of Two Randomized Clinical Trials",
+      "authors": "Elchouemi M, Batinica B, Rao G, Dhingra LS, Velazquez EJ, Khera R, Oikonomou EK.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Importance: Artificial intelligence-enabled electrocardiography (AI-ECG) can detect structural heart disease (SHD), but whether AI-ECG phenotypes respond to treatment and whether longitudinal changes carry prognostic information remain uncertain. <h4>Objective:</h4> To evaluate an AI-ECG SHD score as a prognostic, treatment-responsive, and treatment-predictive biomarker in trials of intensive-vs-standard systolic blood pressure (SBP) control. Design, Setting, and Participants: Post hoc secondary analysis of 2 randomized clinical trials: SPRINT and ACCORD-BP. Participants with an available baseline 12-lead ECG were included (9,320 from SPRINT and 4,676 from ACCORD-BP). Follow-up was censored at 5 years. Analyses were conducted in September-October 2026. Interventions: Intensive (SBP target <120 mm Hg) vs standard (SBP target <140 mm Hg) SBP control. Main Outcomes and Measures: An AI-ECG SHD score was derived from a pretrained ECG foundation model using cosine similarity to external reference ECG embeddings from patients with-vs-without moderate or greater SHD. The primary outcome was major adverse cardiovascular events (MACE), comprising myocardial infarction, stroke, heart failure, or cardiovascular death. Analyses evaluated baseline prognostic associations, heterogeneity of treatment benefit, longitudinal score response to randomized treatment, and associations between early score changes and subsequent MACE. <h4>Results:</h4> Among 13,996 participants (mean age, 66.2 years; 5,540 women [39.6%]), each SD higher baseline AI-ECG SHD score was associated with MACE in SPRINT (hazard ratio [HR], 1.41; 95% CI, 1.30-1.52) and ACCORD-BP (HR, 1.44; 95% CI, 1.34-1.56). The relative benefit of intensive SBP control did not differ significantly by baseline score (P-for-interaction = 0.60 and 0.38, respectively). At 4 years, the SHD score was 0.14 SD lower with intensive vs standard treatment in both trials (P<0.001). Among participants event-free at the year-2 ECG, a score increase greater than 0.5 SD was associated with subsequent MACE compared with a stable score (SPRINT: HR, 2.29; 95% CI, 1.64-3.20; ACCORD-BP: HR, 1.43; 95% CI, 1.05-1.94). Conclusions and Relevance: In 2 randomized trials, an AI-ECG SHD score was associated with cardiovascular risk, responded to intensive SBP control, and longitudinal changes were associated with subsequent cardiovascular events independently of baseline scores. These findings support further investigation of serial AI-ECG as a scalable cardiovascular monitoring biomarker in prevention.",
+      "url": "https://doi.org/10.64898/2026.12.05.26369604",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.05.26369604",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1387792",
+      "topic": "AI Embeddings",
+      "title": "PoSeViT-X: Explainable Multimodal Vision Transformer for AI-Assisted Yoga Pose Assessment and Corrective Feedback",
+      "authors": "Vanitha G, Inturi S, Rajeswari R, B I.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "<title>Abstract</title>  <p>  Yoga has gradually evolved from meditative exercise to one of the most popular physical exercise regimes. With online platforms becoming the dominant mode of instruction for millions of Do-It-Yourself yogis, there is a clear need for postural correctness in terms of biomechanics for safe practice. Traditional AI-based posture assessment systems have relied heavily on fixed angular thresholding of skeleton key points, which are calculated from human body measurements a simple yet effective approach that works effectively for basic postures in controlled environments but fails in the face of the diversity of human body proportions, potential self-occlusion and subtle pose variations. We present  <bold>PoSeViT-X</bold>  , a posture assessment framework that integrates three closely coupled components: the MediaPipe BlazePose landmark extractor to represent the body pose as a structured geometry, a fine-tuned Vision Transformer (ViT-B/16) that jointly reasons over the appearance and geometry of the skeleton to classify postures, and a dual layer of explainability Grad-CAM attention saliency and Local Interpretable Model-agnostic Explanations (LIME) feature attribution to produce practitioner-understandable feedback. The methodological contribution of the framework is not any individual component, BlazePose, ViT, Grad-CAM, and LIME are all well-established methods it is the combination of these components, in which 196 image-patch embeddings and 33 explicit per-landmark tokens are concatenated prior to the first transformer block, such that each attention head in each transformer layer is provided access to both modalities, and a Corrective Feedback Decoder that takes the model's own Grad-CAM/LIME attribution scores (not a separate downstream heuristic) and serves to generate natural-language correction text, making the explanation mechanism a load-bearing element of the framework rather than a post-hoc add-on. The framework is designed to be evaluated on three different datasets: the hierarchical Yoga-82 benchmark, an in-the-wild Kaggle yoga corpus and YogaLab-1K dataset.  </p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-11731573/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-11731573/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1387482",
+      "topic": "AI Embeddings",
+      "title": "Agentic Artificial Intelligence for Cattle Disease Detection: A Review of Methods, Systems and Deployment Challenges",
+      "authors": "Simon¹ K, Sadiq¹ BO, Eltahir¹ HA, Adabara¹ I, Allan¹ N.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "<title>Abstract</title>  <p>Early cattle-disease detection in resource-constrained production systems is a coupled perception, reasoning and service-delivery problem. Recent artificial intelligence (AI) research offers relevant capabilities through computer vision, multimodal representation learning, time-series modelling, retrieval-augmented generation, tool-using large language models and multi-agent orchestration. This scoping review maps these AI capabilities and their reported or proposed use in cattle-health screening, livestock monitoring and veterinary decision support, with particular attention to low-resource deployment. The review was informed by searches reported for Scopus, Web of Science, PubMed, IEEE Xplore and Google Scholar with the publication window requiring confirmation against the original search logs; aggregate screening figures retained in the source materials indicate 69 included sources, although database-level exports and full screening records were unavailable for independent audit. We distinguish direct cattle-disease evidence from adjacent livestock-welfare evidence and conceptual architectures. The synthesis examines (1) the technical foundations of agentic AI, (2) perception and multimodal fusion, (3) planning, memory, retrieval and tool use, (4) edge, cloud and federated deployment, and (5) uncertainty, explainability, safety and veterinary governance. Current examples demonstrate architectural feasibility, but the evidence does not establish that agentic systems improve diagnostic accuracy, referral completion or animal-health outcomes in prospective smallholder deployments. We propose a capability–constraint–evaluation framework linking AI mechanisms to operational requirements and measurable outcomes. The central research priority is therefore rigorous end-to-end evaluation under realistic connectivity, cost, data-quality and veterinary-service constraints, rather than increasing agent complexity in isolation.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-11875761/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-11875761/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1387007",
+      "topic": "AI Embeddings",
+      "title": "Darkdep: A Python Package for Predicting Cancer Gene Dependencies in the Understudied Human Proteome Using Protein Language Models and Paralog Buffering",
+      "authors": "Tobin R.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Genome-wide CRISPR-Cas9 screens such as the Cancer Dependency Map (DepMap) have mapped cancer vulnerabilities across more than 1,000 cell lines, yet poorly characterized human genes (Pharos Tdark) remain underrepresented in both screening libraries and predictive models. Reconciling 19,300 approved human protein-coding genes across HGNC, Pharos, and DepMap 24Q4 showed that 18.8% of Tdark genes lack CRISPR screening data, compared with 2.3% of clinical (Tclin) and chemical (Tchem) targets. Predictive models built on curated interaction networks also degrade on dark genes because literature-derived graphs are sparse outside well-studied biology, while standard random gene splits mask homology leakage by placing 37.1% of test genes in the same ≥30% sequence-identity cluster as training genes. Under a 5-fold MMseqs2 30% homology split, a curated STRING protein-protein interaction baseline fell from 0.805 AUROC on Tclin selective dependencies to 0.585 on Tdark. We developed darkdep, an open-source Python package that combines ESM-2 protein language model embeddings with expression-based paralog-buffering features without curated networks or pathway databases. On Tdark selective essentiality, darkdep reached 0.738 AUROC (+0.153 over STRING, p < 0.0005; +0.066 over expression alone, p < 0.0005) and generalized across 24 tumor lineages to 0.862 AUROC (0.863 under double cold-start on unseen protein clusters and unseen tumor types). Ablations showed that annotation-free paralog buffering accounts for most of the AUROC recovery over curated networks and expression alone, whereas ESM-2 embeddings yield modest global AUROC gains alongside stronger top-of-list precision on independent CRISPR data. Without retraining, out-of-fold DepMap predictions transferred cleanly to Wellcome Sanger Project Score CRISPR screens on Tdark (0.748 vs. 0.688 for STRING, p < 0.0005; +0.063 AUPRC over sequence-paralog buffering, p < 0.0005), whereas cross-modality transfer to DEMETER2 RNAi was weak and statistically indistinguishable across models (0.546–0.575 AUROC). Extrapolating to 795 unscreened Tdark genes yielded computational dependency candidates whose top decile showed stronger germline constraint in gnomAD v4.1 (median LOEUF 1.078 vs. 1.422, p = 1.45 × 10-3; Spearman ρ = 0.121), highlighting unscreened microproteins (C11orf98, SMIM26) and duplicated paralogs (EIF3CL, CCZ1B, ZNG1E) for experimental follow-up. Code is available at https://github.com/ryan-tobin/darkdep.",
+      "url": "https://doi.org/10.20944/preprints202612.0777.v1",
+      "source": "PPR",
+      "doi": "10.20944/preprints202612.0777.v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1386983",
+      "topic": "AI Embeddings",
+      "title": "From Sleep Regulation to Learned Representations: A Critical Review of Sleep Dynamics and Foundation Models",
+      "authors": "Tse CH.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Sleep has long been described by mathematical models of homeostatic and circadian regulation, while foundation models trained on polysomnography now produce embeddings that predict sleep stages and future disease. This review brings the two literatures together around one question: when can a learned sleep state be treated as a measurement of the sleep process rather than a summary of how recordings are scored? We first review regulation models, grouped by what they predict and by their position in time and causal order: timing models of homeostatic pressure and circadian phase, with their molecular and genetic correlates; circuit models of switching between wake, NREM and REM sleep; and EEG-generating models of slow waves and spindles. We then review how sleep is observed, distinguishing recorded signals, hand-crafted features, human annotation and independent physiological measurement, and survey supervised and self-supervised sleep encoders, noting where labels re-enter through readout, evaluation and 30-s epoching. Drawing on the regulation literature, we treat the recording as a measurement of a hidden regulatory state and the encoder as an observer, so that the question becomes which layers an embedding can make observable at a given timescale. We next examine recent work that forecasts sleep trajectories or fits effective stochastic laws to learned coordinates. Finally, we synthesize the tests used across these studies into a validation framework that pairs each claim, from predictive utility to mechanistic constraint, with a comparison that could fail. We do not benchmark architectures or evaluate clinical deployment. The review is intended for biological physicists and sleep modelers assessing when a learned sleep state is evidence about regulation.",
+      "url": "https://doi.org/10.20944/preprints202612.0801.v1",
+      "source": "PPR",
+      "doi": "10.20944/preprints202612.0801.v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43152715",
       "topic": "AI Embeddings",
       "title": "The community specialist practitioner district nurse's role in recognising peripheral arterial disease and optimising leg ulcer care.",
@@ -722,6 +802,22 @@
       ]
     },
     {
+      "id": "MED:43141616",
+      "topic": "AI Embeddings",
+      "title": "High Burden of Anxiety and Depression Among Adults With Cancer in Bangladesh: Hospital-Based Cross-Sectional Study.",
+      "authors": "Nayem N, Nishan MNH, Bari MN.",
+      "journal": "",
+      "date": "2026-12-04",
+      "abstract": "<h4>Background and aims</h4>Psychological morbidity is underaddressed in cancer care. In Bangladesh, evidence on anxiety and depression among adults with cancer is sparse and fragmented. This study aimed to estimate the prevalence of elevated anxiety and depression screening scores, and to identify sociodemographic, clinical, and psychosocial correlates.<h4>Methods</h4>In this cross-sectional study, 549 adults with cancer were recruited consecutively from 2 tertiary hospitals in Dhaka during December 2024-February 2025. The Hospital Anxiety and Depression Scale (HADS) was administered in Bangla, with abnormal scores defined as ≥ 11 on either subscale. Multivariable modified Poisson regression with robust variance was used to estimate adjusted prevalence ratios (aPR)s and 95% confidence intervals (CIs). Adjusted marginal probabilities were calculated to describe adjusted predicted prevalence.<h4>Results</h4>Anxiety scores ≥ 11 were present in 69.8% (95% CI 66.0-73.0) and depression scores ≥ 11 in 60.7% (56.0-65.0) of participants. Depression prevalence was higher in private than government hospitals (aPR 1.19, 95% CI 1.03-1.36), with corresponding adjusted predicted prevalences of 0.67 versus 0.57. Each additional decade of age was associated with 13% higher depression-screening prevalence (aPR 1.13, 95% CI 1.07-1.20), and men had lower anxiety prevalence than women (aPR 0.89, 95% CI 0.80-0.98). Absence of financial strain was associated with lower prevalence of anxiety (aPR 0.44, 95% CI 0.28-0.68) and depression (aPR 0.67, 95% CI 0.46-0.97), while severe strain was associated with higher depression prevalence (aPR 1.21, 95% CI 1.06-1.38). Prior mental-health service use was associated with lower prevalence of both screening outcomes (anxiety: aPR 0.66; depression: aPR 0.64; both <i>p</i> < 0.001).<h4>Conclusion</h4>Elevated anxiety and depression screening scores are common among Bangladeshi adults with cancer and are strongly patterned by financial strain, gender, age, and prior mental-health exposure. Integrating routine screening, financial protection, and scalable psychosocial interventions into oncology services is essential to achieving equitable cancer care.",
+      "url": "https://doi.org/10.1002/hsr2.73637",
+      "source": "MED",
+      "doi": "10.1002/hsr2.73637",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43140834",
       "topic": "AI Embeddings",
       "title": "Interpretable Drug Response Prediction via Integrating Cellular Multi-Omics and Drug Structures.",
@@ -786,6 +882,38 @@
       ]
     },
     {
+      "id": "MED:43138407",
+      "topic": "AI Embeddings",
+      "title": "Single-cell and bulk transcriptomics reveal immune-telomere biomarkers in colorectal cancer.",
+      "authors": "Liang N, Ding J, Feng Y, Wei J, Wang Z, Zheng F, Du Y, Gao G, Wei X, Shen Z.",
+      "journal": "",
+      "date": "2026-12-04",
+      "abstract": "<h4>Background</h4>Colorectal cancer (CRC) is one of the most common cancers worldwide. The long telomere subgroup plays an important role in regulating cancer cell proliferation. In this study, we identified telomere-associated immune-related biomarkers in CRC, constructed a prognostic risk model based on these biomarkers, and elucidated their molecular mechanisms through integrated multi-omics analyses.<h4>Methods</h4>We collected transcriptomic data from publicly accessible databases. Biomarkers were identified by differential and regression analyses. Using a risk model, CRC patients were categorized into either a high or low risk group (HRG/LRG) based on their risk score. Functional enrichment, immune microenvironment analysis, and drug sensitivity analysis were conducted to identify the molecular mechanisms associated with CRC. Single-cell analysis was done to examine biomarker expression and to identify key cells. Finally, validation was conducted using clinical samples.<h4>Results</h4>Following multiple rounds of selection, we identified CCNA2, CHEK1, BRCA1, SNAI1, TERT, PLCB4, and PLCG2. The risk model categorized CRC patients into an HRG and LRG, with HRG patients exhibiting a poor prognosis. HRG and LRG were closely linked to the propanoate metabolism pathway. The two groups showed differences in 22 immune cells, including activated B cells (adj. p < 0.05). Of 168 drugs examined, the half-maximal inhibitory concentration (IC50) values varied markedly between the HRG and LRG; in particular, pyrimethamine (p < 0.05). In addition, nine cell types were annotated. T cells differentially expressed PLCG2, CCNA2, and CHEK1, and were considered key cells in the scRNA-seq dataset. RT-qPCR revealed that the expression patterns of all seven biomarkers matched the bioinformatic predictions.<h4>Conclusion</h4>CCNA2, CHEK1, BRCA1, SNAI1, TERT, PLCB4, and PLCG2 are associated with immune cell-related telomere-associated genes in CRC, which provide a foundation for targeted therapy in CRC.",
+      "url": "https://doi.org/10.1371/journal.pone.0361183",
+      "source": "MED",
+      "doi": "10.1371/journal.pone.0361183",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43138385",
+      "topic": "AI Embeddings",
+      "title": "HIV viral non-suppression and drug resistance among persons who inject drugs on dolutegravir antiretroviral therapy in Kenya.",
+      "authors": "Mbogo LW, Boyce CL, Sambai B, Hawes SE, Guthrie BL, Sinkele W, Kimani D, Adhanja V, Chohan BH, Smith RA, Monroe-Wise A, Gitau E, Masyuko S, Marconi VC, Gottlieb GS, Drain PK, Frenkel LM, Farquhar C.",
+      "journal": "",
+      "date": "2026-12-04",
+      "abstract": "Maintaining viral suppression among people who inject drugs (PWID) living with HIV in sub-Saharan Africa remains critical to minimize drug resistance for dolutegravir (DTG)-based regimens. We evaluated PWID taking DTG to assess longitudinal rates of viral non-suppression and emergence of drug resistance mutations in Kenya.We enrolled Kenyan PWID who had transitioned from an efavirenz (EFV) based regimen to tenofovir+lamivudine+DTG (TLD) ≥6 months, and measured plasma HIV RNA viral load (VL) every 6 months for 2 years. We used univariable Cox proportional hazards to assess longitudinal risk for viremia (VL > 200 copies/ml). Plasma from viremias were genotyped for HIV drug resistance (defined by Stanford HIV Drug Resistance Database) using PacBio sequencing. Minority variants in individual's HIV quasispecies were quantified. Among 250 participants, 125 were receiving methadone, 199 (79.6%) reported heroin use, 70% were male, and median age was 39 years. Among 250 participants, 194 (77.6%) completed all five study visits, 41 (16.4%) were lost to follow-up, and 15 (6.0%) died. Of the 194, 118 (60.8%) participants were consistently virally suppressed, 27 (13.9%) viremic at least once during follow-up, 39 (20.1%) intermittently suppressed, 5 (2.5%) suppressed only once, and 5 (2.5%) consistently viremic. Living in an improvised shelter or outdoors was significantly associated with a higher risk of viremia (HR = 4.35, 95% CI: 1.52-12.53), p = 0.006). Ninety-three viremic participants had drug resistance genotyping. Major resistance mutations (defined by Stanford) were prevalent to NNRTI (37-41% across visits), but not prevalent to tenofovir (4.3%), lamivudine (7.5%), and DTG (1%). Notably, DTG mutationS153F, appeared infrequent in individual's quasispecies (1%). Among PWID living with HIV on TLD in Kenya, one-third had intermittent or sustained viral non-suppression across two years of follow-up. While NNRTI resistance was common, DTG resistance mutations were rare. Improving viral suppression among PWID living with HIV will reduce transmission risks and improve clinical outcomes.",
+      "url": "https://doi.org/10.1371/journal.pgph.0006111",
+      "source": "MED",
+      "doi": "10.1371/journal.pgph.0006111",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43138112",
       "topic": "AI Embeddings",
       "title": "DeepRL: Learning Hierarchical Language Representation for Enhancing Drug Discovery.",
@@ -796,6 +924,22 @@
       "url": "https://doi.org/10.1109/jbhi.2026.3760356",
       "source": "MED",
       "doi": "10.1109/jbhi.2026.3760356",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43137629",
+      "topic": "AI Embeddings",
+      "title": "Vagal cholinergic signaling regulates encephalitogenic Th17 cell distribution.",
+      "authors": "Miyamoto K, Sunaga S, Suzuki S, Kohinata Y, Teratani T, Suzuki T, Fukasawa N, Inoue M, Inoue T, Tanaka KF, Kanai T, Sujino T.",
+      "journal": "",
+      "date": "2026-12-04",
+      "abstract": "The gut-brain axis coordinates neural and immune signals across organs, but how vagal cholinergic signaling influences autoimmune neuroinflammation remains unclear. Here, we investigated vagal efferent signaling in the tissue distribution of encephalitogenic Th17 cells during experimental autoimmune encephalomyelitis (EAE). Subdiaphragmatic vagotomy reduced disease severity and increased accumulation of myelin-specific CXCR6+ Th17 cells in the small intestine (SI), accompanied by reduced numbers of these cells in the spinal cord. Vagotomy increased intestinal CXCL16 expression, predominantly in macrophages, and CXCL16 blockade reversed the protective effect of vagotomy. Cholinergic stimulation suppressed macrophage CXCL16 through α7 nicotinic acetylcholine receptor (α7nAChR) signaling. Consistent with a modulatory role for this pathway, chemogenetic activation of vagal cholinergic neurons exacerbated EAE, whereas their depletion attenuated disease. However, myeloid α7nAChR was dispensable for baseline EAE, indicating context-dependent cholinergic regulation. Thus, vagal cholinergic signaling modulates intestinal immune cell localization and tissue distribution of encephalitogenic Th17 cells during central nervous system autoimmunity.",
+      "url": "https://doi.org/10.1084/jem.20251149",
+      "source": "MED",
+      "doi": "10.1084/jem.20251149",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -834,6 +978,22 @@
       ]
     },
     {
+      "id": "MED:43133299",
+      "topic": "AI Embeddings",
+      "title": "Occupational therapy assessment practice in German palliative care: a qualitative focus group study.",
+      "authors": "Bodinger S, Lemhöfer C, Wedding U, Gebel C.",
+      "journal": "",
+      "date": "2026-12-04",
+      "abstract": "<h4>Background</h4>Occupational therapists support people receiving palliative care in maintaining activity and participation in daily life despite progressive illness. However, current assessment practice in German specialised palliative care has, to our knowledge, not yet been investigated from an occupational therapy perspective. This study aimed to explore current assessment practice, barriers to the use of standardised instruments, and requirements for a future palliative-specific assessment from the perspective of occupational therapists.<h4>Methods</h4>In a qualitative descriptive study, two online focus groups with occupational therapists working in German palliative care (n = 9; analytic dataset n = 8) were conducted. Data were analysed using structured qualitative content analysis with a combined deductive-inductive approach.<h4>Results</h4>Occupational therapists did not routinely use standardised instruments, whether generic or occupational therapy-specific. They relied on informal assessment through conversation and observation. Participants attributed this practice less to a lack of competence than to a mismatch between available instruments and the clinical conditions of palliative care. They described the need for a flexible and practicable assessment approach that accounts for patients' fluctuating condition, captures functional abilities and the personal meaning of daily activities, and supports collaborative goal setting with patients and families.<h4>Conclusions</h4>Informal assessment through conversation and observation is a legitimate and necessary component of occupational therapy practice in palliative care. Future assessment development may benefit from a two-level approach: first, integrating occupation-related aspects into existing interprofessional palliative care assessments, and second, developing a dedicated occupational therapy assessment that captures the specific dimensions of occupational therapy practice. Such an approach could strengthen both clinical decision-making and the visibility of occupational therapy within palliative care.",
+      "url": "https://doi.org/10.1186/s12904-026-02458-6",
+      "source": "MED",
+      "doi": "10.1186/s12904-026-02458-6",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43132098",
       "topic": "AI Embeddings",
       "title": "The INITIATE trial : protocol for the process evaluation of a randomized trial of increased mobility in hospital after hip fraction.",
@@ -853,7 +1013,7 @@
       "id": "PPR:PPR1385933",
       "topic": "AI Embeddings",
       "title": "Graph-Level Embedding of Tumor-Specific Networks Groups Mutationally Diverse Tumors",
-      "authors": "Duran II, Hatipoglu L, Tuncbag N.",
+      "authors": "Duran İİ, Hatipoglu L, Tuncbag N.",
       "journal": "",
       "date": "2026-12-04",
       "abstract": "Tumors with heterogeneous mutation profiles can perturb similar pathways, presenting a challenge for patient stratification. Existing network-based approaches typically represent tumors as feature vectors over a shared reference network, while direct comparisons of tumor-specific networks are constrained by limited overlap in their constituent proteins and interactions. Here, we introduce a framework that compares tumor-specific networks through graph-level embeddings. Tumor-specific networks are reconstructed using random walk with restart and a degree-preserving null-model to account for the influence of interactome topology on network propagation scores. Graph-level representations are learned using InfoGraph, and clustering solutions are selected through multi-objective Pareto optimization. We applied our framework to 373 glioblastoma tumors from TCGA, selected because of their extensive intertumoral heterogeneity. The learned embeddings preserved tumor identity, successfully retrieving the original network for every structurally perturbed network in a held-out test set. Despite the absence of clinical information during modelling, the identified tumor subgroups exhibited differences in overall survival, with one subgroup displaying substantially longer median survival (26 months versus 8-12 months). Network proximity analysis further revealed subgroup-specific therapeutic candidates and potential drug combinations. By shifting the unit of comparison to graph-level representations of tumor-specific networks, our framework offers a new approach to resolving intertumoral heterogeneity.",
@@ -986,166 +1146,6 @@
       "date": "2026-12-03",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13824397",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824409",
-      "topic": "AI Embeddings",
-      "title": "Targeting the ZNF83–WISP2 Axis Overcomes Metastasis and Immunotherapy Resistance in Renal Cell Carcinoma",
-      "authors": "Lyu Z, Tuo Z, Xu Y, Chen X, Yu Z, Xu Z, Zhang Y, Lin Y, Zhang Y, Zhang X, Liu B, Wang J, Zhang D, Zhang Q, Feng D.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824409",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824133",
-      "topic": "AI Embeddings",
-      "title": "High NGFR expression predicts poor prognosis of gastric cancer patients and remodels tumor immune microenvironment via promoting Th2 polarization",
-      "authors": "Shen C, Liu M, Wang L.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824133",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824144",
-      "topic": "AI Embeddings",
-      "title": "Influence of density-modulus relationships on the predicted biomechanical response of subject-specific mandibular finite element models: comparative analysis with experimental test data",
-      "authors": "Becker A, Thiele D, Soodmand I, Jabs C, Hembus J, Dau M, Bader R, Kebbach M, Sass J.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824144",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824147",
-      "topic": "AI Embeddings",
-      "title": "Bulk and single-cell transcriptomic profiling of paediatric PBMC reveals an MHC-II-associated seven-gene signature distinguishing two putative molecular subgroups of childhood asthma",
-      "authors": "Zheng K, Ma R, Zhang Y.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824147",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824158",
-      "topic": "AI Embeddings",
-      "title": "Molecular hydrogen attenuates experimental osteoarthritis and involves SNIP1-dependent suppression of p65 phosphorylation in vitro",
-      "authors": "Li Y, Mu B, Yan W, Fan Z, Wang R, Guo W, Duan X, Jia Q, Chen Y.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824158",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824131",
-      "topic": "AI Embeddings",
-      "title": "Children's perceptions of their caregiving system and complex challenges in a Ugandan refugee settlement: a qualitative secondary analysis",
-      "authors": "Cohen F, Hermosilla S, Nywevu L, Kajungu R, Obalim G, Onyango Mangen P, Stark L.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824131",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824159",
-      "topic": "AI Embeddings",
-      "title": "Multimodal radiopathomics for predicting immunotherapy response and prognosis in advanced non-small cell lung cancer",
-      "authors": "Liu B, Peng J, Xu M, Mao W, Xu W, Wu J, Zhou L, Feng Y, Zhang X, Hua H, Xu Y, Wang W, Lai L, Yang H, Tu J.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824159",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824167",
-      "topic": "AI Embeddings",
-      "title": "Digital fatigue and emotional exhaustion among university students: a conservation of resources perspective with cognitive reappraisal as mediator",
-      "authors": "Wang J, Gao L, Wang W.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824167",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824136",
-      "topic": "AI Embeddings",
-      "title": "Graph-to-text counterfactual verification for interpretable emotion recognition in conversation",
-      "authors": "Liu J, Jin S, Deng Z, Zhang X, Xu Z.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824136",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13824135",
-      "topic": "AI Embeddings",
-      "title": "School health services in Austria, Germany, and Switzerland: a comparative analysis of structure, responsibilities, and organization using the Primary Care Monitor",
-      "authors": "Spary-Kainz U, Plotho L, Berger N, Posch N, Radl-Karimi C, Granitzer H, Steinboeck M, Siebenhofer A.",
-      "journal": "",
-      "date": "2026-12-03",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13824135",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
