@@ -234,9 +234,12 @@
     "AI Embeddings|MED:43139091",
     "AI Embeddings|MED:43139270",
     "AI Embeddings|MED:43139273",
+    "AI Embeddings|MED:43140322",
     "AI Embeddings|MED:43140834",
     "AI Embeddings|MED:43141616",
+    "AI Embeddings|MED:43142745",
     "AI Embeddings|MED:43142968",
+    "AI Embeddings|MED:43144942",
     "AI Embeddings|MED:43145008",
     "AI Embeddings|MED:43145593",
     "AI Embeddings|MED:43146702",
@@ -555,6 +558,8 @@
     "AI Embeddings|PPR:PPR1387482",
     "AI Embeddings|PPR:PPR1387792",
     "AI Embeddings|PPR:PPR1387970",
+    "AI Embeddings|PPR:PPR1388319",
+    "AI Embeddings|PPR:PPR1389035",
     "Long-acting PrEP|MED:41672775",
     "Long-acting PrEP|MED:41876220",
     "Long-acting PrEP|MED:42664952",
@@ -668,8 +673,11 @@
     "Long-acting PrEP|MED:43131404",
     "Long-acting PrEP|MED:43133087",
     "Long-acting PrEP|MED:43135794",
+    "Long-acting PrEP|MED:43137688",
     "Long-acting PrEP|MED:43137902",
     "Long-acting PrEP|MED:43139726",
+    "Long-acting PrEP|MED:43140432",
+    "Long-acting PrEP|MED:43143555",
     "Long-acting PrEP|MED:43150639",
     "Long-acting PrEP|MED:43152017",
     "Long-acting PrEP|MED:43153058",
@@ -733,5 +741,5 @@
     "Long-acting PrEP|PPR:PPR1367669",
     "Long-acting PrEP|PPR:PPR1371321"
   ],
-  "updated": "2026-12-10T01:17:05.840954+00:00"
+  "updated": "2026-12-10T07:37:58.429657+00:00"
 }

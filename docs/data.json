@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:17:05.840954+00:00",
+  "updated": "2026-12-10T07:37:58.429657+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -108,6 +108,54 @@
       "url": "https://doi.org/10.1111/nicc.70775",
       "source": "MED",
       "doi": "10.1111/nicc.70775",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43144942",
+      "topic": "AI Embeddings",
+      "title": "Bridging the Implementation Gap: A Comparative Analysis of National Guidance on Drowning Prevention, Climate and Disaster Risk and International Student Safety in Australia.",
+      "authors": "Derainne EF, Peden AE, Rutherford S, Franklin RC.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Issue addressed</h4>International students are a population at elevated risk of drowning in Australia, including during disasters. This study examines the extent to which selected Australian national guidance documents support implementation of the priorities established in the Australian Water Safety Strategy (AWSS 2030) for preventing drowning among international students.<h4>Methods</h4>A qualitative comparative analysis was undertaken of four national guidance documents spanning drowning prevention, international education, disaster risk reduction and climate adaptation. The documents were deductively analysed using eight analytical domains derived from the Intersectionality-Based Policy Analysis (IBPA) Framework, informed by the Progress-Plus equity framework.<h4>Results</h4>The AWSS 2030 was the only guidance document to explicitly recognise international students as a priority population for drowning prevention; the others addressed complementary policy areas (e.g., climate adaptation and disaster risk) but did not directly connect international students with drowning prevention. Across all four guidance documents, interventions were predominantly universal, equity considerations were broadly framed and limited integration was evident between domains of water safety, international education, disaster risk reduction or climate adaptation. Responsibility for implementation of protective factors for international students remains fragmented across guidance documents.<h4>Conclusions</h4>Findings suggest the AWSS 2030 provides a clear policy mandate for action, but its priorities are not yet translated into the national international education, disaster risk reduction and climate adaptation guidance documents needed to implement prevention. SO WHAT?: International student drowning prevention should be explicitly embedded within Australia's international education, disaster risk reduction, climate adaptation and water safety guidance, with stronger cross-sector coordination to translate AWSS 2030 priorities into action.",
+      "url": "https://doi.org/10.1002/hpja.70276",
+      "source": "MED",
+      "doi": "10.1002/hpja.70276",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43142745",
+      "topic": "AI Embeddings",
+      "title": "Longitudinal SARS-CoV-2 Antibody Kinetics in Healthcare Workers: A Systematic Review and Prospective Cohort Study in the Pre-Vaccination Era.",
+      "authors": "Van Nedervelde E, De Cock D, Vancutsem E, De Geyter D, Van Laere S, Pazmino S, Aerts JL, Laeremans T, Allard SD.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "The durability of SARS-CoV-2-specific antibody responses following natural infection remains central to understanding immunity and informing seroepidemiologic strategies. We conducted a systematic literature review (SLR) of longitudinal studies assessing SARS-CoV-2 antibody kinetics in healthcare workers (HCWs) and analysed original prospective antibody data from a cohort of HCWs at Universitair Ziekenhuis (UZ) Brussel, followed from early 2020 through the pre-vaccination period. Quantitative measurements of anti-nucleocapsid IgG, anti-spike IgG, and neutralising antibodies were assessed across repeated timepoints. Forty-five publications reporting longitudinal antibody kinetics were included in the SLR. Across both the literature and the UZ Brussel cohort, a consistent hierarchy of antibody durability was observed. Anti-nucleocapsid IgG declined rapidly over time, with levels approaching the assay positivity threshold within months. Anti-spike IgG showed a more gradual decline, while neutralising antibody activity remained relatively stable. In the UZ Brussel cohort, longitudinal mixed-effects modelling confirmed significant exponential declines in both anti-nucleocapsid and anti-spike IgG. Notably, neutralising activity remained comparatively stable during later follow-up (8 months after first detected positivity), despite declining binding antibody titres. Fever at the time of infection was associated with higher anti-spike IgG levels. SARS-CoV-2 antibody responses following natural infection show distinct kinetic patterns, with rapid waning of anti-nucleocapsid IgG, more durable anti-spike IgG responses, and preserved neutralising activity. These findings have implications for serological surveillance and interpretation of infection-induced immunity in the pre-vaccination era.",
+      "url": "https://doi.org/10.1002/rmv.70234",
+      "source": "MED",
+      "doi": "10.1002/rmv.70234",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43140322",
+      "topic": "AI Embeddings",
+      "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
+      "authors": "Tap SC, de Leeuw K, Venema SD, Schellekens AFA, Schoevers RA, Spoelstra SK.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Introduction</h4>Psychedelic-assisted therapy (PAT) is increasingly investigated for substance use disorders (SUD), though evidence remains preliminary. Addiction care professionals, who would deliver such treatment, have not been studied as a distinct group and existing research is almost exclusively from the United States and United Kingdom. This study estimated their attitudes towards PAT, the correlates of these attitudes and reasons for openness and hesitancy.<h4>Methods</h4>Convergent parallel mixed-methods design in the Dutch addiction care setting, April-June 2025. An online survey (n = 199; 67.3% female; mean age 41.7 years) assessed attitudes towards PAT, familiarity with eight compounds, perceived support, knowledge, risk confidence and evidence strength, analysed by ordinary least squares regression with multiple imputation. Semi-structured interviews (n = 15) were analysed thematically.<h4>Results</h4>Professionals reported moderately positive attitudes (M = 3.81, SD = 0.85) alongside low self-rated knowledge (M = 2.28, SD = 1.12). Psilocybin and MDMA were rated most promising. The model explained 68% of the variance; attitudes were most strongly associated with confidence in managing risks, personal psychedelic experience and perceived organisational support. Interviews yielded four themes: openness despite limited knowledge; risks for a vulnerable population; preconditions for safe delivery and the perceived paradox of treating SUDs with psychoactive substances.<h4>Discussion and conclusions</h4>Dutch addiction care professionals are cautiously open to PAT for SUDs, tempered by concerns about safety, limited knowledge and patient selection. Risk confidence, organisational support and knowledge are modifiable. Professionals made implementation conditional on stronger trial evidence, standardised training, clinical guidelines and clearly defined eligibility criteria.",
+      "url": "https://doi.org/10.1111/dar.70311",
+      "source": "MED",
+      "doi": "10.1111/dar.70311",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -674,6 +722,22 @@
       ]
     },
     {
+      "id": "PPR:PPR1389035",
+      "topic": "AI Embeddings",
+      "title": "Do protein-level feature inputs improve post-translational modification prediction?",
+      "authors": "Li J, Yu J.",
+      "journal": "",
+      "date": "2026-12-09",
+      "abstract": "Machine-learning based algorithms can predict whether a protein residue would undergo a posttranslational modification (PTM) in cells, by modeling the problem as a binary classification over the local peptide sequences surrounding the candidate sites. Predictors with better accuracy are continuously sought after due to the importance of PTM in translational applications, and the high cost of experimental evaluations. Here we explore whether and how much the addition of protein-level feature inputs, e.g., a protein language model embedding, such as ESM-2, in addition to local peptide sequences, would improve the predictor quality. The question is complicated by the subtle interactions between the proteinlevel features and the so-called \"donor rule\" - how one would sample the negative examples for model training. We show that restrictive donor rules, which are thought to enhance the quality of the training data by ensuring the negative examples are of a high confidence, are in fact harmful for model building in this case, because the rules entice the model to learn an incorrect relationship between the annotation depth and the propensity of PTMs at a per-protein level. Instead, we found that the optimal training protocol should employ an unrestrictive donor rule, in which case the protein-level features consistently improved the trained model in all tasks we evaluated and on both human and murine proteomes.",
+      "url": "https://doi.org/10.64898/2026.12.06.770618",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.06.770618",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43156136",
       "topic": "AI Embeddings",
       "title": "TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug-Target Interaction and Potency Profiling.",
@@ -685,6 +749,22 @@
       "source": "MED",
       "doi": "10.1021/acs.jcim.6c03271",
       "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1388319",
+      "topic": "AI Embeddings",
+      "title": "Quantifying Multi-Day Conceptual Recall Decay in AI-Assisted Learning Using Hybrid Transformer–Neurochaos Representations",
+      "authors": "Sarpangala SN, Ahmed ST, Narendra NC, Bairwa B.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Quantifying multi-day conceptual memory decay is critical to assessing the impact of Generative Artificial Intelligence (AI) tools on long-term knowledge retention in higher education. In this study, we propose a Transformer– ChaosNet Pipeline that combines Sentence-BERT embeddings (all-MiniLM-L6-v2) and 1D Skew-Tent chaotic attractor dynamics (q = 0.34, b = 0.39, ϵ = 0.001) to model 5-day conceptual recall trajectories (t0 → t5). In a longitudinal study (N = 28), twenty-eight undergraduate engineering students were stratified into unassisted Control (n = 10), passive AI Reference (n = 8), and interactive AI Collaborative (n = 10) cohorts. Absolute Conceptual Recall (R), Topological Trajectory Spike Scores (TTSS) and the Chaos Entropy Index (Hchaos) are obtained by embedding semantic similarity profiles into chaotic state spaces. Kruskal–Wallis analysis shows a significant effect of cohort (H(2) = 11.89, p = 0.0026, \\( \\eta^2_H = 0.40 \\)): Control learners showed higher recall (41.76% ± 25.21%) compared to AI Reference (12.77% ± 18.75%, padj = 0.0327) and AI Collaborative (8.47% ± 7.58%, padj = 0.0045) cohorts, while tokenlevel BERTScore F1 is narrowly compressed (85.01%–88.84%, p = 0.2078). Moreover, Hchaos detects intra-profile heterogeneity via sensitivity to initial conditions (Sample24, Hchaos = 0.5155), demonstrating cognitive offloading in unguided use of AI and advocating structured retrieval-practice scaffolds.",
+      "url": "https://doi.org/10.20944/preprints202612.0897.v1",
+      "source": "PPR",
+      "doi": "10.20944/preprints202612.0897.v1",
+      "is_preprint": true,
       "topics": [
         "AI Embeddings"
       ]
@@ -1058,83 +1138,19 @@
       ]
     },
     {
-      "id": "MED:43156626",
-      "topic": "AI Embeddings",
-      "title": "Edge probability graph models beyond edge independency: concepts, analyses, and algorithms.",
-      "authors": "Bu F, Yang R, Bogdan P, Shin K.",
+      "id": "MED:43143555",
+      "topic": "Long-acting PrEP",
+      "title": "National and subnational burden of HIV/AIDS in China, 1990-2023: long-term trends, regional disparities, and projections.",
+      "authors": "Zhang SX, Lin XY, Yan PJ, Lv WW, Yang H, Qin Y, Qi JL, Zheng JX, Li XJ, Du LW, Wang JC, Jiang H.",
       "journal": "",
-      "date": "2026-12-07",
-      "abstract": "Desirable random graph models (RGMs) should (i) reproduce <i>common patterns</i> in real-world graphs (e.g., power-law degrees, small diameters, and high clustering), (ii) generate <i>variable</i> (i.e., not overly similar) graphs, and (iii) remain <i>tractable</i> to compute and control graph statistics. A common class of RGMs (e.g., Erdős-Rényi and stochastic Kronecker) outputs edge probabilities, so we need to <i>realize</i> (i.e., sample from) the output edge probabilities to generate graphs. Typically, the existence of each edge is assumed to be determined independently, for simplicity and tractability. However, with edge independency, RGMs provably cannot produce high subgraph densities and high output variability simultaneously. In this work, we explore RGMs beyond edge independence that can better reproduce common patterns while retaining analytical control of selected graph statistics and preserving variability as measured by overlap. Theoretically, we propose an edge-dependent realization (i.e., sampling) framework called <i>binding</i> that provably preserves the overlap measure for fixed marginal edge probabilities, and derive <i>closed-form</i> tractability results on subgraph (e.g., triangle) densities. Practically, we propose algorithms for graph generation with binding and parameter fitting of binding. Our empirical results show that RGMs with binding can better reproduce clustering and other evaluated graph statistics than edge-independent realizations on the tested datasets.",
-      "url": "https://doi.org/10.1007/s10115-026-02939-3",
+      "date": "2026-12-05",
+      "abstract": "<h4>Background</h4>Human immunodeficiency virus (HIV)/acquired immunodeficiency syndrome (AIDS) remains a public health challenge in China, with demographic and geographical heterogeneity. This study aimed to characterise national and subnational trends and age- and sex-specific patterns in HIV/AIDS burden in China from 1990 to 2023, compare Global Burden of Disease (GBD) Study 2023 with national surveillance data, and project burden to 2050.<h4>Methods</h4>The HIV/AIDS burden in China-including 31 provincial-level administrative divisions (PLADs), Hong Kong, and Macao-was assessed from 1990 to 2023 using data from the GBD Study 2023. Absolute counts and age-standardized incidence (ASIR), prevalence (ASPR), mortality (ASMR), and disability-adjusted life-year (ASDR) rates were examined with their 95% uncertainty intervals (UIs). Joinpoint regression was used to analyse temporal trends, and Bayesian age-period-cohort (BAPC) models were applied to project HIV/AIDS burden from 2024 to 2050.<h4>Results</h4>In 2023, the modelled ASIR, ASPR, ASMR, and ASDR were 2.360 (95% UI: 1.244, 3.994), 31.444 (95% UI: 16.508, 59.429), 1.648 (95% UI: 1.148, 2.171), and 78.206 (95% UI: 54.701, 104.913) per 100,000 population, respectively. From 1990 to 2023, GBD 2023 estimates indicated overall increases in ASIR [average annual percent change (AAPC) = 3.787%, 95% confidence interval (CI): 3.317, 4.257], ASPR (AAPC = 6.189%, 95% CI: 6.037, 6.342), ASMR (AAPC = 7.969%, 95% CI: 7.515, 8.425), and ASDR (AAPC = 7.776%, 95% CI: 7.025, 8.528). In 2023, ASIR was higher in males (3.539 per 100,000 population, 95% UI: 1.894, 5.900) than in females (1.077 per 100,000 population, 95% UI: 0.572, 1.876). The ASIR (AAPC = 0.158%, 95% CI: 0.155, 0.162) and ASPR (AAPC = 0.379%, 95% CI: 0.378, 0.381) were projected to increase slightly from 2024 to 2050.<h4>Conclusion</h4>The modelled burden varied by age, sex, and location. These findings support targeted prevention, earlier diagnosis, sustained antiretroviral therapy, and long-term care. Projections should be interpreted alongside national surveillance data and reassessed as new evidence becomes available.",
+      "url": "https://doi.org/10.1186/s40249-026-01525-7",
       "source": "MED",
-      "doi": "10.1007/s10115-026-02939-3",
+      "doi": "10.1186/s40249-026-01525-7",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43152155",
-      "topic": "AI Embeddings",
-      "title": "One Billion Dollars May Not Be Enough: Case Study of Commercializing Medical Virtual Reality.",
-      "authors": "Casale MB, Daviss EK, Bailenson JN.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "<h4>Background</h4>Virtual reality (VR) has shown clinical benefit across a range of health care applications, although evidence remains mixed for some conditions and populations. Despite decades of supporting research, large-scale adoption of VR-based therapeutic systems in routine clinical practice remains limited. Understanding real-world adoption barriers requires examination of commercially deployed systems in actual clinical practice, a perspective often absent from prior research.<h4>Objective</h4>This case study aimed to identify the factors that shaped clinician, patient, and administrative stakeholder adoption of the REAL System, a commercially deployed medical VR platform representing, to our knowledge, the largest documented single-company investment in medical VR to date.<h4>Methods</h4>Using a collaborative autoethnographic methodology grounded in Anderson's criteria for analytic autoethnography, the 3 authors drew on their direct professional experience as Penumbra employees and as an advisor across hundreds of health care organizations over several years. We applied deductive coding categories drawn from a scoping review of VR implementation in health care, corresponding to established technology acceptance constructs, across 3 stakeholder groups: clinicians, patients, and administrative decision-makers. As the underlying use and issue tracking systems became inaccessible to the authors after the division's 2024 closure, quantitative claims not attributable to an external source are reported as the authors' retrospective professional impressions rather than verified statistics.<h4>Results</h4>Perceived clinical value and patient motivation were key facilitators of clinician adoption, although experiences varied substantially across sites and individual clinicians. Setup and routine use were manageable for most clinicians, while troubleshooting during technical errors was the more consistently reported hindrance; both persistence through, and discontinuation after, such episodes were observed across our customer base. Additional barriers included workflow disruption, ambiguity of device ownership, absence of validated assessment metrics, and privacy and security compliance requirements. Financial disincentives, particularly the absence of reimbursement pathways under fee-for-service payment models, were the most decisive barrier to widespread adoption; health systems operating under value-based or bundled payment models appeared better positioned to justify adoption. Applying standard technology-diffusion benchmarks, the REAL System's estimated deployment did not approach the market penetration typically associated with widespread adoption.<h4>Conclusions</h4>Despite substantial investment and evidence of sustained clinical value at the individual site and patient levels, the REAL System did not achieve large-scale adoption. Mapping our findings onto the nonadoption, abandonment, scale-up, spread, and sustainability (NASSS) framework suggests these barriers were multidomain and structural rather than attributable to any single factor; we do not interpret our findings as excluding product-related contributions to nonadoption, which our own results also document. We offer 7 candidate lessons, several with explicit scope conditions tied to the US fee-for-service system, for developers and health systems pursuing VR-based care delivery at scale.",
-      "url": "https://doi.org/10.2196/104221",
-      "source": "MED",
-      "doi": "10.2196/104221",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43151640",
-      "topic": "AI Embeddings",
-      "title": "Rural Versus Urban Disparities in Community-Centered Artificial Intelligence Health Solutions in Low-Resource Settings: A Narrative Review.",
-      "authors": "Olpengs D, Kiplimo R, Mamwa J.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "<h4>Background and aims</h4>Artificial intelligence (AI) is entering health systems that are already unequal. In low-resource settings, rural populations face weaker infrastructure, thinner workforces and sparser data than urban populations, yet no synthesis compares these settings directly. This review compares rural and urban contexts across structural, social and policy dimensions, identifies the opportunities and barriers specific to each, and derives equity-oriented recommendations.<h4>Methods</h4>Narrative review with interpretive qualitative synthesis, reported against SANRA and a PRISMA-style flow diagram. PubMed and Google Scholar were searched alongside eight named gray-literature sources. Of 800 records, 704 remained after deduplication; 126 were assessed in full text; and 28 sources (2020-2025) were eligible. Three seminal studies (2014-2016) were added purposively, giving 31. Two reviewers screened independently. Sources were tiered by evidence type and analyzed using a Community-Centered AI Equity Framework comprising Contextual Enablers, Community Agency and Technological Fairness. No statistical hypothesis testing was performed.<h4>Results</h4>Globally, 58% of rural residents use the internet against 85% of urban residents, with rural connectivity in Africa near 21%; in India, 25% of rural households were digitally literate against 61% of urban households. Yet setting-appropriate deployment performs well: computer-aided chest X-ray screening in Kenya achieved 83.3% specificity (95% CrI: 83.0-83.7) at 95% sensitivity across 61,848 analyzable images, and AI gestational age estimation outperformed biometry by 0.8 days (95% CI: -1.1 to -0.5; <i>p</i> < 0.001). Only 21 of approximately 10,880 health AI studies (0.2%) reported community involvement. Rural settings appeared constrained mainly by Contextual Enablers and Technological Fairness, urban settings by Community Agency (only four urban-focused sources).<h4>Conclusion</h4>Closing the rural-urban AI gap requires structural reform, participatory governance and deliberate equity policy rather than better models alone. Disaggregated fairness auditing, inclusive data governance and rural-first deployment are the practical levers; generating the missing evidence on community engagement is the immediate priority.",
-      "url": "https://doi.org/10.1002/hsr2.73609",
-      "source": "MED",
-      "doi": "10.1002/hsr2.73609",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43151670",
-      "topic": "AI Embeddings",
-      "title": "Single-Cell Mapping Reveals a P2RY12-Gi-cAMP-CREB Circuit That Programs Microglial State and Function in Glioma.",
-      "authors": "Luo K, Shi H.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "<h4>Background</h4>Tumor-associated myeloid cells dominate the glioma microenvironment, yet how receptor signaling programs microglial identity and function remains unresolved. P2RY12, a hallmark microglial receptor for ADP, is an attractive candidate, but its causal placement within intracellular pathways in glioma is unclear.<h4>Methods</h4>We built a single-cell RNA-seq atlas of glioma that resolves T cells, microglia, macrophages, and mixed states, and integrated it with targeted transcript/protein validation, functional assays, and pathway epistasis. We perturbed P2RY12 genetically (shRNA knockdown with sh-resistant rescue) and pharmacologically (P2Y12 antagonism; pertussis toxin), and rewired the downstream module by targeting ADCY6/ADCY9 and GNAI2. We quantified ADP-evoked Ca<sup>2+</sup> transients, cAMP inhibition, p-CREB (S133), and p-AKT/ERK kinetics, metabolic/viability readouts, coculture invasion, and spatial protein mapping in tissue; extracellular nucleotide/adenosine metabolism (CD39/CD73/A2A) was manipulated to set pathway input.<h4>Results</h4>Single-cell analysis and marker visualizations established robust lineage assignments unaffected by QC or cell cycle. P2RY12 knockdown reduced microglial identity and chemokine transcripts (TMEM119, CX3CR1, TREM2, TYROBP, and CCL2/IL6/TNF/CXCL10), shifted cAMP machinery (ADCY6/9↑ and GNAI2↓), and decreased surface/total P2RY12 protein; rescue normalized these profiles. Functionally, knockdown blunted ADP-evoked Ca<sup>2+</sup> transients, weakened Gi-mediated cAMP inhibition, elevated p-CREB, dampened p-AKT/ERK, and reduced ATP/CCK-8/MTT viability; rescue reversed each phenotype. Epistasis established directionality: siADCY6/9 or GNAI2 overexpression rescued the knockdown state, whereas ADCY6/9 overexpression or GNAI2 knockdown phenocopied it; PTX and P2Y12 antagonism matched knockdown. Spatial multiplex profiling showed P2RY12<sup>high</sup>/p-CREB<sup>low</sup> microglia near vessels and at the invasive edge. Manipulating CD39/CD73/A2A shifted extracellular nucleotides/adenosine and predictably tuned cAMP inhibition.<h4>Conclusions</h4>Single-cell, spatial, and epistasis evidence converge on a tunable P2RY12 → Gi → AC (ADCY6/9) → cAMP → CREB circuit that governs microglial state and stimulus coupling in glioma. These findings nominate ADCY6/9, GNAI2, and the CD39-CD73-A2A axis as actionable nodes to rebalance microglial programs, with immediate implications for combination strategies in glioma.",
-      "url": "https://doi.org/10.1155/humu/6730513",
-      "source": "MED",
-      "doi": "10.1155/humu/6730513",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43151592",
-      "topic": "AI Embeddings",
-      "title": "Advancing Suicide Prevention for US Veterans: Leveraging Learning Health Systems for Dynamic and Adaptive Care.",
-      "authors": "Mandavia AD, Coppersmith DDL, Talbot M, Kearns JC, Livingston NA, Bradley J, Marx BP.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "<h4>Background</h4>Suicide among US veterans represents a significant public health crisis, with rates increasing more rapidly than among nonveterans since 2000 and at least 6000 veterans dying by suicide annually. Veterans face unique risk factors, including higher rates of firearm ownership, combat-related trauma exposure, and elevated prevalence of PTSD, depression, and substance use disorders. Although the Veterans Health Administration (VHA) has designated suicide prevention as its top clinical priority and implemented robust programming, veteran suicide mortality has not declined commensurately with the scale of prevention activity; the intended population-level outcome has therefore not been achieved. This system-level result warrants explanation and corrective learning. Implementation activity and care-process improvement cannot be assumed to produce clinical benefit.<h4>Methods</h4>In this commentary, we propose the application of Learning Health Systems (LHS) principles to bridge this research-practice divide and enhance suicide prevention for veterans. LHS frameworks foster continuous improvement cycles that leverage real-time data, promote multidirectional information flow, and enable dynamic adaptation of interventions based on emerging evidence. When intended outcomes are not achieved, the result should trigger causal diagnosis, stronger evaluation, adaptation, narrower use, or, when supported by evidence, de-implementation rather than automatic expansion.<h4>Results</h4>We present two theory-generating case studies illustrating the transformative potential of LHS principles in veteran suicide prevention. The first demonstrates how the Safety Planning Intervention can evolve from a static document to a dynamic, personalized tool that continuously adapts based on usage patterns, effectiveness data, and changing risk factors. The second illustrates enhanced suicide risk monitoring during ongoing treatment, where integrated assessment and therapeutic tools create personalized risk algorithms that improve detection and intervention between sessions. These applications address critical limitations in current approaches, including limited real-time monitoring, insufficient understanding of intervention effectiveness, and provider burden. By embedding research directly into clinical systems, LHS can accelerate the implementation of effective prevention strategies while reducing suicide risk through more responsive, personalized care.<h4>Conclusions</h4>For successful implementation, VHA must prioritize veteran partnership, interoperable infrastructure, multidisciplinary teams, sustainable funding, data governance, and explicit criteria for continuing, modifying, narrowing, or retiring interventions. Broader adoption of LHS principles within veteran healthcare represents a promising pathway to reduce suicide rates and ultimately save the lives of those who have served our nation.",
-      "url": "https://doi.org/10.1002/lrh2.70144",
-      "source": "MED",
-      "doi": "10.1002/lrh2.70144",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
@@ -1148,6 +1164,22 @@
       "url": "https://doi.org/10.1016/j.jfma.2026.12.002",
       "source": "MED",
       "doi": "10.1016/j.jfma.2026.12.002",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43137688",
+      "topic": "Long-acting PrEP",
+      "title": "A Review of Trauma-Informed Approaches to HIV Prevention Among Women.",
+      "authors": "Heads AM, Gilmore-Thomas A, Faillace LA.",
+      "journal": "",
+      "date": "2026-12-04",
+      "abstract": "<h4>Purpose of review</h4>Women in the Southern U.S. experience disproportionate HIV burden, compounded by high rates of trauma exposure. However, most HIV prevention strategies do not consider the ways trauma impacts care engagement. This review synthesizes recent advances in trauma-informed HIV prevention and care for women.<h4>Recent findings</h4>Emerging evidence supports four categories for trauma-informed interventions for women: (1) Behavioral interventions grounded in cognitive behavioral therapy and Information Motivation and Behavioral Skills (IMB) frameworks (e.g., ImpACT, LinkPositively); (2) integrated mental health models (e.g., Seeking Safety); (3) interventions focusing on PrEP delivery; and (4) community-based and structural interventions using community providers and peer navigators. Pilot studies demonstrate feasibility and short-term gains, but rigorously tested interventions with sustained outcomes remain limited. Trauma is a central modifiable determinant of women's HIV prevention outcomes. Advancing the field will require additional efficacy trials, integration within trusted care settings, expanded reach to underserved populations, and investment in structural change to progress toward ending the HIV epidemic.",
+      "url": "https://doi.org/10.1007/s11904-026-00811-1",
+      "source": "MED",
+      "doi": "10.1007/s11904-026-00811-1",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2002,6 +2034,22 @@
       ]
     },
     {
+      "id": "MED:43140432",
+      "topic": "Long-acting PrEP",
+      "title": "Dimethyl Fumarate-Loaded Polymeric Nanomicelles Embedded in Dissolving Microneedle Patches for Enhanced Transdermal Therapy of Rheumatoid Arthritis.",
+      "authors": "Elhabal SF, Morsy SAA, Hassan FE, Abd El Galil RM, Mohie PM, Sobhy Azer M, M Ewedah T, A Fouad M, Nour El-Din M, Abdelmoneim HA, ElSayed Abd ElFattah Mansy A, Elsaid Hamdan AM.",
+      "journal": "",
+      "date": "2026-11-28",
+      "abstract": "<h4>Background</h4>Rheumatoid arthritis (RA) is a chronic autoimmune inflammatory disease. Dimethyl fumarate (DMF) exhibits anti-inflammatory and immunomodulatory efficacy, but it has limited aqueous solubility and potential systemic side effects. This study developed a novel transdermal platform combining DMF-loaded polymeric nanomicelles with dissolving hyaluronic acid/polyvinylpyrrolidone microneedle patches (DMF-NMs/HA-MNs) to enhance anti-arthritic efficacy.<h4>Methods</h4>DMF-NMs were prepared by thin film hydration, optimized by I-optimal design, and formulated into HA/PVP dissolvable microneedles with a PVA backing layer. The in vivo efficacy was studied in CFA-induced arthritic rats divided into five groups (n=10/group), and the treated groups received an equivalent DMF dose of approximately 5 mg per application.<h4>Results</h4>Optimized nanomicelles (15 mg TPGS, 238 mg Soluplus<sup>®</sup>) showed an entrapment efficiency (88 ± 0.87%), the smallest particle size (77 ± 0.41 nm), low PDI (0.16 ± 0.02), and appropriate zeta potential (-16 ± 0.14 mV) with little particle size and drug retention alterations; the formulation lasted 6 months. Incorporating into HA/PVP microneedles provided homogeneous, mechanically robust, well-inserted arrays with high drug content. Compared with the free DMF suspension, DMF-NMs/HA/MNs exhibited controlled drug release and an increase in ex vivo permeability of 7.2-fold, reaching 3600 µg/cm<sup>2</sup> after 24 h. In vivo, the microneedle formulation produced the greatest reduction in paw swelling, improved radiological joint architecture, suppressed MMP-3, IL-1β, TNF-α, IL-6, and IFN-γ levels, and modulated the expression of GSK3β, MYD88, Bcl-2, and NLRP3 toward normal levels. Histopathology confirmed substantial restoration of articular cartilage integrity compared with untreated and free-DMF-treated RA.<h4>Conclusion</h4>DMF-NMs incorporated into the HA-microneedle system provide a minimally invasive therapeutic platform for prolonged release, local anti-inflammatory action, and improved permeation in treating RA.",
+      "url": "https://doi.org/10.2147/ijn.s637952",
+      "source": "MED",
+      "doi": "10.2147/ijn.s637952",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43106217",
       "topic": "Long-acting PrEP",
       "title": "\"I Wish It Were Easier\": Pediatrician Perspectives on HIV Pre-exposure Prophylaxis Implementation Among Adolescents.",
@@ -2188,54 +2236,6 @@
       "url": "https://doi.org/10.1186/s12954-026-01569-w",
       "source": "MED",
       "doi": "10.1186/s12954-026-01569-w",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43064873",
-      "topic": "Long-acting PrEP",
-      "title": "World Congress on Osteoporosis, Osteoarthritis and Musculoskeletal Diseases (WCO-IOF-ESCEO 2026).",
-      "authors": "",
-      "journal": "",
-      "date": "2026-11-20",
-      "abstract": "",
-      "url": "https://doi.org/10.1007/s40520-026-03479-0",
-      "source": "MED",
-      "doi": "10.1007/s40520-026-03479-0",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PPR:PPR1371321",
-      "topic": "Long-acting PrEP",
-      "title": "Financial distress, clinic attendance concerns and transport-support requests for long-acting injectable HIV options among people living with HIV and clients recruited through PrEP services in Uganda: a cross- sectional study",
-      "authors": "Olet SC, Muluga WU, Nakabaale M, Muluga F, Musiho R, Among F, Nait C, Mulyowa A, Ongom S, Stecher CD, Kiwanuka SN, Musoki D.",
-      "journal": "",
-      "date": "2026-11-20",
-      "abstract": "<title>Abstract</title>  <p>Background  Long-acting injectable HIV products reduce daily medication demands but require scheduled clinic visits. We examined associations of financial distress with anticipated clinic attendance concern and requests for transport support among people living with HIV and clients recruited through pre-exposure prophylaxis services in Uganda. Methods  In this exploratory analysis, we used a cross-sectional survey of 232 participants, comprising 116 people living with HIV and 116 clients recruited through PrEP services. Concern about strict clinic attendance requirements was defined as concerned or highly concerned on a four-level item. Financial distress meant difficulties meeting basic needs sometimes, often or always during the previous three months. Modified Poisson models estimated prevalence ratios adjusted for service group, age group and sex. Secondary analyses examined food worry, meal skipping, transport mode, concern thresholds and service-support preferences. Results  Overall, 109/232 participants (47.0%) reported attendance concern. Concern was more frequent with financial distress than without it (64.9% versus 41.1%, adjusted prevalence ratio 1.37, 95% confidence interval 1.02–1.84). Food worry showed an uncertain association (1.33, 0.99–1.80), while meal skipping showed no clear association (1.14, 0.83–1.56). Threshold-specific adjusted odds ratios for financial distress were 3.17 (1.40–7.17) for any response above not concerned, 2.12 (1.08–4.19) for concerned or highly concerned, and 1.04 (0.45–2.40) for highly concerned. Fourteen of 17 participants who walked reported concern (82.4%, adjusted prevalence ratio 1.58, 1.15–2.17). Participants with financial distress more often requested transport support (36.8% versus 8.0%, adjusted prevalence ratio 3.86, 1.91–7.81). Within-group estimates were larger among clients recruited through PrEP services (6.66) than among people living with HIV (1.94), with an interaction p-value of 0.09. Conclusions  Financial distress was moderately associated with anticipated attendance concern and strongly associated with requesting transport support. Food-related measures provided weaker evidence. Injectable HIV service planning should assess financial and travel constraints alongside product preferences and evaluate practical support for scheduled visits.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11253636/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11253636/v1",
-      "is_preprint": true,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43087485",
-      "topic": "Long-acting PrEP",
-      "title": "The Ambivalent Role of Social Media in Shaping Young Women's Sexual Health Behaviors: A Narrative Review.",
-      "authors": "Modzelewska AM, Urbaniak AD, Bajko J, Nowak N, Kudelski J.",
-      "journal": "",
-      "date": "2026-11-18",
-      "abstract": "Social media are now integral to young women's sexual socialization, yet evidence remains polarized between educational benefits and behavioral risks. This narrative review examines why the same platforms can protect and endanger young women's sexual health. Quantitative and qualitative studies of young women with a mean or median age of 15-29 years, together with content analyses, were synthesized. Social media broadened access to sexual and reproductive health information, particularly where formal sex education was inadequate. They may reduce stigma and promote peer support and self-advocacy. However, exposure was more consistently associated with knowledge and attitudes than with behavior, and the few controlled trials showed no clear effect on behavior. Concurrently, platforms disseminated misinformation, often from non-professionals, transmitted sexualized appearance norms, and exposed users to problematic use and technology-facilitated sexual violence. Six interrelated mechanisms may underlie this ambivalence: social comparison, norm internalization, peer approval pressure, information-misinformation interplay, algorithmic amplification, and sexual self-esteem and agency. Their direction likely depends on content quality, patterns of use, critical health literacy, individual vulnerability and platform architecture. Social media therefore constitute a modifiable environment whose protective potential may be strengthened through expert-based content, digital health literacy and service-linked interventions, pending controlled evaluation.",
-      "url": "https://doi.org/10.3390/bs16112187",
-      "source": "MED",
-      "doi": "10.3390/bs16112187",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
