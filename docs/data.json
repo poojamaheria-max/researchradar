@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:51:33.323688+00:00",
+  "updated": "2026-12-10T01:17:05.840954+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -12,6 +12,22 @@
       "url": "https://doi.org/10.1142/s0129065727500262",
       "source": "MED",
       "doi": "10.1142/s0129065727500262",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43136173",
+      "topic": "AI Embeddings",
+      "title": "Early Disturbances of Hypothalamic Tanycytes and Endothelial Cells in Presymptomatic 3xTg Alzheimer's Disease Mice.",
+      "authors": "Valderrama-Carmona P, Pratesi F, Avila-Lopez J, Mejia-Garcia A, Galvis-Garrido N, Hoyos-Rios M, Aumont A, Mayhue M, Posada-Duque R, Turri M, Fernandez GJ, Fernandes KJL.",
+      "journal": "",
+      "date": "2027-02-01",
+      "abstract": "Alzheimer's disease (AD) is a multifactorial neurodegenerative disease that leads to irreversible decline of cognitive functions. Beyond memory impairments, AD is also associated with prodromal alterations in systemic and homeostatic functions that potentially implicate the hypothalamus, the brain's center of metabolic regulation. However, despite its potential involvement in AD pathogenesis, the hypothalamus remains largely unexplored in this context. Here, we combined physiological measurements and single-cell RNA sequencing (scRNA-seq) to characterize alterations in hypothalamic functions and identify cell type-specific mechanisms at a presymptomatic stage in the 3xTg model of AD. Three-month-old 3xTg-AD mice exhibited neuroendocrine alterations involving the hypothalamic-pituitary-adrenal, -thyroid, and -gonadal axes, and sex-specific changes in body weight. At the cellular level, scRNA-seq revealed transcriptomic changes in hypothalamic endothelial cells, tanycytes, and microglia of female 3xTg-AD mice. Bioinformatics and in situ analyses more specifically showed (1) activation of proteostasis pathways and downregulation of immune-related pathways across capillary and arteriolar hypothalamic endothelial cells, (2) a strong Type I interferon response that was specific to median eminence β-tanycytes, and (3) associated with disrupted Dlk1-Notch signaling between β-tanycytes and capillary endothelial cells. Interestingly, bioinformatic interrogations of publicly available human AD hypothalamus scRNAseq data identified tanycytes as the most relevant hypothalamic cell type for AD genetic risk. Thus, hypothalamic dysfunction is present in 3xTg-AD mice at both physiological and cellular levels prior to onset of cognitive decline and AD pathological hallmarks, with hypothalamic endothelial cells and β-tanycytes being novel players at early stages of disease and interferon signaling as a potential early therapeutic target.",
+      "url": "https://doi.org/10.1002/glia.70284",
+      "source": "MED",
+      "doi": "10.1002/glia.70284",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -434,6 +450,230 @@
       ]
     },
     {
+      "id": "PMC:PMC13845935",
+      "topic": "AI Embeddings",
+      "title": "Transcriptomic profiling of mammary gland tissue across lactation stages in Pishan Red sheep reveals regulatory networks associated with mammary development, milk synthesis, and involution remodeling",
+      "authors": "Liu Y, Wang M, Zhang J, Liu R, Zhou Y, Cai X, Peng Y, Xuan R.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13845935",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13845968",
+      "topic": "AI Embeddings",
+      "title": "Clinical Neurophonetic mechanisms of complex Arabic phoneme articulation: implications for motor and cognitive rehabilitation",
+      "authors": "Rachid M, Warda A, Elnady F, Salem T, Warda M.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13845968",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13845729",
+      "topic": "AI Embeddings",
+      "title": "Evidence-based application of neuromodulation in cerebral palsy rehabilitation: roles of rTMS and tDCS",
+      "authors": "Xie F, Huang P, Xiong S, Xu J, Luan X.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13845729",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13845804",
+      "topic": "AI Embeddings",
+      "title": "Assessment of ultra-low-density SNP panels for genotype imputation and genomic prediction in Camellia oleifera",
+      "authors": "Xu Y, Tan X, Huang M.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13845804",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13845128",
+      "topic": "AI Embeddings",
+      "title": "AICAT: An Artificial Intelligence Tool for Hierarchical Cell-Type Annotation",
+      "authors": "Gan D, Zhang S, Li J.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13845128",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13845138",
+      "topic": "AI Embeddings",
+      "title": "Injectable Biomaterial-Enabled Osteoarthritis Therapy: From Prevention of Cartilage Degeneration to Restoration of Cartilage Defects",
+      "authors": "Yang Y, Zhou J, Qian Y, Wang P, Xiao Z, Liu H, Xu H, Zhou H, Yan Z, Yang L, Lin X.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13845138",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847378",
+      "topic": "AI Embeddings",
+      "title": "Molecular dynamics simulations of MXenes: interatomic potentials, predictive reliability, and machine-learning opportunities",
+      "authors": "Rahman M, Zhang N.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847378",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13844630",
+      "topic": "AI Embeddings",
+      "title": "Predicting next-visit MMSE scores from speech transcripts and clinical history: a patient-grouped evaluation",
+      "authors": "Devatha D, Xiao J.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13844630",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13844524",
+      "topic": "AI Embeddings",
+      "title": "Clostridium butyricum suppresses B-cell lymphoma progression by inducing ferroptosis via Nrf2/Slc7a11 axis",
+      "authors": "Zha Z, Yi Z, Li J, Zhu Q, Gan Q, Wang P, Liu S, Wu Y.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13844524",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13846886",
+      "topic": "AI Embeddings",
+      "title": "Fetaari™: a calcium-mediated InSitu360™ molecular phytocomplex of shatavari saponins standardized to shatavarin IV and fenugreek saponins with enhanced physicochemical stability and endocrine modulation in an experimental model of polycystic ovary syndrome",
+      "authors": "Amalraj A, Anantha Bhairavi V, Ramachandran Reshna K, Varma K, Balakrishnan P, Gopi S.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13846886",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13844623",
+      "topic": "AI Embeddings",
+      "title": "Adverse childhood experiences and multisystem health burden in U.S. adults: a composite measure of chronic disease and tooth loss",
+      "authors": "Merrill R.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13844623",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13844501",
+      "topic": "AI Embeddings",
+      "title": "Integrated transcriptomic and experimental analysis identify osteoarthritis inflammation-associated genes responsive to cyclic mechanical stretch in LPS-activated macrophages",
+      "authors": "Gu F, You C, Zhou X, Wen Z, Zhang S, Fang M.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13844501",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13844421",
+      "topic": "AI Embeddings",
+      "title": "Retinal field geometry meets lesion morphology: a unified framework for fundus disease recognition",
+      "authors": "Tang Y, Yang Z.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13844421",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13844417",
+      "topic": "AI Embeddings",
+      "title": "Automated annotation of verbal communication skills in objective structured clinical examinations using a retrieval-augmented large language model: a pilot comparison against human coders",
+      "authors": "Mutluer T, Tiryaki E, Bekhan M, Konakçı B, Kukul D, Usta M, Erzin E.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13844417",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43156136",
       "topic": "AI Embeddings",
       "title": "TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug-Target Interaction and Potency Profiling.",
@@ -482,6 +722,70 @@
       ]
     },
     {
+      "id": "MED:43153475",
+      "topic": "AI Embeddings",
+      "title": "Leveraging pharmacogenomic signals to augment genomic-treatment representations for prognostic prediction of 1-year mortality in lung cancer.",
+      "authors": "Lee MH, Xiao Y, Li X, Klee EW, Yang P, Sio T, Wang L, Cerhan J, Hazim A, Zong N.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Real-world electronic health record (EHR) data incompletely capture genomic context-conditioned drug response signals. Selective molecular profiling, heterogeneous treatment contexts, and sparse co-mutation landscapes constrain the resolution of clinically relevant prognostic patterns in observational settings. These structural limitations can reduce the reliability of prognostic prediction, particularly when multimodal clinical information is incomplete. We evaluated whether externally derived pharmacogenomic (PGx) knowledge, integrated as a modular augmentation approach, could improve discrimination, calibration, and decision-curve net benefit for 1-year mortality prediction within a single-center real-world oncology EHR cohort. Eligible patients underwent comprehensive genomic profiling using FoundationOne CDx, a commercially available pan-cancer next-generation sequencing panel, and had complete multimodal EHR data across genomic, treatment, and laboratory domains within a predefined 90-day landmark window. This requirement yielded a final analytical cohort of 184 patients. The primary outcome was 1-year all-cause mortality. The clinical task was prognostic; no clinical treatment-response, drug-efficacy, or treatment-effect endpoint was evaluated. PGx-informed features from a large-scale preclinical drug response resource were integrated with routine clinical variables and evaluated using discrimination, calibration, and decision curve analysis across multiple feature configurations. Incorporation of PGx-informed features improved prognostic performance across all configurations, with AUROC increasing from 0.803 to 0.852 in the best-performing model. The augmented model also demonstrated improved calibration and greater net benefit across clinically relevant decision thresholds. Gains were more pronounced in settings with limited clinical information. These findings suggest that preclinically derived drug response signals can augment real-world oncology EHR data and improve internally evaluated discrimination, calibration, and decision-curve net benefit. Independent external and prospective evaluation is required before such predictions are used to guide patient prioritization, follow-up, or care escalation.",
+      "url": "https://doi.org/10.1371/journal.pdig.0001866",
+      "source": "MED",
+      "doi": "10.1371/journal.pdig.0001866",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43153457",
+      "topic": "AI Embeddings",
+      "title": "AI-assisted diagnostic framework for rare and complex syndromic cleft lip and/or palate.",
+      "authors": "Wang X, Guo X, Zhang Y, Li Y, Duan X.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Syndromic cleft lip and/or palate (SCL/P) comprises a heterogeneous group of rare genetic disorders in which clefting occurs with abnormalities affecting other organ systems. Identifying the specific syndrome can be difficult because hundreds of disorders share overlapping and age-dependent phenotypes, while molecular findings often require interpretation in the context of the clinical presentation. We developed SCL/P-AI, a phenotype-specific clinical decision-support framework built on Qwen3-Next-80B-A3B-Thinking with retrieval-augmented generation (RAG). Its curated knowledge environment included 604 SCL/P-associated disease entities, 401 publications, and 50 de-identified institutional cases used for framework development. In a case-level non-overlapping retrospective benchmark of 50 literature-derived cases, SCL/P-AI achieved 90% score-based diagnostic concordance and an 82% complete-match rate (41/50), compared with 78% and 77% for DeepSeek-R1 and Hunyuan-T1, respectively (Friedman test, p = 0.014). Repeated inference was consistent (Fleiss' κ = 0.817), and blinded clinician ratings showed high agreement (quadratic weighted Cohen's κ = 0.878). In a separate phenotype-only evaluation, 10 institutional patients met the predefined clinical criteria for SCL/P because cleft lip and/or palate occurred with additional extracraniofacial abnormalities, but their specific syndromic and molecular diagnoses remained unresolved. Using clinical and auxiliary findings alone, SCL/P-AI reduced the 604-disorder candidate space to 4-45 disorders per patient, corresponding to a 92.55%-99.34% reduction. We also evaluated the full workflow in a previously undiagnosed case of Smith-Lemli-Opitz syndrome, in which phenotype, biochemical findings, and trio sequencing converged on compound heterozygous DHCR7 variants confirmed by Sanger sequencing. These findings suggest that phenotype-specific AI may support phenotype-driven disease prioritization and subsequent molecular interpretation in complex SCL/P, although prospective clinical validation is still required.",
+      "url": "https://doi.org/10.1371/journal.pdig.0001867",
+      "source": "MED",
+      "doi": "10.1371/journal.pdig.0001867",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43153452",
+      "topic": "AI Embeddings",
+      "title": "Shaping temporal landscapes: How time structures the implementation of evidence-based mobility in hospital care.",
+      "authors": "Kirk JW, Bandholm T, Hansen MS, Tjørnhøj-Thomsen T, Pedersen MM, Larsen TS.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Implementing evidence-based practices in hospital care is often hindered by a lack of time. Rather than treating time as a simple resource constraint, this study examines how the temporal organization of clinical work shapes the implementation of evidence-based mobilization and out-of-bed mobility. We conducted a secondary qualitative analysis of 18 semi-structured interviews purposively sampled from three previous case studies in a 750-bed Danish university hospital (medical, geriatric, and orthopedic departments). Guided by Reddy et al.'s concepts of temporality, rhythms, horizons, and trajectories, we explored how time is organized, experienced, and negotiated in everyday practice. Three themes show time as an active structuring force. First, temporal rhythms: mobilization is clustered in \"elevated time zones\" in the morning where staffing, routines, and patient readiness align, whereas afternoons and evenings were \"time lowlands\" marked by fatigue, competing tasks, and reduced availability. Second, temporal horizons: past experiences created moral benchmarks for quality, and future-oriented goals such as recovery, independence, and discharge readiness that competed with logistical imperatives, producing temporal compression that displaced proactive mobility work. Third, temporal trajectories: repeated coordination through conferences, huddles, and ward boards could sediment mobility into routine; when these anchors weakened, practices eroded and became person-dependent, sustained only by informal temporal champions. We conceptualize this layering as a fragile temporal stratigraphy. We conclude that implementation of evidence-based mobilization and out-of-bed mobility is shaped by the temporal organization of work rather than merely by insufficient time. Effective strategies should synchronize with clinical rhythms, protect rehabilitative horizons from throughput pressures, and build durable organizational trajectories beyond individual champions. Re-temporalizing work, such as adjusting schedules, coordination forums, and responsibilities, may be necessary to embed mobility sustainably into everyday practice.",
+      "url": "https://doi.org/10.1371/journal.pone.0363800",
+      "source": "MED",
+      "doi": "10.1371/journal.pone.0363800",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43153444",
+      "topic": "AI Embeddings",
+      "title": "Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences.",
+      "authors": "Anžel A, Hassan HA, Blasse A, Zuther E, Hunger I, Sprang M, Ladewig K, Hattab G.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "This paper examines dual-use research of concern (DURC) in the context of rapidly advancing biological artificial intelligence (AI), with a focus on genomics, proteomics, and adjacent fields. We argue that biological-sequence models, design tools, and large language models integrated with laboratory automation simultaneously accelerate discovery and lower barriers to misuse. This challenges existing bio-risk governance approaches, although the magnitude and operational relevance of this effect remain contested. Drawing on international DURC and biosecurity frameworks, we adapt a three-phase institutional risk assessment model-spanning identification, risk-benefit analysis, and iterative review and decision-to AI-enabled life science and biomedical research. On this basis, we propose ten practical tips that translate high-level dual-use concerns into concrete steps for individual researchers, groups, and institutions, aiming to embed proactive DURC assessment, legal and regulatory compliance, and self-governance into the use of AI in high-stakes biological domains while preserving legitimate scientific progress.",
+      "url": "https://doi.org/10.1371/journal.pcbi.1015001",
+      "source": "MED",
+      "doi": "10.1371/journal.pcbi.1015001",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43153440",
       "topic": "AI Embeddings",
       "title": "Liquid Neural Networks with ODE-driven state evolution for dynamic UAV small-object detection.",
@@ -508,6 +812,22 @@
       "url": "https://doi.org/10.1093/mam/ozag144",
       "source": "MED",
       "doi": "10.1093/mam/ozag144",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43153201",
+      "topic": "AI Embeddings",
+      "title": "Depression Detection Using Deep Learning-Based Multimodal Fusion: Systematic Review and Meta-Analysis.",
+      "authors": "Wang F, Yang X, Hu H, Feng Z, Yu N, Wu D.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "<h4>Background</h4>Deep learning (DL)-based multimodal fusion has emerged as a promising approach to depression identification by integrating complementary physiological and behavioral information. Although a growing number of studies have reported encouraging results, existing systematic evidence regarding the overall performance of these models and the methodological factors potentially associated with between-study variability remains limited.<h4>Objective</h4>This study aimed to systematically evaluate the accuracy of DL-based multimodal fusion models for depression identification and to explore potential methodological contributors to between-study heterogeneity.<h4>Methods</h4>Following the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines, we systematically searched 9 electronic databases-China National Knowledge Infrastructure, VIP Database, Wanfang Data, SinoMed, PubMed, Web of Science, Embase, the Cochrane Library, and EBSCOhost (including CINAHL and MEDLINE)-through February 2026. Eligible studies included individuals with clinically diagnosed depression or positive depression screening results and healthy controls; used DL-based multimodal fusion methods for depression identification; and reported performance measures, including sensitivity, specificity, or the area under the curve. The Quality Assessment of Diagnostic Accuracy Studies 2 tool was used to assess the risk of bias. Diagnostic performance estimates were pooled using a bivariate random-effects model. Heterogeneity, subgroup, meta-regression, and sensitivity analyses were also conducted.<h4>Results</h4>A total of 25 studies were included, of which 16 analyses contributed to the quantitative synthesis. The pooled sensitivity was 0.89 (95% CI 0.82-0.94), the pooled specificity was 0.92 (95% CI 0.87-0.95), the area under the summary receiver operating characteristic curve was 0.96 (95% CI 0.94-0.97), and the diagnostic odds ratio was 88 (95% CI 34-225). Subgroup analyses showed numerically higher pooled performance among studies using clinical diagnoses as the reference standard, combining audio, visual, and text modalities, applying cross-validation, using self-collected datasets, or adopting single-network architectures. However, joint bivariate meta-regression analyses identified no statistically significant associations between pooled performance and sample source (<i>P</i>=.38), sample size (<i>P</i>=.93), network architecture (<i>P</i>=.88), reference standard (<i>P</i>=.86), or validation strategy (<i>P</i>=.16).<h4>Conclusions</h4>DL-based multimodal fusion models demonstrated high diagnostic accuracy for depression detection. However, substantial between-study heterogeneity remains, highlighting the need for standardized multimodal data, transparent reporting, and rigorous multicenter external validation before routine clinical implementation.",
+      "url": "https://doi.org/10.2196/105439",
+      "source": "MED",
+      "doi": "10.2196/105439",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -658,6 +978,22 @@
       ]
     },
     {
+      "id": "MED:43077841",
+      "topic": "AI Embeddings",
+      "title": "Emotion recognition oriented to hierarchical brain networks: a contrastive learning-driven novel dual-geometric space framework.",
+      "authors": "Liu S, Zhang Y, Xu X, Zhao S, Zhang Y, An Y.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "<i>Objective</i>. Electroencephalography (EEG) has emerged as a promising tool for decoding emotional states and investigating affective disorders. However, existing EEG-based emotion recognition methods often process frequency bands separately and rely on naive feature concatenation, limiting their ability to capture complex nonlinear inter-band interactions. Furthermore, the hierarchical and non-Euclidean nature of cross-band dependencies poses challenges for learning discriminative emotion-related representations. This study aims to address these limitations by developing a hierarchical brain network framework (HBNet) for EEG-based emotion analysis.<i>Approach</i>. HBNet employs a dual-geometric architecture to learn hierarchical EEG representations in Euclidean and hyperbolic spaces. The band base representation branch integrates multi-layer residual self-attention with frequency-aware encoding to capture global cross-band dependencies and extract discriminative band-level features. The band interaction enhancement branch employs cross-band attention to model inter-band correlations and integrate complementary information, followed by hyperbolic mapping to characterize hierarchical cross-band relationships. Additionally, dual-geometric cross-band contrastive learning is introduced to align representations across the two geometric spaces while preserving their respective geometric properties, thereby enhancing feature discrimination and generalization.<i>Main results</i>. Extensive experiments on public EEG emotion recognition datasets demonstrate that HBNet outperforms state-of-the-art methods, validating the effectiveness of the proposed dual-geometric architecture and cross-band representation learning strategy.<i>Significance</i>. HBNet provides a framework for modeling complex cross-band dependencies in EEG signals by integrating Euclidean and hyperbolic representations with contrastive learning. It offers a potential approach for analyzing emotion-related brain activity and may support further investigations into the neural mechanisms of affective disorders and their auxiliary assessment. The source code is publicly available at:.",
+      "url": "https://doi.org/10.1088/1741-2552/aec66c",
+      "source": "MED",
+      "doi": "10.1088/1741-2552/aec66c",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43153058",
       "topic": "Long-acting PrEP",
       "title": "What Low Uptake Among Trans Women Suggests About Injectable PrEP's Future.",
@@ -674,6 +1010,118 @@
       ]
     },
     {
+      "id": "MED:43156841",
+      "topic": "AI Embeddings",
+      "title": "Patient-specific seizure onset zone localization from intracranial EEG using self-supervised pretraining.",
+      "authors": "AbuKhalaf HY, Momani I, Al-Ghraibah A.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "Epilepsy is a neurological disorder in which abnormal electrical activity in the brain causes recurrent seizures. In drug-resistant cases, surgical treatment may be considered when the seizure onset zone (SOZ) is localized, and accurate SOZ localization using intracranial electroencephalography (iEEG) is essential for surgical planning. However, manual inspection of long recordings is time-consuming and subject to inter-observer variation. In this study, a patient-specific self-supervised learning (SSL) framework based on the Barlow Twins contrastive objective for SOZ localization from multichannel iEEG recordings was presented and evaluated on selected patients from the publicly available HUP iEEG Epilepsy dataset. The framework learns patient-specific representations from unlabeled segmented iEEG windows and uses them to discriminate SOZ from non-SOZ channels. Cross-validated performance reached 98.40% accuracy, 94.24% recall, 95.13% precision, 98.78% AUC, and 94.30% F1-score, with pooled micro-averaged F1-score of 90.1% under class imbalance. On channels withheld from all model fitting and threshold selection, the framework achieved a mean F1-score of 84.46% and AUC of 96.11%. Ablation analysis showed that SSL pretraining improved performance over random initialization, and this margin widened as the quantity of labeled training channels was reduced. Linear probes fitted on the frozen embeddings improved over an untrained encoder by 10.90 and 7.11 points in F1-score and AUC, indicating that SOZ-related information is linearly decodable from the self-supervised representation prior to supervised training. These results position the proposed framework as a clinical support tool that narrows the search for SOZ-channels in long iEEG recordings, potentially easing the manual review burden during pre-surgical evaluation.",
+      "url": "https://doi.org/10.1007/s11571-026-10620-2",
+      "source": "MED",
+      "doi": "10.1007/s11571-026-10620-2",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13844928",
+      "topic": "AI Embeddings",
+      "title": "Peritumoral niches are associated with adjuvant therapy outcomes in colorectal liver metastases",
+      "authors": "Lin Y, Zhou S, Liu Y, Yao J, Zhang X, Zhang L, Xiao X, Lin Z, Li X, Chen Y, Hou Y, Zhang W, Xu J, Yu R, Chang W.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13844928",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13844534",
+      "topic": "AI Embeddings",
+      "title": "Beyond plaque assays: Phage–host interactions across defense, coexistence, and persistence",
+      "authors": "Jiang L, Zhou L, Tang K, Wang X.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13844534",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43156626",
+      "topic": "AI Embeddings",
+      "title": "Edge probability graph models beyond edge independency: concepts, analyses, and algorithms.",
+      "authors": "Bu F, Yang R, Bogdan P, Shin K.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "Desirable random graph models (RGMs) should (i) reproduce <i>common patterns</i> in real-world graphs (e.g., power-law degrees, small diameters, and high clustering), (ii) generate <i>variable</i> (i.e., not overly similar) graphs, and (iii) remain <i>tractable</i> to compute and control graph statistics. A common class of RGMs (e.g., Erdős-Rényi and stochastic Kronecker) outputs edge probabilities, so we need to <i>realize</i> (i.e., sample from) the output edge probabilities to generate graphs. Typically, the existence of each edge is assumed to be determined independently, for simplicity and tractability. However, with edge independency, RGMs provably cannot produce high subgraph densities and high output variability simultaneously. In this work, we explore RGMs beyond edge independence that can better reproduce common patterns while retaining analytical control of selected graph statistics and preserving variability as measured by overlap. Theoretically, we propose an edge-dependent realization (i.e., sampling) framework called <i>binding</i> that provably preserves the overlap measure for fixed marginal edge probabilities, and derive <i>closed-form</i> tractability results on subgraph (e.g., triangle) densities. Practically, we propose algorithms for graph generation with binding and parameter fitting of binding. Our empirical results show that RGMs with binding can better reproduce clustering and other evaluated graph statistics than edge-independent realizations on the tested datasets.",
+      "url": "https://doi.org/10.1007/s10115-026-02939-3",
+      "source": "MED",
+      "doi": "10.1007/s10115-026-02939-3",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43152155",
+      "topic": "AI Embeddings",
+      "title": "One Billion Dollars May Not Be Enough: Case Study of Commercializing Medical Virtual Reality.",
+      "authors": "Casale MB, Daviss EK, Bailenson JN.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "<h4>Background</h4>Virtual reality (VR) has shown clinical benefit across a range of health care applications, although evidence remains mixed for some conditions and populations. Despite decades of supporting research, large-scale adoption of VR-based therapeutic systems in routine clinical practice remains limited. Understanding real-world adoption barriers requires examination of commercially deployed systems in actual clinical practice, a perspective often absent from prior research.<h4>Objective</h4>This case study aimed to identify the factors that shaped clinician, patient, and administrative stakeholder adoption of the REAL System, a commercially deployed medical VR platform representing, to our knowledge, the largest documented single-company investment in medical VR to date.<h4>Methods</h4>Using a collaborative autoethnographic methodology grounded in Anderson's criteria for analytic autoethnography, the 3 authors drew on their direct professional experience as Penumbra employees and as an advisor across hundreds of health care organizations over several years. We applied deductive coding categories drawn from a scoping review of VR implementation in health care, corresponding to established technology acceptance constructs, across 3 stakeholder groups: clinicians, patients, and administrative decision-makers. As the underlying use and issue tracking systems became inaccessible to the authors after the division's 2024 closure, quantitative claims not attributable to an external source are reported as the authors' retrospective professional impressions rather than verified statistics.<h4>Results</h4>Perceived clinical value and patient motivation were key facilitators of clinician adoption, although experiences varied substantially across sites and individual clinicians. Setup and routine use were manageable for most clinicians, while troubleshooting during technical errors was the more consistently reported hindrance; both persistence through, and discontinuation after, such episodes were observed across our customer base. Additional barriers included workflow disruption, ambiguity of device ownership, absence of validated assessment metrics, and privacy and security compliance requirements. Financial disincentives, particularly the absence of reimbursement pathways under fee-for-service payment models, were the most decisive barrier to widespread adoption; health systems operating under value-based or bundled payment models appeared better positioned to justify adoption. Applying standard technology-diffusion benchmarks, the REAL System's estimated deployment did not approach the market penetration typically associated with widespread adoption.<h4>Conclusions</h4>Despite substantial investment and evidence of sustained clinical value at the individual site and patient levels, the REAL System did not achieve large-scale adoption. Mapping our findings onto the nonadoption, abandonment, scale-up, spread, and sustainability (NASSS) framework suggests these barriers were multidomain and structural rather than attributable to any single factor; we do not interpret our findings as excluding product-related contributions to nonadoption, which our own results also document. We offer 7 candidate lessons, several with explicit scope conditions tied to the US fee-for-service system, for developers and health systems pursuing VR-based care delivery at scale.",
+      "url": "https://doi.org/10.2196/104221",
+      "source": "MED",
+      "doi": "10.2196/104221",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43151640",
+      "topic": "AI Embeddings",
+      "title": "Rural Versus Urban Disparities in Community-Centered Artificial Intelligence Health Solutions in Low-Resource Settings: A Narrative Review.",
+      "authors": "Olpengs D, Kiplimo R, Mamwa J.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "<h4>Background and aims</h4>Artificial intelligence (AI) is entering health systems that are already unequal. In low-resource settings, rural populations face weaker infrastructure, thinner workforces and sparser data than urban populations, yet no synthesis compares these settings directly. This review compares rural and urban contexts across structural, social and policy dimensions, identifies the opportunities and barriers specific to each, and derives equity-oriented recommendations.<h4>Methods</h4>Narrative review with interpretive qualitative synthesis, reported against SANRA and a PRISMA-style flow diagram. PubMed and Google Scholar were searched alongside eight named gray-literature sources. Of 800 records, 704 remained after deduplication; 126 were assessed in full text; and 28 sources (2020-2025) were eligible. Three seminal studies (2014-2016) were added purposively, giving 31. Two reviewers screened independently. Sources were tiered by evidence type and analyzed using a Community-Centered AI Equity Framework comprising Contextual Enablers, Community Agency and Technological Fairness. No statistical hypothesis testing was performed.<h4>Results</h4>Globally, 58% of rural residents use the internet against 85% of urban residents, with rural connectivity in Africa near 21%; in India, 25% of rural households were digitally literate against 61% of urban households. Yet setting-appropriate deployment performs well: computer-aided chest X-ray screening in Kenya achieved 83.3% specificity (95% CrI: 83.0-83.7) at 95% sensitivity across 61,848 analyzable images, and AI gestational age estimation outperformed biometry by 0.8 days (95% CI: -1.1 to -0.5; <i>p</i> < 0.001). Only 21 of approximately 10,880 health AI studies (0.2%) reported community involvement. Rural settings appeared constrained mainly by Contextual Enablers and Technological Fairness, urban settings by Community Agency (only four urban-focused sources).<h4>Conclusion</h4>Closing the rural-urban AI gap requires structural reform, participatory governance and deliberate equity policy rather than better models alone. Disaggregated fairness auditing, inclusive data governance and rural-first deployment are the practical levers; generating the missing evidence on community engagement is the immediate priority.",
+      "url": "https://doi.org/10.1002/hsr2.73609",
+      "source": "MED",
+      "doi": "10.1002/hsr2.73609",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43151670",
+      "topic": "AI Embeddings",
+      "title": "Single-Cell Mapping Reveals a P2RY12-Gi-cAMP-CREB Circuit That Programs Microglial State and Function in Glioma.",
+      "authors": "Luo K, Shi H.",
+      "journal": "",
+      "date": "2026-12-07",
+      "abstract": "<h4>Background</h4>Tumor-associated myeloid cells dominate the glioma microenvironment, yet how receptor signaling programs microglial identity and function remains unresolved. P2RY12, a hallmark microglial receptor for ADP, is an attractive candidate, but its causal placement within intracellular pathways in glioma is unclear.<h4>Methods</h4>We built a single-cell RNA-seq atlas of glioma that resolves T cells, microglia, macrophages, and mixed states, and integrated it with targeted transcript/protein validation, functional assays, and pathway epistasis. We perturbed P2RY12 genetically (shRNA knockdown with sh-resistant rescue) and pharmacologically (P2Y12 antagonism; pertussis toxin), and rewired the downstream module by targeting ADCY6/ADCY9 and GNAI2. We quantified ADP-evoked Ca<sup>2+</sup> transients, cAMP inhibition, p-CREB (S133), and p-AKT/ERK kinetics, metabolic/viability readouts, coculture invasion, and spatial protein mapping in tissue; extracellular nucleotide/adenosine metabolism (CD39/CD73/A2A) was manipulated to set pathway input.<h4>Results</h4>Single-cell analysis and marker visualizations established robust lineage assignments unaffected by QC or cell cycle. P2RY12 knockdown reduced microglial identity and chemokine transcripts (TMEM119, CX3CR1, TREM2, TYROBP, and CCL2/IL6/TNF/CXCL10), shifted cAMP machinery (ADCY6/9↑ and GNAI2↓), and decreased surface/total P2RY12 protein; rescue normalized these profiles. Functionally, knockdown blunted ADP-evoked Ca<sup>2+</sup> transients, weakened Gi-mediated cAMP inhibition, elevated p-CREB, dampened p-AKT/ERK, and reduced ATP/CCK-8/MTT viability; rescue reversed each phenotype. Epistasis established directionality: siADCY6/9 or GNAI2 overexpression rescued the knockdown state, whereas ADCY6/9 overexpression or GNAI2 knockdown phenocopied it; PTX and P2Y12 antagonism matched knockdown. Spatial multiplex profiling showed P2RY12<sup>high</sup>/p-CREB<sup>low</sup> microglia near vessels and at the invasive edge. Manipulating CD39/CD73/A2A shifted extracellular nucleotides/adenosine and predictably tuned cAMP inhibition.<h4>Conclusions</h4>Single-cell, spatial, and epistasis evidence converge on a tunable P2RY12 → Gi → AC (ADCY6/9) → cAMP → CREB circuit that governs microglial state and stimulus coupling in glioma. These findings nominate ADCY6/9, GNAI2, and the CD39-CD73-A2A axis as actionable nodes to rebalance microglial programs, with immediate implications for combination strategies in glioma.",
+      "url": "https://doi.org/10.1155/humu/6730513",
+      "source": "MED",
+      "doi": "10.1155/humu/6730513",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43151592",
       "topic": "AI Embeddings",
       "title": "Advancing Suicide Prevention for US Veterans: Leveraging Learning Health Systems for Dynamic and Adaptive Care.",
@@ -684,454 +1132,6 @@
       "url": "https://doi.org/10.1002/lrh2.70144",
       "source": "MED",
       "doi": "10.1002/lrh2.70144",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43150555",
-      "topic": "AI Embeddings",
-      "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models.",
-      "authors": "Larey A, Dahan E, Bleiweiss A, Kellerman R, Leib G, Nayshool O, Ofer D, Zinger T, Dominissini D, Rechavi G, Bussola N, Lee S, O'Connell S, Hoang D, Wirth M, Charney AW, Shavit Y, Daniel N.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "<h4>Summary</h4>The rapid scaling of Genomic Foundation Models (GFMs) has created a critical need for standardized evaluation frameworks. Current benchmarking practices are often fragmented, relying on model-specific preprocessing and inconsistent metric implementations that hinder reproducible comparisons. We present GFMBench-API, a high-level Python interface designed to unify the evaluation lifecycle of GFMs. GFMBench-API provides a modular 'middleware' architecture that decouples model-specific tokenization and embedding logic from task-specific data streams and performance metrics. By standardizing the input/output schemas for common genomic tasks, such as regulatory element prediction, variant effect scoring, and long-range interaction mapping, GFMBench-API enables researchers to integrate new models or tasks with minimal 'glue code'. Our interface ensures mathematical consistency across evaluations, providing a robust foundation for the transparent and systematic benchmarking of GFMs.<h4>Availability and implementation</h4>GFMBench-API is implemented in Python and can be found on GitHub at https://github.com/NVIDIA/GFMBench-api, archived on Zenodo at https://doi.org/10.5281/zenodo.23299168, and released under the Apache License 2.0 for open-source use. The repository is actively maintained and accepts community contributions.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-      "url": "https://doi.org/10.1093/bioinformatics/btag919",
-      "source": "MED",
-      "doi": "10.1093/bioinformatics/btag919",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43148805",
-      "topic": "AI Embeddings",
-      "title": "Implementation of the American Physical Therapy Association Clinical Practice Guideline Related to the Physical Therapist Management of Parkinson's Disease in Inpatient Rehab.",
-      "authors": "Farro DL, Hardesty S, Irwin M, Manessis M.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "<h4>Background</h4>Bridging the gap between evidence and real-world practice is particularly complex in inpatient rehabilitation, where guidelines must be adapted for individuals with advanced and medically complex needs. This performance improvement project operationalized the Knowledge-to-Action (KTA) framework to systematically adapt, implement, and evaluate the clinical practice guideline (CPG) titled: Physical Therapy Management of Parkinson's Disease: A Clinical Practice Guideline from the American Physical Therapy Association (Osborne, et al., 2022), within a specialized Parkinson's Disease (PD) inpatient rehabilitation unit.<h4>Process & implementation</h4>Following the KTA Cycle, project leaders established baseline compliance via chart audits and synthesized local context literature to adapt five CPG intervention domains (aerobic, gait, balance, resistance, external cueing). Staff barrier assessments were categorized using the Consolidated Framework for Implementation Research (CFIR) and mapped to targeted interventions using Expert Recommendations for Implementing Change (ERIC). Process strategies included a staggered monthly rollout, tailored EMR templates, dedicated equipment procurement, peer \"PD Champions,\" asynchronous support networks, and continuous audit-and-feedback. Process fidelity and clinician perceptions were monitored longitudinally over two years.<h4>Outcomes & impact</h4>Systematic implementation led to sustained, multi-year gains in protocol fidelity across all target domains, achieving peak adoption in external cueing (95.2%), balance (93.3%), gait (84.4%), and resistance training (81.1%), alongside moderate uptake in aerobic parameters (55.6%). Clinician survey responses reflected a shift from self-reported experience-based practice to consistent evidence-based practice. Systemically embedding the protocol into clinical workflows directly supported the facility in securing healthcare quality benchmarks and accreditations.<h4>Implications</h4>The KTA cycle provides an effective roadmap for healthcare leaders to translate complex CPGs into sustained clinical habits, demonstrating how structured implementation science processes can drive institutional quality and practice change in specialized rehabilitation settings.",
-      "url": "https://doi.org/10.1016/j.apmr.2026.11.002",
-      "source": "MED",
-      "doi": "10.1016/j.apmr.2026.11.002",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43148504",
-      "topic": "AI Embeddings",
-      "title": "Perspectives on designing and evaluating trustworthy AI for consumer health: insights from interactive workshops.",
-      "authors": "Grando MA, Sittig SM, Marquard JL, Kim KK, Koppel R.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "<h4>Objectives</h4>To identify ethical challenges unique to consumer-facing artificial intelligence (AI) applications and examine how existing healthcare AI governance frameworks can be adapted to address tensions involving personalization, fairness, privacy, transparency, and human oversight.<h4>Materials and methods</h4>Informatics researchers, clinicians, industry experts, and graduate biomedical informatics students used a hypothetical direct-to-consumer mental health chatbot to evaluate ethical dimensions using the 6 FUTURE-AI principles and other governance frameworks.<h4>Results</h4>Key findings reveal significant tensions between hyperpersonalization and algorithmic fairness (unbiased decisions), heightened risks of AI over-trust and sycophancy among vulnerable users, and the complexities of balancing backend data traceability with strict user privacy. Participants concluded that existing clinical AI frameworks require substantial adaptation for consumer-facing applications.<h4>Conclusion</h4>Designing trustworthy consumer health AI necessitates shifting from traditional statutory privacy toward fiduciary confidentiality, embedding intuitive in-app governance, and establishing mandatory human-in-the-loop crisis fail-safes.",
-      "url": "https://doi.org/10.1093/jamia/ocag212",
-      "source": "MED",
-      "doi": "10.1093/jamia/ocag212",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43148186",
-      "topic": "AI Embeddings",
-      "title": "RIM-Former: Radiomics-Integrated Multimodal 2.5D Vision Transformer Framework for Pulmonary Nodule Malignancy-Risk Classification from CT Images.",
-      "authors": "Das L, Johnson J, Kumar S, Fransis S, P B J.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "Lung cancer is one of the main causes of cancer-related deaths globally. Timely and accurate diagnosis of lung cancer is essential, as tumor heterogeneity, drug resistance, and delayed detection continue to limit the effectiveness of even advanced treatments, highlighting the need for early detection and intelligent decision-support systems. We propose a novel Radiomics-Integrated Multimodal Vision Transformer Framework (RIM-Former) fusing hand-crafted radiomic features with deep semantic embeddings from a pre-trained medical Vision Transformer RAD-DINO in a 2.5D multi-slice paradigm. The proposed RIM-former model effectively combines these complementary feature sets to leverage the benefits of both radiomics and deep learning approaches. For each 3D lung nodule volume, five composite images at anchor depths of 16, 24, 32, 40, and 48 are processed by the frozen Vision Transformer, averaging their 768-dimensional class tokens into a global representation. This vector is concatenated with 1,218 radiomic features to form a 1,986-dimensional fused representation, which is fed into an ensemble of XGBoost and LightGBM classifiers trained via patient-level Stratified 5-Fold Cross-Validation. Evaluated on the publicly accessible LIDC-IDRI benchmark (1,393 nodules from 1,018 CT scans), the proposed model achieves an AUC of 0.9902, an Accuracy of 97.11%, a Sensitivity of 90.28%, and a Specificity of 99.37%. External validation on the LNDb dataset yields an AUC of 0.8971 and a Precision of 97.41%, demonstrating robust cross-scanner generalizability. Critically, unlike prior methods that delete ambiguous Score-3 nodules or perform slice-level splitting, the proposed pipeline retains all indeterminate nodules and prevents data leakage. The interpretability of the model was assessed using TreeSHAP-based feature attribution to check the predictions of the multimodal ensemble. The code and data underlying the conclusions of this study are publicly accessible at https://github.com/josephjohnson10/Radiomics.git.",
-      "url": "https://doi.org/10.1088/2057-1976/aecad7",
-      "source": "MED",
-      "doi": "10.1088/2057-1976/aecad7",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43148041",
-      "topic": "AI Embeddings",
-      "title": "Toward an Integrated Digital Platform for Attention-Deficit/Hyperactivity Disorder Care: Strategic Priorities for a Multistakeholder Ecosystem.",
-      "authors": "Price A, Elwick H, Bryant EF, Gudka R, French B, Kandola A, Alder E, Newlove-Delgado T, Reddy V, McGrath J, Groom MJ, Hollis C, Thapar A, Cortese S.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "<h4>Unlabelled</h4>Demand for attention-deficit/hyperactivity disorder (ADHD) assessment and care has accelerated across the United Kingdom and internationally, with digital innovation offering a promising part of identified solutions to reduce the demand on services and improve access to and delivery of care for patients. However, despite multiple recent innovations, both internationally and in the United Kingdom, the use of digital tools to support assessment, treatment, and management of ADHD remains fragmented and highly variable by geographic location. A coherent, coordinated approach to integrating digital technologies into ADHD pathways is urgently needed to generate system efficiencies and improve clinical decision-making and patient outcomes. This viewpoint synthesizes insights relevant to a multistakeholder UK landscape, with contributions from national leads in ADHD research, health service delivery, and evidence-informed digital health innovation, to outline requirements for working toward an integrated digital ADHD platform, aligned with national strategic priorities. These insights draw on experience in several roles, including serving as Chair of the NHS England Taskforce, directing the NIHR MindTech HealthTech Research Centre, collaborating with experts by lived experience on digital ADHD research, and leading specialist ADHD services. Building on findings from the NHS England ADHD Taskforce report, we draw on stakeholder mapping and scoping discussions across the United Kingdom and internationally, informed by current health policy frameworks and reports, to identify shared priorities for establishing a unified digital ADHD approach as an adjunct to usual care. Key strategic domains include co-design with lived-experience communities and clinicians, alignment with National Health Service (NHS) digital architecture, collaboration among research groups, integration of validated digital assessments and tools for shared decision-making, cross-jurisdictional coordination, and the establishment of a sustainable multisource funding model. Embedding these domains in the development of an integrated digital ADHD platform aligns with the priorities outlined in the 10-year health plan for England to shift to digital and provide personalized care for communities. Developing a coordinated UK national strategy in consultation with key stakeholders could provide a bridge between disparate digital ADHD innovations and a coherent ecosystem, improving health equity, scalability, and lifelong support. In this viewpoint, we aim to articulate a shared strategic agenda for integrated digital ADHD care. It is impossible for any single digital solution to meet all the diverse needs of the people with ADHD. Additionally, digital support should adopt a lifespan transdiagnostic approach to include other neurodevelopmental conditions. It should also align with the support offered through other systems and services, including education, the forensic or criminal justice system, and social care. It is likely that a digital platform with multiple modules will provide a more comprehensive solution.",
-      "url": "https://doi.org/10.2196/93677",
-      "source": "MED",
-      "doi": "10.2196/93677",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43147762",
-      "topic": "AI Embeddings",
-      "title": "Bayesian Evaluation of LLM-Derived Clinical Priors for Early rTMS Response Prediction.",
-      "authors": "Lai W, Xie H, Tao X, Qin SJ, Elangovan S, Xu G, Wang FL, Li Q.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "Early prediction of response to repetitive transcranial magnetic stimulation (rTMS) is important for adaptive treatment planning, timely protocol adjustment, and efficient use of brain stimulation resources. Existing rTMS response prediction studies typically rely on structured clinical variables and early symptom trajectories, while unstructured clinician notes remain underexplored despite their potential to capture contextual information from routine care. Recent advances in large language models (LLMs) enable clinically interpretable judgments to be derived from such notes, but whether these judgments provide calibrated and incremental evidence for rTMS response prediction remains unclear. This paper introduces an interpretable Bayesian framework for evaluating LLM-derived clinical priors in early rTMS response prediction using routine hospital data. Instead of using LLM outputs as direct predictions or text embeddings, we represent them as prior probabilities of treatment response inferred from structured clinical information and deidentified clinician notes. These priors are subsequently updated with baseline variables and early symptom trajectories, yielding a transparent prior-to-posterior decision support process. Experiments on routine hospital rTMS data show that early symptom trajectories provide consistent predictive value, while LLM-derived priors offer limited and unstable gains. Although LLMs can generate plausible impressions from unstructured notes, these impressions do not necessarily provide robust complementary evidence, underscoring the need for probabilistic calibration and empirical evaluation before their use in treatment decision support.",
-      "url": "https://doi.org/10.1109/tnsre.2026.3760939",
-      "source": "MED",
-      "doi": "10.1109/tnsre.2026.3760939",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43147757",
-      "topic": "AI Embeddings",
-      "title": "A Self-supervised Pretraining-based Transfer Learning Framework for Remote Physiological Measurement with Swin Transformer.",
-      "authors": "Jiang X, You Z, Wu P, Chen G, Mesghena DR, Xie Y, Li G, Diao Y, Zhao G.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "Heart rate is a vital health indicator, but traditional contact-based monitoring cannot support long-term, unobtrusive measurement in scenarios such as rehabilitation. Remote photoplethysmography (rPPG) offers a noncontact alternative, yet its performance in real-world settings is limited by varying light conditions. This work develops a Swin Transformer-based self-supervised pretraining and fine-tuning framework for rPPG waveform estimation from STMap inputs. In pretraining, masked reconstruction is used to learn structured spatio-temporal physiological representations, with masked patches excluded from encoder computation to reduce redundant computation; during fine-tuning, learnable temporal queries and a shared task embedding guide the aggregation of pretrained encoder features into rPPG waveforms. Experiments on VIPL-HR, MR-NIRP, PURE and UBFC-rPPG public datasets yield MeanAE values of 4.26, 1.13, 0.58 and 0.34. Furthermore, clinical transfer learning results achieve a MeanAE of 1.55 bpm, an RMSE of 3.44 bpm, and a Pearson correlation of 0.91. Overall, the proposed framework achieves performance comparable to state-of-the-art methods on public datasets, and the clinical-environment results provide further evidence for its applicability to practical rPPG measurement.",
-      "url": "https://doi.org/10.1109/jbhi.2026.3760736",
-      "source": "MED",
-      "doi": "10.1109/jbhi.2026.3760736",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43147623",
-      "topic": "AI Embeddings",
-      "title": "Graph-based phenomapping for individualized antiplatelet treatment stratification in type 2 diabetes using electronic health records.",
-      "authors": "Lee S, Yun JS, Kim M.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "<h4>Objective</h4>We investigated whether graph-based electronic health record phenomapping could identify differential treatment-associated stroke outcomes between cilostazol and aspirin among Korean patients with type 2 diabetes mellitus receiving long-term antiplatelet monotherapy.<h4>Materials and methods</h4>We conducted a retrospective cohort study using electronic health record data from 16 620 patients treated at three hospitals within a single academic medical network (2011-2023). Eligible patients had received continuous aspirin or cilostazol monotherapy for at least 12 months. A graph attention network learned patient embeddings from an initial Gower distance-based graph, and neighborhood-specific Cox models estimated treatment-associated hazard ratios (HRs). Model development used the phenomapping cohort (n = 11 366), and evaluation used a 1:1 propensity score-matched validation cohort (n = 5254).<h4>Results</h4>Graph-based phenomapping identified clinically distinct high-benefit subgroups with different metabolic, cardiovascular, and renal profiles. In the matched validation cohort, observed treatment-associated outcomes were consistent with the predicted direction in both graph-based subgroups (HR for cilostazol vs aspirin, 0.70; 95% CI, 0.53-0.94; P = .016 for the cilostazol high-benefit subgroup; HR, 1.53; 95% CI, 1.08-2.18; P = .017 for the aspirin high-benefit subgroup). Traditional feature-based phenomapping showed concordance in the aspirin high-benefit subgroup, whereas evidence was less clear in the cilostazol high-benefit subgroup.<h4>Discussion</h4>Graph-based phenomapping identified clinically distinct patient subgroups with differential treatment-associated stroke outcomes. The subgroup profiles were broadly consistent with the known pharmacological characteristics of aspirin and cilostazol, supporting the clinical coherence of the identified phenotypes.<h4>Conclusion</h4>Graph-based phenomapping may support treatment stratification in established antiplatelet users with type 2 diabetes mellitus.",
-      "url": "https://doi.org/10.1093/jamia/ocag195",
-      "source": "MED",
-      "doi": "10.1093/jamia/ocag195",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1386821",
-      "topic": "AI Embeddings",
-      "title": "An Explainable Multi-Modal Transformer Framework for UAV-Based Gait Recognition with AeroGaitFormer",
-      "authors": "Johab MA, Ahmad AA, Sakib MA, Aman N, Mahmood S, Farid FA, Husen MN, Miah ASM.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "<title>Abstract</title>  <p>Drone-based gait recognition is a promising yet challenging area of UAV-based non-contact biometrics, where differences in aerial views, weather circumstances, and subject appearance significantly limit the performance of traditional unimodal recognition method. This paper proposes AeroGaitFormer, a transformer-driven multi-modal gait recognition framework integrating three complementary modalities skeletal sequences, silhouette frames, and motion heatmaps for effective closed-set gait recognition under controlled UAV acquisition conditions. A UAV-based gait dataset containing 50 subjects was collected, recorded using a DJI Air 3S UAV at dynamically adjusted altitudes of 3-10 meters under controlled outdoor conditions. Modality-specific feature extraction is performed using ResNet-50 for skeleton spatial features, 3D ResNet-18 (R3D-18) for silhouette spatio-temporal dynamics, and EfficientNet-B0 for heatmap-based motion encoding, each yielding a 512-dimensional embedding. The three L2-normalized embeddings are fused via channel-wise concatenation into a unified 1536-dimensional representation, subsequently processed by the proposed Multi-Modal Feature Transformer (MFT) to capture cross-modal dependencies through multi-head self-attention, before being forwarded to a fully connected Multi-Layer Perceptron (MLP) head for closed-set identity prediction. Experimental results demonstrate that the proposed Transformer + MLP Head achieved 99.08\\% accuracy, a macro-F1 score of 98.31\\%, and 99.08\\% precision on the UAV dataset, while attaining 96.50\\% accuracy in the external dataset evaluation on CASIA-B. To enhance interpretability, Explainable AI (XAI) techniques including LIME-based instance-level explanations, permutation-based feature and modality importance analysis, and t-SNE and UMAP visualizations are incorporated, revealing that motion heatmap features contribute most substantially to identity discrimination, followed by silhouette and skeletal cues. Compared with related studies further validates the framework's superiority. Ethical considerations regarding privacy, surveillance governance, and responsible deployment are also discussed. Future work will focus on lightweight architecture design, external dataset evaluation benchmarking, and integration of complementary sensing modalities for enhanced real-world applicability.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11890554/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11890554/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43146702",
-      "topic": "AI Embeddings",
-      "title": "Knowledge Graph-Enabled Explainable Agentic Artificial Intelligence for Transparent Big Data Learning Analytics in Higher Education.",
-      "authors": "Li Y, Le DT, Thanh Le L, Wang R.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "Large-scale learning analytics (LA) has been made possible by the adoption of big data technologies in higher education, but it also raises serious issues of transparency, interpretability, privacy, fairness, and trust in artificial intelligence (AI)-driven decisions. This article develops a conceptual system-design framework for knowledge graph (KG)-enabled explainable agentic AI in higher education; it does not report a deployed system or completed empirical trial. The framework connects heterogeneous educational data, an Educational Knowledge Graph, a graph-based reinforcement learning (RL) agent, an explanation service, a visual analytics layer, and human oversight in one end-to-end process. It specifies an RL state, action, transition, and multiobjective reward design that includes learning gains, efficiency, fairness, and hard safety constraints. RotatE is treated as a candidate embedding model whose practical value must be assessed against alternative embeddings rather than presumed. The degree of explainability (DoX) is discussed as a measure of the coverage and pertinence of answers to why, how, and what-if questions not as a substitute for factual correctness or explanation faithfulness. The framework further specifies provenance-aware graph construction, privacy and data-integrity controls, escalation and override procedures, and an evaluation protocol covering embedding benchmarks, expert-designed learning paths, ablation tests, safety testing, counterfactual scenarios, and human assessments. These are proposed design and evaluation elements; comparative performance, safety effectiveness, correlation between DoX and human ratings, and stakeholder trust remain empirical questions that must be tested before deployment.",
-      "url": "https://doi.org/10.1177/2167647x261507313",
-      "source": "MED",
-      "doi": "10.1177/2167647x261507313",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43145008",
-      "topic": "AI Embeddings",
-      "title": "A Multidimensional Electrophysiological Framework Reveals Nonlinear Population-Level Trajectories of Functional Maturation in hiPSC-Derived Dopaminergic Neurons.",
-      "authors": "Wu Y, Fu Y, Li X, Tan Y, Qi J, Wang F, Dong Y, Gan Y, Xi J, Guo W, Cui Y, He Q, Yu R, Huang J, Li X, Luo C, Yuan TF, Dong Y.",
-      "journal": "",
-      "date": "2026-12-06",
-      "abstract": "Neurons derived from human induced pluripotent stem cells (hiPSCs) exhibit marked functional heterogeneity, with many cells remaining in an immature intermediate state. This underscores a critical distinction: in vitro neuronal differentiation fundamentally diverges from in vivo development and may fail to achieve full maturity. Current quality-control approaches rely predominantly on morphological assessment or isolated electrophysiological parameters, which insufficiently capture the multidimensional functional heterogeneity of developing neuronal populations. Such variability may reduce the predictive reliability of hiPSC-derived neuronal models for disease modeling and drug screening. Here, we developed a VAE-EFMI framework integrating nonlinear latent representation learning with an electrophysiological functional maturity index (EFMI) to characterize functional maturation trajectories and heterogeneity in hiPSC-derived dopaminergic (DA) neuron populations. The VAE-based representation model captured coordinated changes in intrinsic membrane properties and synaptic activity associated with neuronal functional maturation. EFMI further provides an interpretable quantitative index for characterizing maturation-associated functional states within differentiating neuronal populations. This VAE-EFMI framework revealed that hiPSC-derived DA neurons located 120 µm from the outer edge of the neural progenitor clone exhibited the highest EFMI values at week 4 of culture. However, sIPSC were detected in only 40% of neurons, suggesting that functional synaptic integration remained limited.",
-      "url": "https://doi.org/10.1002/advs.79087",
-      "source": "MED",
-      "doi": "10.1002/advs.79087",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43142968",
-      "topic": "AI Embeddings",
-      "title": "A discriminative multi-correlation guided convolutional neural network for multi-view representation learning.",
-      "authors": "Gao L, Guo Z, Hong Phuoc T, Liu K, Guan L.",
-      "journal": "",
-      "date": "2026-12-05",
-      "abstract": "The increasing availability of advanced sensing technologies and high performance computing platforms has stimulated significant interest in multi-view learning. By exploiting rich information from different modalities and feature sources, multi-view representation learning has demonstrated considerable potential in diverse applications. The emergence of deep neural networks (DNNs) has further enabled the extraction of single-view features of high quality along with hierarchical representation learning. Consequently, a variety of multi-view learning approaches have been developed to exploit the rich information carried in multiple information sources and learn more complete representations. Among these DNN-based methods, score fusion and voting fusion have been widely employed for integrating multi-view representations. Simple and fitting well in end-to-end design, such approaches only consider view-specific scores or votes without explicitly modeling multi-view semantic relationships, leading to sub-optimal performance. To overcome the aforementioned limitations, this paper presents a cooperative learning framework, termed discriminative multiple-correlation guided convolutional neural network (DMC-CNN), together with its incremental implementation, named iDMC-CNN. The proposed framework integrates the strengths of neurocomputing and statistics-guided optimization (SGO), enabling effective learning of discriminative representations from datasets containing an arbitrary number of views. Experiments are conducted on four benchmark datasets of different scales and heterogeneous input feature representations, namely JAFFE, ETH-80, Caltech 256, and Tiny-ImageNet, demonstrating that the proposed method effectively exploits complementary information across multiple views and consistently outperforms state-of-the-art (SOTA) methods.",
-      "url": "https://doi.org/10.1016/j.neunet.2026.109990",
-      "source": "MED",
-      "doi": "10.1016/j.neunet.2026.109990",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13829997",
-      "topic": "AI Embeddings",
-      "title": "Sixth World Congress of Sports Physical Therapy - Scientific Abstracts",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13829997",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1386330",
-      "topic": "AI Embeddings",
-      "title": "Therapeutic Advances in Nanoparticle-Integrated Contact Lenses for Infectious Keratitis",
-      "authors": "Alves AL, Barbosa DRM, Rosa AM, Campos EJ.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "<h4>Background: </h4> /Objectives: Infectious keratitis (IK) is a corneal disease that threatens vision and can lead to serious illness or blindness if not properly treated. Conventional topical treatments are limited by poor eye absorption, quick drug loss, and low patient adherence. Contact lenses have become advanced tools for eye drug delivery, allowing longer drug contact time and targeted therapy. Adding nanoparticles to contact lens systems further improves antimicrobial effects, drug stability, and allows for controlled, steady release. This review offers a comprehensive overview of nanoparticle-integrated contact lenses for treating infectious keratitis. <h4>Results:</h4> Nanoparticle systems, including metallic, polymeric, and hybrid types, are categorized based on their unique physicochemical properties and therapeutic mechanisms. Strategies for nanoparticle integration, such as surface modification and matrix embedding, are carefully assessed in terms of drug release, antimicrobial effectiveness, and preservation of lens properties. Evidence from in vitro and in vivo studies demonstrates that nanoparticle-functionalized contact lenses significantly improve antimicrobial efficacy, reduce biofilm formation, and enhance therapeutic outcomes compared to conventional approaches. Hybrid and multifunctional systems show promise due to their ability to combine controlled drug delivery with intrinsic antimicrobial and antibiofilm properties. However, challenges remain regarding cytotoxicity, long-term stability, reproducibility, and the lack of clinical validation. <h4>Conclusions:</h4> Nanoparticle-integrated contact lenses provide a targeted solution to current treatment challenges for infectious keratitis by allowing controlled drug delivery, and increased safety. Focusing on design optimization, safety, standardized testing, and clinical translation will be essential to advancing their use.",
-      "url": "https://doi.org/10.20944/preprints202612.0574.v1",
-      "source": "PPR",
-      "doi": "10.20944/preprints202612.0574.v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43141616",
-      "topic": "AI Embeddings",
-      "title": "High Burden of Anxiety and Depression Among Adults With Cancer in Bangladesh: Hospital-Based Cross-Sectional Study.",
-      "authors": "Nayem N, Nishan MNH, Bari MN.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "<h4>Background and aims</h4>Psychological morbidity is underaddressed in cancer care. In Bangladesh, evidence on anxiety and depression among adults with cancer is sparse and fragmented. This study aimed to estimate the prevalence of elevated anxiety and depression screening scores, and to identify sociodemographic, clinical, and psychosocial correlates.<h4>Methods</h4>In this cross-sectional study, 549 adults with cancer were recruited consecutively from 2 tertiary hospitals in Dhaka during December 2024-February 2025. The Hospital Anxiety and Depression Scale (HADS) was administered in Bangla, with abnormal scores defined as ≥ 11 on either subscale. Multivariable modified Poisson regression with robust variance was used to estimate adjusted prevalence ratios (aPR)s and 95% confidence intervals (CIs). Adjusted marginal probabilities were calculated to describe adjusted predicted prevalence.<h4>Results</h4>Anxiety scores ≥ 11 were present in 69.8% (95% CI 66.0-73.0) and depression scores ≥ 11 in 60.7% (56.0-65.0) of participants. Depression prevalence was higher in private than government hospitals (aPR 1.19, 95% CI 1.03-1.36), with corresponding adjusted predicted prevalences of 0.67 versus 0.57. Each additional decade of age was associated with 13% higher depression-screening prevalence (aPR 1.13, 95% CI 1.07-1.20), and men had lower anxiety prevalence than women (aPR 0.89, 95% CI 0.80-0.98). Absence of financial strain was associated with lower prevalence of anxiety (aPR 0.44, 95% CI 0.28-0.68) and depression (aPR 0.67, 95% CI 0.46-0.97), while severe strain was associated with higher depression prevalence (aPR 1.21, 95% CI 1.06-1.38). Prior mental-health service use was associated with lower prevalence of both screening outcomes (anxiety: aPR 0.66; depression: aPR 0.64; both <i>p</i> < 0.001).<h4>Conclusion</h4>Elevated anxiety and depression screening scores are common among Bangladeshi adults with cancer and are strongly patterned by financial strain, gender, age, and prior mental-health exposure. Integrating routine screening, financial protection, and scalable psychosocial interventions into oncology services is essential to achieving equitable cancer care.",
-      "url": "https://doi.org/10.1002/hsr2.73637",
-      "source": "MED",
-      "doi": "10.1002/hsr2.73637",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43140834",
-      "topic": "AI Embeddings",
-      "title": "Interpretable Drug Response Prediction via Integrating Cellular Multi-Omics and Drug Structures.",
-      "authors": "Ok Y, Cho M, Yoo S, Kang MG, Kim J.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "Precision medicine aims to identify optimal treatments based on the molecular profiles of individual patients. However, accurately predicting drug response remains challenging due to substantial molecular heterogeneity and variability in treatment sensitivity. Integrating cellular multi-omics profiles with chemical information offers a promising approach to capturing the complex biological and chemical factors influencing drug response. In this study, we propose OmicsDRP, a dual-branch deep learning framework that integrates complementary representations of cellular multi-omics data and drug structures to predict drug sensitivity. Cross-validation experiments on the Genomics of Drug Sensitivity in Cancer dataset demonstrate that OmicsDRP outperforms conventional machine learning methods and achieves competitive predictive performance compared with existing deep learning models. Furthermore, interpretability analyses, including latent embedding visualization, SHAP-based feature attribution, and pathway enrichment analysis, identify biologically meaningful patterns associated with cellular characteristics and known drug mechanisms of action. Together, these findings suggest that OmicsDRP provides a promising framework for drug response prediction by combining predictive accuracy with biological interpretability.",
-      "url": "https://doi.org/10.34133/csbj.0259",
-      "source": "MED",
-      "doi": "10.34133/csbj.0259",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43139273",
-      "topic": "AI Embeddings",
-      "title": "Integrating speed breeding and artificial intelligence for improving food system resilience and protecting genetic diversity.",
-      "authors": "Jiang C, Fan X, Yang Q, Wang T.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "Speed breeding (SB) accelerates crop generation cycles, but its integration with artificial intelligence (AI) delivers qualitative advances unattainable by AI-enhanced conventional breeding alone. Three system-level shifts define this transformation: closed-loop data-environment-decision coupling, standardized, low-noise phenomic datasets, and continuous intra-generational AI optimization. We propose a Data-Environment-Decision (DED) closed-loop framework for speed breeding-AI synergy, a dual-track breeding strategy (plant factory and open field) with a transitional extension for controlled-to-field transplant systems, distinguishing plant factory-optimized from open field-adapted varieties, and a multi-level mitigation framework against genetic homogenization risks arising from convergent AI models and shared datasets. We further integrate postharvest physiology, food processing performance, consumer dietary preferences, and equitable nutritional access into the DED decision pipeline, addressing downstream food-system gaps underrepresented in existing speed breeding-AI frameworks. Embedding speed breeding-AI within food-system thinking may ensure that accelerated genetic gain contributes to diversified, resilient, and equitable food supplies rather than narrowing the genetic base of global agriculture.",
-      "url": "https://doi.org/10.1016/j.jgg.2026.11.013",
-      "source": "MED",
-      "doi": "10.1016/j.jgg.2026.11.013",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43139270",
-      "topic": "AI Embeddings",
-      "title": "Time-updated Next-day Prediction of Major Bleeding During Early Extracorporeal Membrane Oxygenation: A Multicenter Cohort Study.",
-      "authors": "Fuse Y, Kasugai D, Kazama S, Kato TA, Kawauchi A, Watanabe N, Yamagishi R, Kojima H, Hasegawa R, Shimizu S, Hayashi Y, Oda T, Tsuyuzaki K, Kawakami E.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "<h4>Background</h4>Hemorrhagic complications remain a leading cause of mortality in patients receiving extracorporeal membrane oxygenation (ECMO), with most bleeding events occurring within the first week of support.<h4>Research question</h4>Can machine learning models using time-updated clinical data predict next-day major bleeding during early ECMO support?<h4>Study design and methods</h4>This multicenter retrospective cohort study included 516 adult ECMO patients from eight institutions. We compared random forest, extreme gradient boosting (XGBoost), and logistic regression models using time-specific and global training approaches to predict next-day major bleeding during days 1-5. Model interpretation utilized SHapley Additive exPlanations (SHAP) analysis and Uniform Manifold Approximation and Projection (UMAP)-based risk clusters.<h4>Results</h4>Among 516 patients, 255 (49.4%) experienced major bleeding. The random forest (global) model achieved an overall AUROC of 0.744 (95% CI, 0.655-0.825), compared with 0.701 (95% CI, 0.605-0.782) for XGBoost and 0.680 (95% CI, 0.573-0.770) for logistic regression. At a threshold of 0.136 selected using patient-grouped out-of-fold predictions, sensitivity was 0.694 (95% CI, 0.536-0.833), specificity 0.632 (95% CI, 0.542-0.723), positive predictive value 0.182 (95% CI, 0.118-0.254) and negative predictive value 0.946 (95% CI, 0.912-0.975). Across 200 repeated patient-level splits the median AUROC was 0.730 (2.5th-97.5th percentile range, 0.664-0.794). Each global model was numerically higher than its time-specific counterpart. SHAP analysis ranked drainage cannula size, ECMO initiation location, and procalcitonin highest. k-means applied to a UMAP embedding of patient-days identified two groups that differed in subsequent bleeding-free survival (log-rank p < 0.001).<h4>Interpretation</h4>In this proof-of-concept study, the random forest (global) model predicted next-day bleeding with moderate discrimination. Risk-stratified monitoring is a potential application of this interpretable approach, but it requires external validation and prospective evaluation before clinical use.",
-      "url": "https://doi.org/10.1016/j.chest.2026.11.031",
-      "source": "MED",
-      "doi": "10.1016/j.chest.2026.11.031",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43139091",
-      "topic": "AI Embeddings",
-      "title": "Intradermal needle embedding combined with Wuzi herbal hot compress for gastrointestinal reactions induced by CHOP chemotherapy in diffuse large B-cell lymphoma: a randomized controlled clinical study.",
-      "authors": "Xiao W, Lyu G, Wen X.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "Chemotherapy-induced nausea and vomiting (CINV) remains one of the most distressing and clinically challenging adverse effects of CHOP (cyclophosphamide, doxorubicin, vincristine, and prednisolone) chemotherapy in patients with diffuse large B-cell lymphoma (DLBCL). Although standardized antiemetic protocols provide partial relief, a substantial proportion of patients continue to experience significant gastrointestinal morbidity that compromises treatment adherence and quality of life. Integrative approaches combining Traditional Chinese Medicine (TCM) modalities with conventional pharmacotherapy have attracted increasing research attention, but high-quality randomized evidence remains limited. This study aimed to evaluate the clinical efficacy and safety of intradermal needle embedding at selected acupoints combined with Wuzi herbal hot compress therapy as an adjunct to standard antiemetic treatment in reducing CHOP-induced gastrointestinal reactions in DLBCL patients. A single-center, open-label, parallel-group randomized controlled trial was conducted at Ganzhou Cancer Hospital between January 2021 and December 2022. Seventy-eight patients with confirmed DLBCL scheduled to receive six cycles of CHOP chemotherapy were enrolled and randomly assigned in a 1:1 ratio to either the observation group (n = 39, standard antiemetics plus intradermal needle embedding at PC6, ST36, ST44, and SP4, combined with Wuzi herbal hot compress applied to the epigastric region) or the control group (n = 39, standard antiemetics alone). The primary outcome was the nausea and vomiting control rate per chemotherapy cycle. Secondary outcomes included TCM syndrome scores, quality of life (ECOG performance status, Karnofsky Performance Scale, and EORTC QLQ-C30), serum inflammatory biomarkers (IL-6, TNF-α, 5-HT, and substance P), and adverse event incidence. After six treatment cycles, the nausea and vomiting control rate in the observation group was 64.1% compared with 38.5% in the control group (p < 0.001). TCM total syndrome scores decreased significantly more in the observation group than in the control group (7.1 vs 13.4 after treatment, p < 0.001). The proportion of patients with ECOG performance status 0-1 improved to 76.9% in the observation group versus 56.4% in the control group (p = 0.023). Serum IL-6, TNF-α, and 5-HT levels were significantly lower in the observation group following treatment (all p < 0.001). The overall gastrointestinal adverse event incidence was 38.5% in the observation group versus 61.5% in the control group (p = 0.043). No serious treatment-related adverse events were attributed to intradermal needle embedding or the herbal compress. Intradermal needle embedding combined with Wuzi herbal hot compress therapy significantly reduced CHOP-induced gastrointestinal reactions, improved quality of life, and modulated pro-inflammatory cytokine profiles in DLBCL patients, without additional safety concerns. These findings support the integration of TCM modalities as a complementary strategy in oncology supportive care.",
-      "url": "https://doi.org/10.1016/j.fgb.2026.104132",
-      "source": "MED",
-      "doi": "10.1016/j.fgb.2026.104132",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43138407",
-      "topic": "AI Embeddings",
-      "title": "Single-cell and bulk transcriptomics reveal immune-telomere biomarkers in colorectal cancer.",
-      "authors": "Liang N, Ding J, Feng Y, Wei J, Wang Z, Zheng F, Du Y, Gao G, Wei X, Shen Z.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "<h4>Background</h4>Colorectal cancer (CRC) is one of the most common cancers worldwide. The long telomere subgroup plays an important role in regulating cancer cell proliferation. In this study, we identified telomere-associated immune-related biomarkers in CRC, constructed a prognostic risk model based on these biomarkers, and elucidated their molecular mechanisms through integrated multi-omics analyses.<h4>Methods</h4>We collected transcriptomic data from publicly accessible databases. Biomarkers were identified by differential and regression analyses. Using a risk model, CRC patients were categorized into either a high or low risk group (HRG/LRG) based on their risk score. Functional enrichment, immune microenvironment analysis, and drug sensitivity analysis were conducted to identify the molecular mechanisms associated with CRC. Single-cell analysis was done to examine biomarker expression and to identify key cells. Finally, validation was conducted using clinical samples.<h4>Results</h4>Following multiple rounds of selection, we identified CCNA2, CHEK1, BRCA1, SNAI1, TERT, PLCB4, and PLCG2. The risk model categorized CRC patients into an HRG and LRG, with HRG patients exhibiting a poor prognosis. HRG and LRG were closely linked to the propanoate metabolism pathway. The two groups showed differences in 22 immune cells, including activated B cells (adj. p < 0.05). Of 168 drugs examined, the half-maximal inhibitory concentration (IC50) values varied markedly between the HRG and LRG; in particular, pyrimethamine (p < 0.05). In addition, nine cell types were annotated. T cells differentially expressed PLCG2, CCNA2, and CHEK1, and were considered key cells in the scRNA-seq dataset. RT-qPCR revealed that the expression patterns of all seven biomarkers matched the bioinformatic predictions.<h4>Conclusion</h4>CCNA2, CHEK1, BRCA1, SNAI1, TERT, PLCB4, and PLCG2 are associated with immune cell-related telomere-associated genes in CRC, which provide a foundation for targeted therapy in CRC.",
-      "url": "https://doi.org/10.1371/journal.pone.0361183",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0361183",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43138385",
-      "topic": "AI Embeddings",
-      "title": "HIV viral non-suppression and drug resistance among persons who inject drugs on dolutegravir antiretroviral therapy in Kenya.",
-      "authors": "Mbogo LW, Boyce CL, Sambai B, Hawes SE, Guthrie BL, Sinkele W, Kimani D, Adhanja V, Chohan BH, Smith RA, Monroe-Wise A, Gitau E, Masyuko S, Marconi VC, Gottlieb GS, Drain PK, Frenkel LM, Farquhar C.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "Maintaining viral suppression among people who inject drugs (PWID) living with HIV in sub-Saharan Africa remains critical to minimize drug resistance for dolutegravir (DTG)-based regimens. We evaluated PWID taking DTG to assess longitudinal rates of viral non-suppression and emergence of drug resistance mutations in Kenya.We enrolled Kenyan PWID who had transitioned from an efavirenz (EFV) based regimen to tenofovir+lamivudine+DTG (TLD) ≥6 months, and measured plasma HIV RNA viral load (VL) every 6 months for 2 years. We used univariable Cox proportional hazards to assess longitudinal risk for viremia (VL > 200 copies/ml). Plasma from viremias were genotyped for HIV drug resistance (defined by Stanford HIV Drug Resistance Database) using PacBio sequencing. Minority variants in individual's HIV quasispecies were quantified. Among 250 participants, 125 were receiving methadone, 199 (79.6%) reported heroin use, 70% were male, and median age was 39 years. Among 250 participants, 194 (77.6%) completed all five study visits, 41 (16.4%) were lost to follow-up, and 15 (6.0%) died. Of the 194, 118 (60.8%) participants were consistently virally suppressed, 27 (13.9%) viremic at least once during follow-up, 39 (20.1%) intermittently suppressed, 5 (2.5%) suppressed only once, and 5 (2.5%) consistently viremic. Living in an improvised shelter or outdoors was significantly associated with a higher risk of viremia (HR = 4.35, 95% CI: 1.52-12.53), p = 0.006). Ninety-three viremic participants had drug resistance genotyping. Major resistance mutations (defined by Stanford) were prevalent to NNRTI (37-41% across visits), but not prevalent to tenofovir (4.3%), lamivudine (7.5%), and DTG (1%). Notably, DTG mutationS153F, appeared infrequent in individual's quasispecies (1%). Among PWID living with HIV on TLD in Kenya, one-third had intermittent or sustained viral non-suppression across two years of follow-up. While NNRTI resistance was common, DTG resistance mutations were rare. Improving viral suppression among PWID living with HIV will reduce transmission risks and improve clinical outcomes.",
-      "url": "https://doi.org/10.1371/journal.pgph.0006111",
-      "source": "MED",
-      "doi": "10.1371/journal.pgph.0006111",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43138112",
-      "topic": "AI Embeddings",
-      "title": "DeepRL: Learning Hierarchical Language Representation for Enhancing Drug Discovery.",
-      "authors": "Yu H, Feng Z, Xia Y, Wang Q, Gu L, Zhou X.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "Accurate predictions of drug-disease associations (DDA) and drug-target affinities (DTA) are fundamental to drug discovery. However, such predictions are often constrained by data heterogeneity across tasks, making it difficult to achieve consistent representation extraction. Moreover, their generalization performance is further limited by the complexity of representation extraction. Here we present DeepRL, a deep hierarchical representation learning framework for enhancing drug discovery, leveraging a decoder-only transformer architecture trained from scratch to learn fine-grained, hierarchical representations of drugs and target proteins. Existing approaches that primarily rely on pretrained language models or single-level molecular descriptors, DeepRL develops a hierarchical representation learning architecture that jointly captures contextual and structural information from drug and protein sequences. In extensive experiments, our method outperforms existing state-of-the-art models in DDA and DTA tasks on various datasets, while also exhibiting superior generalization performance under cold-start scenarios. Furthermore, in a case study on Miglustat redesign, embedding DeepRL within a variational autoencoder improves binding affinity and enables the generation of novel drug candidates. These results suggest DeepRL can extract rich representations to enhance DDA and DTA prediction and optimize 3D drug structures, thereby advancing drug discovery as well as repositioning.",
-      "url": "https://doi.org/10.1109/jbhi.2026.3760356",
-      "source": "MED",
-      "doi": "10.1109/jbhi.2026.3760356",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43137629",
-      "topic": "AI Embeddings",
-      "title": "Vagal cholinergic signaling regulates encephalitogenic Th17 cell distribution.",
-      "authors": "Miyamoto K, Sunaga S, Suzuki S, Kohinata Y, Teratani T, Suzuki T, Fukasawa N, Inoue M, Inoue T, Tanaka KF, Kanai T, Sujino T.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "The gut-brain axis coordinates neural and immune signals across organs, but how vagal cholinergic signaling influences autoimmune neuroinflammation remains unclear. Here, we investigated vagal efferent signaling in the tissue distribution of encephalitogenic Th17 cells during experimental autoimmune encephalomyelitis (EAE). Subdiaphragmatic vagotomy reduced disease severity and increased accumulation of myelin-specific CXCR6+ Th17 cells in the small intestine (SI), accompanied by reduced numbers of these cells in the spinal cord. Vagotomy increased intestinal CXCL16 expression, predominantly in macrophages, and CXCL16 blockade reversed the protective effect of vagotomy. Cholinergic stimulation suppressed macrophage CXCL16 through α7 nicotinic acetylcholine receptor (α7nAChR) signaling. Consistent with a modulatory role for this pathway, chemogenetic activation of vagal cholinergic neurons exacerbated EAE, whereas their depletion attenuated disease. However, myeloid α7nAChR was dispensable for baseline EAE, indicating context-dependent cholinergic regulation. Thus, vagal cholinergic signaling modulates intestinal immune cell localization and tissue distribution of encephalitogenic Th17 cells during central nervous system autoimmunity.",
-      "url": "https://doi.org/10.1084/jem.20251149",
-      "source": "MED",
-      "doi": "10.1084/jem.20251149",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43137604",
-      "topic": "AI Embeddings",
-      "title": "The Rise of Virtual Wards and Hospital at Home: Global Challenges and Shared Opportunities.",
-      "authors": "Litchfield I.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "<h4>Unlabelled</h4>It is widely recognized that digital health solutions will be an integral element in the future of high-quality and equitable person-centered care. Among the early examples of digitally enhanced care that are gaining traction globally are \"hospital at home\" or virtual wards (VWs). These services are characterized by their use of various combinations of digital and analog monitoring systems and teams of multidisciplinary care providers to support patients in their place of residence. The potential of VWs to provide more precise, efficient contact with clinicians and improve patient outcomes, even among geographically dispersed populations, makes them an attractive proposition for both low- and middle-income countries as well as high-income countries. It appears that settings everywhere expect to recoup similar benefits from VWs while facing similar challenges to their delivery relating to the intersection of infrastructure, technology, patients, providers, and organizations. Considering these similarities and the urgent need for robust evidence to support the rapidly growing number of VW programs, it appears worth exploring how the various challenges are manifest in global health care and the extent to which reciprocal learning can support their mitigation. To systematically understand the extent of which the parallels across various systems might support VW implementation, the Non-adoption, Abandonment, and challenges to the Scale-up, Spread, and Sustainability of technologies for health and social care (NASSS) framework was chosen. Summarizing existing evidence within the 7 domains of the framework meant that a number of learning opportunities were identified, including the need for mechanisms that enable the incorporation of the latest clinical guidance to support the care of complex patients (<i>\"Condition\"</i>); that technological compatibility can be supported by conducting design and/or procurement of digital tools with those delivering (or receiving) the service (\"<i>Technology</i>\"); the need for culturally tailored and consistent messaging on the benefits to the quality and safety of care, instead of framing their introduction in terms of greater efficiency (\"<i>Value proposition</i>\"); the value of analog alternatives to patient support inclusivity, and training staff in digital skills and remote consultations (\"<i>Adopters\"</i>); the benefits of carefully nurtured collaborative networks across and within organizations (<i>\"Organization\"</i>); the need for flexible regional interpretation of large-scale VW programs to accommodate local contexts (\"<i>Wider system\"</i>); and finally, how all systems can benefit from robust evaluation and transferable evidence generated by globally consistent tools and metrics (\"<i>Embedding over time\"</i>). It is acknowledged that it is unlikely that specific solutions will be directly applicable in every instance due to the functional, cultural, and systemic differences that impact how VWs are delivered across the globe. However, the shared characteristics of the challenges faced appear to be well-evidenced and offer a realistic opportunity for equitable and reciprocal learning in the future delivery of VWs.",
-      "url": "https://doi.org/10.2196/81034",
-      "source": "MED",
-      "doi": "10.2196/81034",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43136253",
-      "topic": "AI Embeddings",
-      "title": "Leadership is not a module: embedding leadership development within professional identity formation through learning communities.",
-      "authors": "Benavides K, Dewsnap MA.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "The literature on leadership training points to a lack of a consistent and structured approach in undergraduate medical education. Student and curricular time restraints make it difficult for undergraduate medical institutions to incorporate training in these areas. However, learning communities could be a potential option for leadership development with professional identity formation. A longitudinal learning community at Texas A&M University Naresh K. Vashisht College of Medicine provided opportunities to observe physician role models, discuss professional challenges, and reflect on clinical experiences. Four years of experience in this program showed how repeated interactions with physician mentors helped translate abstract professional values into behaviors that could be practiced and reassessed during clinical training. Experiences also illustrated how professional identity development can support leadership behaviors before students hold formal leadership positions. Learning communities may therefore provide a structured avenue for leadership development by combining mentorship, role modeling, reflection, and opportunities for students to construct their emerging professional identities.",
-      "url": "https://doi.org/10.1080/08998280.2026.2767450",
-      "source": "MED",
-      "doi": "10.1080/08998280.2026.2767450",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43133557",
-      "topic": "AI Embeddings",
-      "title": "Umbilical cord mesenchymal stem cells induce PD-L1⁺ immunomodulatory neutrophils and attenuate viral-like acute lung injury.",
-      "authors": "Doan DTT, Jhuang HY, Liao YT, Liu KJ, Yen BL, Liu F, Wang LT.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "Severe viral pneumonia can progress to acute lung injury (ALI) through dysregulated innate immunity, with polymorphonuclear neutrophils (PMNs) driving inflammation and tissue damage. Human umbilical cord-derived mesenchymal stem cells (UCMSCs) are scalable immunomodulatory therapeutics, but how they remodel PMN responses in viral ALI remains unclear. Here, we integrated public transcriptomics, lung-derived co-cultures, murine poly(I:​C)-induced ALI, and severe COVID-19 single-cell datasets to define a UCMSC-regulated PMN program. Poly(I:​C) activated viral RNA-sensing, PMN activation, oxidative stress, and cytokine pathways. Compared with bone marrow MSCs (BMMSCs), UCMSCs showed stronger immune-regulatory and tissue-reparative activities. In cultured lung cells, UCMSCs, but not BMMSCs, suppressed CXCL1 and TNF-α secretion under poly(I:​C) exposure. In vivo, intravenous infusion of UCMSCs prevented pulmonary PMN infiltration, decreased pulmonary inflammatory mediators, and attenuated histological injury. Moreover, UCMSCs promoted PD-L1⁺ PMN polarization, an immunoregulatory subset with reduced chemotaxis, activation, granulation, reactive oxygen species, and inflammatory programs but enhanced antioxidant and tissue-protective signatures during murine viral ALI. Analysis of human severe COVID-19 lung single-cell data indicated that PD-L1<sup>high</sup> PMNs associated negatively with tissue-damaging responses and positively with regenerative immunity. These findings identify a UCMSC-PD-L1⁺ PMN axis that potentially restrains PMN-driven lung injury and supports UCMSC-based therapy for severe viral pneumonia.",
-      "url": "https://doi.org/10.1186/s40364-026-01058-z",
-      "source": "MED",
-      "doi": "10.1186/s40364-026-01058-z",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43133299",
-      "topic": "AI Embeddings",
-      "title": "Occupational therapy assessment practice in German palliative care: a qualitative focus group study.",
-      "authors": "Bodinger S, Lemhöfer C, Wedding U, Gebel C.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "<h4>Background</h4>Occupational therapists support people receiving palliative care in maintaining activity and participation in daily life despite progressive illness. However, current assessment practice in German specialised palliative care has, to our knowledge, not yet been investigated from an occupational therapy perspective. This study aimed to explore current assessment practice, barriers to the use of standardised instruments, and requirements for a future palliative-specific assessment from the perspective of occupational therapists.<h4>Methods</h4>In a qualitative descriptive study, two online focus groups with occupational therapists working in German palliative care (n = 9; analytic dataset n = 8) were conducted. Data were analysed using structured qualitative content analysis with a combined deductive-inductive approach.<h4>Results</h4>Occupational therapists did not routinely use standardised instruments, whether generic or occupational therapy-specific. They relied on informal assessment through conversation and observation. Participants attributed this practice less to a lack of competence than to a mismatch between available instruments and the clinical conditions of palliative care. They described the need for a flexible and practicable assessment approach that accounts for patients' fluctuating condition, captures functional abilities and the personal meaning of daily activities, and supports collaborative goal setting with patients and families.<h4>Conclusions</h4>Informal assessment through conversation and observation is a legitimate and necessary component of occupational therapy practice in palliative care. Future assessment development may benefit from a two-level approach: first, integrating occupation-related aspects into existing interprofessional palliative care assessments, and second, developing a dedicated occupational therapy assessment that captures the specific dimensions of occupational therapy practice. Such an approach could strengthen both clinical decision-making and the visibility of occupational therapy within palliative care.",
-      "url": "https://doi.org/10.1186/s12904-026-02458-6",
-      "source": "MED",
-      "doi": "10.1186/s12904-026-02458-6",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43132098",
-      "topic": "AI Embeddings",
-      "title": "The INITIATE trial : protocol for the process evaluation of a randomized trial of increased mobility in hospital after hip fraction.",
-      "authors": "Dahmash D, Ellard DR, Sandhu HK, Costa ML, Kearney RS.",
-      "journal": "",
-      "date": "2026-12-04",
-      "abstract": "<h4>Aims</h4>Process evaluation is critical in understanding, delivery, acceptance, adherence, and participant experience within contextual factors of a complex intervention. Developed within a framework based on the Medical Research Council's guidance, and the proposed model by Linnan and Steckler, this process evaluation is embedded within the Increased Mobility in Hospital After Hip Fracture (INITIATE) randomized clinical trial. The trial aims to evaluate the clinical and cost effectiveness of increasing the frequency and duration of mobility-focused interventions after hip fracture surgery in comparison with usual care rehabilitation strategy for adults aged ≥ 60 years.<h4>Methods</h4>A mixed-method approach will be used to collect and analyze results. Quantitative data (from the trial) will inform implementation process, reach, dose delivered (intervention provided and received by the participants), fidelity, and the context in which the trial is set. Qualitative data will be collected through semistructured interviews with patients, relatives/carers, staff (physiotherapists), and key stakeholders to enrich our understanding about why participants do not wish to consent to data collection. Finally, fidelity will be assessed based on the physiotherapist training records, interviews, and observational field notes.<h4>Discussion</h4>The process evaluation will allow us to gain valuable insight into delivery, experiences, and implementation of the intervention, including obstacles and causes that impact the outcome.",
-      "url": "https://doi.org/10.1302/2633-1462.712.bjo-2026-0214.r1",
-      "source": "MED",
-      "doi": "10.1302/2633-1462.712.bjo-2026-0214.r1",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1282,6 +1282,22 @@
       ]
     },
     {
+      "id": "MED:43152017",
+      "topic": "Long-acting PrEP",
+      "title": "Bioactive citrate-based nanoagents for attenuating retinal degeneration.",
+      "authors": "He J, Zhang L, Ma W, Ye Y, Cai R, Chen F, Guo D, Shen H, Qiu J, Li Y, Liu X, Ge D, Song J, Lu X, Zheng X, Deng F, Li T, Yang J, Lei L.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Metabolic dysfunction of the retinal pigment epithelium (RPE) can precede extensive and irreversible tissue loss, highlighting a potential window for preserving stressed but viable RPE cells. Exploratory targeted metabolomics of aqueous humor from a small cohort of patients with neovascular age-related macular degeneration suggested lower citrate abundance and altered central carbon metabolism, including the tricarboxylic acid cycle. In stressed retinal pigment epithelial cells, citrate pretreatment before the lipid peroxidation-derived aldehyde 4-hydroxynonenal (4-HNE) challenge reduced levels of senescence-associated markers, improved phagocytic and lysosomal function, increased mitochondrial membrane potential and ATP abundance, reduced reactive oxygen species, and was associated with AMPK-related metabolic signaling. To enable sustained local citrate availability, we engineered drug-free poly(octamethylene citrate) nanoparticles (POCN), in which citrate is incorporated into the biodegradable polymer backbone without additional drug loading. POCN showed characteristic citrate-derived polyester chemistry, nanoscale morphology, gradual degradation and continued citrate release for 30 days in phosphate-buffered saline. <i>In vitro</i>, POCN reproduced several citrate-associated protective effects in stressed retinal pigment epithelial cells. <i>In vivo</i>, intravitreal POCN pretreatment attenuated NaIO<sub>3</sub>-induced retinal degeneration, partially preserved retinal thickness, and was associated with fewer TUNEL-positive cells, partial recovery of antioxidant gene expression, and partial recovery of AMPK phosphorylation. These findings support a metabolite-guided biomaterial design strategy, in which a disease-associated metabolic cue is incorporated directly into a bioactive degradable nanoagent for local metabolic support.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.11.029",
+      "source": "MED",
+      "doi": "10.1016/j.bioactmat.2026.11.029",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43150639",
       "topic": "Long-acting PrEP",
       "title": "Young Peer Navigators Fast-Tracking the PrEP Care Continuum: Rapid Task-Shifting and -Sharing to Support Healthcare Workers in South Africa.",
@@ -1292,6 +1308,22 @@
       "url": "https://doi.org/10.1002/jia2.70223",
       "source": "MED",
       "doi": "10.1002/jia2.70223",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43137902",
+      "topic": "Long-acting PrEP",
+      "title": "Low Expression of FN1 Gene in Ovarian Granulosa Cells Induces Anoikis and Its Potential Association With Varying Degrees of Ovarian Function Decline.",
+      "authors": "Huang J, Huang Y, Zhong Y, Xia L, Guo H, Zhang W, Zhang T, Tan L, Niu Z, Mao Y, Liu J, Fu W, Chen M, Zhang Z, Wang D, Du J.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "To investigate the heterogeneity of ovarian granulosa cells (GCs) in patients with varying degrees of ovarian function decline. We identified differences in GCs within the follicular fluid of patients with varying degrees of ovarian function decline, and the expression of the FN1 gene in GCs was found to be associated with ovarian function deterioration. A total of 1996 infertility patients were screened, and 198 follicular fluid samples were obtained based on the inclusion and exclusion criteria, including 60 with normal ovarian reserve (NOR), 114 with diminished ovarian reserve (DOR), and 24 with premature ovarian insufficiency (POI). Exposure: none. The scRNA sequencing of follicular fluid (FF) cells and bulk RNA sequencing of GCs were performed. Quantitative real-time polymerase chain reaction (QRT-PCR) was used to validate the reduced FN1 expression in the GCs of 198 patients, which was consistent with varying degrees of ovarian function decline, and its relationship with in vitro fertilization (IVF) outcomes was analyzed. The effects of FN1 knockdown in GCs were assessed by evaluating cell proliferation, migration, invasion, and apoptosis as well as anoikis-related protein expression (p-FAK, BAX, BCL2). We also examined FN1 expression in GCs from cyclophosphamide-treated mice and GCs' apoptosis across groups. scRNA-seq revealed that diminished ovarian function corresponds to a reduction in GCs within the FF, while RNA-seq analysis demonstrated a progressive decline in FN1 expression across the NOR, DOR, and POI groups. QRT-PCR confirmed that lower ovarian function is associated with decreased FN1 expression in GCs, which is positively correlated with normal fertilizations. FN1 downregulation in GCs reduced the expression of p-FAK and BAX, increased the expression of BCL2, and induced anoikis. In a mouse model, higher doses of cyclophosphamide were associated with lower ovarian function, decreased FN1 expression, and more pronounced GCs apoptosis. We successfully identified that varying degrees of ovarian function decline are associated with the heterogeneity of GCs, with low FN1 expression in GCs inducing anoikis and correlating with poor IVF reproductive outcomes. Targeted intervention of the FN1 gene in GCs may offer promising therapeutic potential for the clinical management of ovarian function decline.",
+      "url": "https://doi.org/10.1096/fj.202503390r",
+      "source": "MED",
+      "doi": "10.1096/fj.202503390r",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2204,38 +2236,6 @@
       "url": "https://doi.org/10.3390/bs16112187",
       "source": "MED",
       "doi": "10.3390/bs16112187",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43051964",
-      "topic": "Long-acting PrEP",
-      "title": "Initiation of lenacapavir with dose escalation in a patient receiving rifabutin: A case report with therapeutic drug monitoring.",
-      "authors": "McIntyre M, Tseng A, Cheung A, Leung F, Hempel A, Marzolini C, Devanathan AS.",
-      "journal": "",
-      "date": "2026-11-18",
-      "abstract": "Lenacapavir is a first-in-class HIV-1 capsid inhibitor with long-acting pharmacokinetics that enable 6-monthly subcutaneous dosing after initiation with oral lead-in. Lenacapavir is a CYP3A4, UGT1A1 and P-gp substrate; inducers of these enzymes and P-gp can significantly decrease lenacapavir concentrations. In patients receiving lenacapavir for HIV pre-exposure prophylaxis (PrEP), supplemental lenacapavir doses can be administered if rifabutin (moderate inducer) or rifampin (potent inducer) are initiated. However, these recommendations have not been extended to lenacapavir when used for HIV treatment, and little is known about initiating lenacapavir in patients on stable therapy with inducers. We describe a 30-year-old man with advanced HIV infection and disseminated Mycobacterium avium complex infection receiving rifabutin and concurrent darunavir/ritonavir in whom lenacapavir was initiated with a 50% increase in both oral (900 mg on Days 1 and 2) and subcutaneous loading doses (1390.5 mg on Day 1). Therapeutic drug monitoring using validated UPLC-MS/MS method demonstrated that lenacapavir plasma concentrations remained above the target of 15.5 ng/mL (4× protein-adjusted 95% effective concentration [PA-EC<sub>95</sub>]) over the dosing interval, with C<sub>max</sub> of 245.7 ng/mL and a projected C<sub>min</sub> of 19.5 ng/mL at 6 months. HIV viral load remained suppressed. This case demonstrates that dose-adjusted lenacapavir can achieve therapeutic exposures in the presence of pre-existing moderate induction. These findings provide clinically relevant pharmacological insight to support the use of lenacapavir in complex patients requiring rifamycin therapy.",
-      "url": "https://doi.org/10.1002/bcp.70932",
-      "source": "MED",
-      "doi": "10.1002/bcp.70932",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43050396",
-      "topic": "Long-acting PrEP",
-      "title": "Retention in HIV Oral and Injectable HIV Pre-exposure Prophylaxis (PrEP) Care in Milan, Italy.",
-      "authors": "Raccagni AR, Tiani A, Capra N, Lolatto R, Loi G, Bruzzesi E, Muccini C, Maci C, Candela C, Castagna A, Nozza S.",
-      "journal": "",
-      "date": "2026-11-18",
-      "abstract": "<h4>Background</h4>The aims of this study are to estimate retention in HIV PrEP care in a large Italian centre and identify factors associated with discontinuation.<h4>Setting</h4>Tertiary infectious diseases centre in Milan, Italy.<h4>Methods</h4>This is a retrospective study including PrEP users with ≥1 follow-up visit between July 2017-January 2025; follow-up through June 2025. Retention was defined as ongoing follow-up at the centre or confirmed transfer while continuing PrEP; discontinuation as loss to follow-up (>12 months) or documented decision to stop PrEP. Users' characteristics were compared using non-parametrical tests. Kaplan-Meier method was used to assess retention probability.<h4>Results</h4>Among 1.781 PrEP users, 1.612 with ≥1 follow-up visit were included (median follow-up 1.7 years, IQR=0.7-2.9). Regimens at initiation were daily FTC/TDF (41.5%), on-demand FTC/TDF (58.3%), and long-acting cabotegravir (0.1%). Over follow-up, 77 users switched to cabotegravir. At data-freeze, 1142/1612 (70.8%) were in active follow-up, 22/1612 (1.4%) had transferred, 357/1612 (22.2%) were lost to follow-up, and 91/1612 (5.7%) had discontinued PrEP. The probability of retention was 84.7% (95%CI=82.9-86.6) at 1 year and 74.9% (95%CI=72.6-77.4) at 2 years. Older age (retained: 35.5 years, IQR=30.7-42.2 vs not retained: 32.9, IQR=28.6-38.0, p<0.001), DoxyPEP use (178/1164, 15.3% vs 17/448, 3.8%, p<0.001) and the number of STIs over follow-up (IRR 1.14, 95%CI=1.02-1.28, p=0.018) were associated with higher retention.<h4>Conclusion</h4>Retention in this Italian PrEP centre was moderately high. Older individuals and DoxyPEP users were more likely to be retained. These findings support targeted retention strategies and integrated sexual health services to reduce disengagement from PrEP care.",
-      "url": "https://doi.org/10.1097/qai.0000000000004003",
-      "source": "MED",
-      "doi": "10.1097/qai.0000000000004003",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
