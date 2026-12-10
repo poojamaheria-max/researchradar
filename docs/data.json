@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:29:59.151113+00:00",
+  "updated": "2026-12-10T19:06:46.224535+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -498,6 +498,630 @@
       ]
     },
     {
+      "id": "PMC:PMC13850568",
+      "topic": "AI Embeddings",
+      "title": "A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions",
+      "authors": "Li T, Fedorov A, Kim S, Xie S, Hu A, Yancopoulos D.",
+      "journal": "",
+      "date": "2026-12-11",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13850568",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13850549",
+      "topic": "AI Embeddings",
+      "title": "HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture",
+      "authors": "Wang X, Yang W, Feng F, Shum M, Bell O, Liu J, Zhang X, Dou Y.",
+      "journal": "",
+      "date": "2026-12-11",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13850549",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848541",
+      "topic": "AI Embeddings",
+      "title": "Task-aware smart-home behavioral phenotypes across cognitive risk states: implications for environmental support in neurological health",
+      "authors": "Attaullah H, Peters A, Baudisch J, Jungeblut T.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848541",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848526",
+      "topic": "AI Embeddings",
+      "title": "Interprofessional and agile development of Mobirobot: a socially assistive robot for paediatric therapy across clinical and therapeutic settings",
+      "authors": "Dyck L, Galetzka A, Noller M, Rinke A, Bormann J, Miller J, Hochbaum M, Siemann J, Alboth J, Berwinkel A, Luz J, Kley-Zobel B, Cyrys M, Flöttmann N, Vogeler A, Melnikova M, Petras I, Siniatchkin M, Barthlen W, Vollmer A.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848526",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848508",
+      "topic": "AI Embeddings",
+      "title": "Quantifying the recoverability of V and J genes from TCR CDR3 sequences using generative repertoire models",
+      "authors": "Huang S, Baras A.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848508",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848232",
+      "topic": "AI Embeddings",
+      "title": "An Integrated Explainable HR Analytics Framework for employee attrition prediction: combining theory-guided feature engineering, explainable AI, and evidence-based decision support",
+      "authors": "Sangeetha M, Vijayaraj K.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848232",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848215",
+      "topic": "AI Embeddings",
+      "title": "Prevalence and correlates of fruit and vegetable consumption among Saudi adolescents: a cross-sectional study",
+      "authors": "Alaqil A, Alkhraiji M.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848215",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13849411",
+      "topic": "AI Embeddings",
+      "title": "LLMPatients: an interpretable LLM-based virtual patient platform for multi-session psychotherapy training",
+      "authors": "Cremaschi M, Fanti E, Pisati E, La Barbera D.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13849411",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848191",
+      "topic": "AI Embeddings",
+      "title": "A unified CNN-residual deep learning framework for network intrusion detection using an imbalanced dataset",
+      "authors": "Sireesha D, Kumar K.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848191",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848038",
+      "topic": "AI Embeddings",
+      "title": "MTFN: multimodal transformer fusion network for pediatric bone age assessment",
+      "authors": "Wu G, Wang Q, Sun Y, Zhang J, Zhang X, Ji J, Sun Y, Yang H.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848038",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848013",
+      "topic": "AI Embeddings",
+      "title": "The relationship between supervisor support and cross-cultural adaptation on academic wellbeing among international students in Malaysia: the mediating role of help-seeking intention and psychological resilience",
+      "authors": "Zhang J, Leng H.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848013",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847943",
+      "topic": "AI Embeddings",
+      "title": "ICG fluorescence-guided lymph-node retrieval followed by postoperative immunohistochemistry in lower-extremity melanoma: an exploratory case series",
+      "authors": "Liu M, He Q, Lin J, Luan J.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847943",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847859",
+      "topic": "AI Embeddings",
+      "title": "Deep learning–based ECG analysis for predicting heart failure with improved ejection fraction: a multimodal late fusion study",
+      "authors": "Wei X, Liu L, Xiao X, Liu Y, Yu Q.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847859",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848158",
+      "topic": "AI Embeddings",
+      "title": "Government health communicators' perspectives on AI-generated versus human-designed visual content for public safety campaigns: evidence from the UAE",
+      "authors": "Ali N.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848158",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848203",
+      "topic": "AI Embeddings",
+      "title": "A hierarchical local-global morphology learning network for white blood cell classification",
+      "authors": "Li C, Liu Q, Wang S.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848203",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848956",
+      "topic": "AI Embeddings",
+      "title": "Rheumatic Heart Disease in women: burden, vulnerabilities, and life-course strategies for prevention and care",
+      "authors": "Kotit S.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848956",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847807",
+      "topic": "AI Embeddings",
+      "title": "Calcium sulphate dihydrate isolated from terra flava usta alleviates ulcerative colitis in mice via PI3K-akt signaling pathway and gut microbiota",
+      "authors": "Wang Z, Liu S, Dong H, Zhang L, Gu W, Wang X, Chen J.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847807",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847946",
+      "topic": "AI Embeddings",
+      "title": "HLE-ViT: a hierarchical lesion-enhanced global context vision transformer for multi-class skin lesion classification",
+      "authors": "Hua C, Xiang C, Li L, Wang H.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847946",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848182",
+      "topic": "AI Embeddings",
+      "title": "Acute EEG changes associated with electroacupuncture in disorders of consciousness: a preliminary observational study",
+      "authors": "Wen W, Wang R, Lin K, Wu S, Lu H, Lu A, Ma Z, Li H, Wang L, Yuan F.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848182",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13849050",
+      "topic": "AI Embeddings",
+      "title": "AI-powered electronic noses: advances in machine learning for food quality and sensory assessment",
+      "authors": "Paulson G, Zidhiq A, Wijayasekara K, Rana S.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13849050",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847937",
+      "topic": "AI Embeddings",
+      "title": "Cardiovascular toxicity during EGFR-targeted therapy in EGFR-mutant lung adenocarcinoma: single-cell tumor–immune remodeling",
+      "authors": "Qu L, Wang P.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847937",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847857",
+      "topic": "AI Embeddings",
+      "title": "MCFA-Net: multi-scale contextual feature aggregation network for brain tumor segmentation",
+      "authors": "Zhang Q, Jiang X.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847857",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847797",
+      "topic": "AI Embeddings",
+      "title": "Dermatological care, training systems and care pathways for people with albinism in five sub-Saharan African countries in 2025–2026: a mixed-methods assessment",
+      "authors": "Ssenkusu J, Ninsiima M, Gumedzoe-Hoseto G, Mpoza E, Ahogo K, Allou A, Kitha Bitingo Lusambia P, Randrianarimalala R, Larabou A, Jeannin C, Réau M, Dassi Tchoupa Revegue M, Abilogoun-Chokki A, Kouotou E, Togan R.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847797",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848701",
+      "topic": "AI Embeddings",
+      "title": "Explainable Pangenome-Scale Ensemble Learning Reveals Host-Associated Genetic Architecture for Salmonella",
+      "authors": "Bian Y, Liu L, Yang D, Yau S, Wu R.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848701",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847916",
+      "topic": "AI Embeddings",
+      "title": "Effects of an embodied multisensory intervention combining orff-based rhythmic syllabication and virtual reality on syllable and word reading accuracy in Turkish-speaking children with autism spectrum disorder without intellectual disability: a single-case multiple-probe study",
+      "authors": "Helvacı H, Kahveci G.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847916",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847877",
+      "topic": "AI Embeddings",
+      "title": "Corticomuscular coupling reveals hierarchical motor control reversion after stroke: a hypothesis and theory",
+      "authors": "Jiang W, Zhu N, Wang S.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847877",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847940",
+      "topic": "AI Embeddings",
+      "title": "KHDC4, an oncogenic regulator, drives colon cancer progression via promoting nuclear export of E2F3 mRNA",
+      "authors": "Ke Y, Li H, Tian X, Huang F, Lu M, Tian Q, Luo-Gong R, Yuan Z, Gan Z, Pan X, Wang J, Li D, Zhen Y.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847940",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847926",
+      "topic": "AI Embeddings",
+      "title": "Nutrigenomic variation in response to soy isoflavones on mammographic density in Asian women",
+      "authors": "Loo Y, Tan M, Azizan S, Mariapun S, Pan J, Rajaram N, Yap B, Wong Z, Teo S, Ho W, Tai M.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847926",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13849053",
+      "topic": "AI Embeddings",
+      "title": "Flavonoids: plant-derived bioactives with multifaceted protective effects in ameliorating respiratory diseases",
+      "authors": "Lian X, Fan Y, Feng J, Li Z, Liu C, Zhang L.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13849053",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847806",
+      "topic": "AI Embeddings",
+      "title": "A transformer-based multimodal fusion framework for ordinal motor skill-level assessment with biomechanical association analysis",
+      "authors": "Fan L, Yan K, Wang J.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847806",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848829",
+      "topic": "AI Embeddings",
+      "title": "AI and multiomics in stem cell-based repair after ischemic stroke: current evidence and validation priorities",
+      "authors": "Wu J, Xu H, Li K, Cheng C.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848829",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847954",
+      "topic": "AI Embeddings",
+      "title": "Immunoinformatics-guided design and immunoprotective efficacy of a multicomponent Brucella abortus protein vaccine adjuvanted with Periplaneta americana-derived peptide HFDT1",
+      "authors": "Huang X, Xu M, Duan Y, Wang Y, Zhang M, Ming X, Zhou J, Yang L, Wang P, Liu Q.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847954",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13849340",
+      "topic": "AI Embeddings",
+      "title": "From lesions to patients: multi-lesion imaging AI for response and survival prediction in immune checkpoint inhibitor therapy",
+      "authors": "Zhou Z, Liu H, Wang M, Li J.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13849340",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13847947",
+      "topic": "AI Embeddings",
+      "title": "HCDT: hierarchical concept-decoupled text guidance for oral cancer segmentation",
+      "authors": "Xie C, Zhang X, Liu X, Liu P, Wang F, Jia X.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13847947",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848597",
+      "topic": "AI Embeddings",
+      "title": "Leveraging small language models for real-time decision support in climate-induced urban mobility disruptions",
+      "authors": "Murugan V, Harsha Kumar A, Kumaran K, Saranya G, Naveen Bharath S, Kaliraj P.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848597",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848415",
+      "topic": "AI Embeddings",
+      "title": "Research on intelligent data mining method based on deep adaptive weighted clustering",
+      "authors": "Zhao T, Goh K.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848415",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848610",
+      "topic": "AI Embeddings",
+      "title": "Participatory action research for a comprehensive multi-level assessment of heat-related illness among Florida’s farmworkers",
+      "authors": "Diaz J, Polanco Y, Christensen C, López-Quintero C, Villagomez A.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848610",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848412",
+      "topic": "AI Embeddings",
+      "title": "Algorithmic bias and epistemic imbalance in digital knowledge ecosystems: Africa's position in the global AI landscape",
+      "authors": "Pasipamire N, Maphosa V.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848412",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848548",
+      "topic": "AI Embeddings",
+      "title": "Co-creation as a structural imperative in mental health care: conceptual challenges, mechanisms of action, and a future implementation agenda",
+      "authors": "Stadtmann M.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848548",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13848241",
       "topic": "Long-acting PrEP",
       "title": "A nicotinamide-loaded dynamic hydrogel attenuates neuronal ferroptosis-related changes and improves neurological recovery after spinal cord injury",
@@ -514,262 +1138,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13845935",
-      "topic": "AI Embeddings",
-      "title": "Transcriptomic profiling of mammary gland tissue across lactation stages in Pishan Red sheep reveals regulatory networks associated with mammary development, milk synthesis, and involution remodeling",
-      "authors": "Liu Y, Wang M, Zhang J, Liu R, Zhou Y, Cai X, Peng Y, Xuan R.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13845935",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13845968",
-      "topic": "AI Embeddings",
-      "title": "Clinical Neurophonetic mechanisms of complex Arabic phoneme articulation: implications for motor and cognitive rehabilitation",
-      "authors": "Rachid M, Warda A, Elnady F, Salem T, Warda M.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13845968",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13845729",
-      "topic": "AI Embeddings",
-      "title": "Evidence-based application of neuromodulation in cerebral palsy rehabilitation: roles of rTMS and tDCS",
-      "authors": "Xie F, Huang P, Xiong S, Xu J, Luan X.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13845729",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13845804",
-      "topic": "AI Embeddings",
-      "title": "Assessment of ultra-low-density SNP panels for genotype imputation and genomic prediction in Camellia oleifera",
-      "authors": "Xu Y, Tan X, Huang M.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13845804",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13845128",
-      "topic": "AI Embeddings",
-      "title": "AICAT: An Artificial Intelligence Tool for Hierarchical Cell-Type Annotation",
-      "authors": "Gan D, Zhang S, Li J.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13845128",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13845138",
-      "topic": "AI Embeddings",
-      "title": "Injectable Biomaterial-Enabled Osteoarthritis Therapy: From Prevention of Cartilage Degeneration to Restoration of Cartilage Defects",
-      "authors": "Yang Y, Zhou J, Qian Y, Wang P, Xiao Z, Liu H, Xu H, Zhou H, Yan Z, Yang L, Lin X.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13845138",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13847378",
-      "topic": "AI Embeddings",
-      "title": "Molecular dynamics simulations of MXenes: interatomic potentials, predictive reliability, and machine-learning opportunities",
-      "authors": "Rahman M, Zhang N.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13847378",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13844630",
-      "topic": "AI Embeddings",
-      "title": "Predicting next-visit MMSE scores from speech transcripts and clinical history: a patient-grouped evaluation",
-      "authors": "Devatha D, Xiao J.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13844630",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13844524",
-      "topic": "AI Embeddings",
-      "title": "Clostridium butyricum suppresses B-cell lymphoma progression by inducing ferroptosis via Nrf2/Slc7a11 axis",
-      "authors": "Zha Z, Yi Z, Li J, Zhu Q, Gan Q, Wang P, Liu S, Wu Y.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13844524",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13846886",
-      "topic": "AI Embeddings",
-      "title": "Fetaari™: a calcium-mediated InSitu360™ molecular phytocomplex of shatavari saponins standardized to shatavarin IV and fenugreek saponins with enhanced physicochemical stability and endocrine modulation in an experimental model of polycystic ovary syndrome",
-      "authors": "Amalraj A, Anantha Bhairavi V, Ramachandran Reshna K, Varma K, Balakrishnan P, Gopi S.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13846886",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13844623",
-      "topic": "AI Embeddings",
-      "title": "Adverse childhood experiences and multisystem health burden in U.S. adults: a composite measure of chronic disease and tooth loss",
-      "authors": "Merrill R.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13844623",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13844501",
-      "topic": "AI Embeddings",
-      "title": "Integrated transcriptomic and experimental analysis identify osteoarthritis inflammation-associated genes responsive to cyclic mechanical stretch in LPS-activated macrophages",
-      "authors": "Gu F, You C, Zhou X, Wen Z, Zhang S, Fang M.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13844501",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13844421",
-      "topic": "AI Embeddings",
-      "title": "Retinal field geometry meets lesion morphology: a unified framework for fundus disease recognition",
-      "authors": "Tang Y, Yang Z.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13844421",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13844417",
-      "topic": "AI Embeddings",
-      "title": "Automated annotation of verbal communication skills in objective structured clinical examinations using a retrieval-augmented large language model: a pilot comparison against human coders",
-      "authors": "Mutluer T, Tiryaki E, Bekhan M, Konakçı B, Kukul D, Usta M, Erzin E.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13844417",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1389035",
-      "topic": "AI Embeddings",
-      "title": "Do protein-level feature inputs improve post-translational modification prediction?",
-      "authors": "Li J, Yu J.",
-      "journal": "",
-      "date": "2026-12-09",
-      "abstract": "Machine-learning based algorithms can predict whether a protein residue would undergo a posttranslational modification (PTM) in cells, by modeling the problem as a binary classification over the local peptide sequences surrounding the candidate sites. Predictors with better accuracy are continuously sought after due to the importance of PTM in translational applications, and the high cost of experimental evaluations. Here we explore whether and how much the addition of protein-level feature inputs, e.g., a protein language model embedding, such as ESM-2, in addition to local peptide sequences, would improve the predictor quality. The question is complicated by the subtle interactions between the proteinlevel features and the so-called \"donor rule\" - how one would sample the negative examples for model training. We show that restrictive donor rules, which are thought to enhance the quality of the training data by ensuring the negative examples are of a high confidence, are in fact harmful for model building in this case, because the rules entice the model to learn an incorrect relationship between the annotation depth and the propensity of PTMs at a per-protein level. Instead, we found that the optimal training protocol should employ an unrestrictive donor rule, in which case the protein-level features consistently improved the trained model in all tasks we evaluated and on both human and murine proteomes.",
-      "url": "https://doi.org/10.64898/2026.12.06.770618",
-      "source": "PPR",
-      "doi": "10.64898/2026.12.06.770618",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43156136",
-      "topic": "AI Embeddings",
-      "title": "TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug-Target Interaction and Potency Profiling.",
-      "authors": "Nada HH.",
-      "journal": "",
-      "date": "2026-12-09",
-      "abstract": "The accurate prediction of drug-target interactions (DTIs) is a key challenge in computational drug discovery which plays a central role in the identification of mutation-specific inhibitors and the systematic repurposing of existing therapeutic agents. For example, despite the importance of protein kinases as therapeutic targets, their complex polypharmacology and the emergence of resistance mutations resulted in the need for improved computational methods to assist with drug development. Herein, we present TargetTrace, a deep learning-based application capable of predicting potential target binding interactions and binding potency (pIC50). TargetTrace incorporates protein sequence information with a multiradius fingerprint encoding and a two-layer stacked cross-attention mechanism that allows molecular embeddings to directly query these residue-level protein representations. When TargetTrace was evaluated on a cluster-split BindingDB data set with zero target-ligand overlaps between splits, TargetTrace outperformed DrugBAN and MolTrans which were retrained from scratch on the same partitions under matched data and evaluation conditions. Subsequent evaluation of TargetTrace on a PDBbind test subset comprising 317 training-represented targets, after removing all compound/target overlaps with ChEMBL, demonstrated an AUC-ROC of 0.776. A residue-level attention-versus-binding-pocket analysis against real PDBbind crystal structures further showed that the model's attention weights are significantly enriched toward true binding-site residues. TargetTrace is open-source and provides a web interface that retrieves bioactivity data automatically from ChEMBL or by manual input, enabling retraining on new data sets.",
-      "url": "https://doi.org/10.1021/acs.jcim.6c03271",
-      "source": "MED",
-      "doi": "10.1021/acs.jcim.6c03271",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "MED:43153058",
       "topic": "Long-acting PrEP",
       "title": "What Low Uptake Among Trans Women Suggests About Injectable PrEP's Future.",
@@ -783,374 +1151,6 @@
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PPR:PPR1388319",
-      "topic": "AI Embeddings",
-      "title": "Quantifying Multi-Day Conceptual Recall Decay in AI-Assisted Learning Using Hybrid Transformer–Neurochaos Representations",
-      "authors": "Sarpangala SN, Ahmed ST, Narendra NC, Bairwa B.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Quantifying multi-day conceptual memory decay is critical to assessing the impact of Generative Artificial Intelligence (AI) tools on long-term knowledge retention in higher education. In this study, we propose a Transformer– ChaosNet Pipeline that combines Sentence-BERT embeddings (all-MiniLM-L6-v2) and 1D Skew-Tent chaotic attractor dynamics (q = 0.34, b = 0.39, ϵ = 0.001) to model 5-day conceptual recall trajectories (t0 → t5). In a longitudinal study (N = 28), twenty-eight undergraduate engineering students were stratified into unassisted Control (n = 10), passive AI Reference (n = 8), and interactive AI Collaborative (n = 10) cohorts. Absolute Conceptual Recall (R), Topological Trajectory Spike Scores (TTSS) and the Chaos Entropy Index (Hchaos) are obtained by embedding semantic similarity profiles into chaotic state spaces. Kruskal–Wallis analysis shows a significant effect of cohort (H(2) = 11.89, p = 0.0026, \\( \\eta^2_H = 0.40 \\)): Control learners showed higher recall (41.76% ± 25.21%) compared to AI Reference (12.77% ± 18.75%, padj = 0.0327) and AI Collaborative (8.47% ± 7.58%, padj = 0.0045) cohorts, while tokenlevel BERTScore F1 is narrowly compressed (85.01%–88.84%, p = 0.2078). Moreover, Hchaos detects intra-profile heterogeneity via sensitivity to initial conditions (Sample24, Hchaos = 0.5155), demonstrating cognitive offloading in unguided use of AI and advocating structured retrieval-practice scaffolds.",
-      "url": "https://doi.org/10.20944/preprints202612.0897.v1",
-      "source": "PPR",
-      "doi": "10.20944/preprints202612.0897.v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43155856",
-      "topic": "AI Embeddings",
-      "title": "Bi-TEAM: A Unified Cross-Scale Representation Learning Framework for Chemically Modified Biomolecules.",
-      "authors": "Gu C, Gao Z, He M, Zhang J, Wen H, Luo Z, Wang X, Cao H, Bu J, Hsieh CY, Heng PA.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Representation learning for biomolecules faces a critical trade-off: protein language models capture long-range biological semantics but miss fine-grained chemical details, whereas chemical models encode atomic information but lack broader sequence context. We introduce Bi-TEAM, a framework that injects localized chemical variation into global protein contexts, ensuring robustness against perturbations like non-canonical amino acids, Post-Translational Modifications (PTMs), and topological constraints. Mechanistically, Bi-TEAM maps non-canonical residues to natural counterparts, injects atomic data via bi-gated residual fusion, and uses modification-aware prompts to propagate local changes globally without alphabet expansion. We evaluated Bi-TEAM on ten datasets spanning chemically modified peptides, PTMs, and natural proteins. Across these tasks, Bi-TEAM outperformed state-of-the-art baselines, achieving up to a 66% relative improvement in Matthews correlation coefficient (MCC) for modified-peptide membrane permeability prediction under rigorous scaffold-similarity splits and a 350% relative improvement for hemolysis prediction. Furthermore, when deployed as an oracle for generative modeling, Bi-TEAM nearly quadrupled the fraction of designs predicted to be cell-penetrating. By unifying biological semantics with chemical precision, Bi-TEAM offers a versatile foundation for the machine learning-driven exploration of peptide and protein biochemical space.",
-      "url": "https://doi.org/10.1002/advs.79010",
-      "source": "MED",
-      "doi": "10.1002/advs.79010",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43153558",
-      "topic": "AI Embeddings",
-      "title": "Triple-Signal Amplification Mechanism-Integrated Organic Photoelectrochemical Transistor Biosensor for Ultrasensitive Cortisol Analysis.",
-      "authors": "Wang LY, Wei YP, Chen JS, Zhu H, Liu XP, Mao CJ, Jin BK.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Organic optoelectrochemical transistor (OPECT) biosensors suffer from issues such as weak photoelectric conversion, low channel transconductance gain, and insufficient molecular signal output, which limit their ability to detect biomarkers with ultra-high sensitivity. In this study, a three-stage cascaded signal amplification OPECT biosensor was developed for the quantification of trace amounts of cortisol. An energy-level-matched In(HNTB)(BPA) (In-DA)@In2S3 heterojunction was fabricated using an in-situ sulfidation method to serve as the photoactive gate, which accelerated the separation of photogenerated charge carriers and enhanced the initial photocurrent. Ethylene glycol (EG) and 3-glyoxypropyltrimethoxysilane (GOPS) were co-introduced into PEDOT:PSS to construct a highly stable conductive channel, achieving a current gain of approximately 140 times and converting the microampere-level gate signal into a detectable drain current. A target-triggered hybrid chain reaction (HCR) was used to assemble a two-legged DNA framework, providing abundant embedding sites for methylene blue and further enhancing the photoresponse. Thanks to the synergistic amplification provided by the three layers, the sensor exhibits a linear detection window of 1 pg/mL to 1 μg/mL and a low limit of detection (LOD) of 0.63 pg/mL, outperforming conventional three-electrode photoelectrochemical platforms. This multi-layer amplification OPECT strategy offers a straightforward approach to developing high-performance clinical sensing devices.",
-      "url": "https://doi.org/10.1021/acs.analchem.6c05838",
-      "source": "MED",
-      "doi": "10.1021/acs.analchem.6c05838",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43153475",
-      "topic": "AI Embeddings",
-      "title": "Leveraging pharmacogenomic signals to augment genomic-treatment representations for prognostic prediction of 1-year mortality in lung cancer.",
-      "authors": "Lee MH, Xiao Y, Li X, Klee EW, Yang P, Sio T, Wang L, Cerhan J, Hazim A, Zong N.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Real-world electronic health record (EHR) data incompletely capture genomic context-conditioned drug response signals. Selective molecular profiling, heterogeneous treatment contexts, and sparse co-mutation landscapes constrain the resolution of clinically relevant prognostic patterns in observational settings. These structural limitations can reduce the reliability of prognostic prediction, particularly when multimodal clinical information is incomplete. We evaluated whether externally derived pharmacogenomic (PGx) knowledge, integrated as a modular augmentation approach, could improve discrimination, calibration, and decision-curve net benefit for 1-year mortality prediction within a single-center real-world oncology EHR cohort. Eligible patients underwent comprehensive genomic profiling using FoundationOne CDx, a commercially available pan-cancer next-generation sequencing panel, and had complete multimodal EHR data across genomic, treatment, and laboratory domains within a predefined 90-day landmark window. This requirement yielded a final analytical cohort of 184 patients. The primary outcome was 1-year all-cause mortality. The clinical task was prognostic; no clinical treatment-response, drug-efficacy, or treatment-effect endpoint was evaluated. PGx-informed features from a large-scale preclinical drug response resource were integrated with routine clinical variables and evaluated using discrimination, calibration, and decision curve analysis across multiple feature configurations. Incorporation of PGx-informed features improved prognostic performance across all configurations, with AUROC increasing from 0.803 to 0.852 in the best-performing model. The augmented model also demonstrated improved calibration and greater net benefit across clinically relevant decision thresholds. Gains were more pronounced in settings with limited clinical information. These findings suggest that preclinically derived drug response signals can augment real-world oncology EHR data and improve internally evaluated discrimination, calibration, and decision-curve net benefit. Independent external and prospective evaluation is required before such predictions are used to guide patient prioritization, follow-up, or care escalation.",
-      "url": "https://doi.org/10.1371/journal.pdig.0001866",
-      "source": "MED",
-      "doi": "10.1371/journal.pdig.0001866",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43153457",
-      "topic": "AI Embeddings",
-      "title": "AI-assisted diagnostic framework for rare and complex syndromic cleft lip and/or palate.",
-      "authors": "Wang X, Guo X, Zhang Y, Li Y, Duan X.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Syndromic cleft lip and/or palate (SCL/P) comprises a heterogeneous group of rare genetic disorders in which clefting occurs with abnormalities affecting other organ systems. Identifying the specific syndrome can be difficult because hundreds of disorders share overlapping and age-dependent phenotypes, while molecular findings often require interpretation in the context of the clinical presentation. We developed SCL/P-AI, a phenotype-specific clinical decision-support framework built on Qwen3-Next-80B-A3B-Thinking with retrieval-augmented generation (RAG). Its curated knowledge environment included 604 SCL/P-associated disease entities, 401 publications, and 50 de-identified institutional cases used for framework development. In a case-level non-overlapping retrospective benchmark of 50 literature-derived cases, SCL/P-AI achieved 90% score-based diagnostic concordance and an 82% complete-match rate (41/50), compared with 78% and 77% for DeepSeek-R1 and Hunyuan-T1, respectively (Friedman test, p = 0.014). Repeated inference was consistent (Fleiss' κ = 0.817), and blinded clinician ratings showed high agreement (quadratic weighted Cohen's κ = 0.878). In a separate phenotype-only evaluation, 10 institutional patients met the predefined clinical criteria for SCL/P because cleft lip and/or palate occurred with additional extracraniofacial abnormalities, but their specific syndromic and molecular diagnoses remained unresolved. Using clinical and auxiliary findings alone, SCL/P-AI reduced the 604-disorder candidate space to 4-45 disorders per patient, corresponding to a 92.55%-99.34% reduction. We also evaluated the full workflow in a previously undiagnosed case of Smith-Lemli-Opitz syndrome, in which phenotype, biochemical findings, and trio sequencing converged on compound heterozygous DHCR7 variants confirmed by Sanger sequencing. These findings suggest that phenotype-specific AI may support phenotype-driven disease prioritization and subsequent molecular interpretation in complex SCL/P, although prospective clinical validation is still required.",
-      "url": "https://doi.org/10.1371/journal.pdig.0001867",
-      "source": "MED",
-      "doi": "10.1371/journal.pdig.0001867",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43153452",
-      "topic": "AI Embeddings",
-      "title": "Shaping temporal landscapes: How time structures the implementation of evidence-based mobility in hospital care.",
-      "authors": "Kirk JW, Bandholm T, Hansen MS, Tjørnhøj-Thomsen T, Pedersen MM, Larsen TS.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Implementing evidence-based practices in hospital care is often hindered by a lack of time. Rather than treating time as a simple resource constraint, this study examines how the temporal organization of clinical work shapes the implementation of evidence-based mobilization and out-of-bed mobility. We conducted a secondary qualitative analysis of 18 semi-structured interviews purposively sampled from three previous case studies in a 750-bed Danish university hospital (medical, geriatric, and orthopedic departments). Guided by Reddy et al.'s concepts of temporality, rhythms, horizons, and trajectories, we explored how time is organized, experienced, and negotiated in everyday practice. Three themes show time as an active structuring force. First, temporal rhythms: mobilization is clustered in \"elevated time zones\" in the morning where staffing, routines, and patient readiness align, whereas afternoons and evenings were \"time lowlands\" marked by fatigue, competing tasks, and reduced availability. Second, temporal horizons: past experiences created moral benchmarks for quality, and future-oriented goals such as recovery, independence, and discharge readiness that competed with logistical imperatives, producing temporal compression that displaced proactive mobility work. Third, temporal trajectories: repeated coordination through conferences, huddles, and ward boards could sediment mobility into routine; when these anchors weakened, practices eroded and became person-dependent, sustained only by informal temporal champions. We conceptualize this layering as a fragile temporal stratigraphy. We conclude that implementation of evidence-based mobilization and out-of-bed mobility is shaped by the temporal organization of work rather than merely by insufficient time. Effective strategies should synchronize with clinical rhythms, protect rehabilitative horizons from throughput pressures, and build durable organizational trajectories beyond individual champions. Re-temporalizing work, such as adjusting schedules, coordination forums, and responsibilities, may be necessary to embed mobility sustainably into everyday practice.",
-      "url": "https://doi.org/10.1371/journal.pone.0363800",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0363800",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43153444",
-      "topic": "AI Embeddings",
-      "title": "Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences.",
-      "authors": "Anžel A, Hassan HA, Blasse A, Zuther E, Hunger I, Sprang M, Ladewig K, Hattab G.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "This paper examines dual-use research of concern (DURC) in the context of rapidly advancing biological artificial intelligence (AI), with a focus on genomics, proteomics, and adjacent fields. We argue that biological-sequence models, design tools, and large language models integrated with laboratory automation simultaneously accelerate discovery and lower barriers to misuse. This challenges existing bio-risk governance approaches, although the magnitude and operational relevance of this effect remain contested. Drawing on international DURC and biosecurity frameworks, we adapt a three-phase institutional risk assessment model-spanning identification, risk-benefit analysis, and iterative review and decision-to AI-enabled life science and biomedical research. On this basis, we propose ten practical tips that translate high-level dual-use concerns into concrete steps for individual researchers, groups, and institutions, aiming to embed proactive DURC assessment, legal and regulatory compliance, and self-governance into the use of AI in high-stakes biological domains while preserving legitimate scientific progress.",
-      "url": "https://doi.org/10.1371/journal.pcbi.1015001",
-      "source": "MED",
-      "doi": "10.1371/journal.pcbi.1015001",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43153440",
-      "topic": "AI Embeddings",
-      "title": "Liquid Neural Networks with ODE-driven state evolution for dynamic UAV small-object detection.",
-      "authors": "Yang Y, Wan T, Guo L, Li Z, Feng Y, Zhang J, Hou H, Qian Y.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "UAV object detection remains challenging due to rapidly changing viewpoints, cluttered backgrounds, and motion-induced appearance variations. Most existing detectors employ static feedforward architectures that struggle to adapt feature representations under dynamic aerial conditions. To address this issue, we propose an ODE-driven liquid neural network (LNN) framework that models feature evolution as a continuous-time process. The proposed Liquid Neural Module performs Euler-based state updates with a learnable derivative function and adaptive time-step control, enabling dynamic feature refinement and context-aware representation learning. Based on this formulation, we further develop several liquid-enhanced components, including C2Liquid, C2Liquid_Lite, and C2Liquid_Adaptive, together with a LiquidSPPF module for dynamic multi-scale context aggregation. Experiments on AI-TOD, UAVDT, VisDrone, and VOC demonstrate that the proposed framework achieves competitive performance across different UAV detection benchmarks. In particular, the method consistently improves high-IoU metrics on several datasets and provides favorable localization accuracy for small and densely distributed targets. Additional ablation studies validate the effectiveness of dynamic state evolution, adaptive feature refinement, and the complementary contributions of the proposed liquid-enhanced modules. These results suggest that ODE-driven liquid dynamics provide an effective and flexible mechanism for enhancing feature representation and localization robustness in UAV object detection.",
-      "url": "https://doi.org/10.1371/journal.pone.0364136",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0364136",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43153292",
-      "topic": "AI Embeddings",
-      "title": "Physics-Aware Resolution Enhancement of Soft X-Ray Tomography With Measurement-Supervised Learning.",
-      "authors": "Chueh S, Gallagher E, de Ceuninck van Capelle C, Luo L, Ishikawa T, Evans C, Fletcher N, Lopez-Perez M, Rogers D, O'Connor S, McIntyre C, Donnellan M, Sheridan P, Simpson JC, Kapishnikov S.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Soft X-ray tomography (SXT) is an emerging modality for whole-cell 3D imaging in near-native states. However, the effective spatial resolution is limited by optical artifacts characterized by the point spread function (PSF). Standard reconstruction methods force a compromise between structural sharpness and noise, failing to fully resolve these depth-dependent artifacts. By embedding experimentally measured, depth-variant PSFs into a differentiable forward model, we demonstrate a physics-aware computational optimization that bypasses these limitations to recover high-frequency cellular ultrastructure. The structural fidelity was validated using split-tilt Fourier ring correlation (FRC), alongside an experimental bead phantom tomogram, providing supporting evidence that the recovered high-frequency features reflect genuine specimen structure rather than fabricated artifacts. Our method effectively increases FRC spatial resolution and recovers cellular ultrastructure. Furthermore, under sparse-angular subsampling, the framework maintained spatial resolution using half the projection angles, a computational proxy pointing toward the potential for reduced radiation exposure in future acquisitions. This hardware-free, computational approach offers a route toward mitigating the optical and dosimetric constraints that currently limit nanoscale SXT.",
-      "url": "https://doi.org/10.1093/mam/ozag144",
-      "source": "MED",
-      "doi": "10.1093/mam/ozag144",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43153201",
-      "topic": "AI Embeddings",
-      "title": "Depression Detection Using Deep Learning-Based Multimodal Fusion: Systematic Review and Meta-Analysis.",
-      "authors": "Wang F, Yang X, Hu H, Feng Z, Yu N, Wu D.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "<h4>Background</h4>Deep learning (DL)-based multimodal fusion has emerged as a promising approach to depression identification by integrating complementary physiological and behavioral information. Although a growing number of studies have reported encouraging results, existing systematic evidence regarding the overall performance of these models and the methodological factors potentially associated with between-study variability remains limited.<h4>Objective</h4>This study aimed to systematically evaluate the accuracy of DL-based multimodal fusion models for depression identification and to explore potential methodological contributors to between-study heterogeneity.<h4>Methods</h4>Following the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines, we systematically searched 9 electronic databases-China National Knowledge Infrastructure, VIP Database, Wanfang Data, SinoMed, PubMed, Web of Science, Embase, the Cochrane Library, and EBSCOhost (including CINAHL and MEDLINE)-through February 2026. Eligible studies included individuals with clinically diagnosed depression or positive depression screening results and healthy controls; used DL-based multimodal fusion methods for depression identification; and reported performance measures, including sensitivity, specificity, or the area under the curve. The Quality Assessment of Diagnostic Accuracy Studies 2 tool was used to assess the risk of bias. Diagnostic performance estimates were pooled using a bivariate random-effects model. Heterogeneity, subgroup, meta-regression, and sensitivity analyses were also conducted.<h4>Results</h4>A total of 25 studies were included, of which 16 analyses contributed to the quantitative synthesis. The pooled sensitivity was 0.89 (95% CI 0.82-0.94), the pooled specificity was 0.92 (95% CI 0.87-0.95), the area under the summary receiver operating characteristic curve was 0.96 (95% CI 0.94-0.97), and the diagnostic odds ratio was 88 (95% CI 34-225). Subgroup analyses showed numerically higher pooled performance among studies using clinical diagnoses as the reference standard, combining audio, visual, and text modalities, applying cross-validation, using self-collected datasets, or adopting single-network architectures. However, joint bivariate meta-regression analyses identified no statistically significant associations between pooled performance and sample source (<i>P</i>=.38), sample size (<i>P</i>=.93), network architecture (<i>P</i>=.88), reference standard (<i>P</i>=.86), or validation strategy (<i>P</i>=.16).<h4>Conclusions</h4>DL-based multimodal fusion models demonstrated high diagnostic accuracy for depression detection. However, substantial between-study heterogeneity remains, highlighting the need for standardized multimodal data, transparent reporting, and rigorous multicenter external validation before routine clinical implementation.",
-      "url": "https://doi.org/10.2196/105439",
-      "source": "MED",
-      "doi": "10.2196/105439",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43153169",
-      "topic": "AI Embeddings",
-      "title": "The next frontier of AI in radiology: current developments in large language models.",
-      "authors": "Nakaura T, Ito R, Ueda D, Hashimoto M, Kikuchi T, Kiyama M, Amagasaki M.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Since our previous review, the performance of large language models (LLMs) has improved rapidly, approaching or exceeding human performance on several structured language and knowledge benchmarks. However, the more consequential change over this interval is not benchmark performance alone but how LLMs are used: what began as a text-generation tool is rapidly becoming a general-purpose support infrastructure for clinical and research workflows. In radiology, this shift requires us to reconsider the effect of LLMs on reporting, image interpretation, and the workflow as a whole. This review surveys developments from 2024 to 2026 across seven areas: the changing commercial model ecosystem and the emergence of low-cost, high-performing competitors; native multimodal LLMs that jointly process images and text; reasoning models and the resulting shift in evaluation paradigms away from simple knowledge-recall benchmarks; the transition from LLM \"copilots\" to autonomous \"agents\" embedded in radiology workflows, together with the corresponding shift from human-in-the-loop to risk-adaptive human-on-the-loop supervision; open-weight, local, and small language models (SLMs) as alternatives to large commercial models, and privacy-preserving training approaches such as federated learning; retrieval-augmented generation (RAG), including embedding-based retrieval, grounding, safety, and regulatory perspectives, including recent US Food and Drug Administration (FDA) guidance on clinical decision support software; and future directions for safe clinical integration. We argue that the central task for radiologists is no longer simply adopting the highest-performing model, but building a safe framework for clinical integration in which radiologists act not only as users but also as evaluators, designers, and supervisors of these systems.",
-      "url": "https://doi.org/10.1007/s11604-026-02118-y",
-      "source": "MED",
-      "doi": "10.1007/s11604-026-02118-y",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1387970",
-      "topic": "AI Embeddings",
-      "title": "Longitudinal AI-ECG for Monitoring Response to Intensive Blood Pressure Control: a Secondary Analysis of Two Randomized Clinical Trials",
-      "authors": "Elchouemi M, Batinica B, Rao G, Dhingra LS, Velazquez EJ, Khera R, Oikonomou EK.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Importance: Artificial intelligence-enabled electrocardiography (AI-ECG) can detect structural heart disease (SHD), but whether AI-ECG phenotypes respond to treatment and whether longitudinal changes carry prognostic information remain uncertain. <h4>Objective:</h4> To evaluate an AI-ECG SHD score as a prognostic, treatment-responsive, and treatment-predictive biomarker in trials of intensive-vs-standard systolic blood pressure (SBP) control. Design, Setting, and Participants: Post hoc secondary analysis of 2 randomized clinical trials: SPRINT and ACCORD-BP. Participants with an available baseline 12-lead ECG were included (9,320 from SPRINT and 4,676 from ACCORD-BP). Follow-up was censored at 5 years. Analyses were conducted in September-October 2026. Interventions: Intensive (SBP target <120 mm Hg) vs standard (SBP target <140 mm Hg) SBP control. Main Outcomes and Measures: An AI-ECG SHD score was derived from a pretrained ECG foundation model using cosine similarity to external reference ECG embeddings from patients with-vs-without moderate or greater SHD. The primary outcome was major adverse cardiovascular events (MACE), comprising myocardial infarction, stroke, heart failure, or cardiovascular death. Analyses evaluated baseline prognostic associations, heterogeneity of treatment benefit, longitudinal score response to randomized treatment, and associations between early score changes and subsequent MACE. <h4>Results:</h4> Among 13,996 participants (mean age, 66.2 years; 5,540 women [39.6%]), each SD higher baseline AI-ECG SHD score was associated with MACE in SPRINT (hazard ratio [HR], 1.41; 95% CI, 1.30-1.52) and ACCORD-BP (HR, 1.44; 95% CI, 1.34-1.56). The relative benefit of intensive SBP control did not differ significantly by baseline score (P-for-interaction = 0.60 and 0.38, respectively). At 4 years, the SHD score was 0.14 SD lower with intensive vs standard treatment in both trials (P<0.001). Among participants event-free at the year-2 ECG, a score increase greater than 0.5 SD was associated with subsequent MACE compared with a stable score (SPRINT: HR, 2.29; 95% CI, 1.64-3.20; ACCORD-BP: HR, 1.43; 95% CI, 1.05-1.94). Conclusions and Relevance: In 2 randomized trials, an AI-ECG SHD score was associated with cardiovascular risk, responded to intensive SBP control, and longitudinal changes were associated with subsequent cardiovascular events independently of baseline scores. These findings support further investigation of serial AI-ECG as a scalable cardiovascular monitoring biomarker in prevention.",
-      "url": "https://doi.org/10.64898/2026.12.05.26369604",
-      "source": "PPR",
-      "doi": "10.64898/2026.12.05.26369604",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1387792",
-      "topic": "AI Embeddings",
-      "title": "PoSeViT-X: Explainable Multimodal Vision Transformer for AI-Assisted Yoga Pose Assessment and Corrective Feedback",
-      "authors": "Vanitha G, Inturi S, Rajeswari R, B I.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "<title>Abstract</title>  <p>  Yoga has gradually evolved from meditative exercise to one of the most popular physical exercise regimes. With online platforms becoming the dominant mode of instruction for millions of Do-It-Yourself yogis, there is a clear need for postural correctness in terms of biomechanics for safe practice. Traditional AI-based posture assessment systems have relied heavily on fixed angular thresholding of skeleton key points, which are calculated from human body measurements a simple yet effective approach that works effectively for basic postures in controlled environments but fails in the face of the diversity of human body proportions, potential self-occlusion and subtle pose variations. We present  <bold>PoSeViT-X</bold>  , a posture assessment framework that integrates three closely coupled components: the MediaPipe BlazePose landmark extractor to represent the body pose as a structured geometry, a fine-tuned Vision Transformer (ViT-B/16) that jointly reasons over the appearance and geometry of the skeleton to classify postures, and a dual layer of explainability Grad-CAM attention saliency and Local Interpretable Model-agnostic Explanations (LIME) feature attribution to produce practitioner-understandable feedback. The methodological contribution of the framework is not any individual component, BlazePose, ViT, Grad-CAM, and LIME are all well-established methods it is the combination of these components, in which 196 image-patch embeddings and 33 explicit per-landmark tokens are concatenated prior to the first transformer block, such that each attention head in each transformer layer is provided access to both modalities, and a Corrective Feedback Decoder that takes the model's own Grad-CAM/LIME attribution scores (not a separate downstream heuristic) and serves to generate natural-language correction text, making the explanation mechanism a load-bearing element of the framework rather than a post-hoc add-on. The framework is designed to be evaluated on three different datasets: the hierarchical Yoga-82 benchmark, an in-the-wild Kaggle yoga corpus and YogaLab-1K dataset.  </p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11731573/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11731573/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1387482",
-      "topic": "AI Embeddings",
-      "title": "Agentic Artificial Intelligence for Cattle Disease Detection: A Review of Methods, Systems and Deployment Challenges",
-      "authors": "Simon¹ K, Sadiq¹ BO, Eltahir¹ HA, Adabara¹ I, Allan¹ N.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "<title>Abstract</title>  <p>Early cattle-disease detection in resource-constrained production systems is a coupled perception, reasoning and service-delivery problem. Recent artificial intelligence (AI) research offers relevant capabilities through computer vision, multimodal representation learning, time-series modelling, retrieval-augmented generation, tool-using large language models and multi-agent orchestration. This scoping review maps these AI capabilities and their reported or proposed use in cattle-health screening, livestock monitoring and veterinary decision support, with particular attention to low-resource deployment. The review was informed by searches reported for Scopus, Web of Science, PubMed, IEEE Xplore and Google Scholar with the publication window requiring confirmation against the original search logs; aggregate screening figures retained in the source materials indicate 69 included sources, although database-level exports and full screening records were unavailable for independent audit. We distinguish direct cattle-disease evidence from adjacent livestock-welfare evidence and conceptual architectures. The synthesis examines (1) the technical foundations of agentic AI, (2) perception and multimodal fusion, (3) planning, memory, retrieval and tool use, (4) edge, cloud and federated deployment, and (5) uncertainty, explainability, safety and veterinary governance. Current examples demonstrate architectural feasibility, but the evidence does not establish that agentic systems improve diagnostic accuracy, referral completion or animal-health outcomes in prospective smallholder deployments. We propose a capability–constraint–evaluation framework linking AI mechanisms to operational requirements and measurable outcomes. The central research priority is therefore rigorous end-to-end evaluation under realistic connectivity, cost, data-quality and veterinary-service constraints, rather than increasing agent complexity in isolation.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11875761/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11875761/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1387007",
-      "topic": "AI Embeddings",
-      "title": "Darkdep: A Python Package for Predicting Cancer Gene Dependencies in the Understudied Human Proteome Using Protein Language Models and Paralog Buffering",
-      "authors": "Tobin R.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Genome-wide CRISPR-Cas9 screens such as the Cancer Dependency Map (DepMap) have mapped cancer vulnerabilities across more than 1,000 cell lines, yet poorly characterized human genes (Pharos Tdark) remain underrepresented in both screening libraries and predictive models. Reconciling 19,300 approved human protein-coding genes across HGNC, Pharos, and DepMap 24Q4 showed that 18.8% of Tdark genes lack CRISPR screening data, compared with 2.3% of clinical (Tclin) and chemical (Tchem) targets. Predictive models built on curated interaction networks also degrade on dark genes because literature-derived graphs are sparse outside well-studied biology, while standard random gene splits mask homology leakage by placing 37.1% of test genes in the same ≥30% sequence-identity cluster as training genes. Under a 5-fold MMseqs2 30% homology split, a curated STRING protein-protein interaction baseline fell from 0.805 AUROC on Tclin selective dependencies to 0.585 on Tdark. We developed darkdep, an open-source Python package that combines ESM-2 protein language model embeddings with expression-based paralog-buffering features without curated networks or pathway databases. On Tdark selective essentiality, darkdep reached 0.738 AUROC (+0.153 over STRING, p < 0.0005; +0.066 over expression alone, p < 0.0005) and generalized across 24 tumor lineages to 0.862 AUROC (0.863 under double cold-start on unseen protein clusters and unseen tumor types). Ablations showed that annotation-free paralog buffering accounts for most of the AUROC recovery over curated networks and expression alone, whereas ESM-2 embeddings yield modest global AUROC gains alongside stronger top-of-list precision on independent CRISPR data. Without retraining, out-of-fold DepMap predictions transferred cleanly to Wellcome Sanger Project Score CRISPR screens on Tdark (0.748 vs. 0.688 for STRING, p < 0.0005; +0.063 AUPRC over sequence-paralog buffering, p < 0.0005), whereas cross-modality transfer to DEMETER2 RNAi was weak and statistically indistinguishable across models (0.546–0.575 AUROC). Extrapolating to 795 unscreened Tdark genes yielded computational dependency candidates whose top decile showed stronger germline constraint in gnomAD v4.1 (median LOEUF 1.078 vs. 1.422, p = 1.45 × 10-3; Spearman ρ = 0.121), highlighting unscreened microproteins (C11orf98, SMIM26) and duplicated paralogs (EIF3CL, CCZ1B, ZNG1E) for experimental follow-up. Code is available at https://github.com/ryan-tobin/darkdep.",
-      "url": "https://doi.org/10.20944/preprints202612.0777.v1",
-      "source": "PPR",
-      "doi": "10.20944/preprints202612.0777.v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1386983",
-      "topic": "AI Embeddings",
-      "title": "From Sleep Regulation to Learned Representations: A Critical Review of Sleep Dynamics and Foundation Models",
-      "authors": "Tse CH.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Sleep has long been described by mathematical models of homeostatic and circadian regulation, while foundation models trained on polysomnography now produce embeddings that predict sleep stages and future disease. This review brings the two literatures together around one question: when can a learned sleep state be treated as a measurement of the sleep process rather than a summary of how recordings are scored? We first review regulation models, grouped by what they predict and by their position in time and causal order: timing models of homeostatic pressure and circadian phase, with their molecular and genetic correlates; circuit models of switching between wake, NREM and REM sleep; and EEG-generating models of slow waves and spindles. We then review how sleep is observed, distinguishing recorded signals, hand-crafted features, human annotation and independent physiological measurement, and survey supervised and self-supervised sleep encoders, noting where labels re-enter through readout, evaluation and 30-s epoching. Drawing on the regulation literature, we treat the recording as a measurement of a hidden regulatory state and the encoder as an observer, so that the question becomes which layers an embedding can make observable at a given timescale. We next examine recent work that forecasts sleep trajectories or fits effective stochastic laws to learned coordinates. Finally, we synthesize the tests used across these studies into a validation framework that pairs each claim, from predictive utility to mechanistic constraint, with a comparison that could fail. We do not benchmark architectures or evaluate clinical deployment. The review is intended for biological physicists and sleep modelers assessing when a learned sleep state is evidence about regulation.",
-      "url": "https://doi.org/10.20944/preprints202612.0801.v1",
-      "source": "PPR",
-      "doi": "10.20944/preprints202612.0801.v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43152715",
-      "topic": "AI Embeddings",
-      "title": "The community specialist practitioner district nurse's role in recognising peripheral arterial disease and optimising leg ulcer care.",
-      "authors": "Dutton S.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Peripheral arterial disease is a common long-term condition that significantly contributes to reduced quality of life, increased use of healthcare services, and a higher risk of limb loss and mortality. One of the challenging complications of peripheral arterial disease is the development of arterial lower limb ulceration, with many patients being managed within community settings. The community specialist practitioner district nurse plays a vital role in early detection, assessment and coordinated management of arterial leg ulcers. This article explores the epidemiology of peripheral arterial disease and leg ulcers at both a national and local level, outlines the underlying pathophysiology, and reviews evidence-based assessment and management strategies guided by clinical guidelines. It also highlights the leadership role of the community specialist practitioner district nurse in delivering high-quality, person-centred care, coordinating multidisciplinary input and embedding guideline-driven practice to optimise patient outcomes. Challenges faced within the community setting in relation to leg ulcer assessment and management are examined, alongside recommendations to strengthen service delivery, enhance clinical effectiveness and support continuous improvement in patient care.",
-      "url": "https://doi.org/10.12968/bjcn.2026.0054",
-      "source": "MED",
-      "doi": "10.12968/bjcn.2026.0054",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43152339",
-      "topic": "AI Embeddings",
-      "title": "Governance for dementia-friendly eye care: uncovering barriers to change.",
-      "authors": "Erren A, van Tilborg M.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "BackgroundThe structural embedding of eye care within dementia care pathways in the Netherlands remains significantly underdeveloped, despite the known impact of visual impairment on cognitive decline. Meeting the complex needs of people with dementia poses distinct governance challenges for service providers and policymakers.ObjectiveThis article explores the views of Dutch stakeholders from professional organizations, advocacy groups, and academia, to identify the necessary governance structures, barriers, and facilitators for dementia-friendly eye care.MethodsUsing a mixed-methods Group Concept Mapping approach, experts engage in iterative phases of brainstorming, sorting, and rating.ResultsThe findings highlight six thematic governance clusters, ranging from person-centered care to systemic policy requirements. While stakeholders have a clear vision of facilitators, such as interprofessional collaboration, role clarity, and the involvement of informal caregivers, significant barriers persist at the structural level. These barriers, including fragmented information systems and a lack of sustainable financing, reveal a notable \"implementation gap\" between clinical importance and practical feasibility.ConclusionsThese findings extend the literature on integrated dementia care and provide a foundation for establishing a coherent governance framework for dementia-friendly eye care within the Dutch healthcare landscape. Ultimately, this exploratory study serves as an urgent call to action: integrating eye care into dementia pathways is not merely a clinical preference, but a structural necessity, highlighting the systemic challenges policymakers and healthcare leaders must address.",
-      "url": "https://doi.org/10.1177/13872877261511311",
-      "source": "MED",
-      "doi": "10.1177/13872877261511311",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43114740",
-      "topic": "AI Embeddings",
-      "title": "Examining mediators of health professional behavior change in the MOHMQuit intervention: addressing barriers to cessation support in practice.",
-      "authors": "Barnes LAJ, Longman J, Paul C, Atkins L, Barker D, Stuart A, Bonevski B, Twyman L, Carmichael M, Adams C, Felsch J, Passey M.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "<h4>Introduction</h4>The MOHMQuit (Midwives and Obstetricians Helping Mothers to Quit smoking) intervention was developed using the Behaviour Change Wheel and Theoretical Domains Framework to target barriers to antenatal health professionals' provision of smoking cessation support. Eight potential mediators were identified during intervention development: capability, personal priority, tracking systems, work environment, effectiveness of Quitline referral, client relationship, lifestyle choice, and personal discomfort .<h4>Aims</h4>The aims of this study were to assess whether the intervention addressed identified barriers and improved health professionals' readiness and capacity to provide guideline-recommended cessation care. Separate papers report the primary and secondary outcomes of MOHMQuit.<h4>Methods</h4>MOHMQuit was implemented using a cluster-randomized, stepped-wedge design in eight maternity services in New South Wales, Australia. Health professionals completed questionnaires pre-training and 6 months post-training, assessing eight mediators. Regression models examined changes in mean mediator scores, adjusting for clustering and repeated measures. Semi-structured interviews with 19 maternity service leaders 6 months post-implementation were analyzed deductively to examine organizational processes and contextual influences. Quantitative and qualitative data were triangulated.<h4>Results</h4>Data from 229 health professionals pre-training and 80 at follow-up were analyzed. MOHMQuit reduced barriers, with significant improvement across 17/22 mediator items: 12/12 capability items, 1/3 personal priority items, and 4/5 work environment items. No significant change was observed for Quitline referral effectiveness or personal discomfort . Leader interviews highlighted the importance of training quality, leadership engagement, resource availability, workflow integration, and policy alignment.<h4>Conclusions</h4>MOHMQuit addressed major barriers, strengthening capability, prioritization, and work environments. Mediator analysis demonstrated how targeted implementation strategies can support the embedding of smoking cessation care into routine antenatal practice.<h4>Spanish abstract</h4>https://links.lww.com/IJEBH/A752.",
-      "url": "https://doi.org/10.1097/xeb.0000000000000680",
-      "source": "MED",
-      "doi": "10.1097/xeb.0000000000000680",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43077841",
-      "topic": "AI Embeddings",
-      "title": "Emotion recognition oriented to hierarchical brain networks: a contrastive learning-driven novel dual-geometric space framework.",
-      "authors": "Liu S, Zhang Y, Xu X, Zhao S, Zhang Y, An Y.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "<i>Objective</i>. Electroencephalography (EEG) has emerged as a promising tool for decoding emotional states and investigating affective disorders. However, existing EEG-based emotion recognition methods often process frequency bands separately and rely on naive feature concatenation, limiting their ability to capture complex nonlinear inter-band interactions. Furthermore, the hierarchical and non-Euclidean nature of cross-band dependencies poses challenges for learning discriminative emotion-related representations. This study aims to address these limitations by developing a hierarchical brain network framework (HBNet) for EEG-based emotion analysis.<i>Approach</i>. HBNet employs a dual-geometric architecture to learn hierarchical EEG representations in Euclidean and hyperbolic spaces. The band base representation branch integrates multi-layer residual self-attention with frequency-aware encoding to capture global cross-band dependencies and extract discriminative band-level features. The band interaction enhancement branch employs cross-band attention to model inter-band correlations and integrate complementary information, followed by hyperbolic mapping to characterize hierarchical cross-band relationships. Additionally, dual-geometric cross-band contrastive learning is introduced to align representations across the two geometric spaces while preserving their respective geometric properties, thereby enhancing feature discrimination and generalization.<i>Main results</i>. Extensive experiments on public EEG emotion recognition datasets demonstrate that HBNet outperforms state-of-the-art methods, validating the effectiveness of the proposed dual-geometric architecture and cross-band representation learning strategy.<i>Significance</i>. HBNet provides a framework for modeling complex cross-band dependencies in EEG signals by integrating Euclidean and hyperbolic representations with contrastive learning. It offers a potential approach for analyzing emotion-related brain activity and may support further investigations into the neural mechanisms of affective disorders and their auxiliary assessment. The source code is publicly available at:.",
-      "url": "https://doi.org/10.1088/1741-2552/aec66c",
-      "source": "MED",
-      "doi": "10.1088/1741-2552/aec66c",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43156841",
-      "topic": "AI Embeddings",
-      "title": "Patient-specific seizure onset zone localization from intracranial EEG using self-supervised pretraining.",
-      "authors": "AbuKhalaf HY, Momani I, Al-Ghraibah A.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "Epilepsy is a neurological disorder in which abnormal electrical activity in the brain causes recurrent seizures. In drug-resistant cases, surgical treatment may be considered when the seizure onset zone (SOZ) is localized, and accurate SOZ localization using intracranial electroencephalography (iEEG) is essential for surgical planning. However, manual inspection of long recordings is time-consuming and subject to inter-observer variation. In this study, a patient-specific self-supervised learning (SSL) framework based on the Barlow Twins contrastive objective for SOZ localization from multichannel iEEG recordings was presented and evaluated on selected patients from the publicly available HUP iEEG Epilepsy dataset. The framework learns patient-specific representations from unlabeled segmented iEEG windows and uses them to discriminate SOZ from non-SOZ channels. Cross-validated performance reached 98.40% accuracy, 94.24% recall, 95.13% precision, 98.78% AUC, and 94.30% F1-score, with pooled micro-averaged F1-score of 90.1% under class imbalance. On channels withheld from all model fitting and threshold selection, the framework achieved a mean F1-score of 84.46% and AUC of 96.11%. Ablation analysis showed that SSL pretraining improved performance over random initialization, and this margin widened as the quantity of labeled training channels was reduced. Linear probes fitted on the frozen embeddings improved over an untrained encoder by 10.90 and 7.11 points in F1-score and AUC, indicating that SOZ-related information is linearly decodable from the self-supervised representation prior to supervised training. These results position the proposed framework as a clinical support tool that narrows the search for SOZ-channels in long iEEG recordings, potentially easing the manual review burden during pre-surgical evaluation.",
-      "url": "https://doi.org/10.1007/s11571-026-10620-2",
-      "source": "MED",
-      "doi": "10.1007/s11571-026-10620-2",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13844928",
-      "topic": "AI Embeddings",
-      "title": "Peritumoral niches are associated with adjuvant therapy outcomes in colorectal liver metastases",
-      "authors": "Lin Y, Zhou S, Liu Y, Yao J, Zhang X, Zhang L, Xiao X, Lin Z, Li X, Chen Y, Hou Y, Zhang W, Xu J, Yu R, Chang W.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13844928",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13844534",
-      "topic": "AI Embeddings",
-      "title": "Beyond plaque assays: Phage–host interactions across defense, coexistence, and persistence",
-      "authors": "Jiang L, Zhou L, Tang K, Wang X.",
-      "journal": "",
-      "date": "2026-12-07",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13844534",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
       ]
     },
     {
@@ -2240,57 +2240,7 @@
       "topics": [
         "Long-acting PrEP"
       ]
-    },
-    {
-      "id": "MED:43069142",
-      "topic": "Long-acting PrEP",
-      "title": "Swine in Biomedical Research 2024 Conference.",
-      "authors": "",
-      "journal": "",
-      "date": "2026-11-23",
-      "abstract": "",
-      "url": "https://doi.org/10.1186/s12919-026-00408-x",
-      "source": "MED",
-      "doi": "10.1186/s12919-026-00408-x",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43115342",
-      "topic": "Long-acting PrEP",
-      "title": "Florida AIDS Drug Assistance Program Cuts Will Increase HIV Transmission-And Will Be Costly.",
-      "authors": "Ostrer L, Little SJ, Schackman BR, Goyal R, Martin NK.",
-      "journal": "",
-      "date": "2026-11-21",
-      "abstract": "The federal Ryan White HIV/AIDS Program and its subprogram, the AIDS Drug Assistance Program (ADAP), have been essential in providing access to medications and HIV-related care for people with HIV (PWH) in the United States. Rates of viral suppression among ADAP recipients are substantially higher than among all PWH, reflecting the program's effectiveness in connecting vulnerable individuals to high-quality treatment. Florida, the state with the third highest rate of new HIV diagnoses, announced cuts to ADAP that removed first-line antiretroviral therapy from its formulary, restricted income eligibility requirements, and ended health insurance payment-assistance programs. As researchers studying HIV in Florida, we modeled the potential impact of these funding changes, projecting more than 1000 new infections over 5 years in Miami-Dade County alone and over $1 billion in additional lifetime healthcare costs. Funding cuts to ADAP in Florida and other states will lead to increased HIV transmission and healthcare costs.",
-      "url": "https://doi.org/10.1093/ofid/ofag755",
-      "source": "MED",
-      "doi": "10.1093/ofid/ofag755",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43065041",
-      "topic": "Long-acting PrEP",
-      "title": "Old threats anew: protecting progress in infectious disease and sexual health.",
-      "authors": "Kilmarx PH.",
-      "journal": "",
-      "date": "2026-11-20",
-      "abstract": "<h4>Background</h4>Decades of international collaboration have produced extraordinary advances in infectious disease and sexual health, including effective treatment and prevention of HIV, long-acting prevention technologies, and vaccines against sexually transmitted infections. These achievements have depended not only on individual discoveries, but also on sustained investments in research institutions, clinical trial networks, laboratories, surveillance systems, health services, trained investigators, and trusted partnerships.<h4>Main body</h4>Recent disruptions to international health assistance and research have exposed the vulnerability of this ecosystem. Reductions in development assistance and major changes in United States foreign assistance have affected HIV testing and prevention, community outreach, health workforces, sexual and reproductive health services, and organizations serving marginalized populations. The effects have been substantial but uneven: treatment programs and mature research institutions have often proved more resilient than prevention and community-based services. This contrast is especially consequential as scientific progress produces powerful new interventions, such as long-acting HIV prevention, whose impact depends on functioning systems capable of delivering them. The experience also demonstrates the value of long-term investments in locally led scientific capacity and durable international partnerships.<h4>Conclusion</h4>The goal should not be simply to reconstruct the previous global health architecture. Protecting progress against old and emerging threats will require stronger national and regional institutions, diversified and sustainable financing, locally led science, continued investment in global public goods, and reciprocal international partnerships. Scientific capacity and trust take decades to build and should be preserved before the next breakthrough or the next epidemic requires them.",
-      "url": "https://doi.org/10.1186/s12954-026-01569-w",
-      "source": "MED",
-      "doi": "10.1186/s12954-026-01569-w",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
     }
   ],
-  "errors": [
-    "AI Embeddings: The read operation timed out"
-  ]
+  "errors": []
 }
