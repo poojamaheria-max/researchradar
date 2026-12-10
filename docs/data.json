@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:37:58.429657+00:00",
+  "updated": "2026-12-10T13:29:59.151113+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -498,6 +498,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13848241",
+      "topic": "Long-acting PrEP",
+      "title": "A nicotinamide-loaded dynamic hydrogel attenuates neuronal ferroptosis-related changes and improves neurological recovery after spinal cord injury",
+      "authors": "Pan X, Guo Y, Zhang J, Zhang C, Kang J, Feng Z, Guo T, Chen J, Ning B.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848241",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "PMC:PMC13845935",
       "topic": "AI Embeddings",
       "title": "Transcriptomic profiling of mammary gland tissue across lactation stages in Pishan Red sheep reveals regulatory networks associated with mammary development, milk synthesis, and involution remodeling",
@@ -751,6 +767,22 @@
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43153058",
+      "topic": "Long-acting PrEP",
+      "title": "What Low Uptake Among Trans Women Suggests About Injectable PrEP's Future.",
+      "authors": "Ricklefs C, Suprasert B, Archer N, McFarland W, Wilson EC.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "Transgender women may benefit from long-acting injectable pre-exposure prophylaxis (PrEP) including cabotegravir (CAB-LA). Only 2.5% of all U.S. PrEP prescriptions were for CAB-LA, but uptake among transgender women is less understood. We analyzed 2023-2024 data from the NHBS-Trans study in San Francisco, California, two years after FDA approval of CAB-LA. We present descriptive statistics for transgender women living without HIV (n = 228), including those who took PrEP in the last year (n = 91). Of those taking PrEP, 11 (12%) used CAB-LA. As additional long-acting injectable options emerge, low uptake among transgender women may signal limitations of injectable PrEP.",
+      "url": "https://doi.org/10.1007/s10461-026-05368-z",
+      "source": "MED",
+      "doi": "10.1007/s10461-026-05368-z",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -1074,22 +1106,6 @@
       ]
     },
     {
-      "id": "MED:43153058",
-      "topic": "Long-acting PrEP",
-      "title": "What Low Uptake Among Trans Women Suggests About Injectable PrEP's Future.",
-      "authors": "Ricklefs C, Suprasert B, Archer N, McFarland W, Wilson EC.",
-      "journal": "",
-      "date": "2026-12-08",
-      "abstract": "Transgender women may benefit from long-acting injectable pre-exposure prophylaxis (PrEP) including cabotegravir (CAB-LA). Only 2.5% of all U.S. PrEP prescriptions were for CAB-LA, but uptake among transgender women is less understood. We analyzed 2023-2024 data from the NHBS-Trans study in San Francisco, California, two years after FDA approval of CAB-LA. We present descriptive statistics for transgender women living without HIV (n = 228), including those who took PrEP in the last year (n = 91). Of those taking PrEP, 11 (12%) used CAB-LA. As additional long-acting injectable options emerge, low uptake among transgender women may signal limitations of injectable PrEP.",
-      "url": "https://doi.org/10.1007/s10461-026-05368-z",
-      "source": "MED",
-      "doi": "10.1007/s10461-026-05368-z",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
       "id": "MED:43156841",
       "topic": "AI Embeddings",
       "title": "Patient-specific seizure onset zone localization from intracranial EEG using self-supervised pretraining.",
@@ -1308,6 +1324,38 @@
       "url": "https://doi.org/10.1016/s2352-3018(26)00237-7",
       "source": "MED",
       "doi": "10.1016/s2352-3018(26)00237-7",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43162385",
+      "topic": "Long-acting PrEP",
+      "title": "[On-demand PrEP in cisgender women and transgender men. What is its role in HIV prevention ?].",
+      "authors": "Blanc Moya R.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "Oral pre-exposure prophylaxis (PrEP) combines tenofovir disoproxil fumarate and emtricitabine. The 2-1-1 regimen is validated for receptive anal sex. For receptive vaginal exposure involving a native vagina, daily dosing remains the standard, but adherence can be challenging. Swiss guidelines propose the 2-7 regimen: two tablets before exposure, then one tablet daily until seven days after the last exposure. This regimen relies on pharmacokinetic data, without direct clinical validation. Long-acting injectable PrEP could reduce adherence difficulties associated with daily oral dosing. Meanwhile, prevention must rely on rigorous, transparent and consistent risk communication to avoid confusion or inadequate protection.",
+      "url": "https://doi.org/10.53738/revmed.2026.22.987.48559",
+      "source": "MED",
+      "doi": "10.53738/revmed.2026.22.987.48559",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "PMC:PMC13849588",
+      "topic": "Long-acting PrEP",
+      "title": "ISO10993‐Compliant Injectable Anti‐Inflammatory Hyaluronic Acid/Collagen‐Based Hydrogel for Intervertebral Disc Repair: Preclinical Safety and Efficacy Studies",
+      "authors": "Kmail M, Zulkiflee I, Za'aba N, Kamarudin T, Grad S, Mohd Isa I.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13849588",
+      "source": "PMC",
+      "doi": "",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2242,5 +2290,7 @@
       ]
     }
   ],
-  "errors": []
+  "errors": [
+    "AI Embeddings: The read operation timed out"
+  ]
 }

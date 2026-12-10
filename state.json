@@ -681,6 +681,7 @@
     "Long-acting PrEP|MED:43150639",
     "Long-acting PrEP|MED:43152017",
     "Long-acting PrEP|MED:43153058",
+    "Long-acting PrEP|MED:43162385",
     "Long-acting PrEP|PMC:PMC13659095",
     "Long-acting PrEP|PMC:PMC13668828",
     "Long-acting PrEP|PMC:PMC13670316",
@@ -731,6 +732,8 @@
     "Long-acting PrEP|PMC:PMC13829755",
     "Long-acting PrEP|PMC:PMC13829865",
     "Long-acting PrEP|PMC:PMC13833012",
+    "Long-acting PrEP|PMC:PMC13848241",
+    "Long-acting PrEP|PMC:PMC13849588",
     "Long-acting PrEP|PMC:PMC9603422",
     "Long-acting PrEP|PPR:PPR1337139",
     "Long-acting PrEP|PPR:PPR1344103",
@@ -741,5 +744,5 @@
     "Long-acting PrEP|PPR:PPR1367669",
     "Long-acting PrEP|PPR:PPR1371321"
   ],
-  "updated": "2026-12-10T07:37:58.429657+00:00"
+  "updated": "2026-12-10T13:29:59.151113+00:00"
 }
