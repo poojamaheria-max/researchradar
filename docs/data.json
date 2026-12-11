@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:06:46.224535+00:00",
+  "updated": "2026-12-11T13:35:04.894271+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -527,6 +527,70 @@
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13848241",
+      "topic": "Long-acting PrEP",
+      "title": "A nicotinamide-loaded dynamic hydrogel attenuates neuronal ferroptosis-related changes and improves neurological recovery after spinal cord injury",
+      "authors": "Pan X, Guo Y, Zhang J, Zhang C, Kang J, Feng Z, Guo T, Chen J, Ning B.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13848241",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43166521",
+      "topic": "Long-acting PrEP",
+      "title": "HIV transmission in a declining African epidemic: a matched case-control and contact-tracing study in a population-representative cohort.",
+      "authors": "Bell GJ, Grabowski MK, Mpagazi J, Di Lauro F, Khalifa A, Ndyanabo A, Nakawooya H, Kagaayi J, Kigozi G, Nakigozi G, Galiwango RM, Kigozi G, Martin MA, Ferretti L, Fraser C, Bonsall D, Abeler-Dörner L, Golubchik T, Tobian AAR, Beres LK, Kennedy C, Lessler J, Quinn TC, Reynolds SJ, Wawer MJ, Gray RH, Serwadda D, Chang LW, Ssekubugu R.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "HIV incidence has declined substantially across Africa, but prevalence remains high, creating challenges for efficient delivery of prevention interventions such as long-acting pre-exposure prophylaxis (PrEP). We aimed to inform implementation by elucidating the contemporary dynamics driving new infections in a population-representative cohort. We conducted a matched case-control and contact-tracing study, nested within the Rakai Community Cohort Study (RCCS) in southern Uganda. We identified incident HIV cases and matched (1:1) HIV-negative controls from the RCCS between 2021 and 2024, and then traced and enrolled their reported sexual partners. We also enrolled female sex workers (FSWs) from reported venues. Conditional logistic regression, transmission modelling, and phylogenetics were used to characterise transmission networks. From 2021 to 2024, 38 899 HIV tests among 22 255 people identified 187 people with incident infections (98 female [52%] and 89 male [48%]); 164 (88%) were enrolled and matched to 164 HIV-negative controls. Overall, 593 non-sex-worker partners (371 enrolled [63%]), 146 FSW partners (21 enrolled [14%]), and 28 venues (208 FSWs enrolled) were reported. Incident infection was most strongly predicted by partnership with an FSW (odds ratio 15·5 [95% CI 3·7-64·8]), identified in 34 (43%) of 79 male cases versus 5 (6%) of 79 male controls. Men with FSW partners had larger sexual networks than men without (median 6 vs 2 partners), and 31 (91%) of 34 male cases with FSW partners also had non-sex-worker female partners. Transmission modelling attributed 34% (31-37) of all male infections and 80% (73-85) of infections among male clients to sex with FSWs. Oral PrEP use among HIV-negative partners of incident cases was low (4 [9%] of 45 in women; 1 [2%] of 48 in men). Men with FSW partners accounted for a substantial share of incident HIV infections and had higher odds of infection than men without such partnerships. Together with the high potential for onward transmission within male client networks, these findings suggest that inclusion of male clients of FSWs in long-acting HIV prevention strategies could be highly efficient and impactful. US National Institutes of Health, Gates Foundation, and Australian National Health and Medical Research Council.",
+      "url": "https://doi.org/10.1016/s2352-3018(26)00239-0",
+      "source": "MED",
+      "doi": "10.1016/s2352-3018(26)00239-0",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43165842",
+      "topic": "Long-acting PrEP",
+      "title": "Changes in Clinician Characteristics and Prescription Dispensing Locations for HIV Preexposure Prophylaxis in Rural United States, 2015-2017 vs 2022-2024.",
+      "authors": "Zhu W, Huang YA, Patel RR, Hoover KW, Siegler AJ, Sullivan PS, Kourtis AP.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "Objectives. To assess national patterns of HIV preexposure prophylaxis (PrEP) service availability in rural US areas, including clinician and dispensing-outlet characteristics and service distances. Methods. We analyzed IQVIA Longitudinal Prescription data to identify daily oral (DO) and long-acting injectable cabotegravir (CAB-LA) PrEP prescriptions. We characterized types and locations of clinicians and dispensing outlets, estimated clinician-outlet distances, and modeled temporal trends in dispensing-outlet type. For rural zip codes, we projected distances to nearest stable DO-PrEP services, by PrEP modalities and time periods. Results. We found that 14 634 rural clinicians prescribed DO-PrEP and 350 prescribed CAB-LA PrEP from 2022 through 2024, compared with 4175 prescribing DO-PrEP from 2015 through 2017. Of all DO-PrEP prescriptions by rural clinicians, the proportion dispensed at local rural pharmacies rose from 31.6% to 46.9%. Cross-setting filling (rural clinician prescriptions filled at urban outlets or vice versa) was common. Median distance from a rural zip code to the nearest stable DO-PrEP services declined from 37.2 miles to 20.2 miles. Conclusions. Rural access to DO-PrEP improved, but structural barriers remain for PrEP services in rural settings, including insufficient clinicians and dispensing capacity. (Am J Public Health. Published online ahead of print December 10, 2026:e1-e11. https://doi.org/10.2105/AJPH.2026.308820).",
+      "url": "https://doi.org/10.2105/ajph.2026.308820",
+      "source": "MED",
+      "doi": "10.2105/ajph.2026.308820",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43165235",
+      "topic": "Long-acting PrEP",
+      "title": "Challenges and characterization of HIV breakthrough infections after a year of on-time long-acting cabotegravir pre-exposure prophylaxis.",
+      "authors": "Johnson JA, Nguyen TA, Sullivan V, Lipscomb J, Stringer J, Balaoing G, Nyatenya G, Penaranda G, Flores A, Wada S.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "Long-acting cabotegravir (CAB-LA) with two-month injection intervals offers sustained protection against human immunodeficiency virus (HIV) acquisition. In this report, we describe diagnostic dilemmas involving two cases of HIV acquisition despite a year of documented on-time CAB-LA administration. Both breakthrough viruses exhibited similar characteristics without evidence of canonical integrase resistance mutations.",
+      "url": "https://doi.org/10.1093/cid/ciag788",
+      "source": "MED",
+      "doi": "10.1093/cid/ciag788",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -1122,22 +1186,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13848241",
-      "topic": "Long-acting PrEP",
-      "title": "A nicotinamide-loaded dynamic hydrogel attenuates neuronal ferroptosis-related changes and improves neurological recovery after spinal cord injury",
-      "authors": "Pan X, Guo Y, Zhang J, Zhang C, Kang J, Feng Z, Guo T, Chen J, Ning B.",
-      "journal": "",
-      "date": "2026-12-10",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13848241",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
       "id": "MED:43153058",
       "topic": "Long-acting PrEP",
       "title": "What Low Uptake Among Trans Women Suggests About Injectable PrEP's Future.",
@@ -1304,7 +1352,7 @@
       "authors": "Massud I, Young IC, Vera A, Levine J, Velazquez E, Mitchell J, Edwards T, Cottrell ML, Sykes C, Kashuba ADM, De la Cruz G, Sellers RS, Heneine W, García-Lerma JG, Dobard CW, Benhabbour SR.",
       "journal": "",
       "date": "2026-12-02",
-      "abstract": "Condoms are the only available multipurpose prevention technology (MPT) that can protect against both HIV and unintended pregnancy, but inconsistencies with condom use increase the risk of HIV infection and pregnancy. Herein we report on the use of preclinical mouse and macaque models to evaluate an injectable, biodegradable, removable, radiopaque multipurpose prevention technology (MPT) in-situ forming implant (ISFI) that can be administered subcutaneously to co-deliver cabotegravir (CAB) and medroxyprogesterone acetate (MPA) at therapeutic levels for up to 280 days or longer. Median plasma CAB concentrations were maintained above the 4×PAIC<sub>90</sub> (664 ng/ml) for ~11 months in 5/6 female BALB/c mice and were 532.6 ng/ml at 6 months in cycling female pigtailed macaques (n = 3). Similarly, MPA plasma concentrations were maintained for ~10 months in 3/6 mice and fully suppressed ovulation by suppressing progesterone levels in macaques for up to 6 months. Removal of CAB/MPA ISFIs in mice and macaques resulted in median plasma CAB and MPA concentrations falling below the limit of detection within 2-3 weeks and 24 h, respectively. Moreover, progesterone production resumed within 3 weeks post implant removal. The radiopaque CAB/MPA ISFIs were well-tolerated in mice and macaques with temporary adverse reactions in one mouse and one macaque, and no evidence of implant migration. Taken together, our findings support the continued advancement of ISFIs co-formulated with CAB and MPA as a long-acting MPT for HIV prevention and contraception.",
+      "abstract": "Condoms are the only available multipurpose prevention technology (MPT) that can protect against both HIV and unintended pregnancy, but inconsistencies with condom use increase the risk of HIV infection and pregnancy. Herein we report on the use of preclinical mouse and macaque models to evaluate an injectable, biodegradable, removable, radiopaque multipurpose prevention technology (MPT) in-situ forming implant (ISFI) that can be administered subcutaneously to co-deliver cabotegravir (CAB) and medroxyprogesterone acetate (MPA) at therapeutic levels for up to 280 days or longer. Median plasma CAB concentrations were maintained above the 4×PAIC<sub>90</sub> (664 ng/mL) for ~11 months in 5/6 female BALB/c mice and were 532.6 ng/mL at 6 months in cycling female pigtailed macaques (n = 3). Similarly, MPA plasma concentrations were maintained for ~10 months in 3/6 mice and fully suppressed ovulation by suppressing progesterone levels in macaques for up to 6 months. Removal of CAB/MPA ISFIs in mice and macaques resulted in median plasma CAB and MPA concentrations falling below the limit of detection within 2-3 weeks and 24 h, respectively. Moreover, progesterone production resumed within 3 weeks post implant removal. The radiopaque CAB/MPA ISFIs were well-tolerated in mice and macaques with temporary adverse reactions in one mouse and one macaque, and no evidence of implant migration. Taken together, our findings support the continued advancement of ISFIs co-formulated with CAB and MPA as a long-acting MPT for HIV prevention and contraception.",
       "url": "https://doi.org/10.1016/j.jconrel.2026.115571",
       "source": "MED",
       "doi": "10.1016/j.jconrel.2026.115571",
@@ -1332,7 +1380,7 @@
     {
       "id": "MED:43162385",
       "topic": "Long-acting PrEP",
-      "title": "[On-demand PrEP in cisgender women and transgender men. What is its role in HIV prevention ?].",
+      "title": "[On-demand PrEP in cisgender women and transgender men. What is its role in HIV prevention ?]",
       "authors": "Blanc Moya R.",
       "journal": "",
       "date": "2026-12-01",
@@ -2242,5 +2290,7 @@
       ]
     }
   ],
-  "errors": []
+  "errors": [
+    "AI Embeddings: The read operation timed out"
+  ]
 }
