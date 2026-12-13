@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:53:21.179297+00:00",
+  "updated": "2026-12-13T20:53:01.667390+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -60,6 +60,38 @@
       "url": "https://doi.org/10.1111/tct.70584",
       "source": "MED",
       "doi": "10.1111/tct.70584",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43179370",
+      "topic": "AI Embeddings",
+      "title": "Single-Cell Analysis in Python: A Practical Pipeline from Data Preprocessing to Clustering.",
+      "authors": "Higashi K.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Single-cell RNA sequencing (scRNA-seq) has become an essential approach for studying heterogeneous cell populations during embryonic development. Cranial neural crest cells represent a particularly informative system, as they undergo rapid fate diversification during early embryogenesis. This chapter provides a practical, Python-based workflow for analyzing publicly available scRNA-seq data of mouse embryonic day 8.25 cranial tissues, focusing on the identification of premigratory neural crest cell subpopulations. Using the Scanpy framework, we demonstrate a step-by-step analysis pipeline, including data loading from 10× Genomics-formatted files, quality control, normalization, dimensionality reduction, and graph-based clustering. We first visualize the global cellular landscape and then extract neural crest-enriched clusters based on canonical marker gene expression. Subsequent visualizations reveal two transcriptionally distinct premigratory neural crest subpopulations, corresponding to lineage-biased states reported in previous studies. Throughout the chapter, we emphasize practical considerations for data interpretation, including parameter sensitivity and limitations of low-dimensional embeddings such as UMAP. This chapter is intended for wet-lab researchers with basic Python experience who wish to perform reproducible scRNA-seq analysis and gain hands-on insight into neural crest cell heterogeneity.",
+      "url": "https://doi.org/10.1007/978-1-0716-5679-2_11",
+      "source": "MED",
+      "doi": "10.1007/978-1-0716-5679-2_11",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43177726",
+      "topic": "AI Embeddings",
+      "title": "Interdisciplinary Cognitive Functional Therapy (CFT+): Development of an Integrated Physiotherapy and Psychology Intervention for Complex Spinal Pain.",
+      "authors": "Schütze R, Smith A, Vaegter HB, Caneiro JP, Sterling M, Nicholas M, Sikora L, O'Sullivan P.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>Spinal pain is a leading cause of disability globally and psychosocial risk factors (\"yellow flags\") predict poor prognosis. Clinical guidelines therefore recommend combined physical and psychological treatments for complex presentations. However, there are multilevel barriers to delivering interdisciplinary biopsychosocial treatments to prevent and treat chronicity, contributing to poor health outcomes and increased societal burden.<h4>Methods</h4>Following the Six Steps in Quality Intervention Development (6SQuID) framework, an intervention development study was undertaken to create an interdisciplinary biopsychosocial treatment model for multifactorial spinal pain that can be co-delivered by physiotherapists and psychologists in various settings.<h4>Results</h4>Interdisciplinary cognitive functional therapy (CFT+), a physiotherapy and psychology co-care intervention, was iteratively developed based on cognitive functional therapy (CFT), an existing physiotherapy treatment with large durable effects for disabling low back pain. CFT+ uses a person-centered, process-based approach and common clinical reasoning framework to target transdiagnostic modifiable risk factors using evidence-based intervention components such as: pain reconceptualization, graded exposure, behavioral activation, relaxation training, social engagement, emotion regulation training, and lifestyle modification. Stakeholder feedback guided development of CFT+, which is illustrated in a case study of someone with traumatic onset acute spinal pain. A cohort of physiotherapists and psychologists was trained, but a planned feasibility trial could not be completed due to recruitment challenges. Possible reasons and lessons learned are discussed.<h4>Conclusions</h4>An interdisciplinary version of CFT using a common clinical reasoning framework may have promise for addressing multifactorial spinal pain. Further research addressing participation barriers is needed to establish efficacy and implementation feasibility.",
+      "url": "https://doi.org/10.1111/papr.70238",
+      "source": "MED",
+      "doi": "10.1111/papr.70238",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -530,6 +562,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13862883",
+      "topic": "AI Embeddings",
+      "title": "Massage Therapy Integration in a Patient-Centered Medical Home: A Program Evaluation",
+      "authors": "Rupp T, Johnson K, Amoako M, Daukss-Barilla A, Rojas W, Highland K.",
+      "journal": "",
+      "date": "2026-12-13",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13862883",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13855800",
       "topic": "AI Embeddings",
       "title": "Does unpaired 3D CT context help few-shot multiplex pathology classification? A controlled feasibility study",
@@ -930,6 +978,54 @@
       ]
     },
     {
+      "id": "MED:43180389",
+      "topic": "AI Embeddings",
+      "title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis.",
+      "authors": "Frotscher A, Baumgartner CF, Wolfers T.",
+      "journal": "",
+      "date": "2026-12-12",
+      "abstract": "Deep unsupervised anomaly detection in magnetic resonance imaging of the brain offers a promising route to segment lesions without requiring voxel-level annotations. Yet, fragmented evaluations, heterogeneous datasets, and inconsistent metrics have hindered progress toward clinical translation. We present a large-scale, multi-center benchmark of deep unsupervised anomaly detection for structural brain MRI, drawing on a dataset five times larger than those used in previous benchmark studies. For comparison, the benchmark further includes a state-of-the-art supervised UNet and a fine-tuned foundation model and evaluates their ability to generalize to unseen lesion types. Reconstruction-based methods, particularly diffusion-inspired approaches, achieved the strongest lesion segmentation performance, while feature-based methods, using pretrained networks for localization in embedding spaces, showed greater robustness under distributional shifts. Our benchmark establishes a transparent foundation for future research and highlights key priorities for clinical translation, including population subgroup evaluation, robust domain adaptation, and the use of rigorously held-out evaluations.",
+      "url": "https://doi.org/10.1038/s41746-026-03516-2",
+      "source": "MED",
+      "doi": "10.1038/s41746-026-03516-2",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43180126",
+      "topic": "AI Embeddings",
+      "title": "Physics-informed neural network for predicting myocardial mechanics from in vivo physiological measurements.",
+      "authors": "Mehdi RR, Kadivar N, Neelakantan S, Myers KJ, Wang E, Agraz M, Zhang P, Karniadakis G, Choudhary G, Avazmohammadi R.",
+      "journal": "",
+      "date": "2026-12-12",
+      "abstract": "Structural heart diseases (SHDs) are characterized by progressive myocardial remodeling, yet the tissue-level mechanical properties underlying this process cannot be measured directly in vivo. This limitation restricts the ability of conventional physiological measurements to fully characterize myocardial remodeling and disease progression. Here, we present a physics-informed neural network (PINN) framework that integrates constitutive biomechanics with organ-level physiological measurements to simultaneously infer myocardial biomechanical descriptors and predict physically consistent stress responses. By embedding a hyperelastic constitutive model within the learning process, the framework links physiological measurements with tissue-level mechanics while preserving biomechanical consistency. Using right ventricular remodeling in pulmonary hypertension (PH) as a representative model of SHDs, the proposed framework accurately reproduced nonlinear stress-stretch behavior and outperformed conventional data-driven machine learning approaches for stress prediction. Furthermore, incorporation of PINN-derived tissue-level descriptors with organ-level physiological measurements improved disease stratification and enhanced separation between control, mild, and severe PH remodeling states. These findings support physics-informed constitutive learning as an interpretable framework for integrating organ-level physiology with tissue-level biomechanics and establish a foundation for future biomechanics-informed characterization of myocardial remodeling across SHDs. Statement of Significance: Myocardial constitutive properties play a central role in ventricular remodeling but are traditionally obtained through invasive ex vivo mechanical testing and inverse constitutive modeling. This study presents a physics-informed neural network that integrates myocardial constitutive mechanics with in vivo physiological measurements to simultaneously infer constitutive parameters and predict biaxial stress responses. By embedding a hyperelastic constitutive model within the learning framework, the proposed approach preserves physical consistency while improving disease characterization through PINN-derived biomechanical descriptors. This work provides a computational framework for constitutive characterization of soft biological tissues from experimentally accessible physiological measurements and demonstrates the potential of physics-informed learning for biomechanics and biomaterials research.",
+      "url": "https://doi.org/10.1016/j.actbio.2026.12.005",
+      "source": "MED",
+      "doi": "10.1016/j.actbio.2026.12.005",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43179529",
+      "topic": "AI Embeddings",
+      "title": "3D Hotspot-Engineered SERS Strategy-Combined UMAP Trajectory Decoding for Pollutant Mixture-Induced Cellular Biospectra.",
+      "authors": "Tang S, Huang S, Yu H, Cheng Y, Li X, Liu Q, Chen X.",
+      "journal": "",
+      "date": "2026-12-12",
+      "abstract": "Assessing the combined biotoxicity of coexisting pollutants is critical for health risk evaluation, yet conventional analytical methods remain inadequate for capturing the dynamic and subtle metabolic responses of cells to such complex exposures. Herein, we propose a novel integrated analytical strategy that integrates a three-dimensional (3D) hotspot-engineered surface-enhanced Raman scattering (SERS) platform with machine learning (ML) algorithms to decode cellular spectral signatures induced by pollutant mixtures. To enable this approach, we fabricated a hydrophobic gold nanorod (Au NR) array that effectively mitigates the coffee-ring effect, facilitating reproducible and sensitive SERS spectral acquisition from cellular secretions. Using this platform, we monitored molecular alterations in secretions from cells exposed to six different antibiotics adsorbed onto polystyrene (PS) microplastics, yielding antibiotic-adsorbed PS complexes (PS-ATs) as a representative model of coexisting pollutants. For spectral data interpretation, we employed t-distributed stochastic neighbor embedding (t-SNE) for the classification of cell death pathways and, for the first time, developed a customized Uniform Manifold Approximation and Projection (UMAP) model to map the dynamic trajectories of cell death at key wavenumbers. Our results demonstrate that the 3D hotspot SERS strategy, coupled with ML, captures minute secretory alterations and successfully classifies distinct cell death pathways induced by different PS-antibiotic complexes. Notably, antibiotic adsorption not only enhanced the overall cytotoxicity of PS but also altered the specific cell death pathway compared to PS alone. Furthermore, UMAP-based trajectory analysis across 13 specific biomolecular wavenumbers provided dynamic insights into the progression of cellular damage, revealing time-dependent metabolic shifts. This work presents a powerful analytical tool for investigating the biotoxicity of complex environmental pollutants at the cellular and molecular levels, offering promising new avenues for environmental health risk assessment.",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06058",
+      "source": "MED",
+      "doi": "10.1021/acs.analchem.6c06058",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13862422",
       "topic": "Long-acting PrEP",
       "title": "Switching from Rilpivirine-Based and Obsolete Regimens: Choosing between Strengthening or Weakening Antiretroviral Treatment in the Current HIV scenario",
@@ -962,14 +1058,30 @@
       ]
     },
     {
-      "id": "PMC:PMC13860326",
+      "id": "MED:43179397",
+      "topic": "Long-acting PrEP",
+      "title": "Pharmacist-prescribed HIV pre-exposure and post-exposure prophylaxis: a systematic review with quality assessment of clinical guidelines and protocols.",
+      "authors": "Tiguman GMB, de Lima TP, Siraiama B, Aguiar PM.",
+      "journal": "",
+      "date": "2026-12-12",
+      "abstract": "Pharmacist-prescribed HIV pre-exposure (PrEP) and post-exposure prophylaxis (PEP) are expanding globally as a task-sharing strategy to widen access. Clinical guidelines and protocols are the principal instruments governing this prescribing practice, yet their methodological quality has not been appraised. To characterize clinical guidelines and protocols for pharmacist-prescribed HIV PrEP and PEP, describe the pharmacist interventions and prescribing models, and assess their methodological quality. A systematic review (PROSPERO CRD420251057270) was conducted with searches in Medline, Embase, Scopus, LILACS, guideline repositories and gray literature until February 2026. Guidelines and protocols addressing pharmacist-prescribed HIV prophylaxis in adults were included without language or date restrictions. Document selection and data extraction were performed independently by two reviewers. Pharmacist interventions and prescribing autonomy were classified using the Descriptive Elements of Pharmacist Intervention Characterization Tool Version 2, and methodological quality was independently appraised by three trained reviewers using the Appraisal of Guidelines for Research and Evaluation (AGREE) II instrument. Sixteen documents published between 2020 and 2026 were included, mostly from the United States (12/16) and issued by pharmacy regulatory bodies (12/16). Four documents mentioned long-acting PrEP. Only the World Health Organization (WHO) guideline reported systematic methods for identifying evidence, formulating recommendations and grading evidence. All documents authorized pharmacists to initiate prophylaxis, and most operated under independent prescribing models (11/16). Counseling (15/16), referral (15/16), laboratory test ordering (13/16) and medication list updating (13/16) were frequently described, whereas therapy suspension (3/16), dose adjustment (2/16) and structured monitoring (8/16) were less common. Median AGREE II scores were highest for the domains 'Clarity of Presentation' (84%; IQR 13%) and 'Scope and Purpose' (71%; IQR 25%), moderate for 'Applicability' (45%; IQR 18%), and lowest for 'Stakeholder Involvement' (33%; IQR 10%), 'Rigor of Development' (10%; IQR 7%) and 'Editorial Independence' (0%; IQR 0%). In the overall assessment, only the WHO guideline was recommended for use without modifications; 7/16 documents were recommended with modifications and 8/16 were not recommended. Documents governing pharmacist-prescribed HIV prophylaxis provide broad prescribing recommendations but show substantial methodological weaknesses. Regulatory and professional bodies should adopt evidence-based standards to ensure safe and effective pharmacist prescribing services.",
+      "url": "https://doi.org/10.1007/s11096-026-02232-x",
+      "source": "MED",
+      "doi": "10.1007/s11096-026-02232-x",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "PMC:PMC13862896",
       "topic": "AI Embeddings",
-      "title": "Wireless pericellular electrostimulation promotes spinal cord regeneration via a cell-adaptable magnetoelectric hydrogel biointerface",
-      "authors": "Ling Q, Guo W, Li H, Lin J, Hu Y, Wang C, Zhang J, Feng Q, Zhang K, Bian L.",
+      "title": "PanTEon: a cross-kingdom framework to guide the design of transposable element classifiers",
+      "authors": "",
       "journal": "",
       "date": "2026-12-11",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13860326",
+      "url": "https://europepmc.org/article/PMC/PMC13862896",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -994,161 +1106,65 @@
       ]
     },
     {
-      "id": "PMC:PMC13860266",
+      "id": "MED:43173225",
       "topic": "AI Embeddings",
-      "title": "Delta-Marches: Generative AI–based image synthesis to decode disease-driving morphologic transformations",
-      "authors": "Nguyen T, Panwar V, Jarmale V, Perny A, Dusek C, Cai Q, Kapur P, Danuser G, Rajaram S.",
+      "title": "Functional Dichotomy of Developmental Foxp3&lt;sup&gt;+&lt;/sup&gt; Treg Cell Subsets in the Visceral Adipose Tissue of Lean and Obese Mice.",
+      "authors": "Yilmazer A, Zevla DM, Aderhold A, Eugster A, Helbich SS, Boernert M, Torun B, Marsela E, Kirgin E, Gercken B, Semmer EA, Weiche S, Dahl A, Petzold A, Kershaw O, Chatzigeorgiou A, Delacher M, Schlenner S, Alexaki VI, Kretschmer K.",
       "journal": "",
       "date": "2026-12-11",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13860266",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13860253",
-      "topic": "AI Embeddings",
-      "title": "Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks",
-      "authors": "Taglietti F, Pulici A, Roxburgh M, Seguini G, Vidamour I, Urban F, Chen X, Balducci F, Franco E, Laus M, Menzel S, Vasilaki E, Perego M, Hayward T, Fanciulli M, Gartside J.",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13860253",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13860339",
-      "topic": "AI Embeddings",
-      "title": "Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival",
-      "authors": "Xu T, Metousis A, Zhang X, Kainacher L, Steigenberger B, Madden K, Bilecz A, Alcazar I, Schweizer L, Duteil C, Rossini S, Lengyel E, Obermayr E, Shulman Z, Nordmann T, Lindberg E, Reichart D, Mann M, Murray P.",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13860339",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13852784",
-      "topic": "AI Embeddings",
-      "title": "The future of artificial intelligence in hematology: harnessing large language models for learning and practice",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13852784",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13852765",
-      "topic": "AI Embeddings",
-      "title": "Mechanisms of clonal persistence and progression in MPN",
-      "authors": "Staehle A, Heidel F.",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13852765",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43172593",
-      "topic": "AI Embeddings",
-      "title": "M4BBB: interpretable multimodal prediction of blood-brain barrier permeability.",
-      "authors": "Liu X, Chen C, Zhong X, He S, Zhang T, Su W, Yuan S, Zhang Z, Jin Y, Lin H, Yan D, Deng K.",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "Predicting blood-brain barrier (BBB) permeability is important for central nervous system (CNS) drug discovery, but experimental assays are costly and difficult to scale. We developed M4BBB, a multimodal framework that predicts BBB permeability from complementary molecular representations derived from SMILES. M4BBB integrates SMARTS fragment graphs, molecular fingerprints, MolFormer sequence embeddings, and Uni-Mol2-based three-dimensional embeddings. On an integrated multi-source dataset of 13,255 compounds, M4BBB achieved an AUROC of 0.985 ± 0.002 and an average precision of 0.993 ± 0.001 in outer five-fold cross-validation. Benchmark comparisons and ablation analyses characterized the contributions of different molecular representations. Structural generalization tests also revealed performance reductions under cluster and SMARTS novelty splits, and calibration analysis showed improved probability estimates. On an independent external validation set of 51 compounds, M4BBB achieved an AUROC of 0.904 and an average precision of 0.897. M4BBB combines calibrated probability estimates with model-based structural attributions to support compound prioritization and follow-up evaluation.",
-      "url": "https://doi.org/10.1016/j.ijpharm.2026.127778",
+      "abstract": "Chronic inflammation and loss of Foxp3<sup>+</sup> regulatory T (Treg) cells in the visceral adipose tissue (VAT) are hallmarks of the pathogenesis of insulin resistance and obesity. This study explores the roles of VAT Treg cells from thymic (tTreg) and peripheral (pTreg) developmental origin, revealing their opposing roles in metabolic inflammation. Obesity selectively destabilizes VAT tTreg cells, but not pTreg cells, through pro-inflammatory cytokine signaling known to downregulate Foxp3 expression, thereby driving their clonal expansion into obesogenic Foxp3⁻IFN-γ⁺ effector T cells and enhancing pro-inflammatory type 1 responses. Genetic tTreg ablation prevents this shift, promoting anti-inflammatory type 2 responses, reduced body weight, and improved insulin resistance. Compared to their tTreg counterpart, pTreg cells are functionally well adapted to maintain VAT homeostasis and protect against obesity. Genetic pTreg ablation promotes spontaneous obesity symptoms even with physiological calorie intake, and worsened VAT inflammation and liver steatosis on a high-calorie diet. These findings highlight tTreg instability as a pathogenic threat and pTreg cells as crucial regulators of metabolic homeostasis.",
+      "url": "https://doi.org/10.1038/s41467-026-79861-3",
       "source": "MED",
-      "doi": "10.1016/j.ijpharm.2026.127778",
+      "doi": "10.1038/s41467-026-79861-3",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "MED:43172079",
+      "id": "MED:43173214",
       "topic": "AI Embeddings",
-      "title": "Redefining Quality in Oncology: High Reliability, Measurement, and Peer Support.",
-      "authors": "Gosselin TK, Storer A, Jagels B.",
+      "title": "High-order tensor neural network for iteration-free structure relaxation.",
+      "authors": "Yu S, Zhang H, Han Y, Zhang Z, Guo Z, Wang J, Gao H, Sun J.",
       "journal": "",
       "date": "2026-12-11",
-      "abstract": "This article examines three interconnected frameworks central to quality and safety in oncology nursing practice: high reliability organization (HRO) principles, quality measurement, and peer support for healthcare workers following adverse events. The aim is to translate current evidence into practical guidance for oncology nurse leaders across clinical, operational, and leadership roles. A narrative review was conducted that synthesized current evidence, national guidelines, and clinical practice recommendations across three domains: HRO principles and their application to oncology, quality measurement frameworks including emerging ambulatory metrics, and peer support program development and implementation. HRO principles give frontline oncology teams a shared behavioral foundation: the discipline to notice what others overlook, question what seems routine, and act before small failures compound. Just Culture and psychological safety translate individual vigilance into collective action, creating environments where speaking up is expected, rather than the exception. Daily Management Systems with tiered huddles complete the operational loop, moving real-time frontline concerns through layers of leadership and returning decisions to the bedside. Structured quality measurement, encompassing patient-reported outcomes, standardized medication reconciliation, and electronic prescribing with decision support, tracks what matters to patients and staff across the oncology care continuum. When adverse events occur despite these safeguards, peer support programs offer an evidence-informed pathway from distress to recovery, protecting the workforce that makes safe care possible. High reliability principles, quality measurement, and structured peer support are interdependent pillars of a comprehensive oncology quality and safety program. Together they reinforce leadership commitment to patient safety and quality improvement, build cultures of shared learning and accountability, and reduce the human cost of preventable harm in cancer care settings. Oncology nurses across all levels of practice are positioned to implement HRO principles, advance quality measurement, and support colleagues through structured peer support programs. These frameworks are not separate initiatives. They reinforce one another. When nurses feel safe to speak up, organizations learn faster; when peer support is available, nurses stay. Embedding these approaches into oncology nursing practice is both a patient safety imperative and a workforce retention strategy.",
-      "url": "https://doi.org/10.1016/j.soncn.2026.152442",
+      "abstract": "Structure relaxation is important for the discovery of new materials, yet conventional ab initio optimization remains a major bottleneck in high-throughput screening workflows. Machine learning potentials have accelerated relaxation, but still rely on iterative optimization and DFT force labels. Here we present HotRelax, a high-order tensor message-passing neural network for one-shot, end-to-end prediction of relaxed structures. Trained directly on paired unrelaxed and relaxed structures, HotRelax requires no DFT force labels and predicts relaxed structures in a single forward pass, without iterative inference or post-processing. Across five diverse datasets spanning 3D bulk crystals, 2D materials and catalysts, HotRelax achieves accuracy comparable to state-of-the-art models while maintaining a compact model size and efficient inference. DFT calculations show that its predictions are close in energy to DFT-relaxed structures. In catalytic workflows, HotRelax also improves the accuracy and generalization of relaxed-state energy prediction models. These results support HotRelax as an efficient framework to accelerate high-throughput materials discovery.",
+      "url": "https://doi.org/10.1038/s41467-026-79929-0",
       "source": "MED",
-      "doi": "10.1016/j.soncn.2026.152442",
+      "doi": "10.1038/s41467-026-79929-0",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "PPR:PPR1390921",
+      "id": "MED:43173209",
       "topic": "AI Embeddings",
-      "title": "The Road to Chronicity: Systematic Optimization of a Murine Chronic Pseudomonas aeruginosa Lung Infection Model Using Clinically Adapted Cystic Fibrosis Isolates",
-      "authors": "Franklin TB, Gray T, Meinig SL, Zeller MJ, Huges IL, Volmer AS, Klava SJ, Papanikolas MJ, Bhonge S, Snyder QK, Ceppe AS, Graham RL, Baric RS, Freeman R, Schisler JC, Livraghi-Butrico A, Wolfgang MC.",
+      "title": "Practical guidance for multi-omics machine learning modelling.",
+      "authors": "Rashid MM, Selvarajoo K.",
       "journal": "",
       "date": "2026-12-11",
-      "abstract": "Chronic lung infection with Pseudomonas aeruginosa (Pa) is a major cause of morbidity in cystic fibrosis (CF) and other muco-obstructive airway diseases. Murine models of chronic Pa infection based on polymeric matrices-embedded bacteria (beads) vary considerably in bacterial persistence and the associated host response, but the contributions of bacterial strain, embedding matrix, and host genetic background/phenotype have not been systematically compared. We characterized a panel of clinical CF isolates by phenotypic profiling and whole-genome sequencing and used latent class analysis to identify three groups differing in their degree of adaptation to chronic lung infection. Following initial 7-day infection studies to screen for complete clearance or lethality, selected isolates were evaluated in 28-day studies using wild-type C57BL/6J, gut-corrected F508del CF, and βENaC-transgenic (βENaC-Tg) mice using two embedding matrices (agar and alginate). We compared 16 model combinations across 25 outcome measures, assessing the duration and severity of disease, the similarity of airway inflammatory profiles to those in human CF, and the separation of infection-associated responses from those of sterile-bead controls. βENaC-Tg mice infected with the clinically adapted isolate Paer14 in agar beads were the only group in which all mice retained detectable lung bacteria at day 28. Wild-type mice infected with Paer14 in agar beads provided a less expensive alternative. Agar beads generally favored bacterial persistence, whereas bacterial burden was more closely associated with inflammation and lung pathology in alginate-based models. We identify a reduced set of informative experimental endpoints, provide sample-size/statistical power estimates, and discuss practical considerations to guide experimental design. These findings allow unbiased selection across multiple models of chronic Pa infection according to the biological question and intended therapeutic modeling application.",
-      "url": "https://doi.org/10.64898/2026.12.10.772787",
-      "source": "PPR",
-      "doi": "10.64898/2026.12.10.772787",
-      "is_preprint": true,
+      "abstract": "The rapid progress in machine learning (ML) and multi-omics technologies offers unprecedented promise to model complex diseases and improve clinical decision-making, but without a clear principled framework, we risk building models that are inconsistent and unusable in scientific discovery. The real hurdle is robust integration of heterogeneous data layers, including genomics, proteomics, and others, which are often high-dimensional, sparse, noisy and difficult to align. When analyzing, common pitfalls like small sample sizes, missing data, and technical variability can lead to model overfitting, poor generalization, and irreproducible results. This shows the practical need to carefully align ML methods with clearly defined biological questions and rigorous analytics principles from the start. Here, we present ten practical guidelines for building robust and interpretable multi-omics ML models. Our guidelines cover the full analytical workflow from defining a biological question and aligning samples to selecting ML integration strategies, validating across independent studies, and interpreting model results. We emphasize principles that prevent data leakage, improve model generalizability, and prioritize actual biological insight, not just benchmark performance. Together, these guidelines aim to promote better science that will help researchers develop models that provide trustworthy biological understanding and have a real impact on biomedical and clinical decisions.",
+      "url": "https://doi.org/10.1038/s42003-026-11413-3",
+      "source": "MED",
+      "doi": "10.1038/s42003-026-11413-3",
+      "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "PPR:PPR1390586",
+      "id": "MED:43173197",
       "topic": "AI Embeddings",
-      "title": "Explainable Uncertainty-Aware Fusion of Skeleton-Based Motor Markers and Speech Prosody for Clinical Reporting in Autism",
-      "authors": "S HBS, Dutta SR.",
+      "title": "Efficient generation of human oligodendrocyte grafts that restore myelin in adult human brain tissue.",
+      "authors": "Martinez-Curiel R, Tsupykov O, Rincón-Cerrada P, Al-Khani AM, Sharma Y, Martín-Hernández D, Monni E, Adami A, Savchenko E, Rodríguez LR, Kidnapillai S, Bruzelius A, Hidalgo I, Canals I, Skibo G, Rylander Ottosson D, Falk A, Bengzon J, Ahlenius H, Jakobsson J, Lindvall O, Kokaia Z, Palma-Tortosa S.",
       "journal": "",
       "date": "2026-12-11",
-      "abstract": "<title>Abstract</title>  <p>Autism spectrum disorder (ASD) is evaluated by time-consuming structured clinical observation, and automated video systems often do not report on the reliability of their results. We propose SPECTRA-ASD (Skeleton–Prosody Evidential Clinical Triage and Reporting for ASD), an integrated framework for uncertainty-aware evaluation of autism related behaviour. It includes a spatio-temporal skeleton module to quantify motor and social-behavioural markers, which is composed of 19 interpretable stereotypy, rhythm, gait and orientation markers, along with a rhythm-aware body-part encoder. It has a speech module that captures atypical prosody/voice characteristics using 47 acoustic-prosodic descriptors and prosodic contour encoder and a wav2vec 2.0 embedding with layers. Its explainable, uncertainty-aware fusion layer aggregates per-behaviour evidential opinions and a Dempster–Shafer rule with a dynamic vacuous treatment for missing modalities, probabilistic calibration, and structured clinician reports, and produces triage decisions. In the 461 cross-validated AV-ASD clips (277 source videos, 10 behaviours), SPECTRA-ASD presented the highest macro average precision of 15 models, 0.348 (95% confidence interval 0.320 to 0.394), although not significantly different from logistic-regression-based early fusion. Expected relationships were obtained for the markers recovered, for example, spin turns for spinning (Cliff's δ = 0.68). Calibration decreased the expected calibration error from 0.128 to 0.054 and conformal screening also achieved a 10% false-negative target (9.8%). Without speech, all approaches suffered in terms of accuracy, but only SPECTRA-ASD signalled it: its uncertainty increased by a factor of four after only one forward pass, while the uncertainty of a five-member deep ensemble changed little and that of Monte Carlo dropout decreased, and SPECTRA-ASD was also more accurate in error detection (AUROC 0.707 vs 0.689 and 0.619).</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11921702/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11921702/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1390498",
-      "topic": "AI Embeddings",
-      "title": "MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders",
-      "authors": "Klem S, Aidinlis S, Moubayed NA.",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "<title>Abstract</title>  <p>The integration of automated processing systems into asylum adjudication introduces severe risks of embedding historical prejudices within algorithmic \"black boxes\". Whilst existing mitigation strategies attempt to mask protected characteristics, they frequently fail to disentangle highly non-linear biases from predictive outcomes, leaving vulnerable applicants at risk of procedural harm. To overcome the auditing limitations of current methods, we introduce Mechanistic Interpretability to AI-assisted administrative adjudication. By applying Batch Top-K Sparse Autoencoders to a BERT model trained on the Asylex corpus of refugee status determinations, we extract highly interpretable representations of the model's internal reasoning. This deep decomposition allows us to construct a targeted vector, known as a steering vector, capable of isolating and inverting gender signals on-the-fly, known as steering. On borderline cases where gender disproportionately influences outcomes, our feature-steering intervention successfully alters gender predictions whilst preserving significantly higher task accuracy than counterfactual baselines. Building on these interventions, we define the Gender-Neutrality Window, the probability range between original and steered predictions. It functions as an automated, auditable metric that clearly flags boundary-crossing predictions requiring mandatory human review. Ultimately, this framework bridges the gap between theoretical AI regulation and practical application, offering a concrete mechanism for statutory compliance and continuous bias monitoring under frameworks such as the EU AI Act.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-10256950/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-10256950/v1",
-      "is_preprint": true,
+      "abstract": "Intracerebral transplantation of stem cell-derived oligodendrocytes (OLs) is a promising strategy for repairing demyelinated human brain tissue, the main hallmark of white-matter disorders. However, several challenges hinder clinical translation, including slow or inefficient production of human OLs with current protocols, and difficulty in generating pure OL grafts capable of remyelinating injured neural circuits. Here, we present a robust, highly reproducible method for the rapid and efficient production of human OLs from human induced pluripotent stem cell derived long-term neuroepithelial-like stem (lt-NES) cells. Induced expression of the lineage‑defining transcription factors SOX10 and OLIG2 in lt-NES cells is sufficient to generate a population of 80% OLs within 7 days. Importantly, these cells survive, differentiate and form functional OL-exclusive grafts when transplanted into adult human brain slices ex vivo, constituting the first demonstration that an OL-exclusive graft with robust myelination capacity can be generated in a clinically relevant allogeneic environment. This advance marks a significant step towards the clinical application of OL replacement therapy for human demyelinating disorders.",
+      "url": "https://doi.org/10.1038/s41536-026-00531-5",
+      "source": "MED",
+      "doi": "10.1038/s41536-026-00531-5",
+      "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
@@ -1165,6 +1181,22 @@
       "source": "PPR",
       "doi": "10.64898/2026.12.09.26370084",
       "is_preprint": true,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43178678",
+      "topic": "Long-acting PrEP",
+      "title": "Awareness of, Willingness to Use and Uptake of Long-Acting Injectable Cabotegravir for HIV Pre-Exposure Prophylaxis Among Female Sex Workers in Lusaka, Zambia.",
+      "authors": "Kampamba M, Nthani T, Mulenga C, Mbone L, Mwlia CH, Chimombe T, Mbulo A, Mbambara P, Gondwe M, Mbambala D, Mukumbuta JM, Zulu J.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "Female sex workers (FSWs) are at an increased risk of HIV acquisition, particularly in sub-Saharan Africa. The introduction of long-acting injectable cabotegravir (CAB-LA) for HIV pre-exposure prophylaxis (PrEP) in Zambia offers an alternative to daily oral PrEP, with the potential to address adherence challenges. This study aimed to assess awareness, willingness to use and uptake of CAB-LA PrEP among FSWs in Lusaka, Zambia. Methods: A cross-sectional study was conducted at selected sites in Lusaka, Zambia, between 20 August and 30 September 2025. Of the 268 FSWs interviewed, 63 were excluded based on self-reported HIV-positive status, leaving 205 participants for the final analysis. Data were collected using a structured, pretested, interviewer-administered questionnaire. Firth's penalised logistic regression was used to identify factors associated with CAB-LA PrEP awareness and willingness to use it. Associations were expressed as crude odds ratios (CORs) and adjusted odds ratios (AORs), with corresponding 95% confidence intervals (CIs). Statistical significance was set at p < 0.05. Of the 205 FSWs included in the study, 62 (30.2%) were aware of CAB-LA PrEP, of whom 43 (69.4%) had received information about it from a health facility. Uptake was low, with only three participants (1.5%) reporting current CAB-LA use, representing 4.8% (3/62) of those who were aware of it. Despite this, 187 (91.2%) participants expressed willingness to use CAB-LA PrEP. Furthermore, 48 (23.4%) reported the current use of oral PrEP, while 188 (91.7%) preferred injectable PrEP over oral PrEP. In the adjusted Firth penalised logistic regression analysis, participants aged 25-34 years had significantly lower odds of CAB-LA awareness than those aged 18-24 years (AOR = 0.45, 95% CI: 0.22-0.92, p = 0.028). Consistent condom use was associated with greater willingness to use CAB-LA PrEP (AOR = 3.98, profile 95% CI: 1.17-20.68, penalised likelihood ratio p = 0.025). Despite high willingness to use CAB-LA PrEP among FSWs in Lusaka, awareness and actual uptake remained low. These findings highlight a substantial gap between willingness and uptake, underscoring the need to strengthen awareness, address barriers to accessing CAB-LA services and improve service delivery to support its uptake among FSWs.",
+      "url": "https://doi.org/10.1155/arat/6518157",
+      "source": "MED",
+      "doi": "10.1155/arat/6518157",
+      "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
       ]
@@ -2204,38 +2236,6 @@
       "url": "https://doi.org/10.1016/j.jadohealth.2026.10.014",
       "source": "MED",
       "doi": "10.1016/j.jadohealth.2026.10.014",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13859455",
-      "topic": "Long-acting PrEP",
-      "title": "Molecular Mechanisms of Antiretroviral-Associated Renal Injury: Transporter-Mediated Accumulation, Cellular Stress, and Host Susceptibility",
-      "authors": "",
-      "journal": "",
-      "date": "2026-11-27",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13859455",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43103419",
-      "topic": "Long-acting PrEP",
-      "title": "The prevention paradox: how can we scale pre-exposure prophylaxis to end the HIV pandemic?",
-      "authors": "Rosenberg NE, Carpino T, Gelderblom HC, Sullivan PS, Mancuso N, Ratevosian J, Phiri S, Corey L, Bekker LG, Beyrer C, HIV 2050 Working Group.",
-      "journal": "",
-      "date": "2026-11-27",
-      "abstract": "There has been considerable deliberation over how to optimise HIV pre-exposure prophylaxis (PrEP) distribution, both within and across populations. Should PrEP be restricted to people most likely to acquire HIV, or should it be promoted more broadly? We describe these deliberations and the different strategies that have been used to identify populations who would benefit most from PrEP in concentrated and generalised epidemics. We explain how HIV targeting, especially in generalised epidemics, can result in a prevention paradox-a situation in which a majority of people who acquire HIV are at low-to-moderate likelihood of HIV acquisition and are therefore not offered PrEP. Finally, we introduce the idea of an elimination paradox, a phase where epidemic control becomes increasingly inefficient precisely when elimination is within reach. Now, with highly effective long-acting prevention tools available, we must consider strategies with broader population-level reach to achieve epidemic control.",
-      "url": "https://doi.org/10.1016/s2352-3018(26)00228-6",
-      "source": "MED",
-      "doi": "10.1016/s2352-3018(26)00228-6",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
