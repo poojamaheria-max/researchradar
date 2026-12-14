@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:53:01.667390+00:00",
+  "updated": "2026-12-14T12:19:57.863680+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -562,6 +562,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13864148",
+      "topic": "AI Embeddings",
+      "title": "Proximal Migration of a Fully Covered Oesophageal Stent Into the Hypopharynx Causing Life-Threatening Laryngeal Inlet Obstruction: A Report of a Rare Case",
+      "authors": "Aslam M, Zeb M, Tahir S, Hussain R.",
+      "journal": "",
+      "date": "2026-12-14",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13864148",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13862883",
       "topic": "AI Embeddings",
       "title": "Massage Therapy Integration in a Patient-Centered Medical Home: A Program Evaluation",
@@ -573,6 +589,70 @@
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43182064",
+      "topic": "AI Embeddings",
+      "title": "Programmable Dual-Responsive Hydrogel Remodels the Ferroptotic Milieu for Diabetic Wound Healing.",
+      "authors": "Gui Q, Xu Q, Zhu P, Zhao Y, Cheng Y, Yao Z, Zhu J, Jiang H, Wu M, Wang Y, Zhu X, Zhu L.",
+      "journal": "",
+      "date": "2026-12-13",
+      "abstract": "Diabetic wound healing is hindered by oxidative stress, chronic inflammation, bacterial infection, impaired angiogenesis, and aberrant cell death and senescence programs. Here, to achieve on-demand vesicle release in the protease-rich diabetic wound milieu, we engineered a dual-responsive hydrogel (PGSM@NE) by embedding Nrf2-overexpressing exosome mimetics and MXene nanosheets within an MMP-cleavable gelatin methacryloyl/silk fibroin methacryloyl (GelMA/SilMA) network. MXene provides photothermal antibacterial activity, broad antioxidant capacity, and photothermal release control, whereas Nrf2-EMs reinforce antioxidant and anti-ferroptotic signaling. Under oxidative stress, PGSM@NE+NIR restores endothelial migration, proliferation, tube formation, and angiogenic signaling, reduces ROS accumulation, and preserves mitochondrial function. Mechanistically, PGSM@NE+NIR activates PI3K/AKT/Nrf2/GPX4 signaling, limits Fe2+ accumulation and lipid peroxidation, and thereby suppresses ferroptosis-driven endothelial senescence in an Nrf2-dependent manner. Beyond endothelial protection, PGSM@NE+NIR reshapes the inflammatory immune microenvironment by suppressing pro-inflammatory activation and promoting reparative M2 macrophage polarization. In diabetic full-thickness wounds, PGSM@NE+NIR accelerates wound closure, re-epithelialization, collagen remodeling, and vascular regeneration, while enhancing GPX4-associated ferroptosis defense and reducing p21-associated tissue senescence. Furthermore, PGSM@NE+NIR significantly reduces bacterial burden and accelerates wound healing in S. aureus-infected diabetic wounds. This dual-responsive hydrogel breaks the ferroptosis-senescence vicious cycle and reconstructs a pro-regenerative vascular microenvironment, offering a programmable therapeutic strategy for diabetic wound repair.",
+      "url": "https://doi.org/10.1002/advs.79047",
+      "source": "MED",
+      "doi": "10.1002/advs.79047",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43181844",
+      "topic": "AI Embeddings",
+      "title": "Exploring the potential of large language models for chemical reaction yield prediction.",
+      "authors": "Orlova A, Dmitrenko A, Grechkin B, Vinogradov V, Dmitrenko A.",
+      "journal": "",
+      "date": "2026-12-13",
+      "abstract": "In the ever-expanding field of artificial intelligence, each release of a new large language model (LLM) feels like a drop in the vast ocean of existing models. However, each model often possesses distinct characteristics that remain underexplored, especially in application to such highly-specialized areas as organic synthesis. In this study, we consider chemical reaction yield prediction as one of the persisting challenges in cheminformatics despite the variety and complexity of machine learning (ML) solutions proposed. We investigate the performance and properties of large language models in the context of this complex task. For that, we engineer four chemical reaction datasets, select top-rated generalist LLMs, and systematically evaluate their performance. We demonstrate that smaller LLMs such as Claude 3 Haiku and Mistral Small outperform larger ones in a few-shot setup, surpassing existing baselines specifically trained on chemical data. Moreover, we discover superior performance of ML models trained on LLM embeddings, achieving both accuracy and F1 scores of up to 0.71 on USPTO- and ORD-based datasets, and observe yield-dependent patterns in the embedding space of general purpose LLMs in contrast to explicitly chemically informed representations. We further analyze the metrics of LLMs released between 2023 and 2025 and show that the maximum performance achieved in few-shot classification exhibits an increasing trend over time, with open-source models showing particularly notable potential. We demonstrate that, for the first time, an open-source LLM-Mistral Medium 3.1-achieves an F1 score of 0.70 in a few-shot setting, establishing a new state of the art. Our findings look promising for the future of chemical language modeling. Scientific contributionThis work demonstrates that general-purpose large language models possess an emerging capability to perform generalized chemical reaction yield prediction without domain-specific pretraining or fine-tuning, challenging the conventional reliance on specialized chemical ML architectures. The study further provides evidence that modern LLM representations capture yield-related structure in chemical reaction data, as reflected by yield-dependent organization patterns observed in their embedding spaces. Unlike prior work focused on narrow reaction domains or chemically specialized models, this study systematically evaluates the evolution of LLM capabilities across multiple generations of open- and closed-source models, revealing rapidly improving potential for data-efficient applications in chemistry.",
+      "url": "https://doi.org/10.1186/s13321-026-01358-4",
+      "source": "MED",
+      "doi": "10.1186/s13321-026-01358-4",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43180984",
+      "topic": "AI Embeddings",
+      "title": "QAC-AMR: A Curated Database of Antimicrobial Activity Records for Quaternary Ammonium Biocides.",
+      "authors": "Ilin EA, Frolov NA, Seferyan MA, Valeev AB, Vinokurov AD, Tyurina AN, Detusheva EV, Medvedev MG, Vereshchagin AN.",
+      "journal": "",
+      "date": "2026-12-13",
+      "abstract": "Quaternary ammonium compounds (QACs) are among the most widely deployed cationic biocides, yet no centralized, machine-readable resource has linked their structures to quantitative antimicrobial activity at scale. We present QAC-AMR, a curated database of 24,230 antimicrobial activity records from 201 normalized source DOIs (2003-2026), covering 2,943 resolved canonical structures and 814 normalized strain designations spanning Gram-positive and Gram-negative bacteria and fungi. Each record carries a quantitative end point harmonized to μM with an explicit censoring qualifier, the microbial strain and genus, assay conditions, and complete bibliographic provenance; 26 RDKit descriptors, three fingerprint representations and PCA/UMAP embeddings accompany every unique structure and support reuse. QAC class is reconstructed from the quaternary-nitrogen count of each resolved structure rather than from curator labels, and every strain carries an explicit phenotype field so that resistant, clinical and reference subsets are selectable as a field rather than by string matching. Compound-level analyses retain chain-bin minima at C16-17 for mono-QACs and C10-11 for bis-QACs. Median MIC is lower for bis-QACs across Gram-positive, Gram-negative and fungal-labeled subsets; the advantage persists after excluding Staphylococcus. Compound-median MIC varies nonmonotonically with calculated MolLogP, with the lowest values at MolLogP 2-6 for mono-, bis- and tris/tetra-QACs. Organism stratification and resistance-phenotype comparisons illustrate the value and limits of a heterogeneous literature resource. The database, descriptor tables and complete code analysis are released openly.",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03110",
+      "source": "MED",
+      "doi": "10.1021/acs.jcim.6c03110",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1391367",
+      "topic": "AI Embeddings",
+      "title": "ASTRID: An Atlas-Guided Brain Foundation Model with Shared-Token Representation and Intermodal Disentanglement",
+      "authors": "Rieu Z, Choi BH, Lee K, Seo J, Ryu G, Woo Y, Moon S, Kim E, Byun MS, Lee J.",
+      "journal": "",
+      "date": "2026-12-13",
+      "abstract": "Brain magnetic resonance imaging (MRI) is acquired routinely in older adults, and much of its clinical value lies in the size, shape and signal of specific anatomical structures. Most brain MRI foundation models, however, follow natural-image practice and summarize a scan without explicit reference to its anatomy. Here we present ASTRID, a 39-million-parameter network that reads the T1-weighted and fluid-attenuated inversion recovery images of a visit in a common template space. It is trained to reconstruct hidden image regions, translate between contrasts and reproduce automated segmentations of 48 brain regions and white matter hyperintensities (WMH). Each scan becomes a regional anatomy-indexed embedding that combines learned regional features with regional volumes and intensities; linear models predict clinical variables from it. In two external cohorts unseen in pretraining, a research cohort of ageing and Alzheimer's disease and a memory clinic, the frozen embedding scored higher than all five comparators from four foundation models on 22 of 24 main downstream tasks, with a 95% confidence interval of the difference excluding zero on 17; on the other two, no comparator scored higher with a confidence interval excluding zero. From structural MRI alone, it predicted amyloid positivity on positron emission tomography with an area under the receiver operating characteristic curve of 0.89 in the research cohort and 0.75 in the memory clinic, where it also predicted radiologist-assigned WMH grades better than every comparator. As the embedding is regional anatomy-indexed, its predictions could be related to brain structures, such as the hippocampus for diagnosis and the cerebral white matter for WMH grades, and regional patterns agreed between cohorts for tasks evaluated in both. Anatomically organized embeddings may offer an interpretable basis for using routine brain imaging in ageing.",
+      "url": "https://doi.org/10.64898/2026.12.10.26370188",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.10.26370188",
+      "is_preprint": true,
       "topics": [
         "AI Embeddings"
       ]
@@ -978,6 +1058,22 @@
       ]
     },
     {
+      "id": "PPR:PPR1391410",
+      "topic": "AI Embeddings",
+      "title": "Herbal medicine knowledge-guided representation learning identifies botanical modulators of PD-L1 blockade",
+      "authors": "Zhang Z, Liu R, Xu W, Zhang J, Peng L, Zhang Y, Sun X, Kong D, Tan N, Tang Y, Gan X, Tang J, Wang Y.",
+      "journal": "",
+      "date": "2026-12-12",
+      "abstract": "Immune checkpoint blockade has transformed cancer treatment, yet durable responses remain limited by tumor heterogeneity and immune variability. Herbal medicines hold potential to work as immune-modulating adjuncts, but their rational combination with PD-1/PD-L1 antibodies is hindered by the lack of computational representations that can place multi-component herbs and single drugs in a shared pharmacological space. Here, we develop HerbNetSpace, a knowledge-guided representation learning framework that integrates herb-target, drug-target, disease-gene, protein-protein interaction, and semantic similarity relationships into a unified herb-drug-disease embedding space. The drug combination prediction model based on HerbNetSpace representation outperforms existing biomedical models (such as Biolink, BioLORD, and SapBERT). Applied to PD-L1 blockade, the model prioritized Cuscuta chinensis as a potential combination with atezolizumab to improve the drug sensitivity. In a syngeneic lung cancer model, Cuscuta enhanced the antitumor effect of anti-PD-L1 therapy without direct cytotoxicity toward tumor cells. Single-cell virtual perturbation analysis linked this synergy to antigen-presentation-associated stromal remodeling, and flow cytometry confirmed increased tumor-infiltrating CD11b+ cells and CD8+ T cells. Additionally, retrospective real-world validation on 17,318 patients with cancer and 235,547 clinical records confirmed the clinical benefit and safety of the combination of atezolizumab and Cuscuta chinensis. These findings establish a generalizable framework for interpretable botanical drug discovery and provide a rational route for designing immune checkpoint combinations with botanical medicines.",
+      "url": "https://doi.org/10.64898/2026.12.09.772751",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.09.772751",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43180389",
       "topic": "AI Embeddings",
       "title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis.",
@@ -1064,109 +1160,13 @@
       "authors": "Tiguman GMB, de Lima TP, Siraiama B, Aguiar PM.",
       "journal": "",
       "date": "2026-12-12",
-      "abstract": "Pharmacist-prescribed HIV pre-exposure (PrEP) and post-exposure prophylaxis (PEP) are expanding globally as a task-sharing strategy to widen access. Clinical guidelines and protocols are the principal instruments governing this prescribing practice, yet their methodological quality has not been appraised. To characterize clinical guidelines and protocols for pharmacist-prescribed HIV PrEP and PEP, describe the pharmacist interventions and prescribing models, and assess their methodological quality. A systematic review (PROSPERO CRD420251057270) was conducted with searches in Medline, Embase, Scopus, LILACS, guideline repositories and gray literature until February 2026. Guidelines and protocols addressing pharmacist-prescribed HIV prophylaxis in adults were included without language or date restrictions. Document selection and data extraction were performed independently by two reviewers. Pharmacist interventions and prescribing autonomy were classified using the Descriptive Elements of Pharmacist Intervention Characterization Tool Version 2, and methodological quality was independently appraised by three trained reviewers using the Appraisal of Guidelines for Research and Evaluation (AGREE) II instrument. Sixteen documents published between 2020 and 2026 were included, mostly from the United States (12/16) and issued by pharmacy regulatory bodies (12/16). Four documents mentioned long-acting PrEP. Only the World Health Organization (WHO) guideline reported systematic methods for identifying evidence, formulating recommendations and grading evidence. All documents authorized pharmacists to initiate prophylaxis, and most operated under independent prescribing models (11/16). Counseling (15/16), referral (15/16), laboratory test ordering (13/16) and medication list updating (13/16) were frequently described, whereas therapy suspension (3/16), dose adjustment (2/16) and structured monitoring (8/16) were less common. Median AGREE II scores were highest for the domains 'Clarity of Presentation' (84%; IQR 13%) and 'Scope and Purpose' (71%; IQR 25%), moderate for 'Applicability' (45%; IQR 18%), and lowest for 'Stakeholder Involvement' (33%; IQR 10%), 'Rigor of Development' (10%; IQR 7%) and 'Editorial Independence' (0%; IQR 0%). In the overall assessment, only the WHO guideline was recommended for use without modifications; 7/16 documents were recommended with modifications and 8/16 were not recommended. Documents governing pharmacist-prescribed HIV prophylaxis provide broad prescribing recommendations but show substantial methodological weaknesses. Regulatory and professional bodies should adopt evidence-based standards to ensure safe and effective pharmacist prescribing services.",
+      "abstract": "<h4>Introduction</h4>Pharmacist-prescribed HIV pre-exposure (PrEP) and post-exposure prophylaxis (PEP) are expanding globally as a task-sharing strategy to widen access. Clinical guidelines and protocols are the principal instruments governing this prescribing practice, yet their methodological quality has not been appraised.<h4>Aim</h4>To characterize clinical guidelines and protocols for pharmacist-prescribed HIV PrEP and PEP, describe the pharmacist interventions and prescribing models, and assess their methodological quality.<h4>Method</h4>A systematic review (PROSPERO CRD420251057270) was conducted with searches in Medline, Embase, Scopus, LILACS, guideline repositories and gray literature until February 2026. Guidelines and protocols addressing pharmacist-prescribed HIV prophylaxis in adults were included without language or date restrictions. Document selection and data extraction were performed independently by two reviewers. Pharmacist interventions and prescribing autonomy were classified using the Descriptive Elements of Pharmacist Intervention Characterization Tool Version 2, and methodological quality was independently appraised by three trained reviewers using the Appraisal of Guidelines for Research and Evaluation (AGREE) II instrument.<h4>Results</h4>Sixteen documents published between 2020 and 2026 were included, mostly from the United States (12/16) and issued by pharmacy regulatory bodies (12/16). Four documents mentioned long-acting PrEP. Only the World Health Organization (WHO) guideline reported systematic methods for identifying evidence, formulating recommendations and grading evidence. All documents authorized pharmacists to initiate prophylaxis, and most operated under independent prescribing models (11/16). Counseling (15/16), referral (15/16), laboratory test ordering (13/16) and medication list updating (13/16) were frequently described, whereas therapy suspension (3/16), dose adjustment (2/16) and structured monitoring (8/16) were less common. Median AGREE II scores were highest for the domains 'Clarity of Presentation' (84%; IQR 13%) and 'Scope and Purpose' (71%; IQR 25%), moderate for 'Applicability' (45%; IQR 18%), and lowest for 'Stakeholder Involvement' (33%; IQR 10%), 'Rigor of Development' (10%; IQR 7%) and 'Editorial Independence' (0%; IQR 0%). In the overall assessment, only the WHO guideline was recommended for use without modifications; 7/16 documents were recommended with modifications and 8/16 were not recommended.<h4>Conclusion</h4>Documents governing pharmacist-prescribed HIV prophylaxis provide broad prescribing recommendations but show substantial methodological weaknesses. Regulatory and professional bodies should adopt evidence-based standards to ensure safe and effective pharmacist prescribing services.",
       "url": "https://doi.org/10.1007/s11096-026-02232-x",
       "source": "MED",
       "doi": "10.1007/s11096-026-02232-x",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13862896",
-      "topic": "AI Embeddings",
-      "title": "PanTEon: a cross-kingdom framework to guide the design of transposable element classifiers",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13862896",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13862211",
-      "topic": "AI Embeddings",
-      "title": "Design of a continuous-wave diffuse optical tomography array for volume quantification of epidural hematomas",
-      "authors": "Li X, Huang Y, Yang Z, Dong M, Ni J, Zhang Y, Zhang Y, Deng G, Liu Y, Yu M, Wang Y.",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13862211",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43173225",
-      "topic": "AI Embeddings",
-      "title": "Functional Dichotomy of Developmental Foxp3&lt;sup&gt;+&lt;/sup&gt; Treg Cell Subsets in the Visceral Adipose Tissue of Lean and Obese Mice.",
-      "authors": "Yilmazer A, Zevla DM, Aderhold A, Eugster A, Helbich SS, Boernert M, Torun B, Marsela E, Kirgin E, Gercken B, Semmer EA, Weiche S, Dahl A, Petzold A, Kershaw O, Chatzigeorgiou A, Delacher M, Schlenner S, Alexaki VI, Kretschmer K.",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "Chronic inflammation and loss of Foxp3<sup>+</sup> regulatory T (Treg) cells in the visceral adipose tissue (VAT) are hallmarks of the pathogenesis of insulin resistance and obesity. This study explores the roles of VAT Treg cells from thymic (tTreg) and peripheral (pTreg) developmental origin, revealing their opposing roles in metabolic inflammation. Obesity selectively destabilizes VAT tTreg cells, but not pTreg cells, through pro-inflammatory cytokine signaling known to downregulate Foxp3 expression, thereby driving their clonal expansion into obesogenic Foxp3⁻IFN-γ⁺ effector T cells and enhancing pro-inflammatory type 1 responses. Genetic tTreg ablation prevents this shift, promoting anti-inflammatory type 2 responses, reduced body weight, and improved insulin resistance. Compared to their tTreg counterpart, pTreg cells are functionally well adapted to maintain VAT homeostasis and protect against obesity. Genetic pTreg ablation promotes spontaneous obesity symptoms even with physiological calorie intake, and worsened VAT inflammation and liver steatosis on a high-calorie diet. These findings highlight tTreg instability as a pathogenic threat and pTreg cells as crucial regulators of metabolic homeostasis.",
-      "url": "https://doi.org/10.1038/s41467-026-79861-3",
-      "source": "MED",
-      "doi": "10.1038/s41467-026-79861-3",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43173214",
-      "topic": "AI Embeddings",
-      "title": "High-order tensor neural network for iteration-free structure relaxation.",
-      "authors": "Yu S, Zhang H, Han Y, Zhang Z, Guo Z, Wang J, Gao H, Sun J.",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "Structure relaxation is important for the discovery of new materials, yet conventional ab initio optimization remains a major bottleneck in high-throughput screening workflows. Machine learning potentials have accelerated relaxation, but still rely on iterative optimization and DFT force labels. Here we present HotRelax, a high-order tensor message-passing neural network for one-shot, end-to-end prediction of relaxed structures. Trained directly on paired unrelaxed and relaxed structures, HotRelax requires no DFT force labels and predicts relaxed structures in a single forward pass, without iterative inference or post-processing. Across five diverse datasets spanning 3D bulk crystals, 2D materials and catalysts, HotRelax achieves accuracy comparable to state-of-the-art models while maintaining a compact model size and efficient inference. DFT calculations show that its predictions are close in energy to DFT-relaxed structures. In catalytic workflows, HotRelax also improves the accuracy and generalization of relaxed-state energy prediction models. These results support HotRelax as an efficient framework to accelerate high-throughput materials discovery.",
-      "url": "https://doi.org/10.1038/s41467-026-79929-0",
-      "source": "MED",
-      "doi": "10.1038/s41467-026-79929-0",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43173209",
-      "topic": "AI Embeddings",
-      "title": "Practical guidance for multi-omics machine learning modelling.",
-      "authors": "Rashid MM, Selvarajoo K.",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "The rapid progress in machine learning (ML) and multi-omics technologies offers unprecedented promise to model complex diseases and improve clinical decision-making, but without a clear principled framework, we risk building models that are inconsistent and unusable in scientific discovery. The real hurdle is robust integration of heterogeneous data layers, including genomics, proteomics, and others, which are often high-dimensional, sparse, noisy and difficult to align. When analyzing, common pitfalls like small sample sizes, missing data, and technical variability can lead to model overfitting, poor generalization, and irreproducible results. This shows the practical need to carefully align ML methods with clearly defined biological questions and rigorous analytics principles from the start. Here, we present ten practical guidelines for building robust and interpretable multi-omics ML models. Our guidelines cover the full analytical workflow from defining a biological question and aligning samples to selecting ML integration strategies, validating across independent studies, and interpreting model results. We emphasize principles that prevent data leakage, improve model generalizability, and prioritize actual biological insight, not just benchmark performance. Together, these guidelines aim to promote better science that will help researchers develop models that provide trustworthy biological understanding and have a real impact on biomedical and clinical decisions.",
-      "url": "https://doi.org/10.1038/s42003-026-11413-3",
-      "source": "MED",
-      "doi": "10.1038/s42003-026-11413-3",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43173197",
-      "topic": "AI Embeddings",
-      "title": "Efficient generation of human oligodendrocyte grafts that restore myelin in adult human brain tissue.",
-      "authors": "Martinez-Curiel R, Tsupykov O, Rincón-Cerrada P, Al-Khani AM, Sharma Y, Martín-Hernández D, Monni E, Adami A, Savchenko E, Rodríguez LR, Kidnapillai S, Bruzelius A, Hidalgo I, Canals I, Skibo G, Rylander Ottosson D, Falk A, Bengzon J, Ahlenius H, Jakobsson J, Lindvall O, Kokaia Z, Palma-Tortosa S.",
-      "journal": "",
-      "date": "2026-12-11",
-      "abstract": "Intracerebral transplantation of stem cell-derived oligodendrocytes (OLs) is a promising strategy for repairing demyelinated human brain tissue, the main hallmark of white-matter disorders. However, several challenges hinder clinical translation, including slow or inefficient production of human OLs with current protocols, and difficulty in generating pure OL grafts capable of remyelinating injured neural circuits. Here, we present a robust, highly reproducible method for the rapid and efficient production of human OLs from human induced pluripotent stem cell derived long-term neuroepithelial-like stem (lt-NES) cells. Induced expression of the lineage‑defining transcription factors SOX10 and OLIG2 in lt-NES cells is sufficient to generate a population of 80% OLs within 7 days. Importantly, these cells survive, differentiate and form functional OL-exclusive grafts when transplanted into adult human brain slices ex vivo, constituting the first demonstration that an OL-exclusive graft with robust myelination capacity can be generated in a clinically relevant allogeneic environment. This advance marks a significant step towards the clinical application of OL replacement therapy for human demyelinating disorders.",
-      "url": "https://doi.org/10.1038/s41536-026-00531-5",
-      "source": "MED",
-      "doi": "10.1038/s41536-026-00531-5",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
       ]
     },
     {
@@ -1192,7 +1192,7 @@
       "authors": "Kampamba M, Nthani T, Mulenga C, Mbone L, Mwlia CH, Chimombe T, Mbulo A, Mbambara P, Gondwe M, Mbambala D, Mukumbuta JM, Zulu J.",
       "journal": "",
       "date": "2026-12-10",
-      "abstract": "Female sex workers (FSWs) are at an increased risk of HIV acquisition, particularly in sub-Saharan Africa. The introduction of long-acting injectable cabotegravir (CAB-LA) for HIV pre-exposure prophylaxis (PrEP) in Zambia offers an alternative to daily oral PrEP, with the potential to address adherence challenges. This study aimed to assess awareness, willingness to use and uptake of CAB-LA PrEP among FSWs in Lusaka, Zambia. Methods: A cross-sectional study was conducted at selected sites in Lusaka, Zambia, between 20 August and 30 September 2025. Of the 268 FSWs interviewed, 63 were excluded based on self-reported HIV-positive status, leaving 205 participants for the final analysis. Data were collected using a structured, pretested, interviewer-administered questionnaire. Firth's penalised logistic regression was used to identify factors associated with CAB-LA PrEP awareness and willingness to use it. Associations were expressed as crude odds ratios (CORs) and adjusted odds ratios (AORs), with corresponding 95% confidence intervals (CIs). Statistical significance was set at p < 0.05. Of the 205 FSWs included in the study, 62 (30.2%) were aware of CAB-LA PrEP, of whom 43 (69.4%) had received information about it from a health facility. Uptake was low, with only three participants (1.5%) reporting current CAB-LA use, representing 4.8% (3/62) of those who were aware of it. Despite this, 187 (91.2%) participants expressed willingness to use CAB-LA PrEP. Furthermore, 48 (23.4%) reported the current use of oral PrEP, while 188 (91.7%) preferred injectable PrEP over oral PrEP. In the adjusted Firth penalised logistic regression analysis, participants aged 25-34 years had significantly lower odds of CAB-LA awareness than those aged 18-24 years (AOR = 0.45, 95% CI: 0.22-0.92, p = 0.028). Consistent condom use was associated with greater willingness to use CAB-LA PrEP (AOR = 3.98, profile 95% CI: 1.17-20.68, penalised likelihood ratio p = 0.025). Despite high willingness to use CAB-LA PrEP among FSWs in Lusaka, awareness and actual uptake remained low. These findings highlight a substantial gap between willingness and uptake, underscoring the need to strengthen awareness, address barriers to accessing CAB-LA services and improve service delivery to support its uptake among FSWs.",
+      "abstract": "<h4>Background</h4>Female sex workers (FSWs) are at an increased risk of HIV acquisition, particularly in sub-Saharan Africa. The introduction of long-acting injectable cabotegravir (CAB-LA) for HIV pre-exposure prophylaxis (PrEP) in Zambia offers an alternative to daily oral PrEP, with the potential to address adherence challenges. This study aimed to assess awareness, willingness to use and uptake of CAB-LA PrEP among FSWs in Lusaka, Zambia.<h4>Methods</h4>Methods: A cross-sectional study was conducted at selected sites in Lusaka, Zambia, between 20 August and 30 September 2025. Of the 268 FSWs interviewed, 63 were excluded based on self-reported HIV-positive status, leaving 205 participants for the final analysis. Data were collected using a structured, pretested, interviewer-administered questionnaire. Firth's penalised logistic regression was used to identify factors associated with CAB-LA PrEP awareness and willingness to use it. Associations were expressed as crude odds ratios (CORs) and adjusted odds ratios (AORs), with corresponding 95% confidence intervals (CIs). Statistical significance was set at <i>p</i> < 0.05.<h4>Results</h4>Of the 205 FSWs included in the study, 62 (30.2%) were aware of CAB-LA PrEP, of whom 43 (69.4%) had received information about it from a health facility. Uptake was low, with only three participants (1.5%) reporting current CAB-LA use, representing 4.8% (3/62) of those who were aware of it. Despite this, 187 (91.2%) participants expressed willingness to use CAB-LA PrEP. Furthermore, 48 (23.4%) reported the current use of oral PrEP, while 188 (91.7%) preferred injectable PrEP over oral PrEP. In the adjusted Firth penalised logistic regression analysis, participants aged 25-34 years had significantly lower odds of CAB-LA awareness than those aged 18-24 years (AOR = 0.45, 95% CI: 0.22-0.92, <i>p</i> = 0.028). Consistent condom use was associated with greater willingness to use CAB-LA PrEP (AOR = 3.98, profile 95% CI: 1.17-20.68, penalised likelihood ratio <i>p</i> = 0.025).<h4>Conclusion</h4>Despite high willingness to use CAB-LA PrEP among FSWs in Lusaka, awareness and actual uptake remained low. These findings highlight a substantial gap between willingness and uptake, underscoring the need to strengthen awareness, address barriers to accessing CAB-LA services and improve service delivery to support its uptake among FSWs.",
       "url": "https://doi.org/10.1155/arat/6518157",
       "source": "MED",
       "doi": "10.1155/arat/6518157",
