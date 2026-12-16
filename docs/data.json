@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:21:22.126719+00:00",
+  "updated": "2026-12-16T20:45:25.151092+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -60,6 +60,38 @@
       "url": "https://doi.org/10.1111/tct.70584",
       "source": "MED",
       "doi": "10.1111/tct.70584",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43188989",
+      "topic": "AI Embeddings",
+      "title": "The Distance Between Us: Mapping Inequality in Guangzhou's AI Healthcare Landscape.",
+      "authors": "Guo Z.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "This article examines how AI-assisted triage reshapes access to healthcare in Guangzhou. While online booking lets patients arrange a visit, AI-assisted triage uses symptoms entered in a hospital app to suggest which outpatient department to approach. The study combines a 2023 survey of 523 residents with interviews and field observations. Younger respondents, those with more education, and those living in central districts more often reported using AI-mediated healthcare and finding it easy to navigate. In one observed encounter, reception staff used the app's recommendation to direct a patient to the appropriate registration desk. Another resident, unable to obtain a recommendation through the app, travelled to the hospital to ask staff which department to visit. Some residents relied on family members to navigate the app or interpret its instructions. The benefits of AI-assisted triage depend on whether residents can obtain guidance before reaching the hospital and whether staff can help them act on it. When the app fails to provide usable guidance, patients may have to travel to ask in person, family members may step in, and reception staff may take on the work of directing patients.",
+      "url": "https://doi.org/10.1111/1467-9566.70310",
+      "source": "MED",
+      "doi": "10.1111/1467-9566.70310",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43187978",
+      "topic": "AI Embeddings",
+      "title": "Artificial Intelligence in Food Allergy: A Cross-Domain Translational Framework From Molecular Prediction to Population Health.",
+      "authors": "Hussain Y, Zeb A, Waqas M, Waterhouse GIN, Raghavan V, Wang J.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Food allergies impose a considerable socioeconomic and clinical burden, posing a major global health concern. Their increasing prevalence places additional demands on healthcare resources for diagnosis and treatment. Current diagnostic tools lack the necessary predictive resolution for proactive-tailored therapy. This narrative review proposes a food-allergy-specific, five-level translational framework connecting molecular prediction, precision diagnosis, treatment optimization, real-time monitoring, and population health, with particular emphasis on cross-domain integration and evidence requirements. Furthermore, this review integrates novel artificial intelligence (AI) applications across five interconnected domains: (i) prediction/identification of allergen and binding of T-cell receptors using deep learning; (ii) precision diagnostics through natural language processing (NLP) and multi-omics integration; (iii) treatment-response prediction using clinical and molecular biomarkers, alongside the prospective applications of causal inference and reinforcement learning (RL) for personalized immunotherapy optimization; (iv) investigation of wearable technologies for early recognition of anaphylaxis-associated physiological changes; and (v) prospective applications of federated learning in population-level surveillance and equitable healthcare research. The framework identifies critical gaps in data standardization, pediatric-specific model validation, and the prospective integration of molecular biomarkers with real-time physiological monitoring. The review concludes by providing a strategic roadmap for shifting food allergy management from a reactive clinical approach toward proactive, AI-driven precision medicine. This transition could improve diagnostic accuracy, treatment personalization, patient safety, and quality of life across affected populations.",
+      "url": "https://doi.org/10.1111/1541-4337.70738",
+      "source": "MED",
+      "doi": "10.1111/1541-4337.70738",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -556,6 +588,534 @@
       "url": "https://doi.org/10.1097/phh.0000000000002227",
       "source": "MED",
       "doi": "10.1097/phh.0000000000002227",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13869590",
+      "topic": "AI Embeddings",
+      "title": "Multiscale image-based phenotyping of cellular organization in engineered 3D biomaterial systems",
+      "authors": "Camba S, Herrada-Manchón H, Celada L, Morató-Cecchini C, Costa N.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13869590",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13869580",
+      "topic": "AI Embeddings",
+      "title": "Effects of acupuncture on gut microbial community structure and metabolic profiles in a rat model of insomnia: a metabolomics and 16S rRNA gene sequencing study",
+      "authors": "Liu W, Zhang T, Wang F, Peng R, Tang M.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13869580",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13869623",
+      "topic": "AI Embeddings",
+      "title": "Pathology-informed multiscale tissue analysis of organ-on-chip models: integrating intact chip imaging, histopathology, and electron microscopy",
+      "authors": "Gierke S, Havnar C, Reichelt M, Baca M, Nieves Lopez L, Simmons D, Zajac A, Rangell L, Sagolla M, Shamir E.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13869623",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13869619",
+      "topic": "AI Embeddings",
+      "title": "Daphnetin attenuates neointimal hyperplasia and vascular smooth muscle cell phenotypic switching through Nrf2-associated antioxidant and anti-inflammatory signaling",
+      "authors": "Xu X, Gao X, Zhu J, Zhao P, Wang X, Duan J, Wang X, Han D, Liu Z, Xie L, Yang P.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13869619",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13869552",
+      "topic": "AI Embeddings",
+      "title": "Corporate social responsibility and superior performance: a serial mediation model based on resource-based theory—evidence from Chinese professional sports clubs",
+      "authors": "Meng Q, Chamera T, Fan M, Wang X, Cheng Z.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13869552",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13869522",
+      "topic": "AI Embeddings",
+      "title": "Artificial intelligence for identifying imaging and clinical features associated with intracranial aneurysm rupture: a systematic review",
+      "authors": "Bonyadi S, Matzke J, Jayasundara S, Spurlock E, Sutton B, Pappu S.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13869522",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13869523",
+      "topic": "AI Embeddings",
+      "title": "Preclinical evaluation of digoxin in busulfan-induced pulmonary fibrosis with investigation of focal adhesion kinase signaling",
+      "authors": "Kumari K, Verma K, Yadav R, Jain S, Garhewal M, Mishra A, Dwivedi J, Paliwal S, Kapoor D, Sharma S.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13869523",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13869755",
+      "topic": "AI Embeddings",
+      "title": "Commentary: Artificial intelligence in public health: a foundational shift or a technocratic distraction?",
+      "authors": "Warsame A, Abdi A, Mohamed A, Muhumed Y, Abdihashi M.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13869755",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13869554",
+      "topic": "AI Embeddings",
+      "title": "Model fusion-based classification of multiple retinal diseases using color fundus photographs",
+      "authors": "Li L, Wan C, Hu X, Jiang H, Chen S, Chi W, Yang W.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13869554",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13871377",
+      "topic": "AI Embeddings",
+      "title": "An Evidence Map of Machine Learning for Electrospun Drug Carriers: From Spinning Parameters to Release and Therapeutic Outcome",
+      "authors": "Brimo N, Serdaroğlu D.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13871377",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13871395",
+      "topic": "AI Embeddings",
+      "title": "Novel Phytochemical Conjugate Disrupts Tubulin Dynamics and Induces Mitochondrial Apoptosis To Suppress Triple-Negative Breast Cancer",
+      "authors": "Halder S, Misra M, Sahaji S, Brahmachari A, Roy S, Manna A, Kumar A, Debnath U, Nayak K, Parida P, Brahmachari G, Jana K.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13871395",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13871388",
+      "topic": "AI Embeddings",
+      "title": "Polysaccharide-Based Composite Hydrogel Loaded with ApiRegenin, a Platelet-Rich Plasma from Deer, Enhances Diabetic Wound Healing in db/db Mice",
+      "authors": "Wang Z, Yik C, Gao X, Dong T, Tsim K.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13871388",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870422",
+      "topic": "AI Embeddings",
+      "title": "Clinicians’ perspectives on hospital antibiotic prescribing: translating focus group insights into antimicrobial stewardship strategies",
+      "authors": "Palos C, Goes A, Paiva J, Thursky K, Sousa P.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870422",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870395",
+      "topic": "AI Embeddings",
+      "title": "A qualitative exploration of the use of the Treat Your Respiratory Infection patient leaflet in general practice in Ireland using an implementation science approach",
+      "authors": "Shah M, Barbosa T, Ryan P, Walkin S, Fleming A.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870395",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13871159",
+      "topic": "AI Embeddings",
+      "title": "Post-acute immune-related adverse events after immune checkpoint inhibitor therapy: a provisional care-state framework for nursing assessment, care transitions, and survivorship",
+      "authors": "Wang L, Sun M, Gao M.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13871159",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13871095",
+      "topic": "AI Embeddings",
+      "title": "Ginsenoside Rg1 alleviates hippocampal injury in a rat model of sleep disruption: an integrative multi-omics analysis of astrocyte ferroptosis-related signatures",
+      "authors": "Tang X, Li H, Zhu H, Li Z, Zuo G, Zhang X.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13871095",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870440",
+      "topic": "AI Embeddings",
+      "title": "CDC’s Core Elements: advancing outpatient antibiotic stewardship through health system-led programs",
+      "authors": "McDonald E, Neuhauser M, Srinivasan A, Hersh A, Hicks L, Kabbani S.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870440",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13873459",
+      "topic": "AI Embeddings",
+      "title": "Robust MR-AIV: robustness improvement with an anatomically informed permeability initialization and sensitivity analysis of MR-AIV",
+      "authors": "Vaezi M, Toscano J, Guo Y, Gomolka R, Karniadakis G, Kelley D, Boster K.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13873459",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13873411",
+      "topic": "AI Embeddings",
+      "title": "Embryonic exposure to valproic acid influences chick vocalizations: a computational study",
+      "authors": "Torrisi A, De Almeida Nolasco I, Sgadò P, Versace E, Benetos E.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13873411",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870802",
+      "topic": "AI Embeddings",
+      "title": "Artificial intelligence in inherited cardiovascular genomics: a critical review of variant-interpretation tools, benchmarking resources and risk-stratification models",
+      "authors": "Provaznik V, Schwarzerova J, Neuwirthova J, Sitkova R, Piherova L, Reguli Š, Weckwerth W.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870802",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870796",
+      "topic": "AI Embeddings",
+      "title": "Electroactive biofilm characterization: divergent interpretations in microbial metabolic activity and extracellular electron transfer mechanisms",
+      "authors": "Ye Y, Tao J, Zhao K, Guo J, Yang Z, Rensing C, Luo X, Hu J, Tang R.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870796",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13873456",
+      "topic": "AI Embeddings",
+      "title": "Long-term studies in conservation: perspectives on conservation science, actions, policy and capacity",
+      "authors": "Williams R, Deaville R, Nicoll M, Lawson B, Ewen J, Brekke P.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13873456",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870798",
+      "topic": "AI Embeddings",
+      "title": "From genetic findings to clinical action: how to proceed with molecular genetic test results in neuropediatric disorders",
+      "authors": "Schwarz J, Becker L, Ehmke N, Horn D, Kaindl A.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870798",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870689",
+      "topic": "AI Embeddings",
+      "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025–2026)",
+      "authors": "Wang Y, Guo C, Chen W, Wu H, Cao L.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870689",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870988",
+      "topic": "AI Embeddings",
+      "title": "From generic guidelines to precision behavioral design: a task-feature framework for designing physical activity to support executive function development in children with ADHD",
+      "authors": "Wu Y, Chen Y, Liu W, Lin T.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870988",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870917",
+      "topic": "AI Embeddings",
+      "title": "Application of gut microbiota in the treatment of colorectal cancer cachexia",
+      "authors": "Ren H, Chen X, Liang Y, Lian Y, Zhang R, Zhang N.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870917",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870918",
+      "topic": "AI Embeddings",
+      "title": "Action selection and specification in the basal ganglia: the case for hybrid representations",
+      "authors": "Bartlett M, Orchard J, Stewart T, Furlong P.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870918",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870687",
+      "topic": "AI Embeddings",
+      "title": "From cancer complexity to therapeutic precision: harnessing AI for next-generation anticancer therapeutics",
+      "authors": "Garg P, Horne D, Singhal S.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870687",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13871620",
+      "topic": "AI Embeddings",
+      "title": "Luminescence, charge trapping, and gamma-ray dosimetric properties of Dy3+-activated CaF2/borotellurite glass-ceramics",
+      "authors": "Phuc V, Ngoc T, Tuan N, Ca N, Do P, Chi D, Huong D, Ngoc N, Thuy N.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13871620",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13873050",
+      "topic": "AI Embeddings",
+      "title": "Building and sustaining trust in biobanking at scale: strategies from Generation Victoria (GenV)",
+      "authors": "Hughes E, Siero W, Gülenç A, Frugier T, Powell K, Wake M, Saffery R.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13873050",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13872639",
+      "topic": "AI Embeddings",
+      "title": "BiGran: trustworthy dual-granularity functional group identification from FTIR spectra",
+      "authors": "Yin J, Wen D, Chen L, Liu C.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13872639",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13872528",
+      "topic": "AI Embeddings",
+      "title": "Near-infrared emission from Re4+-doped Cs2SnCl6 scintillator for X-ray imaging",
+      "authors": "Yan J, Ma G, Zhu B, Liu J, Yang Y, Xu L, Ye H.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13872528",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13870405",
+      "topic": "AI Embeddings",
+      "title": "Antimicrobial stewardship in community wound care: a qualitative study of clinician understanding, decision-making, and framework use",
+      "authors": "Blackburn J.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13870405",
+      "source": "PMC",
+      "doi": "",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -2242,5 +2802,7 @@
       ]
     }
   ],
-  "errors": []
+  "errors": [
+    "Long-acting PrEP: The read operation timed out"
+  ]
 }
