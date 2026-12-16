@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:41:57.763942+00:00",
+  "updated": "2026-12-16T08:21:22.126719+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -562,6 +562,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13869430",
+      "topic": "AI Embeddings",
+      "title": "Impaired mismatch repair–driven leukemogenesis and preemptive JAK/STAT3 inhibition in a RUNX1 familial platelet disorder model",
+      "authors": "Goto H, Todorova T, Schwenger E, Taylor S, Scharf R, Ostrowski L, Chen S, Narayanagari S, Sun D, Bohorquez O, Kumari R, Sundaravel S, Tatsumi G, Ueda K, Song Y, Shan J, Carr R, Lasho T, Patnaik M, Agarwal A, Edelmann W, Abdel-Wahab O, Shastri A, Verma A, Steidl U.",
+      "journal": "",
+      "date": "2026-12-15",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13869430",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13869425",
       "topic": "AI Embeddings",
       "title": "Knock-in genome editing using single adeno-associated virus vectors treats inherited liver diseases in mice",
@@ -1106,579 +1122,35 @@
       ]
     },
     {
-      "id": "PMC:PMC13865896",
-      "topic": "AI Embeddings",
-      "title": "Psychological outcomes after induced abortion: a comprehensive review of risk factors, assessment, and intervention strategies",
-      "authors": "Zhao Y, Wang F, Zhang L, Liu Y, Wang L.",
-      "journal": "",
-      "date": "2026-12-15",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13865896",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13864148",
-      "topic": "AI Embeddings",
-      "title": "Proximal Migration of a Fully Covered Oesophageal Stent Into the Hypopharynx Causing Life-Threatening Laryngeal Inlet Obstruction: A Report of a Rare Case",
-      "authors": "Aslam M, Zeb M, Tahir S, Hussain R.",
+      "id": "MED:43186055",
+      "topic": "Long-acting PrEP",
+      "title": "Sexual health services and HIV prevention for men in South African barbershops: owner, barber, and client perceptions.",
+      "authors": "Govere S, Johnson LS, Jarolimova J, Yan J, Nzuza M, Khumalo A, Zwane PG, Zionts DL, Psaros C, Parker RA, Bassett IV.",
       "journal": "",
       "date": "2026-12-14",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13864148",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13862883",
-      "topic": "AI Embeddings",
-      "title": "Massage Therapy Integration in a Patient-Centered Medical Home: A Program Evaluation",
-      "authors": "Rupp T, Johnson K, Amoako M, Daukss-Barilla A, Rojas W, Highland K.",
-      "journal": "",
-      "date": "2026-12-13",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13862883",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43182064",
-      "topic": "AI Embeddings",
-      "title": "Programmable Dual-Responsive Hydrogel Remodels the Ferroptotic Milieu for Diabetic Wound Healing.",
-      "authors": "Gui Q, Xu Q, Zhu P, Zhao Y, Cheng Y, Yao Z, Zhu J, Jiang H, Wu M, Wang Y, Zhu X, Zhu L.",
-      "journal": "",
-      "date": "2026-12-13",
-      "abstract": "Diabetic wound healing is hindered by oxidative stress, chronic inflammation, bacterial infection, impaired angiogenesis, and aberrant cell death and senescence programs. Here, to achieve on-demand vesicle release in the protease-rich diabetic wound milieu, we engineered a dual-responsive hydrogel (PGSM@NE) by embedding Nrf2-overexpressing exosome mimetics and MXene nanosheets within an MMP-cleavable gelatin methacryloyl/silk fibroin methacryloyl (GelMA/SilMA) network. MXene provides photothermal antibacterial activity, broad antioxidant capacity, and photothermal release control, whereas Nrf2-EMs reinforce antioxidant and anti-ferroptotic signaling. Under oxidative stress, PGSM@NE+NIR restores endothelial migration, proliferation, tube formation, and angiogenic signaling, reduces ROS accumulation, and preserves mitochondrial function. Mechanistically, PGSM@NE+NIR activates PI3K/AKT/Nrf2/GPX4 signaling, limits Fe2+ accumulation and lipid peroxidation, and thereby suppresses ferroptosis-driven endothelial senescence in an Nrf2-dependent manner. Beyond endothelial protection, PGSM@NE+NIR reshapes the inflammatory immune microenvironment by suppressing pro-inflammatory activation and promoting reparative M2 macrophage polarization. In diabetic full-thickness wounds, PGSM@NE+NIR accelerates wound closure, re-epithelialization, collagen remodeling, and vascular regeneration, while enhancing GPX4-associated ferroptosis defense and reducing p21-associated tissue senescence. Furthermore, PGSM@NE+NIR significantly reduces bacterial burden and accelerates wound healing in S. aureus-infected diabetic wounds. This dual-responsive hydrogel breaks the ferroptosis-senescence vicious cycle and reconstructs a pro-regenerative vascular microenvironment, offering a programmable therapeutic strategy for diabetic wound repair.",
-      "url": "https://doi.org/10.1002/advs.79047",
+      "abstract": "Men in South Africa are less likely to utilize PrEP. We surveyed barbershop owners, barbers, and male clients (≥18y) to assess perceived acceptability and feasibility of barbershop-based HIV prevention and sexual health services in Umlazi township and Durban in KwaZulu-Natal. We surveyed 8 owners, 35 barbers, and 495 clients from 10 barbershops, serving a median of 110 unique clients/month (IQR 85-150). Most barbers (82.9%) were comfortable discussing health topics with clients given training; however, 19 (54.3%) reported lack of privacy, and 11 (31.4%) reported men's lack of knowledge toward health education as potential barriers. The majority of clients (62.9%) visited the barbershop at least twice/month. Clients reported being comfortable receiving sexual health services at the barbershop: 202 (40.8%) HIV testing, 225 (45.5%) oral and 217 (43.8%) injectable PrEP, and 215 (43.4%) sexually transmitted infection testing. Clients from the township, compared to Durban, were more willing to receive health education (<i>p</i> = 0.010); health services (<i>p</i> = 0.029); and oral (<i>p</i> = 0.027) and injectable (<i>p</i> = 0.020) PrEP. Clients <30y were more willing to accept oral (<i>p</i> < 0.001) and injectable (<i>p</i> = 0.012) PrEP. Most owners, barbers, and clients expressed comfort with the delivery of HIV prevention and sexual health services in barbershops, which offer a novel, male-centered, community-based approach.",
+      "url": "https://doi.org/10.1080/09540121.2026.2771742",
       "source": "MED",
-      "doi": "10.1002/advs.79047",
+      "doi": "10.1080/09540121.2026.2771742",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
-      "id": "MED:43181844",
-      "topic": "AI Embeddings",
-      "title": "Exploring the potential of large language models for chemical reaction yield prediction.",
-      "authors": "Orlova A, Dmitrenko A, Grechkin B, Vinogradov V, Dmitrenko A.",
+      "id": "PPR:PPR1391708",
+      "topic": "Long-acting PrEP",
+      "title": "Intention to use HIV pre-exposure prophylaxis and associated factors among non-key populations in Kasumbalesa, Democratic Republic of the Congo–Zambia cross-border corridor: a cross- sectional study",
+      "authors": "Mpongo FM, Masele PK, Ilunga MK, Cilundika PM.",
       "journal": "",
-      "date": "2026-12-13",
-      "abstract": "In the ever-expanding field of artificial intelligence, each release of a new large language model (LLM) feels like a drop in the vast ocean of existing models. However, each model often possesses distinct characteristics that remain underexplored, especially in application to such highly-specialized areas as organic synthesis. In this study, we consider chemical reaction yield prediction as one of the persisting challenges in cheminformatics despite the variety and complexity of machine learning (ML) solutions proposed. We investigate the performance and properties of large language models in the context of this complex task. For that, we engineer four chemical reaction datasets, select top-rated generalist LLMs, and systematically evaluate their performance. We demonstrate that smaller LLMs such as Claude 3 Haiku and Mistral Small outperform larger ones in a few-shot setup, surpassing existing baselines specifically trained on chemical data. Moreover, we discover superior performance of ML models trained on LLM embeddings, achieving both accuracy and F1 scores of up to 0.71 on USPTO- and ORD-based datasets, and observe yield-dependent patterns in the embedding space of general purpose LLMs in contrast to explicitly chemically informed representations. We further analyze the metrics of LLMs released between 2023 and 2025 and show that the maximum performance achieved in few-shot classification exhibits an increasing trend over time, with open-source models showing particularly notable potential. We demonstrate that, for the first time, an open-source LLM-Mistral Medium 3.1-achieves an F1 score of 0.70 in a few-shot setting, establishing a new state of the art. Our findings look promising for the future of chemical language modeling. Scientific contributionThis work demonstrates that general-purpose large language models possess an emerging capability to perform generalized chemical reaction yield prediction without domain-specific pretraining or fine-tuning, challenging the conventional reliance on specialized chemical ML architectures. The study further provides evidence that modern LLM representations capture yield-related structure in chemical reaction data, as reflected by yield-dependent organization patterns observed in their embedding spaces. Unlike prior work focused on narrow reaction domains or chemically specialized models, this study systematically evaluates the evolution of LLM capabilities across multiple generations of open- and closed-source models, revealing rapidly improving potential for data-efficient applications in chemistry.",
-      "url": "https://doi.org/10.1186/s13321-026-01358-4",
-      "source": "MED",
-      "doi": "10.1186/s13321-026-01358-4",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43180984",
-      "topic": "AI Embeddings",
-      "title": "QAC-AMR: A Curated Database of Antimicrobial Activity Records for Quaternary Ammonium Biocides.",
-      "authors": "Ilin EA, Frolov NA, Seferyan MA, Valeev AB, Vinokurov AD, Tyurina AN, Detusheva EV, Medvedev MG, Vereshchagin AN.",
-      "journal": "",
-      "date": "2026-12-13",
-      "abstract": "Quaternary ammonium compounds (QACs) are among the most widely deployed cationic biocides, yet no centralized, machine-readable resource has linked their structures to quantitative antimicrobial activity at scale. We present QAC-AMR, a curated database of 24,230 antimicrobial activity records from 201 normalized source DOIs (2003-2026), covering 2,943 resolved canonical structures and 814 normalized strain designations spanning Gram-positive and Gram-negative bacteria and fungi. Each record carries a quantitative end point harmonized to μM with an explicit censoring qualifier, the microbial strain and genus, assay conditions, and complete bibliographic provenance; 26 RDKit descriptors, three fingerprint representations and PCA/UMAP embeddings accompany every unique structure and support reuse. QAC class is reconstructed from the quaternary-nitrogen count of each resolved structure rather than from curator labels, and every strain carries an explicit phenotype field so that resistant, clinical and reference subsets are selectable as a field rather than by string matching. Compound-level analyses retain chain-bin minima at C16-17 for mono-QACs and C10-11 for bis-QACs. Median MIC is lower for bis-QACs across Gram-positive, Gram-negative and fungal-labeled subsets; the advantage persists after excluding Staphylococcus. Compound-median MIC varies nonmonotonically with calculated MolLogP, with the lowest values at MolLogP 2-6 for mono-, bis- and tris/tetra-QACs. Organism stratification and resistance-phenotype comparisons illustrate the value and limits of a heterogeneous literature resource. The database, descriptor tables and complete code analysis are released openly.",
-      "url": "https://doi.org/10.1021/acs.jcim.6c03110",
-      "source": "MED",
-      "doi": "10.1021/acs.jcim.6c03110",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1391367",
-      "topic": "AI Embeddings",
-      "title": "ASTRID: An Atlas-Guided Brain Foundation Model with Shared-Token Representation and Intermodal Disentanglement",
-      "authors": "Rieu Z, Choi BH, Lee K, Seo J, Ryu G, Woo Y, Moon S, Kim E, Byun MS, Lee J.",
-      "journal": "",
-      "date": "2026-12-13",
-      "abstract": "Brain magnetic resonance imaging (MRI) is acquired routinely in older adults, and much of its clinical value lies in the size, shape and signal of specific anatomical structures. Most brain MRI foundation models, however, follow natural-image practice and summarize a scan without explicit reference to its anatomy. Here we present ASTRID, a 39-million-parameter network that reads the T1-weighted and fluid-attenuated inversion recovery images of a visit in a common template space. It is trained to reconstruct hidden image regions, translate between contrasts and reproduce automated segmentations of 48 brain regions and white matter hyperintensities (WMH). Each scan becomes a regional anatomy-indexed embedding that combines learned regional features with regional volumes and intensities; linear models predict clinical variables from it. In two external cohorts unseen in pretraining, a research cohort of ageing and Alzheimer's disease and a memory clinic, the frozen embedding scored higher than all five comparators from four foundation models on 22 of 24 main downstream tasks, with a 95% confidence interval of the difference excluding zero on 17; on the other two, no comparator scored higher with a confidence interval excluding zero. From structural MRI alone, it predicted amyloid positivity on positron emission tomography with an area under the receiver operating characteristic curve of 0.89 in the research cohort and 0.75 in the memory clinic, where it also predicted radiologist-assigned WMH grades better than every comparator. As the embedding is regional anatomy-indexed, its predictions could be related to brain structures, such as the hippocampus for diagnosis and the cerebral white matter for WMH grades, and regional patterns agreed between cohorts for tasks evaluated in both. Anatomically organized embeddings may offer an interpretable basis for using routine brain imaging in ageing.",
-      "url": "https://doi.org/10.64898/2026.12.10.26370188",
+      "date": "2026-12-14",
+      "abstract": "<title>Abstract</title>  <p>Background  HIV pre-exposure prophylaxis (PrEP) is an effective HIV prevention strategy, but stated intention to use PrEP among non-key populations in cross-border corridors remains poorly documented. We assessed stated intention to use PrEP and associated factors among adults from non-key populations in Kasumbalesa, a Democratic Republic of the Congo–Zambia cross-border corridor. Methods  We conducted a cross-sectional study with an integrated open-ended questions component from April to July 2025. A multistage sampling strategy recruited 438 adults from non-key populations. A structured questionnaire informed by the Health Belief Model assessed prior PrEP awareness, HIV risk perception, perceived ability to take a daily preventive medication, concern about confidentiality and stated intention to use PrEP. Associations with stated intention were examined using bivariate and multivariable logistic regression. Open-ended responses were analysed thematically. Results  Overall, 38.8% of participants had previously heard of PrEP and 50.7% (219/432) reported a positive intention to use it. In the multivariable model (N = 432), perceived ability to take a daily treatment (adjusted odds ratio [aOR] 8.35, 95% confidence interval [CI] 4.10–17.00; p < 0.001), perceived HIV risk (aOR 2.94, 95% CI 1.51–5.73; p = 0.001), prior PrEP awareness (aOR 2.17, 95% CI 1.03–4.59; p = 0.041) and male sex (aOR 1.96, 95% CI 1.02–3.76; p = 0.043) were independently associated with stated intention. Education, partner support and mobile occupation were not statistically significant after adjustment. The model showed good discrimination (AUC = 0.89) and calibration (Hosmer–Lemeshow p = 0.42). Among 267 respondents providing suggestions, 77.2% requested stronger adherence support, 36.7% emphasised community engagement, and 23.6% mentioned myths, fears or stigma. Long-acting formulations were spontaneously mentioned by 5.2%. Conclusions  In this cross-border setting, stated intention to use PrEP was independently associated with perceived ability to take a daily treatment, HIV risk perception, prior PrEP awareness and male sex. Prevention programmes targeting mobile and non-key populations should combine contextualized PrEP information with practical adherence support and differentiated service delivery. Further research is needed to determine whether stated intention translates into PrEP initiation and sustained use.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-11622416/v1",
       "source": "PPR",
-      "doi": "10.64898/2026.12.10.26370188",
+      "doi": "10.21203/rs.3.rs-11622416/v1",
       "is_preprint": true,
       "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855800",
-      "topic": "AI Embeddings",
-      "title": "Does unpaired 3D CT context help few-shot multiplex pathology classification? A controlled feasibility study",
-      "authors": "Ali Z, Muhammad Raza Ur Rehman H, Jhandir M, Rivas Suarez R, Barrientos A, de la Torre Diez I, Ashraf I.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855800",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855742",
-      "topic": "AI Embeddings",
-      "title": "The efficacy of non-pharmacological interventions on non-alcoholic fatty liver disease in adults: an umbrella meta-analysis",
-      "authors": "He J, Ai L, Liu G, Yang L.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855742",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855878",
-      "topic": "AI Embeddings",
-      "title": "From awareness to action: national reach of a novel age-friendly community resources ECHO",
-      "authors": "Shahid M, Kleszynski K, Teasdale T, Reinschmidt K, Sturdevant D, Gordon J, Jankowski C, Jennings L.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855878",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855879",
-      "topic": "AI Embeddings",
-      "title": "Editorial: Precision treatments for patients with obesity, volume II",
-      "authors": "Reyes-García J, Kammar-García A, Rocha-González H.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855879",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855390",
-      "topic": "AI Embeddings",
-      "title": "Chronic gastritis as an indication for reflex molecular testing in histologically negative gastric biopsies: detection of Helicobacter pylori infection and assessment of clarithromycin susceptibility in formalin-fixed, paraffin-embedded tissues",
-      "authors": "Kurucz A, Biró A, Bruhl L, Jakab Á, Zengő B, Szirtes I, Kocsmár I, Barna E, Buzás G, Papp V, Vass T, Szijártó A, Kiss A, Kocsmár É, Lehours P, Lotz G.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855390",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855535",
-      "topic": "AI Embeddings",
-      "title": "Transcriptomic signatures associated with thyroid function and autoimmunity identify immune-active and hormone-metabolic subtypes of thyroid cancer: a clinical case-driven integrative analysis",
-      "authors": "Li X, Qiu L, Chen X, Ke N, Sun B, Wang T, Song Y, Wu J, Liu Y, Chen J, Xie W.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855535",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855528",
-      "topic": "AI Embeddings",
-      "title": "Thematic and science mapping of traditional Chinese exercises in mental health research: a hybrid scientometric and topic modelling synthesis",
-      "authors": "Yu N, Tang Q, Mat Ludin A.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855528",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855876",
-      "topic": "AI Embeddings",
-      "title": "Multi-lane highway trajectory prediction using attention-based Temporal Convolution and Transformer Network",
-      "authors": "Sharma O, Gal O.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855876",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855754",
-      "topic": "AI Embeddings",
-      "title": "SARS-CoV-2 exposure induces plasma cell expansion but T cell depletion associated with PANoptosis-related molecular signatures in human lymphoid tissues",
-      "authors": "Liu Y, Li S, Sun Y, Yang Y, Fei L, Huang X, Zhang H, Yang R, Li H, Wang C, Diao B, Chen Y.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855754",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855718",
-      "topic": "AI Embeddings",
-      "title": "Hybrid deep learning frameworks for enhanced segmentation of diabetic foot ulcers in clinical images",
-      "authors": "Sankaranarayanan S, Ghosh A, Lodha K, K. S, Sheik Imam S, Wahab Sait A.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855718",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13855527",
-      "topic": "AI Embeddings",
-      "title": "Mechanisms by which regular aerobic exercise ameliorates osteoporosis in ovariectomized rats by regulating Piezo1 and promoting osteogenesis and angiogenesis",
-      "authors": "Chen L, Wang T, Li X, Wu M, Li Y, Jia H, Li Y, Zhu L.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13855527",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13857312",
-      "topic": "AI Embeddings",
-      "title": "Hydrogel-Based Flexible Neural Interfaces for Brain–Computer Interfaces and Neurorehabilitation: A Review",
-      "authors": "Zhou L, Zhang N, Wang Z, Liu W, Li M.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13857312",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13859298",
-      "topic": "AI Embeddings",
-      "title": "Fast Tracking Curricular Internationalization: An Interdisciplinary Faculty Development Institute in Global Learning",
-      "authors": "Ramirez A, Faerron Guzmán C, Glickman L, Rowthorn V.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13859298",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856857",
-      "topic": "AI Embeddings",
-      "title": "Measuring the brain proteome: a review of quantitative neuroproteomics",
-      "authors": "Baker E, Logerot E, Borchers C.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856857",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856790",
-      "topic": "AI Embeddings",
-      "title": "Oral octocrylene aggravates experimental colitis: multiscale transcriptomic analysis and in vivo evaluation",
-      "authors": "Dong Y, Wang J, Yang T, Li P.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856790",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856792",
-      "topic": "AI Embeddings",
-      "title": "MSCA-MIL: a multi-scale context-aware multiple instance learning framework for thyroid nodule classification in ultrasound images",
-      "authors": "Huang Y, Qin M, Li C, Ge L, Du H, Kong D, Cui K, Kang Y, Cui F.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856792",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856853",
-      "topic": "AI Embeddings",
-      "title": "Lymph node metastasis prediction in papillary thyroid carcinoma: incremental value, risk calibration, and clinical decisions",
-      "authors": "Wang D, Wang J, Wu Z, Cui Z.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856853",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856578",
-      "topic": "AI Embeddings",
-      "title": "Improving the Quality of Cardiology Discharge Communication: A Multi-cycle Quality Improvement Initiative to Strengthen Transitions of Care",
-      "authors": "Yirdaw B, Essien J, Sharma S, Khurshid N, Arshad U.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856578",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856304",
-      "topic": "AI Embeddings",
-      "title": "Transcriptomic and bioenergetic profiling resolves the transcriptional landscape and heterogeneity of adult and neonatal human NK cells",
-      "authors": "Gao Y, Ren Y, Li X, Yue J, Yu Y.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856304",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856246",
-      "topic": "AI Embeddings",
-      "title": "Abnormal CCL3-CCR1 signaling in the monocyte/macrophage-osteoclast axis: a crucial mechanism in osteosarcoma lung metastasis",
-      "authors": "Lu S, Liu J, He B, Zhang G, Gao J.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856246",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856185",
-      "topic": "AI Embeddings",
-      "title": "Single-cell transcriptome analysis of diabetic foot ulcers associates fibroblast dysfunction and CypA-BSG signalling with impaired healing",
-      "authors": "Li X, Yu A, Ma G, Zhou X, Gong F.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856185",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856261",
-      "topic": "AI Embeddings",
-      "title": "Leakage-resistant and occlusion-aware coconut disease classification using an NRRE–MSFF Swin transformer",
-      "authors": "G. S. G, Patel H.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856261",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856123",
-      "topic": "AI Embeddings",
-      "title": "PR-SDMLP: progressive cross-scale refinement with bidirectional shifted dynamic MLPs for jaw cyst segmentation in CBCT scans",
-      "authors": "Fang J, Zhang Q, Fu Y, Liu H, Chen L.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856123",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856117",
-      "topic": "AI Embeddings",
-      "title": "Dynamic cross-lagged network of physical fitness decline in Chinese university students: a four-year longitudinal cohort study",
-      "authors": "Gao J, Lin D, Chen M, Hu J.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856117",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13856129",
-      "topic": "AI Embeddings",
-      "title": "Composition and diversity of the gut and reproductive tract microbiota in endometriosis: a systematic review of 16S rRNA sequencing studies",
-      "authors": "Micek M, Smetanina D, Zaręba K, Ciebiera M, Zeber-Lubecka N.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13856129",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1391410",
-      "topic": "AI Embeddings",
-      "title": "Herbal medicine knowledge-guided representation learning identifies botanical modulators of PD-L1 blockade",
-      "authors": "Zhang Z, Liu R, Xu W, Zhang J, Peng L, Zhang Y, Sun X, Kong D, Tan N, Tang Y, Gan X, Tang J, Wang Y.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "Immune checkpoint blockade has transformed cancer treatment, yet durable responses remain limited by tumor heterogeneity and immune variability. Herbal medicines hold potential to work as immune-modulating adjuncts, but their rational combination with PD-1/PD-L1 antibodies is hindered by the lack of computational representations that can place multi-component herbs and single drugs in a shared pharmacological space. Here, we develop HerbNetSpace, a knowledge-guided representation learning framework that integrates herb-target, drug-target, disease-gene, protein-protein interaction, and semantic similarity relationships into a unified herb-drug-disease embedding space. The drug combination prediction model based on HerbNetSpace representation outperforms existing biomedical models (such as Biolink, BioLORD, and SapBERT). Applied to PD-L1 blockade, the model prioritized Cuscuta chinensis as a potential combination with atezolizumab to improve the drug sensitivity. In a syngeneic lung cancer model, Cuscuta enhanced the antitumor effect of anti-PD-L1 therapy without direct cytotoxicity toward tumor cells. Single-cell virtual perturbation analysis linked this synergy to antigen-presentation-associated stromal remodeling, and flow cytometry confirmed increased tumor-infiltrating CD11b+ cells and CD8+ T cells. Additionally, retrospective real-world validation on 17,318 patients with cancer and 235,547 clinical records confirmed the clinical benefit and safety of the combination of atezolizumab and Cuscuta chinensis. These findings establish a generalizable framework for interpretable botanical drug discovery and provide a rational route for designing immune checkpoint combinations with botanical medicines.",
-      "url": "https://doi.org/10.64898/2026.12.09.772751",
-      "source": "PPR",
-      "doi": "10.64898/2026.12.09.772751",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43180389",
-      "topic": "AI Embeddings",
-      "title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis.",
-      "authors": "Frotscher A, Baumgartner CF, Wolfers T.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "Deep unsupervised anomaly detection in magnetic resonance imaging of the brain offers a promising route to segment lesions without requiring voxel-level annotations. Yet, fragmented evaluations, heterogeneous datasets, and inconsistent metrics have hindered progress toward clinical translation. We present a large-scale, multi-center benchmark of deep unsupervised anomaly detection for structural brain MRI, drawing on a dataset five times larger than those used in previous benchmark studies. For comparison, the benchmark further includes a state-of-the-art supervised UNet and a fine-tuned foundation model and evaluates their ability to generalize to unseen lesion types. Reconstruction-based methods, particularly diffusion-inspired approaches, achieved the strongest lesion segmentation performance, while feature-based methods, using pretrained networks for localization in embedding spaces, showed greater robustness under distributional shifts. Our benchmark establishes a transparent foundation for future research and highlights key priorities for clinical translation, including population subgroup evaluation, robust domain adaptation, and the use of rigorously held-out evaluations.",
-      "url": "https://doi.org/10.1038/s41746-026-03516-2",
-      "source": "MED",
-      "doi": "10.1038/s41746-026-03516-2",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43180126",
-      "topic": "AI Embeddings",
-      "title": "Physics-informed neural network for predicting myocardial mechanics from in vivo physiological measurements.",
-      "authors": "Mehdi RR, Kadivar N, Neelakantan S, Myers KJ, Wang E, Agraz M, Zhang P, Karniadakis G, Choudhary G, Avazmohammadi R.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "Structural heart diseases (SHDs) are characterized by progressive myocardial remodeling, yet the tissue-level mechanical properties underlying this process cannot be measured directly in vivo. This limitation restricts the ability of conventional physiological measurements to fully characterize myocardial remodeling and disease progression. Here, we present a physics-informed neural network (PINN) framework that integrates constitutive biomechanics with organ-level physiological measurements to simultaneously infer myocardial biomechanical descriptors and predict physically consistent stress responses. By embedding a hyperelastic constitutive model within the learning process, the framework links physiological measurements with tissue-level mechanics while preserving biomechanical consistency. Using right ventricular remodeling in pulmonary hypertension (PH) as a representative model of SHDs, the proposed framework accurately reproduced nonlinear stress-stretch behavior and outperformed conventional data-driven machine learning approaches for stress prediction. Furthermore, incorporation of PINN-derived tissue-level descriptors with organ-level physiological measurements improved disease stratification and enhanced separation between control, mild, and severe PH remodeling states. These findings support physics-informed constitutive learning as an interpretable framework for integrating organ-level physiology with tissue-level biomechanics and establish a foundation for future biomechanics-informed characterization of myocardial remodeling across SHDs. Statement of Significance: Myocardial constitutive properties play a central role in ventricular remodeling but are traditionally obtained through invasive ex vivo mechanical testing and inverse constitutive modeling. This study presents a physics-informed neural network that integrates myocardial constitutive mechanics with in vivo physiological measurements to simultaneously infer constitutive parameters and predict biaxial stress responses. By embedding a hyperelastic constitutive model within the learning framework, the proposed approach preserves physical consistency while improving disease characterization through PINN-derived biomechanical descriptors. This work provides a computational framework for constitutive characterization of soft biological tissues from experimentally accessible physiological measurements and demonstrates the potential of physics-informed learning for biomechanics and biomaterials research.",
-      "url": "https://doi.org/10.1016/j.actbio.2026.12.005",
-      "source": "MED",
-      "doi": "10.1016/j.actbio.2026.12.005",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43179529",
-      "topic": "AI Embeddings",
-      "title": "3D Hotspot-Engineered SERS Strategy-Combined UMAP Trajectory Decoding for Pollutant Mixture-Induced Cellular Biospectra.",
-      "authors": "Tang S, Huang S, Yu H, Cheng Y, Li X, Liu Q, Chen X.",
-      "journal": "",
-      "date": "2026-12-12",
-      "abstract": "Assessing the combined biotoxicity of coexisting pollutants is critical for health risk evaluation, yet conventional analytical methods remain inadequate for capturing the dynamic and subtle metabolic responses of cells to such complex exposures. Herein, we propose a novel integrated analytical strategy that integrates a three-dimensional (3D) hotspot-engineered surface-enhanced Raman scattering (SERS) platform with machine learning (ML) algorithms to decode cellular spectral signatures induced by pollutant mixtures. To enable this approach, we fabricated a hydrophobic gold nanorod (Au NR) array that effectively mitigates the coffee-ring effect, facilitating reproducible and sensitive SERS spectral acquisition from cellular secretions. Using this platform, we monitored molecular alterations in secretions from cells exposed to six different antibiotics adsorbed onto polystyrene (PS) microplastics, yielding antibiotic-adsorbed PS complexes (PS-ATs) as a representative model of coexisting pollutants. For spectral data interpretation, we employed t-distributed stochastic neighbor embedding (t-SNE) for the classification of cell death pathways and, for the first time, developed a customized Uniform Manifold Approximation and Projection (UMAP) model to map the dynamic trajectories of cell death at key wavenumbers. Our results demonstrate that the 3D hotspot SERS strategy, coupled with ML, captures minute secretory alterations and successfully classifies distinct cell death pathways induced by different PS-antibiotic complexes. Notably, antibiotic adsorption not only enhanced the overall cytotoxicity of PS but also altered the specific cell death pathway compared to PS alone. Furthermore, UMAP-based trajectory analysis across 13 specific biomolecular wavenumbers provided dynamic insights into the progression of cellular damage, revealing time-dependent metabolic shifts. This work presents a powerful analytical tool for investigating the biotoxicity of complex environmental pollutants at the cellular and molecular levels, offering promising new avenues for environmental health risk assessment.",
-      "url": "https://doi.org/10.1021/acs.analchem.6c06058",
-      "source": "MED",
-      "doi": "10.1021/acs.analchem.6c06058",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
@@ -1733,10 +1205,10 @@
       "id": "PPR:PPR1391356",
       "topic": "Long-acting PrEP",
       "title": "Bounding the investment in HIV treatment innovation: a cost-effectiveness analysis of lenacapavir and antiretroviral therapy scale-up options for accelerating epidemic control in South Africa",
-      "authors": "Meyer-Rath G, Jamieson l, Johnson LF, Imai-Eaton JW.",
+      "authors": "Meyer-Rath G, Jamieson L, Johnson LF, Imai-Eaton JW.",
       "journal": "",
       "date": "2026-12-11",
-      "abstract": "<h4>Introduction: </h4> HIV antiretroviral therapy (ART) scale-up in South Africa has dramatically reduced new infections and deaths, but stalled short of the 95-95-95 targets, with 79% of people living with HIV (PLHIV) on (ART) and 75% virally suppressed (<1000 copies/ml). Twice-yearly injectable lenacapavir (LEN) pre-exposure prophylaxis has renewed hopes of ending HIV, while long-acting ART and new delivery models could improve ART coverage and viral suppression, though likely at higher per-person costs. We estimated the maximum price at which such ART improvements would be equally cost-effective as the government's planned LEN scale-up (250,000 initiations/year). <h4>Methods:</h4> Using the Thembisa 5.0 transmission model and a provider-perspective HIV programme cost model, we compared 24 scale-up scenarios: LEN to 1, 2 or 4 million initiations/year; ART coverage to 95% of PLHIV (slow, by 2033; fast, by 2029); and/or increased viral suppression on ART. Outcomes were the year HIV incidence falls below 0.1% (\"virtual elimination\") or new infections fall 90% below 2010 levels by 2030, incremental cost (2026 US$, undiscounted) per infection averted and per life-year saved (LYS) over 2027-2046, and the maximum price at which ART improvements equaled the cost-effectiveness of LEN scale-up. <h4>Results:</h4> Virtual elimination was reached in 2046 at baseline, 2043 with planned LEN, 2035-2041 with LEN scale-up and earliest with ART scale-up (2029-2033). Reducing new infections by 90% by 2030 required both fast attainment of 95% ART coverage plus 1 million LEN initiations/year. Planned limited LEN scale-up increased annual cost by 1.1%, at US$4,664 per infection averted and US$2,074 per LYS; incremental cost-effectiveness of LEN worsened 2- to 6-fold when ART coverage improved. ART improvements could cost an additional $296-$829 (based on cost/ infection averted) or $1,031-$1,952 (based on cost/LYS) per additional person-year on ART, 1.5-9.7 times the current ART cost of $201, or $308-$1,293 per additional person-year virally suppressed. Expressed per person year on ART (not per additional person year), this threshold price fell to $14-$94. <h4>Conclusions:</h4> Funders of LEN scale-up should also consider additional investment in innovations that improve ART coverage and viral suppression, even at 1.5-10 times current per-person ART costs if these are targeted to people not on ART or not suppressed.",
+      "abstract": "<h4>Introduction</h4>  HIV antiretroviral therapy (ART) scale-up in South Africa has dramatically reduced new infections and deaths, but stalled short of the 95-95-95 targets, with 79% of people living with HIV (PLHIV) on (ART) and 75% virally suppressed (<1000 copies/ml). Twice-yearly injectable lenacapavir (LEN) pre-exposure prophylaxis has renewed hopes of ending HIV, while long-acting ART and new delivery models could improve ART coverage and viral suppression, though likely at higher per-person costs. We estimated the maximum price at which such ART improvements would be equally cost-effective as the government’s planned LEN scale-up (250,000 initiations/year). <h4>Methods</h4>  Using the Thembisa 5.0 transmission model and a provider-perspective HIV programme cost model, we compared 24 scale-up scenarios: LEN to 1, 2 or 4 million initiations/year; ART coverage to 95% of PLHIV (slow, by 2033; fast, by 2029); and/or increased viral suppression on ART. Outcomes were the year HIV incidence falls below 0.1% (“virtual elimination”) or new infections fall 90% below 2010 levels by 2030, incremental cost (2026 US$, undiscounted) per infection averted and per life-year saved (LYS) over 2027-2046, and the maximum price at which ART improvements equaled the cost-effectiveness of LEN scale-up. <h4>Results</h4>  Virtual elimination was reached in 2046 at baseline, 2043 with planned LEN, 2035-2041 with LEN scale-up and earliest with ART scale-up (2029-2033). Reducing new infections by 90% by 2030 required both fast attainment of 95% ART coverage plus ≥1 million LEN initiations/year. Planned limited LEN scale-up increased annual cost by 1.1%, at US$4,664 per infection averted and US$2,074 per LYS; incremental cost-effectiveness of LEN worsened 2- to 6-fold when ART coverage improved. ART improvements could cost an additional $296-$829 (based on cost/infection averted) or $1,031-$1,952 (based on cost/LYS) per additional person-year on ART, 1.5-9.7 times the current ART cost of $201, or $308-$1,293 per additional person-year virally suppressed. Expressed per person year on ART (not per additional person year), this threshold price fell to $14-$94. <h4>Conclusions</h4>  Funders of LEN scale-up should also consider additional investment in innovations that improve ART coverage and viral suppression, even at 1.5-10 times current per-person ART costs if these are targeted to people not on ART or not suppressed. <h4>Clinical Trial Number</h4>  Not applicable.",
       "url": "https://doi.org/10.64898/2026.12.09.26370084",
       "source": "PPR",
       "doi": "10.64898/2026.12.09.26370084",
@@ -1820,6 +1292,22 @@
       "url": "https://doi.org/10.1002/jsp2.70232",
       "source": "MED",
       "doi": "10.1002/jsp2.70232",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43186108",
+      "topic": "Long-acting PrEP",
+      "title": "Comparative Acceptability of HIV Pre-Exposure Prophylaxis (PrEP) Regimens Among PrEP-Experienced Patients.",
+      "authors": "Shteiman M, Denton GD, Solan C.",
+      "journal": "",
+      "date": "2026-12-08",
+      "abstract": "<h4>Background</h4>Pre-exposure prophylaxis (PrEP) for human immunodeficiency virus (HIV) should be recommended for sexually active men who have sex with men (MSM). Given the differences in administration, scheduling, and potential adverse effects, certain PrEP regimens may be preferred by patients. Existing literature has not compared PrEP-experienced patients' acceptability of the intramuscular option with established daily and \"2-1-1\" oral alternatives. This study explored the acceptability of these regimen options among PrEP-experienced patients.<h4>Methods</h4>Using a cross-sectional design, we administered a survey to 340 eligible patients taking PrEP at a hospital in New Orleans, Louisiana. The survey included questions about patient demographics, as well as PrEP and sexual practices. Results were analyzed using simple chi-square testing.<h4>Results</h4>A total of 141 patients (41.5%) completed the survey. Patients overwhelmingly identified as male (97%), white (89%), and gay (87%) and represented a wide range of age groups. Intramuscular cabotegravir was the preferred PrEP option over other regimens among participants reporting one to five sexual partners in the past three months and intercourse on a monthly or weekly basis.<h4>Conclusion</h4>This study identified a statistically significant preference for intramuscular cabotegravir among participants with specific self-reported ranges of sexual partners and frequency of intercourse. These findings highlight differences in the acceptability of PrEP options, which may guide provider interactions and considerations when discussing PrEP with patients. To improve the power of this study, the survey tool should be distributed to a more racially and sexually diverse group of participants with free-text options for qualitative analysis.",
+      "url": "https://doi.org/10.1097/olq.0000000000002445",
+      "source": "MED",
+      "doi": "10.1097/olq.0000000000002445",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2012,6 +1500,22 @@
       "url": "https://doi.org/10.1016/s2352-3018(26)00237-7",
       "source": "MED",
       "doi": "10.1016/s2352-3018(26)00237-7",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43188704",
+      "topic": "Long-acting PrEP",
+      "title": "Patterns and Experiences of Disclosure of Oral Pre-Exposure Prophylaxis (PrEP) and Dapivirine Vaginal Ring Use Among South African Women Using PrEP in Primary Healthcare Settings: A Mixed-Methods Study.",
+      "authors": "Cholo FA, Nattey C, Dada S, Musvipwa FM, Pleaner M, Kutwayo A, Martin CE, Mullick S.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Introduction</h4>Daily oral pre-exposure prophylaxis (PrEP) and the monthly dapivirine vaginal ring (DVR) are effective in preventing HIV, but their success depends on effective use. Studies show that disclosing oral PrEP use enhances persistence. While experiences of oral PrEP disclosure are well-documented, little is known about DVR disclosure and how experiences might differ, given its discreet, long-acting nature. This study explores experiences and patterns of oral PrEP and DVR use disclosure among South African women using PrEP.<h4>Methods</h4>We conducted a mixed-methods study in three geographical settings in South Africa. Survey data were analysed from 2115 women enrolled in a cohort offering oral PrEP and DVR between August 2023 and April 2024, and qualitative focus group discussion (FGD) data from a subset of 126 women (18-57 years) enrolled in the cohort, collected between April and May 2024. Cohort participants were ≥15 years and HIV-negative. Cohort surveys measured self-reported disclosure of oral PrEP and DVR use and associated factors and were analysed descriptively. FGDs explored experiences of disclosure and were analysed thematically.<h4>Results</h4>Of 2115 PrEP users, 52% (n = 1105) disclosed PrEP use, with higher disclosure among DVR users (64.8%) than oral PrEP users (49.8%), mainly to friends, siblings and partners. Disclosure was more likely among women >35 years (adjusted risk ratios [aRR] = 1.33; 95% CI: 1.11-1.37; p = 0.027), with tertiary education (aRR = 1.23; 95% CI: 1.11-1.62; p = 0.004), currently using PrEP (aRR = 1.52 95% CI: 1.33-1.67; p<0.001) and prescribed DVR (aRR = 1.28, 95% CI: 1.07-1.48; p = 0.005). Disclosure occurred both voluntarily and involuntarily. DVR disclosure was driven by perceived interest among friends, removal assistance, partners feeling it or expulsions, while oral PrEP disclosure occurred when alarms or containers were noticed, or due to partners' familiarity. Both methods received supportive reactions (oral PrEP: 98.6%, DVR: 97.8%) with occasional reports of mistrust, stigma, removal requests, myths and efficacy concerns.<h4>Conclusions</h4>Our study contributes new findings on PrEP disclosure among women offered a choice of oral PrEP or DVR in real-world settings. While most disclosures elicited supportive reactions, negative reactions highlight the need for ongoing support for PrEP users and community education.",
+      "url": "https://doi.org/10.1002/jia2.70225",
+      "source": "MED",
+      "doi": "10.1002/jia2.70225",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2736,73 +2240,7 @@
       "topics": [
         "Long-acting PrEP"
       ]
-    },
-    {
-      "id": "MED:43103822",
-      "topic": "Long-acting PrEP",
-      "title": "Safety and Pharmacokinetics of the Long-Acting SARS-CoV-2 Antibody Combination AZD7442 in a Pediatric Population: Results From the TRUST Study.",
-      "authors": "Faust SN, Zhang H, Clegg L, Sadow S, Wei J, Dzutseva V, Kiazand A, Wickramarachchi D, Streicher K, Tang W, Cohen TS, Gibbs M.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "AZD7442 (tixagevimab-cilgavimab) has not previously been assessed in pediatric individuals. The open-label Phase I TRUST study (NCT05281601) evaluated single-dose AZD7442 in pediatric participants at high risk of severe COVID-19. Doses were assigned based on body weight to provide similar exposure to a 600-mg intramuscular adult dose, with planned participant weight bands encompassing 1.5 to < 5 kg, 5 to < 15 kg, 15 to < 40 kg, and ≥ 40 kg. Co-primary endpoints were safety and tolerability, and pharmacokinetics. Secondary endpoints included SARS-CoV-2 neutralizing antibodies (nAbs) and anti-drug antibodies (ADAs). Enrollment terminated early following the emergence of AZD7442-resistant SARS-CoV-2 variants. Of 100 participants planned for enrollment, 46 aged 1 to < 18 years received AZD7442 600 mg intramuscularly (n = 21), 300 mg intravenously (n = 19), 150 mg intramuscularly (n = 3), or 110 mg intravenously (n = 3). Adverse events occurred in 41 (89.1%) participants and were mild/moderate in 35 (76.1%) and severe in 6 (13.0%). There were no infusion-related or serious hypersensitivity reactions. Serum concentrations of AZD7442, tixagevimab, and cilgavimab were similar to observations in adults administered 600 mg intramuscularly and generally fell within 90% prediction intervals of an AZD7442 population pharmacokinetic model. nAbs remained elevated for ≥ 6 months. ADA incidence was low and similar regardless of administration route; treatment-emergent ADAs occurred in 2/41 (4.9%) evaluable participants who were SARS-CoV-2-negative at enrollment. AZD7442 safety and pharmacokinetics in pediatric individuals were generally consistent with expectations based on adult data. These results suggest that pharmacokinetics of SARS-CoV-2-neutralizing monoclonal antibodies in pediatric individuals can be predicted from population pharmacokinetic models of adult data, supporting the appropriateness of pharmacokinetics-based extrapolation in this scenario.",
-      "url": "https://doi.org/10.1111/cts.70791",
-      "source": "MED",
-      "doi": "10.1111/cts.70791",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43108989",
-      "topic": "Long-acting PrEP",
-      "title": "An Under-Recognised Burden: A Systematic Review of Lower Urinary Tract Symptoms and Quality of Life in Men Aged 18-40 Years.",
-      "authors": "Ingawale S, Nasir O, Anand S.",
-      "journal": "",
-      "date": "2026-11-29",
-      "abstract": "Lower urinary tract symptoms (LUTS) have been studied predominantly in older men, and the patient-reported burden of these symptoms in young men remains poorly characterized. Ovid Medical Literature Analysis and Retrieval System Online (MEDLINE), Excerpta Medica database (Embase), and Google Scholar were searched for studies published in English between January 2016 and October 2026 that reported symptom severity, bother, or quality of life in men aged 18-40 years with non-neurogenic LUTS. Studies were eligible only if all participants were aged 18-40 years, or if results were reported separately for an age subgroup that lay entirely within this range. Two reviewers independently screened titles and abstracts, and all decisions were verified by a supervisor. Risk of bias was appraised by two reviewers using the Joanna Briggs Institute (JBI) Critical Appraisal Checklist for analytical cross-sectional studies, and findings were synthesized narratively following the Synthesis Without Meta-analysis (SWiM) guideline. Of 141 records identified, 134 unique records were screened after removal of seven duplicates; 16 reports were assessed for eligibility (14 in full text), and eight cohorts reported in 11 publications were included. In a national community survey, 8,342 of 29,072 (28.7%) men aged 19-39 years had at least mild LUTS, predominantly mild in severity; in two Taiwanese online samples of men aged 20-40 years, 762 of 3,127 (24.4%) and 712 of 2,894 (24.6%) had moderate-to-severe LUTS (IPSS ≥8). In a multicentre clinic cohort of 448 Indian men aged 18-40 years, nocturia, reported by 399 (89.1%), and a sensation of incomplete emptying, reported by 343 (76.6%), were the most prevalent symptoms, and 80 (17.8%) men reported severe or many severe problems on the Patient Perception of Bladder Condition (PPBC). Health-related quality of life declined progressively with symptom severity (EuroQol 5-Dimension 3-Level questionnaire (EQ-5D-3L) index 0.988 without LUTS vs 0.840 with severe LUTS). Depressive and somatic symptoms, pain, defecatory disorders and smoking were each associated with greater symptom burden. Symptom duration before assessment was reported in one cohort (median seven months), and no study measured diagnostic delay. LUTS are common in men aged 18-40 years and are accompanied by a severity-dependent reduction in quality of life. The evidence, however, is limited to eight cross-sectional or retrospective cohorts, all with some concerns or high concern for risk of bias, and five from East Asia, and the associations with low mood, pain and bowel dysfunction cannot be interpreted as causal. Routine age-specific reporting and prospective cohort studies are required.",
-      "url": "https://doi.org/10.7759/cureus.120428",
-      "source": "MED",
-      "doi": "10.7759/cureus.120428",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43140432",
-      "topic": "Long-acting PrEP",
-      "title": "Dimethyl Fumarate-Loaded Polymeric Nanomicelles Embedded in Dissolving Microneedle Patches for Enhanced Transdermal Therapy of Rheumatoid Arthritis.",
-      "authors": "Elhabal SF, Morsy SAA, Hassan FE, Abd El Galil RM, Mohie PM, Sobhy Azer M, M Ewedah T, A Fouad M, Nour El-Din M, Abdelmoneim HA, ElSayed Abd ElFattah Mansy A, Elsaid Hamdan AM.",
-      "journal": "",
-      "date": "2026-11-28",
-      "abstract": "<h4>Background</h4>Rheumatoid arthritis (RA) is a chronic autoimmune inflammatory disease. Dimethyl fumarate (DMF) exhibits anti-inflammatory and immunomodulatory efficacy, but it has limited aqueous solubility and potential systemic side effects. This study developed a novel transdermal platform combining DMF-loaded polymeric nanomicelles with dissolving hyaluronic acid/polyvinylpyrrolidone microneedle patches (DMF-NMs/HA-MNs) to enhance anti-arthritic efficacy.<h4>Methods</h4>DMF-NMs were prepared by thin film hydration, optimized by I-optimal design, and formulated into HA/PVP dissolvable microneedles with a PVA backing layer. The in vivo efficacy was studied in CFA-induced arthritic rats divided into five groups (n=10/group), and the treated groups received an equivalent DMF dose of approximately 5 mg per application.<h4>Results</h4>Optimized nanomicelles (15 mg TPGS, 238 mg Soluplus<sup>®</sup>) showed an entrapment efficiency (88 ± 0.87%), the smallest particle size (77 ± 0.41 nm), low PDI (0.16 ± 0.02), and appropriate zeta potential (-16 ± 0.14 mV) with little particle size and drug retention alterations; the formulation lasted 6 months. Incorporating into HA/PVP microneedles provided homogeneous, mechanically robust, well-inserted arrays with high drug content. Compared with the free DMF suspension, DMF-NMs/HA/MNs exhibited controlled drug release and an increase in ex vivo permeability of 7.2-fold, reaching 3600 µg/cm<sup>2</sup> after 24 h. In vivo, the microneedle formulation produced the greatest reduction in paw swelling, improved radiological joint architecture, suppressed MMP-3, IL-1β, TNF-α, IL-6, and IFN-γ levels, and modulated the expression of GSK3β, MYD88, Bcl-2, and NLRP3 toward normal levels. Histopathology confirmed substantial restoration of articular cartilage integrity compared with untreated and free-DMF-treated RA.<h4>Conclusion</h4>DMF-NMs incorporated into the HA-microneedle system provide a minimally invasive therapeutic platform for prolonged release, local anti-inflammatory action, and improved permeation in treating RA.",
-      "url": "https://doi.org/10.2147/ijn.s637952",
-      "source": "MED",
-      "doi": "10.2147/ijn.s637952",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43106217",
-      "topic": "Long-acting PrEP",
-      "title": "\"I Wish It Were Easier\": Pediatrician Perspectives on HIV Pre-exposure Prophylaxis Implementation Among Adolescents.",
-      "authors": "Guss CE, Venturelli N, Korkodilos R, Mayer K, Krakower D, Katz-Wise SL.",
-      "journal": "",
-      "date": "2026-11-28",
-      "abstract": "<h4>Purpose</h4>HIV pre-exposure prophylaxis (PrEP) is infrequently prescribed in pediatrics, leading to underutilization among adolescents and young adults. Our objectives were to explore barriers and facilitators to PrEP discussions and prescribing among pediatric primary care providers (PCPs) and nurses and to identify their PrEP educational needs.<h4>Methods</h4>Pediatric PCPs and nurses were recruited from primary care clinics affiliated with Boston Children's Hospital from July 2025 to December 2025 for a one-time semi-structured qualitative interview and demographic survey; all interviews were recorded and transcribed. Using thematic analysis, team members independently applied codes to data and collaboratively developed themes.<h4>Results</h4>Eighteen physicians, five nurse practitioners, and five nurses were interviewed. One participant had not previously heard of PrEP, seven PCPs (30.4%) had never prescribed PrEP, and five (21.7%) had never discussed PrEP with patients. Analyses resulted in four themes with five subthemes (1) positive views of PrEP alongside limited knowledge and experience, subtheme: perceptions of long-acting PrEP as potentially helpful for adolescents; (2) identification of multilevel barriers to prescribing PrEP; subthemes: patient level barriers, provider-clinic level barriers, health care system level barriers, and unique challenges related to injectable PrEP; (3) need for strategies to integrate PrEP into existing systems, subtheme: team-based approaches for PrEP counseling and prescribing; and (4) preferences to receive interactive PrEP education.<h4>Discussion</h4>Pediatric PCPs and nurses expressed interest in learning more about PrEP, though notable barriers exist, particularly surrounding injectable formulations. Future educational efforts should focus on prescribing and monitoring. Interventions that address barriers may meaningfully improve PrEP implementation in pediatric primary care settings.",
-      "url": "https://doi.org/10.1016/j.jadohealth.2026.10.014",
-      "source": "MED",
-      "doi": "10.1016/j.jadohealth.2026.10.014",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
     }
   ],
-  "errors": [
-    "Long-acting PrEP: The read operation timed out"
-  ]
+  "errors": []
 }
