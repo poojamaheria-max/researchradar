@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:57:02.988274+00:00",
+  "updated": "2026-12-18T17:29:02.655787+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -1119,6 +1119,22 @@
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43201947",
+      "topic": "Long-acting PrEP",
+      "title": "Salmonella in Mexican retail ground beef: a pervasive food safety challenge driven by multidrug-resistant lineages.",
+      "authors": "Nidome-Campos MÁ, Rodríguez-Medina N, Zumaya-Estrada FA, Bustamante VH, Hernández-Pérez CF, Soberanis-Ramos O, Garza-Ramos U, Delgado-Suárez EJ, Sánchez-Zamorano LM.",
+      "journal": "",
+      "date": "2026-12-16",
+      "abstract": "A survey was conducted to determine the prevalence, population structure and antimicrobial resistance (AMR) dynamics of <i>Salmonella</i> spp. (<i>Salmonella</i>) from retail ground beef (<i>n</i>=395) in 32 cities across Mexico. Individual municipal data were aggregated into three geographic macro-regions (north, centre and south). The global prevalence of <i>Salmonella</i> was 30% (184 unique isolates collected) and displayed a regional gradient (<i>χ</i> <sup>2</sup>=9, <i>P</i>=0.0102). Central and southern cities exhibited higher odds of contamination (odds ratio ~2.0, prevalence=32.9 and 35.6%, respectively) than northern cities (prevalence=20%). The top ten serovars included epidemiologically relevant lineages (e.g. Newport, Infantis and Typhimurium), most of which exhibited intraregional clonal expansion and interregional genetic proximity. The most common AMR phenotypes (30-46%) affected older antibiotics (e.g. tetracycline, streptomycin and phenicols) and azithromycin (24%). Individual AMR and multidrug resistant (MDR) phenotypes displayed moderate to strong agreement with AMR genotypes (Cohen's <i>κ</i>=0.6-0.9) and were rather uniform across regions, except for the higher frequency of azithromycin resistance observed in the north relative to the centre (<i>P</i>=0.0442) and southern regions (<i>P</i>=0.0143). The AMR burden was concentrated in serovars Newport, Typhimurium and Senftenberg, which exhibited 5-17 times higher odds of MDR status than their Anatum counterparts. This study showed that ground beef <i>Salmonella</i> contamination is a pervasive food safety challenge across Mexico, underscoring significant deficiencies in <i>Salmonella</i> controls along the beef production continuum. Therefore, coordinated national actions are required to implement genomics-based tracking of priority lineages, identify transmission hotspots and reinforce control measures along the beef chain, particularly good manufacturing and sanitation practices during retail ground beef fabrication.",
+      "url": "https://doi.org/10.1099/acmi.0.001247.v4",
+      "source": "MED",
+      "doi": "10.1099/acmi.0.001247.v4",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -2242,5 +2258,7 @@
       ]
     }
   ],
-  "errors": []
+  "errors": [
+    "AI Embeddings: HTTP Error 503: "
+  ]
 }
