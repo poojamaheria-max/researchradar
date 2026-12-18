@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:45:42.440654+00:00",
+  "updated": "2026-12-18T03:51:31.307422+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -108,6 +108,22 @@
       "url": "https://doi.org/10.2337/dc27-s016",
       "source": "MED",
       "doi": "10.2337/dc27-s016",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43179404",
+      "topic": "AI Embeddings",
+      "title": "Protocols for Immunohistochemistry and Immunofluorescence Studies of Wound Healing in Porcine Cornea and Skin.",
+      "authors": "Sandoval-Castellanos AM, Ke Y, Zhu K, Recendez C, Yang HY, Gallegos A, Lin K, Soulika A, Rolandi M, Isseroff R, Wang XJ, Zhao M.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "The porcine model is a highly valued translational model for human cornea and skin wound healing. However, detailed cellular and spatial analysis of the healing process is often hampered by technical challenges, particularly in immunofluorescent and immunohistochemistry staining of formalin-fixed paraffin-embedded (FFPE) tissues. FFPE preservation is standard in clinical settings but typically poses difficulties due to harsh fixation and antigen masking. Here, we present a robust, optimized protocol for immunohistochemistry on FFPE porcine cornea sections and multiplex immunofluorescence on thick, FFPE porcine skin sections. These methods allow for the simultaneous identification and spatial analysis of key cellular players in wound healing, including inflammation and fibrosis markers (COX-2, FN1), macrophage subtypes (M1/M2), angiogenic blood vessels, and regenerating nerve fibers. This practical method in staining FFPE pig skin and cornea not only enhances preclinical wound healing research but also provides a direct methodological bridge for analyzing archived porcine samples and human clinical FFPE samples.",
+      "url": "https://doi.org/10.1007/978-1-0716-5614-3_5",
+      "source": "MED",
+      "doi": "10.1007/978-1-0716-5614-3_5",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1106,19 +1122,19 @@
       ]
     },
     {
-      "id": "PMC:PMC13873658",
-      "topic": "AI Embeddings",
-      "title": "Immune-inflammatory signaling and immunosuppressive programs in glioblastoma: integrated transcriptomic analysis and experimental evidence",
-      "authors": "Wu Y, Yang L, Wang Y, Zhang D, Wang H, Shi C, Meng W, Du W.",
+      "id": "MED:43201774",
+      "topic": "Long-acting PrEP",
+      "title": "Awareness, Attitudes, and Barriers to Long-Acting Injectable HIV Pre-Exposure Prophylaxis Among Adolescent Girls and Young Women in Sub-Saharan Africa: A Systematic Review.",
+      "authors": "Mukokoma P, Alochere BJ, Nkpordee L, Ngomi N, Adong B, Namwase B, Sankarapandian V, Charles K.",
       "journal": "",
-      "date": "2026-12-17",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13873658",
-      "source": "PMC",
-      "doi": "",
+      "date": "2026-12-16",
+      "abstract": "<h4>Background</h4>Adolescent girls and young women (AGYW) aged 15-24 years remain disproportionately affected by HIV in sub-Saharan Africa. Long-acting injectable pre-exposure prophylaxis (PrEP), including cabotegravir and lenacapavir, has the potential to overcome adherence challenges associated with daily oral PrEP. However, evidence regarding awareness, attitudes, and factors influencing its uptake among AGYW remains fragmented. This review synthesized the available evidence to inform HIV prevention policy and practice.<h4>Methods</h4>A systematic review was conducted following the PRISMA 2020 guidelines. Five electronic databases (PubMed, Scopus, Web of Science, Embase, and CINAHL) were searched for peer-reviewed studies published between 2015 and 2025. Studies involving AGYW (15-24 years) in sub-Saharan Africa that reported awareness, attitudes, facilitators, or barriers to long-acting injectable PrEP were included. Methodological quality was assessed using the Newcastle-Ottawa Scale, the Critical Appraisal Skills Programme checklist, and the Mixed Methods Appraisal Tool. Findings were synthesized narratively and interpreted using the Health Belief Model and the Theory of Planned Behavior.<h4>Results</h4>Forty-nine studies met the inclusion criteria. Awareness of long-acting injectable PrEP was generally low to moderate, with important knowledge gaps regarding eligibility, dosing, and safety. Attitudes were largely positive, reflecting perceived convenience, privacy, and reduced pill burden compared with daily oral PrEP. However, uptake was constrained by stigma, fear of side effects, misinformation, partner influence, low HIV risk perception, and limited availability of youth-friendly health services. Peer support, provider counseling, and integration of PrEP into sexual and reproductive health services consistently facilitated acceptance and uptake.<h4>Conclusion</h4>Long-acting injectable PrEP is highly acceptable among AGYW in sub-Saharan Africa and has considerable potential to strengthen HIV prevention. Improving awareness, reducing stigma, strengthening youth-friendly services, and addressing behavioral and structural barriers will be critical for achieving equitable access and maximizing the public health impact of emerging long-acting HIV prevention technologies.",
+      "url": "https://doi.org/10.1155/arat/7533824",
+      "source": "MED",
+      "doi": "10.1155/arat/7533824",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
@@ -2220,22 +2236,6 @@
       "url": "https://europepmc.org/article/PMC/PMC13828343",
       "source": "PMC",
       "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43126152",
-      "topic": "Long-acting PrEP",
-      "title": "Health and economic effects of geographically prioritised long-acting PrEP delivery in eastern and southern Africa: a modelling study.",
-      "authors": "Akullian A, Imai-Eaton JW, Sharma M, Subedar H, O'Brien M, Garnett GP.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "<h4>Background</h4>Long-acting pre-exposure prophylaxis (PrEP), including lenacapavir, has the potential to accelerate HIV incidence declines in eastern and southern Africa. Strategies are needed to maximise impact and achieve cost-effectiveness with available health budgets. We aimed to identify where broad geographical prioritisation of lenacapavir would be cost-effective and where additional risk prioritisation is required.<h4>Methods</h4>We conducted a mathematical modelling study and cost-effectiveness analysis from a health-system perspective, comparing geographically prioritised lenacapavir delivery with a no-lenacapavir counterfactual. We used district-level HIV incidence estimates (expressed as new infections per 1000 person-years) published by UNAIDS to assess scenarios prioritising lenacapavir delivery according to district, age, and sex across 837 districts in 11 countries in eastern and southern Africa with a high HIV burden. We assessed direct HIV acquisitions and disability-adjusted life-years (DALYs) averted, cost per DALY averted, and price thresholds for cost-effectiveness against a US$500-per-DALY-averted threshold, assuming $5000 discounted lifetime HIV treatment costs and 10 DALYs incurred per HIV acquisition. The time horizon was 1 year, with lifetime mapping of the costs and DALYs attributable to each acquisition averted. We conducted analyses by varying lenacapavir costs (commodities and delivery) per person per year (pppy; $125 vs $55), DALYs incurred per HIV acquisition, average lifetime HIV treatment costs, and the risk differentiation among individuals who take PrEP.<h4>Findings</h4>HIV incidence varied substantially across eastern and southern Africa, with 50% of new acquisitions in districts containing less than 20% of the HIV-negative population. Lenacapavir cost-effectiveness was modelled to vary accordingly. In high-incidence districts (ie, ≥5 acquisitions per 1000 person-years among individuals aged 15-49 years), mostly concentrated in Botswana, Eswatini, Lesotho, Mozambique, and South Africa, lenacapavir would be cost-effective at prices as high as $50 pppy, with thresholds increasing with higher incidence. In South Africa, at $55 pppy, lenacapavir would be cost-effective in all 52 districts when provided to female individuals aged 15-24 years whose incidence exceeded twice the district average. That strategy could avert 18% of new acquisitions in people aged 15-49 years at a PrEP coverage of 4% of the population at risk (also among those aged 15-49 years). The number of HIV acquisitions averted at a given amount of coverage was highly sensitive to the relative HIV incidence among those who take PrEP compared with the district average. Cost-effectiveness was sensitive to both uptake and total lenacapavir delivery cost assumptions.<h4>Interpretation</h4>HIV incidence and, consequently, the cost-effectiveness and number of HIV acquisitions averted by lenacapavir vary substantially across geographical settings. Simple incidence-based models can identify where universal provision would avert a large share of new HIV acquisitions and be cost-effective, particularly in high-incidence districts and age groups.<h4>Funding</h4>Gates Foundation.",
-      "url": "https://doi.org/10.1016/s2352-3018(26)00220-1",
-      "source": "MED",
-      "doi": "10.1016/s2352-3018(26)00220-1",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
