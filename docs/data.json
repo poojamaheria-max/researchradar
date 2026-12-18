@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:29:02.655787+00:00",
+  "updated": "2026-12-18T21:33:46.963424+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -642,6 +642,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13878703",
+      "topic": "AI Embeddings",
+      "title": "A Xylene-Free Workflow Combining Bead-Based Homogenization and Phase-Transfer Surfactant Processing for Quantitative Transporter Proteomics in FFPE Brain Tissue",
+      "authors": "Myöhänen O, Gynther M, Niitsu K, Hammid A, Rauramaa T, Terasaki T, Puris E.",
+      "journal": "",
+      "date": "2026-12-18",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13878703",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13879168",
       "topic": "AI Embeddings",
       "title": "Quantifying Macromolecular Transport and Retention Kinetics of Folate-Targeted Polymers in Breast Cancer: A Physics-Informed Differentiable Digital Twin Approach",
@@ -1098,22 +1114,6 @@
       "date": "2026-12-18",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13877411",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13877861",
-      "topic": "AI Embeddings",
-      "title": "Biologic Therapy in Psoriasis: A Comprehensive Review of Molecular Targets and Personalized Clinical Management",
-      "authors": "Shikari M, Gulati S, Dasari P, Kommana J, Vasava K, Padmavathy K.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877861",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -2240,25 +2240,7 @@
       "topics": [
         "Long-acting PrEP"
       ]
-    },
-    {
-      "id": "PMC:PMC13828334",
-      "topic": "Long-acting PrEP",
-      "title": "P-951. Racial and Ethnic Differences in Long Acting Cabotegravir for HIV-1 Pre-Exposure Prophylaxis Experience in a US Real-World Cross-Sectional Study: Results from the CAPTIVATE Study",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828334",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
     }
   ],
-  "errors": [
-    "AI Embeddings: HTTP Error 503: "
-  ]
+  "errors": []
 }
