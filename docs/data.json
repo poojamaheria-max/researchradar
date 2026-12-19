@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:27:44.882843+00:00",
+  "updated": "2026-12-19T16:29:45.388276+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -642,6 +642,54 @@
       ]
     },
     {
+      "id": "PMC:PMC13884339",
+      "topic": "AI Embeddings",
+      "title": "To What Extent Do Surgical Ward Nurses Know About and Feel Confident in Managing Patient-Controlled Analgesia (PCA) Devices?",
+      "authors": "Alyazidi A, Aljowder A, Alhabshan M, Alammar R, Saleh M, Almuaiqel A.",
+      "journal": "",
+      "date": "2026-12-19",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13884339",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13885025",
+      "topic": "AI Embeddings",
+      "title": "Learning and Transfer as a Developmental, Regulated Process: An Integrated Model in Faculty Development",
+      "authors": "Lesterhuis M, de Kleijn R, Hennus M.",
+      "journal": "",
+      "date": "2026-12-19",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13885025",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13884221",
+      "topic": "AI Embeddings",
+      "title": "Decoding Cancer through Exosomal Vibrational Fingerprints and AI: Recent Advances in Raman and Surface-Enhanced Raman Spectroscopy for Liquid Biopsy",
+      "authors": "Huda N, Javed M, Kiani M, Khan A, Jiang Z, Jin Y.",
+      "journal": "",
+      "date": "2026-12-19",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13884221",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13878703",
       "topic": "AI Embeddings",
       "title": "A Xylene-Free Workflow Combining Bead-Based Homogenization and Phase-Transfer Surfactant Processing for Quantitative Transporter Proteomics in FFPE Brain Tissue",
@@ -1074,51 +1122,51 @@
       ]
     },
     {
-      "id": "PMC:PMC13877419",
-      "topic": "AI Embeddings",
-      "title": "Coupling conditions and switch behavior in pancreatic β-cell network synchronization",
-      "authors": "Almutawa Z, Peercy B.",
+      "id": "MED:43212758",
+      "topic": "Long-acting PrEP",
+      "title": "Long-acting cabotegravir for PrEP in practice: feasibility and acceptability of the implementation process from healthcare providers in the PILLAR study.",
+      "authors": "Pilgrim N, Wade KL, Khan T, Liu A, Wohlfeiler M, Devaraj T, Schreibman T, Lacasse A, Whitehead M, Fugate T, Gaudion A, Moodley R, Merrill D, Li B, Ibbotson T, Badhoniya N, Nelson KL, Acquadro M, Gibbons E, Stassek L, Budnik P, Swygard H, Brown K, van Wyk J, Czarnogorski M.",
       "journal": "",
       "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877419",
-      "source": "PMC",
-      "doi": "",
+      "abstract": "Expanding access to HIV pre-exposure prophylaxis (PrEP) is central to the US Ending the HIV Epidemic initiative. Long-acting cabotegravir (CAB LA) is the first FDA-approved long-acting injectable PrEP. We present healthcare provider (HCP)-reported feasibility and acceptability of CAB LA implementation at Month 12 (M12; primary outcome) of the Phase 4 PILLAR trial (NCT05374525). Data were collected May 2022-April 2024. HCPs completed quantitative surveys at baseline and M12, including the Feasibility of Intervention Measure (FIM), Acceptability of Intervention Measure (AIM), and implementation experience questions. Quantitative data were analysed using descriptive statistics and between-arm statistical tests. Qualitative data from semi-structured interviews and implementation facilitation/monitoring calls at M12 were analysed using thematic and rapid analyses. Eighty-six HCPs from 17 clinics participated at baseline. Common roles included physicians (23.3%), mid-level providers (20.9%), and nurses (9.3%). At baseline and M12, HCPs found implementing and administering CAB LA to be highly feasible and acceptable (all FIM and AIM mean scores ≥4). At M12, 93.8% felt positive about implementing CAB LA, and concerns about implementation decreased while capacity to handle more patients receiving CAB LA improved (percent able to manage >25 patients per week at their clinic, baseline: 25.3%; M12: 72.8%). Qualitative findings identified task-shifting, flexible scheduling, appointment reminders, and patient tracking tools as key facilitators for CAB LA implementation. CAB LA delivery was highly feasible and acceptable to HCPs in PILLAR, who leveraged existing resources, adapted workflows, and leaned on clinical team collaboration to provide CAB LA for their patients. NCT05374525 (May 2022).",
+      "url": "https://doi.org/10.1080/25787489.2026.2749913",
+      "source": "MED",
+      "doi": "10.1080/25787489.2026.2749913",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
-      "id": "PMC:PMC13877411",
-      "topic": "AI Embeddings",
-      "title": "Nephroprotective effect of Tribulus terrestris decoction after moderate thoracolumbar spinal cord injury: renal morphometry and biochemical dynamics in a rat model with clinical correlates",
-      "authors": "Xuseynova G, Kuvatov Z, Tasheva F, Zokirov V, Teshaev S.",
+      "id": "MED:43211936",
+      "topic": "Long-acting PrEP",
+      "title": "Adherence to and Persistence of HIV Pre-Exposure Prophylaxis Among Active-Duty Service Members: A Retrospective Cohort Study, 2021-2025.",
+      "authors": "Gilbert EJ, Skellington CN, Miller LB, Dellen MJ, Haynes RC, Keltner CH, Mandia JJ.",
       "journal": "",
       "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877411",
-      "source": "PMC",
-      "doi": "",
+      "abstract": "Pre-exposure prophylaxis (PrEP) is approximately 99% effective in preventing sexually acquired human immunodeficiency virus (HIV) infection when taken consistently. This study evaluated adherence and persistence among active-duty service members (ADSMs) initiating oral PrEP within the United States Military Health System (MHS), which provides healthcare and pharmacy access with minimal direct patient cost. This retrospective cohort study used MHS administrative, enrollment, and pharmacy dispensing data to identify 6,290 ADSMs initiating oral PrEP between 2021 and 2025. PrEP formulations included emtricitabine/tenofovir alafenamide (TAF/FTC) and emtricitabine/tenofovir disoproxil fumarate (TDF/FTC). Adherence was assessed using proportion of days covered at 180 and 365 days. Discontinuation was defined as a medication coverage gap of ≥120 consecutive days. Data were analyzed in 2026. Overall, 79.1% of ADSMs initiated TDF/FTC and 20.9% initiated TAF/FTC. Median adherence was higher among TAF/FTC users at 180 days (77.2% vs 65.0%) and 365 days (58.6% vs 49.3%; both p < .001). Discontinuation occurred in 61.9% of TAF/FTC users and 69.4% of TDF/FTC users (p < .001); among those who discontinued, 47.4% and 42.1%, respectively, restarted PrEP (p = .008). In adjusted Cox regression, TAF/FTC initiation was associated with lower discontinuation hazard than TDF/FTC initiation (aHR, 0.88; 95% CI, 0.81-0.95). Despite healthcare and pharmacy access with minimal direct medication costs, oral PrEP adherence and persistence were suboptimal among ADSMs. Discontinuation was common, although many individuals subsequently restarted PrEP, suggesting episodic use among service members. Findings highlight the need to understand PrEP interruptions and evaluate strategies to improve continuity of HIV prevention, including long-acting PrEP.",
+      "url": "https://doi.org/10.1016/j.amepre.2026.108661",
+      "source": "MED",
+      "doi": "10.1016/j.amepre.2026.108661",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
-      "id": "PMC:PMC13877861",
-      "topic": "AI Embeddings",
-      "title": "Biologic Therapy in Psoriasis: A Comprehensive Review of Molecular Targets and Personalized Clinical Management",
-      "authors": "Shikari M, Gulati S, Dasari P, Kommana J, Vasava K, Padmavathy K.",
+      "id": "MED:43203292",
+      "topic": "Long-acting PrEP",
+      "title": "Designing Male-Tailored HIV Prevention Services for Men Who Use Alcohol in Rural South Africa: Protocol for a Discrete Choice Experiment.",
+      "authors": "Castle AC, Shenoi SV, Chikovore J, Psaros C, Hoeppner SS, Shahmanesh M, Siedner MJ, Irie WC.",
       "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877861",
-      "source": "PMC",
-      "doi": "",
+      "date": "2026-12-17",
+      "abstract": "<h4>Background</h4>Men in South Africa, particularly those who consume alcohol, remain underrepresented in HIV prevention programs despite the widespread availability of free pre-exposure prophylaxis (PrEP). Community-based PrEP delivery in alcohol-serving venues (shebeens) is feasible, yet uptake remains modest. HIV prevention services that better reflect men's preferences are needed.<h4>Objective</h4>This study aims to quantify men's preferences for modifiable features of community-based HIV prevention services and use these findings to inform the design of a tailored mobile clinic intervention for men who use alcohol in rural KwaZulu-Natal, South Africa.<h4>Methods</h4>We describe a discrete choice experiment (DCE) embedded within a sequential mixed methods research study to inform the design of a tailored HIV prevention mobile clinic intervention for men who use alcohol in rural KwaZulu-Natal, South Africa. Adult men (aged ≥18 years) who attended shebeens in uMkhanyakude district and reported living without HIV were recruited by convenience sampling (target enrollment: N=250). Attributes included service location relative to shebeens, education modality, mobile clinic labeling, framing of primary health priorities, and HIV prevention methods offered. Attributes and levels were informed by prior formative qualitative interviews with 40 men attending shebeens, a focus group with shebeen owners, and iterative refinement. Each participant completed 10 pairwise choice tasks on a tablet, using an instrument translated into isiZulu. Preferences were estimated using hierarchical Bayesian models to generate part-worth utilities and relative importance scores. Individual-level utilities were used to explore preference heterogeneity by age, alcohol use patterns, and prior HIV prevention experience.<h4>Results</h4>The DCE study was funded as part of a larger program in January 2025. Ethics approval was obtained from the University of KwaZulu-Natal Biomedical Research Ethics Committee (BREC/00007662/2024) on January 23, 2026, and the Mass General Brigham Institutional Review Board (2024P002594) on January 26, 2026. Data collection was conducted from February 18, 2026, to June 4, 2026, with all 250 enrolled men completing the choice tasks. Analysis began in September 2026, and findings are expected to be submitted for publication in December 2026.<h4>Conclusions</h4>This protocol describes the use of a DCE to inform the optimal design of community-based HIV prevention services for men at high risk for HIV, focusing on a mobile clinic operating in and around shebeens. Findings will guide subsequent intervention development and evaluation in alignment with national priorities for differentiated service delivery in South Africa.",
+      "url": "https://doi.org/10.2196/110864",
+      "source": "MED",
+      "doi": "10.2196/110864",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
@@ -2186,54 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13828524",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828512",
-      "topic": "Long-acting PrEP",
-      "title": "P-955. Evaluating the National- and State-Level Economic and Public Health Effect of Introduction of a Twice-Yearly Injectable PrEP Coupled With Minimal Overall PrEP Expansion in the General US Population and MSM",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828512",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828485",
-      "topic": "Long-acting PrEP",
-      "title": "P-953. A Nationwide Survey of Long-acting Injectable PrEP Implementation in Sexual Health Clinics",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828485",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828285",
-      "topic": "Long-acting PrEP",
-      "title": "P-973. Human Immunodeficiency Virus (HIV) Testing and Evidence of HIV among Real-World Long-Acting Pre-Exposure Prophylaxis (PrEP) Users in a United States Claims Database: Updated Results from the PrEPFACTS Study",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828285",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
