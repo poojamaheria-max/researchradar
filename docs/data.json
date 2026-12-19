@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:46:56.556556+00:00",
+  "updated": "2026-12-19T11:27:44.882843+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -850,22 +850,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13881398",
-      "topic": "AI Embeddings",
-      "title": "Clinical Translation of Automated MRI Segmentation and Deep Learning With Small Datasets in Meningioma",
-      "authors": "Zhu F, Ma H, Ma H, Tang S, Zhang X, Guo H.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13881398",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13878603",
       "topic": "AI Embeddings",
       "title": "Artificial Intelligence for Predicting Leakage and Dispersion Consequences in Petrochemical Scenarios: A Review",
@@ -1114,6 +1098,22 @@
       "date": "2026-12-18",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13877411",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13877861",
+      "topic": "AI Embeddings",
+      "title": "Biologic Therapy in Psoriasis: A Comprehensive Review of Molecular Targets and Personalized Clinical Management",
+      "authors": "Shikari M, Gulati S, Dasari P, Kommana J, Vasava K, Padmavathy K.",
+      "journal": "",
+      "date": "2026-12-18",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13877861",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
