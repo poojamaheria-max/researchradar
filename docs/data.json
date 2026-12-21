@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:52:24.117838+00:00",
+  "updated": "2026-12-21T14:10:20.127661+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -626,6 +626,38 @@
       ]
     },
     {
+      "id": "PMC:PMC13888420",
+      "topic": "AI Embeddings",
+      "title": "When Food Becomes Medicine: Building a Health System Response to Food Insecurity in Durham, North Carolina",
+      "authors": "",
+      "journal": "",
+      "date": "2026-12-21",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13888420",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13888410",
+      "topic": "AI Embeddings",
+      "title": "Rooted in Community: An Extension-Based Approach to Diabetes Equity in North Carolina",
+      "authors": "",
+      "journal": "",
+      "date": "2026-12-21",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13888410",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13880159",
       "topic": "AI Embeddings",
       "title": "Abstracts from the 22nd Annual Meeting of The British Association for Gynaecological Pathologists (BAGP) held in London, UK. June 4-5, 2026",
@@ -636,6 +668,38 @@
       "url": "https://europepmc.org/article/PMC/PMC13880159",
       "source": "PMC",
       "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1398481",
+      "topic": "AI Embeddings",
+      "title": "Privacy-Preserving and Resource-Efficient Conversational AI: A Review of Sparse Sequence Modeling, Imbalanced Data Generation, and Noisy Turn-Taking",
+      "authors": "Singh A.",
+      "journal": "",
+      "date": "2026-12-20",
+      "abstract": "<title>Abstract</title>  <p>An efficient conversational system must decide when to speak before the next utterance begins. This critical narrative review examines how sparse recurrent networks allocate computation, how conditional generators represent infrequent dialogue events, and how visual cues support turn-taking forecasts under acoustic interference. Across these three research strands, three distinctions govern practical system design. First, reducing recurrent state updates does not automatically reduce wall-clock latency once frame ranking and indexing overhead are included. Second, generating additional synthetic examples cannot verify that a sparsely observed conversational event is represented faithfully. Third, a differential privacy bound proved for an embedding generator does not automatically protect a multi-turn conversation or the upstream encoder. An original empirical case study tests these distinctions on 5.3544 hours of naturalistic dialogue from Meta Seamless Interaction. At 0 dB signal-to-noise ratio, selecting 28 of 80 history frames with a reliability-aware model yielded a mean average precision of 0.04378 across overlap onset and short listener speech, compared with 0.04399 for a dense bidirectional baseline. Any advantage over simple periodic or energy-based selection remained uncertain, and the dense recurrent model executed faster. A separate development study found negligible utility gains from differentially private conditional synthesis compared with standard class weighting. Because the review corpus is purposive and relies on voice-activity proxies, these findings remain exploratory.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-12110646/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-12110646/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43217736",
+      "topic": "AI Embeddings",
+      "title": "MCFF-DDIE: a multi-channel feature fusion model for predicting drug-drug interaction events.",
+      "authors": "Yang X, Zou C, Chen S, Zhong Z, Wei X.",
+      "journal": "",
+      "date": "2026-12-20",
+      "abstract": "Our multi-channel feature fusion model for predicting drug-drug interaction events (MCFF-DDIE) integrates TrimNet embeddings with biomedical knowledge graph features. With matched Morgan fingerprints and no auxiliary inputs, it improved multilabel average precision (AP) and area under the receiver operating characteristic curve over a parameter-matched multilayer perceptron and an adapted multimodal deep learning model (DDIMDL). Differences from adapted multi-source drug fusion with self-attention (MDF-SA-DDI) were nonsignificant. Target-filtered auxiliary events improved AP given other known events for the same pair. Under scaffold separation, structure-only models outperformed MCFF-DDIE on AP.",
+      "url": "https://doi.org/10.1080/10255842.2026.2778702",
+      "source": "MED",
+      "doi": "10.1080/10255842.2026.2778702",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -684,6 +748,38 @@
       "url": "https://europepmc.org/article/PMC/PMC13884221",
       "source": "PMC",
       "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43216926",
+      "topic": "AI Embeddings",
+      "title": "Evaluating the effectiveness and cost-effectiveness of the school-based Solution-focused Intervention for Mental Health (SIM) among upper-secondary school students: protocol for a cluster-randomised controlled trial (SIMRCT1).",
+      "authors": "Söderqvist F, Philipson A, Franklin C.",
+      "journal": "",
+      "date": "2026-12-19",
+      "abstract": "<h4>Background</h4>Mental health and well-being among adolescents constitute major public health concerns, placing increasing demands on educational institutions to implement effective, universal interventions. While many school-based programmes focus on reducing mental health symptoms, fewer explicitly aim to promote mental well-being, particularly among upper-secondary school students. Evidence for scalable, feasible, and effective universal well-being interventions implemented under routine school conditions remains limited. The Solution-focused Intervention for Mental Health (SIM) is a classroom-based group intervention grounded in positive psychology and solution-focused coaching principles, developed for delivery by school staff to promote mental well-being among adolescents.<h4>Methods</h4>This protocol describes a two-arm, parallel-group, cluster-randomised controlled trial to be conducted in Swedish upper secondary schools. In total, 28 intact classes across six schools (approximately 800 students) are randomised (1:1) to either the SIM intervention or a control condition consisting of a lecture on mental well-being plus usual school provision. SIM comprises nine structured group sessions delivered over approximately 9-11 weeks. Data are collected at four time points: baseline, post-intervention, and two follow-up assessments. The primary outcome is student-reported mental well-being. Secondary outcomes include mental health problems, health-related quality of life, and cost-effectiveness. Intervention implementation is monitored using coach self-assessments, expert observations, and repeated student-reported working alliance ratings. Primary analyses follow the intention-to-treat principle and use mixed-effects models to account for clustering and repeated measurements.<h4>Discussion</h4>This trial will provide rigorous evidence on the effectiveness and cost-effectiveness of a scalable, school-based intervention explicitly designed to promote mental well-being among upper-secondary school students. By combining a pragmatic cluster-randomised design with systematic monitoring of implementation and fidelity, the study aims to inform both effectiveness and real-world applicability of universal mental well-being interventions in school settings.<h4>Trial registration</h4>Prospectively registered at ClinicalTrials.gov (NCT07111676) on August 8 2025.",
+      "url": "https://doi.org/10.1186/s12889-026-30834-7",
+      "source": "MED",
+      "doi": "10.1186/s12889-026-30834-7",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43213270",
+      "topic": "AI Embeddings",
+      "title": "Establishment and molecular characterization of a dedifferentiated liposarcoma cell line MA-892T.",
+      "authors": "Rana-Seyfert D, Hettler M, Fabarius A, de la Torre C, Deiters S, Brochhausen C, Reissfelder C, Jakob J, Breitkopf-Heinlein K.",
+      "journal": "",
+      "date": "2026-12-19",
+      "abstract": "Dedifferentiated liposarcoma (DDLPS) is mostly an intermediate- to high-grade neoplasm characterized by MDM2 and CDK4 co-amplification. DDLPS exhibits high local recurrence rates and shows resistance to conventional chemotherapy, causing the urgent need for novel therapeutic strategies. Furthermore, given the rarity and heterogeneity of DDLPS, there is a high demand for patient-derived cellular models for use in preclinical research. Thus, we aimed to establish and molecularly characterize a new, patient-derived, DDLPS cell line, which can serve as a new in vitro model. The new cell line (named MA-892T) was derived from a gluteal surgical specimen with histologically confirmed DDLPS. It was characterized by morphological assessment, doubling time analyses, karyotyping, STR profiling and single nucleotide polymorphism analyses. The cell line exhibits a spindle-shaped morphology in 2D and readily formed 3D spheroids within 8 h. MA-892T cells were largely insensitive to the conventional chemotherapeutic doxorubicin. Transcriptomic analyses confirmed that MA-892T cells retain the MDM2 and CDK4 co-amplification (also documented by qPCR, western blot and SNP analyses) along with HMGA2 and CPM genes, which are also present in the 12q13-15 region. Ultimately, this aligned well with the expression levels of these genes within the parental tumour tissue itself. In line with this, the 3D spheroid cultures showed a similar tissue morphology compared to the original tumour. Overall, MA-892T is a newly established patient-derived DDLS cell line, which can serve as a reliable new in vitro model to study the pathobiology of DDLPS and to be used in drug screening approaches.",
+      "url": "https://doi.org/10.1002/1878-0261.70369",
+      "source": "MED",
+      "doi": "10.1002/1878-0261.70369",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1018,102 +1114,6 @@
       "date": "2026-12-18",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13877438",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13877341",
-      "topic": "AI Embeddings",
-      "title": "Navigating the double-edged sword of generative AI: techno-efficacy, techno-stress, and cognitive crafting in university teachers’ professional development",
-      "authors": "Xie W, Zhao Q.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877341",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13877947",
-      "topic": "AI Embeddings",
-      "title": "DeepCDS: Ab Initio Coding Sequence Prediction in Prokaryotic Metagenomic Short Reads",
-      "authors": "Nielsen L, Nielsen H, Winther O.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877947",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13877344",
-      "topic": "AI Embeddings",
-      "title": "PD-1 inhibitors aggravate atherosclerosis through activating TLR4 signaling to trigger neutrophil extracellular trap release",
-      "authors": "Huang W, Li J, Gao M, Wu L, Zhang Y.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877344",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878571",
-      "topic": "AI Embeddings",
-      "title": "A collaborative multi-LLM framework with self-reflection iterative prompting for automated essay scoring",
-      "authors": "Johnsi R, Kumar G.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878571",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13877832",
-      "topic": "AI Embeddings",
-      "title": "Remodeling fibroblast–myeloid associations in Crohn’s disease fistula tissue: a multimodal reanalysis",
-      "authors": "Wang C, Hu B, Liu F, Ye Y.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877832",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878689",
-      "topic": "AI Embeddings",
-      "title": "Coupling NO Activation with CO–Driven Site Regeneration: Oxygen-Tolerant CO-SCR over Ru–Pt/Al2O3 Catalysts",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878689",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -1660,6 +1660,22 @@
       "url": "https://doi.org/10.1016/s2352-3018(26)00237-7",
       "source": "MED",
       "doi": "10.1016/s2352-3018(26)00237-7",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43207304",
+      "topic": "Long-acting PrEP",
+      "title": "Navigating Transgender Women to HIV Prevention: The Manas Por Manas Randomized Trial in Brazil.",
+      "authors": "Lippman SA, Gomez JL, Mocello AR, Saggese G, Leslie HH, Bassichetto KC, Neilands TB, Veras MASM, Sevelius J.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "<h4>Introduction</h4>Globally, transgender (\"trans\") women experience high HIV incidence due to social and economic marginalization and intersectional stigma, the confluence of social systems of oppression that reinforce social inequalities and stigmas. HIV testing and pre-exposure prophylaxis (PrEP) uptake among trans women are often significantly lower than other groups. We developed Manas por Manas, a gender-affirming group empowerment and peer navigation intervention to address intersectional stigma and improve HIV prevention engagement among trans women in Brazil.<h4>Methods</h4>We assessed intervention efficacy among 392 participants not living with HIV who were randomly assigned to either intervention (198) or the wait-list control (194) in São Paulo, Brazil, between November 2020 and June 2022. Primary outcomes include HIV testing (clinic-based and self-testing) and PrEP initiation; both measured over 12 months at 3-month intervals through July 2023. We utilized generalized estimating equations to assess intervention impact using intention-to-treat (ITT) analysis and estimate per-protocol (PP) effects. We explored impacts by sub-groups among those reporting sex work, unstable housing and social support. We conducted sensitivity analyses using targeted maximum likelihood estimation.<h4>Results</h4>ITT analyses revealed no increases in HIV testing among intervention participants compared to wait-list control (adjusted odds ratio [AOR] 0.91; 95%CI: 0.69-1.19). PrEP initiation was higher among intervention participants, though not statistically significant (AOR 1.61; 95%CI: 0.92-2.81, p = 0.096). PP results indicated that HIV testing was significantly higher among those who participated compared to those who did not (AOR 1.44; 95%CI: 1.04-1.98); PP results for PrEP initiation showed no impact. Sub-group analyses demonstrated that participants reporting sex work had higher odds of PrEP initiation in the intervention arm as compared to control (AOR 2.26; 95%CI: 0.95-5.37). Sensitivity analyses supported the main findings for both outcomes.<h4>Conclusions</h4>Intervention effects were modest; however, findings indicate that gender-affirming peer navigation can support HIV prevention among the most structurally vulnerable trans women. Intervention delivery was disrupted by the COVID-19 pandemic, likely attenuating impacts by limiting in-person engagement and access to HIV self-testing kits. Tailoring interventions to address structural vulnerabilities may optimize benefits for this population.<h4>Trial registration</h4>NCT03081559; Clinicaltrials.gov.",
+      "url": "https://doi.org/10.1002/jia2.70232",
+      "source": "MED",
+      "doi": "10.1002/jia2.70232",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2218,22 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13828178",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828524",
-      "topic": "Long-acting PrEP",
-      "title": "P-946. Real-World Evaluation of Patient Utilization and Satisfaction with Lenacapavir Injections for HIV Pre-Exposure Prophylaxis",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828524",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
