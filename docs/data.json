@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:27:21.308205+00:00",
+  "updated": "2026-12-22T22:43:08.230922+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -60,6 +60,38 @@
       "url": "https://doi.org/10.1111/tct.70584",
       "source": "MED",
       "doi": "10.1111/tct.70584",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43222744",
+      "topic": "AI Embeddings",
+      "title": "Abstracts from the 22nd Annual Meeting of The British Association for Gynaecological Pathologists (BAGP) held in London, UK. June 4-5, 2026.",
+      "authors": "",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://doi.org/10.1097/pgp.0000000000001230",
+      "source": "MED",
+      "doi": "10.1097/pgp.0000000000001230",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43219214",
+      "topic": "AI Embeddings",
+      "title": "Fast 3D scintillation dosimetry using single view deep learning reconstruction.",
+      "authors": "Horik A, Drouin N, Thibault S, Archambault L.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>With the growing complexity of external beam radiation therapy (RT), the need for comprehensive three-dimensional (3D) quality assurance (QA) has become increasingly evident. Although clinical QA relies on one- and two-dimensional dose measurements, it has been demonstrated that explicit 3D dose measurements with high spatial and temporal resolution are necessary for the satisfactory verification of RT treatments.<h4>Purpose</h4>To develop a novel scintillation-based real-time 3D dosimeter for the QA of linear accelerators used in external beam RT.<h4>Methods</h4>The experimental setup used a 1000  cm3 cubic polyvinyltoluene-based scintillator, two planar mirrors positioned to capture three orthogonal views of the scintillator in a single image, and a CCD camera. To retrieve the 3D dose distributions absorbed within the scintillator, a deep learning model leveraging the advantages of transformers and convolutional neural networks (CNNs) was trained to reconstruct the 3D light distribution from a single image. Training of the model was performed in a supervised manner and included two phases: pretraining and fine-tuning. In the pretraining phase, 35,000 sets of synthetic orthogonal projections (70%/15%/15% split: training, validation, and testing, respectively) were generated through ray tracing techniques implemented in Python, whereas 249 experimental projections (70%/18%/12% split) were used for fine-tuning. Ground truth dose distributions obtained from an empirical depth-dose equation convolved with a Gaussian kernel and from treatment planning system (TPS) calculations were employed for pretraining and fine-tuning, respectively. Evaluations were performed on 30 test experimental distributions, for which beam profiles (BPs) and percentage depth dose (PDD) curves were compared to TPS calculations and film measurements. 3D evaluation metrics, namely the structural similarity index measure (SSIM), the root mean square error (RMSE), and the Pearson correlation coefficient, as well as 3D gamma analysis, were used to assess the reconstruction quality.<h4>Results</h4>The proposed deep learning model accurately reconstructed 3D dose distributions from single images, showing strong agreement with TPS calculations. On 30 test treatment plans, it achieved a mean gamma pass rate (GPR) of 91.7% (3%/3 mm criterion and 10% dose threshold), increasing to 96.5% when excluding two outliers. Mean SSIM, RMSE, and Pearson correlation values of 0.90, 0.065, and 0.969 were obtained, respectively. PDD and BP comparisons confirmed accurate depth-dose deposition and field shape reproduction, with RMSE values between 0.7% and 9.3%. The prototype achieved a spatial resolution of 1×1×1   mm3 and a temporal resolution of 4 s, with a model inference time of 15.5±0.9  ms. Ablation experiments showed that pretraining, as well as the inclusion of all three orthogonal views, positional encoding, and the CNN patch embedding, were essential, as omitting these components reduced all metric values.<h4>Conclusions</h4>The scintillation-based prototype proposed in this work successfully reconstructed the 3D dose distribution absorbed within the volume. By combining the imaging of a volumetric plastic scintillator with a transformer-CNN deep learning reconstruction network, this work introduces a fully linac-independent, fast, water-equivalent, and scalable 3D dosimetry system suitable for QA applications in external beam RT.",
+      "url": "https://doi.org/10.1002/mp.70804",
+      "source": "MED",
+      "doi": "10.1002/mp.70804",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -610,6 +642,38 @@
       ]
     },
     {
+      "id": "MED:42274101",
+      "topic": "AI Embeddings",
+      "title": "Learning From Successful Hospital Discharge: A Realist Evaluation in a Dutch Hospital to Gain Insight Into Its Underlying Working Mechanisms.",
+      "authors": "Steenbergen M, Vervoort SC, de Groot E, Vermond D, de Vries B, Ten Berg M, Schoonhoven L, Zwart DL.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Objective</h4>To understand the underlying working mechanisms and the influencing context of successful discharge.<h4>Methods</h4>We conducted a realist evaluation using observations, individual interviews, and focus group interviews with both patients and different types of health care professionals involved in the discharge process on a ward where discharge was perceived to be successful. Using framework analysis, we developed an initial program theory to capture the working mechanisms that contribute to a successful hospital discharge.<h4>Results</h4>We found 3 underlying working mechanisms that were triggered and influenced by context, contributing to successful hospital discharges in daily practice: to anticipate, to connect, and to simplify.<h4>Conclusions</h4>We illustrate how successful discharge is achieved through the underlying working mechanisms-to anticipate, to connect, and to simplify-that are triggered by the context encountered. Our findings show that to ensure successful discharges, policies and protocols for health care professionals should be flexible and adaptable to daily variations in context.",
+      "url": "https://doi.org/10.1097/pts.0000000000001539",
+      "source": "MED",
+      "doi": "10.1097/pts.0000000000001539",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:42274082",
+      "topic": "AI Embeddings",
+      "title": "Assessing Organizational Readiness for Just Culture in Health Care.",
+      "authors": "Mira JJ, Mira JJ, Gil-Hernández E, Pérez-Esteve C, Moreno Campoy EE, Trillo-López P, Corpas-Nogales E, Navarro C, Macias-Maroto M, Pérez-Pérez P, Jiménez-Estrada MDC, Lorenzo S, Cobos-Vargas Á, de Castro MTGV, Ribera JM, Lozano-Gago P, San José-Saras D, Aranaz-Andrés JM, Carrillo I.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>A Just Culture promotes fairness, accountability, and psychological safety in response to adverse events. Despite growing interest in its implementation, Spanish-speaking health care systems lack validated tools to assess organizational readiness.<h4>Objective</h4>To develop and validate a Spanish-language instrument [Organizational Readiness for Just Accountability Scale (ORJA-S)] to assess health care professionals' attitudes that reflect organizational readiness to adopt Just Culture principles.<h4>Methods</h4>A cross-sectional study was conducted among 603 health care professionals from various care settings. The ORJA-S scale was developed through expert input, cognitive interviews, and pilot testing. Content validity, structural validity (via EFA and CFA), internal consistency (Cronbach α, McDonald ω), reliability (split-half), construct validity, criterion validity, interpretability, and feasibility were evaluated according to the COSMIN guidelines.<h4>Results</h4>The final 16-item ORJA-S demonstrated a unidimensional structure (CFA: CFI=0.95, TLI=0.94, RMSEA=0.05, SRMR=0.04) and adequate internal consistency (α=0.93, ω=0.93). Criterion validity was supported by significant correlations with fear of punishment, reluctance to report, and unsafe risk-taking. Significant score differences were found by professional profile. Interpretability analysis indicated a left-skewed distribution, reflecting overall positive attitudes. Feasibility was confirmed via high response rates and favorable feedback.<h4>Conclusions</h4>The ORJA-S is a psychometrically sound, feasible, and culturally appropriate tool for assessing organizational readiness for Just Culture in Spanish-speaking health care settings.",
+      "url": "https://doi.org/10.1097/pts.0000000000001532",
+      "source": "MED",
+      "doi": "10.1097/pts.0000000000001532",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:40971394",
       "topic": "AI Embeddings",
       "title": "Considering PH WINS Findings Within the Context of the Overall US Labor Market.",
@@ -626,6 +690,422 @@
       ]
     },
     {
+      "id": "PMC:PMC13890116",
+      "topic": "AI Embeddings",
+      "title": "Identification of TXNDC16 Expression Pattern in Small Cell Lung Cancer",
+      "authors": "Dmitrieva A, Yang Q, Lesch R, Liguori R, Ruff A, Gewalt T, Odenthal M, Reinhardt H, Driessen M, Meder L.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890116",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890141",
+      "topic": "AI Embeddings",
+      "title": "Immune Checkpoint Blockade in Soft Tissue Sarcoma: Treatment Efficacy and Biomarker Exploration",
+      "authors": "Kokkali S, Sarantis P, Tsakirakis N, Anastasiou I, Keratsa P, Arnogiannaki N, Kyriazoglou A, Vourlakou C, Simopoulou S, Karamouzis M, Tsitsilonis O, Theocharis S.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890141",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890467",
+      "topic": "AI Embeddings",
+      "title": "Self-cleaning hollow fiber membranes via NIPS-coupled in-line electron beam immobilization of protease and lipase for filtration of protein- and lipid-rich feed streams",
+      "authors": "Leopold K, Schmidt M, Breite D, Enke D, Schulze A.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890467",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890077",
+      "topic": "AI Embeddings",
+      "title": "Truecell reproduces R Seurat’s single-cell analysis outputs natively in the Python ecosystem",
+      "authors": "Ismail N, Amarasoma S, Galeas-Pena M, Glover S.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890077",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890258",
+      "topic": "AI Embeddings",
+      "title": "Spatial Transcriptomic Profiling Identifies Epithelial Heterogeneity and a Potential Lineage-Associated Marker in Breast Mucinous Cystadenocarcinoma",
+      "authors": "Kang Y, Hsiao T, Chen Y, Chiang I, Lee L, Phan N, Chen W, Tan P, Chang K, Chen W, Chen C.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890258",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890957",
+      "topic": "AI Embeddings",
+      "title": "From biomass to activated carbon and functional biochar: a state-of-the-art review of carbonization, activation, and functionalization techniques and emerging applications",
+      "authors": "Talwar P, Sahil S, Singh T, Schloderer C, Tejocote-López H, Dsouza G, Nanda S.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890957",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890600",
+      "topic": "AI Embeddings",
+      "title": "Substrate-independent single-molecule nanopipette profiling of active acetylcholinesterase via an aptamer-constrained DNA tetrahedron",
+      "authors": "Li S, Zhang Y, Liu H, Yang X, Zhang Y, Chen J, Wang D, Shao Y.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890600",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890597",
+      "topic": "AI Embeddings",
+      "title": "Surface passivation mediated aggregation engineering in carbon dots: a facile approach for phosphor converted blue LEDs",
+      "authors": "Gopal R, P. B. A, K. K. S, T. A, Ameen M, Kizhakayil R.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890597",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890408",
+      "topic": "AI Embeddings",
+      "title": "Group-empowerment for people with type 2 diabetes in primary care: a South African policy brief with implications for low- and middle-income countries",
+      "authors": "Mash R, Schouw D.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890408",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890328",
+      "topic": "AI Embeddings",
+      "title": "Comprehensive phytochemical profiling and in vitro biological activity evaluation of Moltkiopsis ciliata leaves",
+      "authors": "Maodaa S, Alawwad S, Murshed M, Wang Z, Ammary A, Al Jawdah H, Alfassam H, Alatawi A.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890328",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13893357",
+      "topic": "AI Embeddings",
+      "title": "Neural representations supporting reuse of abstract structural knowledge in humans",
+      "authors": "Luettgau L, Chen N, Erdmann T, Veselic S, Kurth-Nelson Z, Moran R, Dolan R.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13893357",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13891690",
+      "topic": "AI Embeddings",
+      "title": "Adult initialization and region-specific quality assessment for pediatric high-grade glioma segmentation with nnU-Net",
+      "authors": "Wang C, Chen J, Wu X, Wu Z, Huang Z, Feng Z, Wang Y.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13891690",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13889773",
+      "topic": "AI Embeddings",
+      "title": "Aesthetic and weight class pressures in sport and appraisal pathways to disordered eating",
+      "authors": "Yang K, Zhang N, Liang Z, Gorbachev S, Cui H.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13889773",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13889757",
+      "topic": "AI Embeddings",
+      "title": "Machine learning-assisted identification of single-nucleotide polymorphisms for source attribution of Salmonella enterica in the United States",
+      "authors": "Zhang W, Wong C, Mei A, Zhang R, Zhang A, Salazar J, Jiang H.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13889757",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13889853",
+      "topic": "AI Embeddings",
+      "title": "The implementation of England’s Population Health Agreement for inclisiran: barriers and prescribing patterns",
+      "authors": "Civitelli D, Satish K, Chavez-Montoya D, Kanavos P.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13889853",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13889759",
+      "topic": "AI Embeddings",
+      "title": "A candidate KIF26B-marked ECM-remodeling CAF state is associated with T-cell remodeling in residual luminal-B/HER2-negative breast cancer after NAC",
+      "authors": "Liu B, Xu T, Wang M, Lv Y, Kang J, Wang D, Liao W, Wu T.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13889759",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13892995",
+      "topic": "AI Embeddings",
+      "title": "NephroTox: an interpretable deep learning framework and online platform for predicting drug-induced nephrotoxicity",
+      "authors": "Zhang R, Hu S, Zhao M, Wen H, Lin Z, Li B, Zhou X.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13892995",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13892989",
+      "topic": "AI Embeddings",
+      "title": "Magnetomechanical forces from magnetic nanoparticles: mechanisms, control, and biomedical utility",
+      "authors": "Qin C, Shen Y, Wu T, Hua J, Bai R.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13892989",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13889769",
+      "topic": "AI Embeddings",
+      "title": "Teacher autonomy in human–AI interaction: self-regulation, critical evaluative agency, and professional decision-making among Chinese EFL teachers",
+      "authors": "Zu Y.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13889769",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13892922",
+      "topic": "AI Embeddings",
+      "title": "Exploring the impact of adaptive surfing on the mental health and well-being of children and young people: a multiperspectival interpretative phenomenological analysis",
+      "authors": "Hingston C, Gates L, Warren F, Clarke A.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13892922",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13892907",
+      "topic": "AI Embeddings",
+      "title": "Tiered Scribe-Assisted Training in Vascular Ultrasound for General Surgery Residents and Final-Year Medical Students",
+      "authors": "Oliveira A.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13892907",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13893548",
+      "topic": "AI Embeddings",
+      "title": "Sim-to-real transfer for manipulation with zero-shot embodiment augmentation via mechanical compliance",
+      "authors": "You J, Pan C, Lee S, Hughes J.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13893548",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890072",
+      "topic": "AI Embeddings",
+      "title": "FOXP3+ T-Cell niches and high endothelial venule remodeling in the pre-metastatic lymph node microenvironment",
+      "authors": "Baudin L, Zanella L, Josse T, Lebeau A, Goffin F, Pirson S, Kridelka F, Noel A.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890072",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890087",
+      "topic": "AI Embeddings",
+      "title": "Modeling the Melanoma Tumor Microenvironment: From 3D Cultures to Predictive 4D In Vitro Platforms",
+      "authors": "Belviso I, Mazzeo F, Motti M.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890087",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13890078",
+      "topic": "AI Embeddings",
+      "title": "Complement-associated myeloid and Müller glial responses in age-related macular degeneration: integrative transcriptomic and experimental evidence",
+      "authors": "Ren B, Cao C, Gan L, Wei Z, Wang M, Li M, Zhao X, Ouyang S, Yan R, Yu W.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13890078",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13889783",
+      "topic": "AI Embeddings",
+      "title": "Complex-dual networks and transformers for physical AI: a layer-complete algebra for state, phase, and directional sensitivity",
+      "authors": "Pradeep A.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13889783",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13888420",
       "topic": "AI Embeddings",
       "title": "When Food Becomes Medicine: Building a Health System Response to Food Insecurity in Durham, North Carolina",
@@ -634,486 +1114,6 @@
       "date": "2026-12-21",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13888420",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13888410",
-      "topic": "AI Embeddings",
-      "title": "Rooted in Community: An Extension-Based Approach to Diabetes Equity in North Carolina",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-21",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13888410",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13880159",
-      "topic": "AI Embeddings",
-      "title": "Abstracts from the 22nd Annual Meeting of The British Association for Gynaecological Pathologists (BAGP) held in London, UK. June 4-5, 2026",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-21",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13880159",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1398481",
-      "topic": "AI Embeddings",
-      "title": "Privacy-Preserving and Resource-Efficient Conversational AI: A Review of Sparse Sequence Modeling, Imbalanced Data Generation, and Noisy Turn-Taking",
-      "authors": "Singh A.",
-      "journal": "",
-      "date": "2026-12-20",
-      "abstract": "<title>Abstract</title>  <p>An efficient conversational system must decide when to speak before the next utterance begins. This critical narrative review examines how sparse recurrent networks allocate computation, how conditional generators represent infrequent dialogue events, and how visual cues support turn-taking forecasts under acoustic interference. Across these three research strands, three distinctions govern practical system design. First, reducing recurrent state updates does not automatically reduce wall-clock latency once frame ranking and indexing overhead are included. Second, generating additional synthetic examples cannot verify that a sparsely observed conversational event is represented faithfully. Third, a differential privacy bound proved for an embedding generator does not automatically protect a multi-turn conversation or the upstream encoder. An original empirical case study tests these distinctions on 5.3544 hours of naturalistic dialogue from Meta Seamless Interaction. At 0 dB signal-to-noise ratio, selecting 28 of 80 history frames with a reliability-aware model yielded a mean average precision of 0.04378 across overlap onset and short listener speech, compared with 0.04399 for a dense bidirectional baseline. Any advantage over simple periodic or energy-based selection remained uncertain, and the dense recurrent model executed faster. A separate development study found negligible utility gains from differentially private conditional synthesis compared with standard class weighting. Because the review corpus is purposive and relies on voice-activity proxies, these findings remain exploratory.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-12110646/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-12110646/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43217736",
-      "topic": "AI Embeddings",
-      "title": "MCFF-DDIE: a multi-channel feature fusion model for predicting drug-drug interaction events.",
-      "authors": "Yang X, Zou C, Chen S, Zhong Z, Wei X.",
-      "journal": "",
-      "date": "2026-12-20",
-      "abstract": "Our multi-channel feature fusion model for predicting drug-drug interaction events (MCFF-DDIE) integrates TrimNet embeddings with biomedical knowledge graph features. With matched Morgan fingerprints and no auxiliary inputs, it improved multilabel average precision (AP) and area under the receiver operating characteristic curve over a parameter-matched multilayer perceptron and an adapted multimodal deep learning model (DDIMDL). Differences from adapted multi-source drug fusion with self-attention (MDF-SA-DDI) were nonsignificant. Target-filtered auxiliary events improved AP given other known events for the same pair. Under scaffold separation, structure-only models outperformed MCFF-DDIE on AP.",
-      "url": "https://doi.org/10.1080/10255842.2026.2778702",
-      "source": "MED",
-      "doi": "10.1080/10255842.2026.2778702",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13884339",
-      "topic": "AI Embeddings",
-      "title": "To What Extent Do Surgical Ward Nurses Know About and Feel Confident in Managing Patient-Controlled Analgesia (PCA) Devices?",
-      "authors": "Alyazidi A, Aljowder A, Alhabshan M, Alammar R, Saleh M, Almuaiqel A.",
-      "journal": "",
-      "date": "2026-12-19",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13884339",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13885025",
-      "topic": "AI Embeddings",
-      "title": "Learning and Transfer as a Developmental, Regulated Process: An Integrated Model in Faculty Development",
-      "authors": "Lesterhuis M, de Kleijn R, Hennus M.",
-      "journal": "",
-      "date": "2026-12-19",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13885025",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13884221",
-      "topic": "AI Embeddings",
-      "title": "Decoding Cancer through Exosomal Vibrational Fingerprints and AI: Recent Advances in Raman and Surface-Enhanced Raman Spectroscopy for Liquid Biopsy",
-      "authors": "Huda N, Javed M, Kiani M, Khan A, Jiang Z, Jin Y.",
-      "journal": "",
-      "date": "2026-12-19",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13884221",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43216926",
-      "topic": "AI Embeddings",
-      "title": "Evaluating the effectiveness and cost-effectiveness of the school-based Solution-focused Intervention for Mental Health (SIM) among upper-secondary school students: protocol for a cluster-randomised controlled trial (SIMRCT1).",
-      "authors": "Söderqvist F, Philipson A, Franklin C.",
-      "journal": "",
-      "date": "2026-12-19",
-      "abstract": "<h4>Background</h4>Mental health and well-being among adolescents constitute major public health concerns, placing increasing demands on educational institutions to implement effective, universal interventions. While many school-based programmes focus on reducing mental health symptoms, fewer explicitly aim to promote mental well-being, particularly among upper-secondary school students. Evidence for scalable, feasible, and effective universal well-being interventions implemented under routine school conditions remains limited. The Solution-focused Intervention for Mental Health (SIM) is a classroom-based group intervention grounded in positive psychology and solution-focused coaching principles, developed for delivery by school staff to promote mental well-being among adolescents.<h4>Methods</h4>This protocol describes a two-arm, parallel-group, cluster-randomised controlled trial to be conducted in Swedish upper secondary schools. In total, 28 intact classes across six schools (approximately 800 students) are randomised (1:1) to either the SIM intervention or a control condition consisting of a lecture on mental well-being plus usual school provision. SIM comprises nine structured group sessions delivered over approximately 9-11 weeks. Data are collected at four time points: baseline, post-intervention, and two follow-up assessments. The primary outcome is student-reported mental well-being. Secondary outcomes include mental health problems, health-related quality of life, and cost-effectiveness. Intervention implementation is monitored using coach self-assessments, expert observations, and repeated student-reported working alliance ratings. Primary analyses follow the intention-to-treat principle and use mixed-effects models to account for clustering and repeated measurements.<h4>Discussion</h4>This trial will provide rigorous evidence on the effectiveness and cost-effectiveness of a scalable, school-based intervention explicitly designed to promote mental well-being among upper-secondary school students. By combining a pragmatic cluster-randomised design with systematic monitoring of implementation and fidelity, the study aims to inform both effectiveness and real-world applicability of universal mental well-being interventions in school settings.<h4>Trial registration</h4>Prospectively registered at ClinicalTrials.gov (NCT07111676) on August 8 2025.",
-      "url": "https://doi.org/10.1186/s12889-026-30834-7",
-      "source": "MED",
-      "doi": "10.1186/s12889-026-30834-7",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43213270",
-      "topic": "AI Embeddings",
-      "title": "Establishment and molecular characterization of a dedifferentiated liposarcoma cell line MA-892T.",
-      "authors": "Rana-Seyfert D, Hettler M, Fabarius A, de la Torre C, Deiters S, Brochhausen C, Reissfelder C, Jakob J, Breitkopf-Heinlein K.",
-      "journal": "",
-      "date": "2026-12-19",
-      "abstract": "Dedifferentiated liposarcoma (DDLPS) is mostly an intermediate- to high-grade neoplasm characterized by MDM2 and CDK4 co-amplification. DDLPS exhibits high local recurrence rates and shows resistance to conventional chemotherapy, causing the urgent need for novel therapeutic strategies. Furthermore, given the rarity and heterogeneity of DDLPS, there is a high demand for patient-derived cellular models for use in preclinical research. Thus, we aimed to establish and molecularly characterize a new, patient-derived, DDLPS cell line, which can serve as a new in vitro model. The new cell line (named MA-892T) was derived from a gluteal surgical specimen with histologically confirmed DDLPS. It was characterized by morphological assessment, doubling time analyses, karyotyping, STR profiling and single nucleotide polymorphism analyses. The cell line exhibits a spindle-shaped morphology in 2D and readily formed 3D spheroids within 8 h. MA-892T cells were largely insensitive to the conventional chemotherapeutic doxorubicin. Transcriptomic analyses confirmed that MA-892T cells retain the MDM2 and CDK4 co-amplification (also documented by qPCR, western blot and SNP analyses) along with HMGA2 and CPM genes, which are also present in the 12q13-15 region. Ultimately, this aligned well with the expression levels of these genes within the parental tumour tissue itself. In line with this, the 3D spheroid cultures showed a similar tissue morphology compared to the original tumour. Overall, MA-892T is a newly established patient-derived DDLS cell line, which can serve as a reliable new in vitro model to study the pathobiology of DDLPS and to be used in drug screening approaches.",
-      "url": "https://doi.org/10.1002/1878-0261.70369",
-      "source": "MED",
-      "doi": "10.1002/1878-0261.70369",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878703",
-      "topic": "AI Embeddings",
-      "title": "A Xylene-Free Workflow Combining Bead-Based Homogenization and Phase-Transfer Surfactant Processing for Quantitative Transporter Proteomics in FFPE Brain Tissue",
-      "authors": "Myöhänen O, Gynther M, Niitsu K, Hammid A, Rauramaa T, Terasaki T, Puris E.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878703",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13879168",
-      "topic": "AI Embeddings",
-      "title": "Quantifying Macromolecular Transport and Retention Kinetics of Folate-Targeted Polymers in Breast Cancer: A Physics-Informed Differentiable Digital Twin Approach",
-      "authors": "Jamshidi M, Jamshidi M, Moztarzadeh O, Yaghoubi Naei V, Yates B.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13879168",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878283",
-      "topic": "AI Embeddings",
-      "title": "Guest Editors’ Introduction to the Special Section on Integrating and Analyzing Complex High-Dimensional Data in Social and Behavioral Sciences Research",
-      "authors": "Lock E, Van Deun K.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878283",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878163",
-      "topic": "AI Embeddings",
-      "title": "TRPV1 in the hypothalamic PVN mediates the antihypertensive effect of moxibustion but not electroacupuncture in spontaneously hypertensive rats",
-      "authors": "Weng Z, Fang Q, Liang X, Zhou C, Wang Z, Wu H, Yan J, Ru L, Cao L, Guo Y, Bai N, Li M, Cheng L.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878163",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13879918",
-      "topic": "AI Embeddings",
-      "title": "Hybrid photocatalytic mixed-matrix woven forward osmosis PES membranes: integration of TiO2 and GO for water reuse and recovery",
-      "authors": "Nasr M, Ali S, El-Salam H, Hamdy H, Zayed M, Shaban M.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13879918",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878484",
-      "topic": "AI Embeddings",
-      "title": "Lessons learned from recruiting American Indian adults in a rural community in Oklahoma",
-      "authors": "Podany C, Branam D, Nelson T, Yao Y, Donahoo W, Segal R, Goins R, Manson S, Aguila M, Orozco D, Wilkie D, Scarton L.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878484",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878514",
-      "topic": "AI Embeddings",
-      "title": "6PPD-quinone exposure impairs erectile function through dysregulation of the HIF-1α/eNOS/NO axis: multi-omics and in vivo evidence",
-      "authors": "Meng C, Li Y, Zhu X, Li Y, Du Y, Xia Z.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878514",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878510",
-      "topic": "AI Embeddings",
-      "title": "Acetylation of JUP at Lys326 promotes gastric cancer progression by enhancing TCF4 transcriptional activity",
-      "authors": "Zhang F, Liu J, Li Q, Chang D, Zhao L, Shen Y, Zhao H, Huang X, Sheng R, Yue A.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878510",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13879550",
-      "topic": "AI Embeddings",
-      "title": "Sulfonamide pKa Estimation Using Machine Learning and Semiempirical Quantum Chemistry Descriptors",
-      "authors": "Preikša J, Matulis D.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13879550",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878236",
-      "topic": "AI Embeddings",
-      "title": "Perceived sport nutrition literacy and dietary quality among Chinese college athletes: the chain mediating role of nutrition attitudes and self-efficacy",
-      "authors": "Zhang D, Liu X, Huo Y, Dong J, Yan W, Li X.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878236",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13879154",
-      "topic": "AI Embeddings",
-      "title": "Fragment-Based, AI-Assisted Optimization of Molecular Properties (FAO-MOLPROP): Docking Scores and HOMO–LUMO Gaps",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13879154",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13879122",
-      "topic": "AI Embeddings",
-      "title": "High-Throughput DFT Screening of Quantum Capacitance in 1024 Two-Dimensional Chalcogenides with Unsupervised Materials Classification",
-      "authors": "Bueno G, Freire R, Adhikary T, Prati R, Da Silva J.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13879122",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13877388",
-      "topic": "AI Embeddings",
-      "title": "Perceived climate change–health knowledge among health professions students in Saudi Arabia: a multicenter cross-sectional study of educational and demographic correlates",
-      "authors": "Asiri S, Alqahtani N.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877388",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878603",
-      "topic": "AI Embeddings",
-      "title": "Artificial Intelligence for Predicting Leakage and Dispersion Consequences in Petrochemical Scenarios: A Review",
-      "authors": "Zhang X, Lin Y, Zhang Z, Cao Q, Liu Y, Yu A.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878603",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13877944",
-      "topic": "AI Embeddings",
-      "title": "Hif-1α Mediates H3K9 Lactylation-Regulated Mitophagy and Acts as a Therapeutic Target in Cerebral Ischemia/Reperfusion Injury",
-      "authors": "Ling Z, Zhang Q, Zeng Y, Tang M, Mo Y, Zheng S, Wen S, Yang T, Li Q, Li M, Huang G, Rui-Yuan Pan, Chen Y, Zeng Q.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877944",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13877589",
-      "topic": "AI Embeddings",
-      "title": "Medication adherence among patients with hypertension in Saudi Arabia: a systematic review of observational cross-sectional studies",
-      "authors": "Alsultan M, Alsuhibani A.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877589",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13877417",
-      "topic": "AI Embeddings",
-      "title": "Forager and farmer adolescents are more market-oriented than adults across three Congo Basin villages",
-      "authors": "Boyette A, Kandza V, Jang H, Ntamboudila F, Visine A, Hlay J, Oka R, Lew-Levy S, Gettler L.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877417",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878699",
-      "topic": "AI Embeddings",
-      "title": "Fully Coupled Thermo-Hydro-Mechanical Model for Wellbore Stability in Unsaturated Shale Gas Reservoirs Incorporating Multiscale Gas–Water Two-Phase Flow and Methane Adsorption",
-      "authors": "Xu Z, Huang W, Wang X, Fu L, Gong W, Jiao T, Zhang Q.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878699",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878688",
-      "topic": "AI Embeddings",
-      "title": "Small-Sample Melt Index Prediction for HDPE Processes Using Time-Delay Compensation, Data Augmentation, and Transfer Learning",
-      "authors": "Wei L, Gao J, Xi J, Guan L, Zong K.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878688",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13878664",
-      "topic": "AI Embeddings",
-      "title": "Chitin and electrospun PVP membranes incorporating biosynthesized silver nanoparticles for heavy metal remediation",
-      "authors": "Siddiqui S, Aman A, Ahmed A, Ali T, Naveed T, Ansari A.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13878664",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13877438",
-      "topic": "AI Embeddings",
-      "title": "Exergaming as a digital health intervention for mild cognitive impairment and dementia: a bibliometric analysis of global research trends and future directions",
-      "authors": "Li Y, Zheng M, Kim S.",
-      "journal": "",
-      "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13877438",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -1346,6 +1346,22 @@
       ]
     },
     {
+      "id": "MED:43219627",
+      "topic": "Long-acting PrEP",
+      "title": "Sustaining HIV epidemic control: Cambodia's post-95-95-95 agenda.",
+      "authors": "Puth S.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "Cambodia has transformed its HIV epidemic through sustained political commitment, evidence-based prevention, expanded HIV testing, and widespread access to antiretroviral therapy (ART), achieving the UNAIDS 95-95-95 targets in 2026. However, residual HIV transmission, particularly among key populations and young people, highlights persistent prevention gaps and structural barriers, including stigma, discrimination, and socioeconomic inequalities. This mini-narrative review synthesizes national surveillance reports, policy frameworks, peer-reviewed research, and international guidance to assess Cambodia's progress and priorities for sustaining epidemic control. It examines challenges in reaching underserved populations, expanding pre-exposure prophylaxis (PrEP) and HIV self-testing, and maintaining accessible, community-led services. Sustainable domestic financing, accountability, and integration of HIV services into universal health coverage are essential, while preserving confidentiality and specialized support for populations most affected by HIV. Cambodia's post-95-95-95 agenda should prioritize closing residual prevention gaps, strengthening community-led services, addressing inequalities in access, and securing sustainable financing to end AIDS as a public health threat by 2030.",
+      "url": "https://doi.org/10.1016/j.nmni.2026.101899",
+      "source": "MED",
+      "doi": "10.1016/j.nmni.2026.101899",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43178678",
       "topic": "Long-acting PrEP",
       "title": "Awareness of, Willingness to Use and Uptake of Long-Acting Injectable Cabotegravir for HIV Pre-Exposure Prophylaxis Among Female Sex Workers in Lusaka, Zambia.",
@@ -1404,6 +1420,22 @@
       "url": "https://doi.org/10.1093/cid/ciag788",
       "source": "MED",
       "doi": "10.1093/cid/ciag788",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43162295",
+      "topic": "Long-acting PrEP",
+      "title": "Twelve-month retention in a national cohort of PrEP initiators in Rwanda.",
+      "authors": "Ross J, Muhoza B, Shi Q, Patel VV, Kubwimana G, Harolimana P, Remera E, Ntawuyirusha E, Anastos K, Murenzi G, Rwibasira G.",
+      "journal": "",
+      "date": "2026-12-10",
+      "abstract": "<h4>Objective</h4>Sub-Saharan Africa is the global leader in PrEP dispensations, yet PrEP retention in this setting is not well-characterized. We describe retention over 12 months in a national sample of PrEP initiators in Rwanda.<h4>Design</h4>Retrospective cohort study in 103 health centers including all persons initiating PrEP between 2019-2024 with available medical records.<h4>Methods</h4>We used logistic regression models and generalized estimating equations to examine predictors of retention at 12 months among individuals whose enrollment date was ≥18 months before the database close date.<h4>Results</h4>The 17,454 PrEP initiators included 11,440 female sex workers (FSW; 65.5%), 2,427 adolescent girls/young women (AGYW; 14.0%), and 2,267 gay, bisexual, and other men who have sex with men (MSM; 13.0%). Condomless and transactional sex were common (43.6% and 43.5%, respectively). Among 10,685 persons included in retention analyses, 5,106 (47.8%) attended the 12-month visit. Retention was higher among MSM (60.2%) versus FSW (53.4%) or AGYW (49.8%), and in health centers in Kigali (54.3%) versus other provinces (50.6%). In logistic regression models, retention was less likely among FSW and AGYW versus MSM: OR 0.76, 95% CI 0.61-0.95 and OR 0.66, 95% CI 0.48-0.90, respectively.<h4>Conclusions</h4>Among a large, diverse cohort representing nearly half of PrEP initiators in Rwanda since 2019, retention at 12 months was relatively high. MSM and AGYW were underrepresented in the cohort, while FSW were less likely than MSM to be retained. Integrating layered interventions aimed at broadening access to and retention on PrEP is necessary to ensure continued progress towards ending HIV.",
+      "url": "https://doi.org/10.1097/qai.0000000000004017",
+      "source": "MED",
+      "doi": "10.1097/qai.0000000000004017",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1660,6 +1692,22 @@
       "url": "https://doi.org/10.1016/s2352-3018(26)00237-7",
       "source": "MED",
       "doi": "10.1016/s2352-3018(26)00237-7",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43222614",
+      "topic": "Long-acting PrEP",
+      "title": "Meta-synthesis of Factors Influencing the Use of Long-Acting Injectable PrEP Among MSM.",
+      "authors": "Huang W, Yin H, Zhong H, Xiong Q, He P.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "This systematic review synthesized qualitative evidence on factors influencing long-acting injectable pre-exposure prophylaxis (LAI-PrEP) use among men who have sex with men. Ten studies were included after searching multiple databases from inception to January 2026. Thirty-five findings were extracted, grouped into 12 categories, and synthesized into two integrated themes: facilitators and barriers. LAI-PrEP offers advantages including reduced medication burden, enhanced privacy, and increased convenience. However, uptake is hindered by injection-related fears, financial barriers, insufficient awareness, and safety concerns. Future promotion efforts could consider focusing on improving awareness and acceptance, alleviating financial pressures, optimizing service delivery models, and strengthening medication education and behavioral guidance to enhance LAI-PrEP acceptance and use among this population.",
+      "url": "https://doi.org/10.1521/aeap.2026.38.6.466",
+      "source": "MED",
+      "doi": "10.1521/aeap.2026.38.6.466",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2186,54 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13828187",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828377",
-      "topic": "Long-acting PrEP",
-      "title": "P-986. Why Patients Stop CAB-LA PrEP: Real World Experience from a Southern VA Cohort",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828377",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828307",
-      "topic": "Long-acting PrEP",
-      "title": "P-963. Stigma Is the Threshold: Expected Utility Theory in HIV PrEP Decisions Across Patient Populations",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828307",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828178",
-      "topic": "Long-acting PrEP",
-      "title": "P-979. Comparative Effectiveness of Long-Acting and Oral Pre-Exposure Prophylaxis for HIV Prevention: A Network Meta-Analysis",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828178",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
