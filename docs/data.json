@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T04:42:18.104417+00:00",
+  "updated": "2026-12-23T13:03:27.322997+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -690,22 +690,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13890116",
-      "topic": "AI Embeddings",
-      "title": "Identification of TXNDC16 Expression Pattern in Small Cell Lung Cancer",
-      "authors": "Dmitrieva A, Yang Q, Lesch R, Liguori R, Ruff A, Gewalt T, Odenthal M, Reinhardt H, Driessen M, Meder L.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890116",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13890141",
       "topic": "AI Embeddings",
       "title": "Immune Checkpoint Blockade in Soft Tissue Sarcoma: Treatment Efficacy and Biomarker Exploration",
@@ -746,22 +730,6 @@
       "date": "2026-12-22",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13890077",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13890258",
-      "topic": "AI Embeddings",
-      "title": "Spatial Transcriptomic Profiling Identifies Epithelial Heterogeneity and a Potential Lineage-Associated Marker in Breast Mucinous Cystadenocarcinoma",
-      "authors": "Kang Y, Hsiao T, Chen Y, Chiang I, Lee L, Phan N, Chen W, Tan P, Chang K, Chen W, Chen C.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890258",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -898,22 +866,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13889757",
-      "topic": "AI Embeddings",
-      "title": "Machine learning-assisted identification of single-nucleotide polymorphisms for source attribution of Salmonella enterica in the United States",
-      "authors": "Zhang W, Wong C, Mei A, Zhang R, Zhang A, Salazar J, Jiang H.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13889757",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13889853",
       "topic": "AI Embeddings",
       "title": "The implementation of England’s Population Health Agreement for inclisiran: barriers and prescribing patterns",
@@ -1042,22 +994,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13890072",
-      "topic": "AI Embeddings",
-      "title": "FOXP3+ T-Cell niches and high endothelial venule remodeling in the pre-metastatic lymph node microenvironment",
-      "authors": "Baudin L, Zanella L, Josse T, Lebeau A, Goffin F, Pirson S, Kridelka F, Noel A.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890072",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13890087",
       "topic": "AI Embeddings",
       "title": "Modeling the Melanoma Tumor Microenvironment: From 3D Cultures to Predictive 4D In Vitro Platforms",
@@ -1106,6 +1042,70 @@
       ]
     },
     {
+      "id": "MED:43229988",
+      "topic": "AI Embeddings",
+      "title": "Polymer data extraction using hybrid deep learning architectures.",
+      "authors": "Joseph B, Rochat S.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "Polymer research is a complex area that requires detailed and accurate data on materials, synthesis, conditions and properties. As the number of polymer articles published annually has risen into the 100,000s, the manual data extraction by experts has become infeasible, and machine learning methods have become increasingly powerful to automatically extract information from scientific texts. In this work, we critically evaluate methods for information extraction from polymer research articles using named-entity recognition (NER) and relation extraction (RE) approaches. Our exploration of NER architectures combining Bidirectional Encoder Representations from Transformers (BERT), Bidirectional Long Short-Term Memory (BiLSTM) networks, and Conditional Random Field (CRF) decoders, demonstrates the importance of domain specificity and pre-trained contextual embeddings. However, it also highlights the issues arising from overlap in the vocabulary and functional roles of material entities in polymer formulations and reporting. Our best-performing hybrid BERT-BiLSTM-CRF architecture outperformed previous work by up to 3.6% in span-based micro F1 score. However, the addition of a CRF layer to BERT-BiLSTM significantly decreased performance on another dataset, highlighting that the benefits of increased architectural complexity are context-dependent and may vary according to dataset characteristics and the underlying entity recognition task. Comparison of several relation extraction methods (proximity heuristics, neural networks or large language models) applied to the output of our NER methods reveal potential benefits for future information extraction workflows and the creation of structured databases. This work contributes to an important step in polymer informatics, which will facilitate large-scale data analysis and ultimately, accelerate the discovery of new materials. Key limitations in state-of-the-art polymer NER are also discussed, including the lack of training data for conditions and synthesis related entities, which will be key to future progress.",
+      "url": "https://doi.org/10.1039/d6ra07901f",
+      "source": "MED",
+      "doi": "10.1039/d6ra07901f",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43229845",
+      "topic": "AI Embeddings",
+      "title": "Drug Discovery in the Era of Artificial Intelligence: From Target Identification to Clinical Trials.",
+      "authors": "Inoue Y, Hao N, Lu Y, Fu T, Luna A.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "Importance: Drug discovery remains costly and time-consuming, requiring substantial effort across target identification, lead optimization, and clinical validation. The rapid growth of artificial intelligence (AI) and machine learning (ML), particularly deep learning, has created new opportunities to accelerate these processes by extracting complex patterns from large-scale biological and chemical data. As diverse datasets and modeling approaches continue to expand, there is a growing need for a structured understanding of how AI/ML methods contribute across the drug discovery pipeline. Highlights: In this review, we provide a stage-wise synthesis of AI/ML applications in drug discovery, spanning target identification, target development, lead identification, lead optimization, and clinical trials. We highlight key methodological paradigms, including representation learning, graph-based modeling, and generative approaches, and discuss how different data modalities (e.g., omics, chemical structures, and pharmacogenomics) can shape computational model design and performance. We further examine critical challenges such as data bias, distributional shifts, quality, as well as the trade-off between predictive performance and mechanistic interpretability. Conclusions: Overall, while AI/ML methods have demonstrated substantial promise in accelerating drug discovery, their effectiveness remains constrained by data limitations and generalization challenges. Future progress will depend on improved data integration, robust evaluation across datasets, and the development of models that balance predictive accuracy with biological interpretability.",
+      "url": "https://doi.org/10.34133/hds.0434",
+      "source": "MED",
+      "doi": "10.34133/hds.0434",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43228300",
+      "topic": "AI Embeddings",
+      "title": "A rapid one-step immersion method for uniform cytoarchitecture labeling of intact organs compatible with serial-sectioning imaging.",
+      "authors": "Yan F, Liu Y, Wang H, Xie R, Lei Z, Deng Y, Gong H, Chen J.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "Fluorescent labeling of cytoarchitecture in intact organs is important for high-resolution three-dimensional mapping of tissue organization in neuroscience research. However, slow and uneven dye penetration remains a practical limitation for whole-organ labeling prior to serial-sectioning imaging techniques such as fluorescence micro-optical sectioning tomography (fMOST). We present ROWL (rapid one-step whole-organ immersion labeling), a simple one-step immersion protocol that enables homogeneous nuclear labeling of mouse organs. The procedure typically reaches uniform labeling within 2-4 days. An encapsulated tissue-section model was developed to monitor staining kinetics in real time and to optimize reagent concentrations. ROWL produced uniform nuclear labeling in mouse brain and in kidney, liver and spleen. Labeled organs were compatible with both agarose and paraffin embedding and yielded clear three-dimensional cytoarchitectonic reconstructions at single-cell resolution using fMOST. The protocol also showed compatibility with several nuclear dyes and partial retention of selected hydrophilic fluorescent markers. Results for non-brain organs are based on single specimens and remain preliminary. Under matched conditions on encapsulated sections, preliminary comparison showed that ROWL exhibited faster labeling kinetics than the wildDISCO and CUBIC-HV formulations tested in this study. ROWL provides a convenient and rapid one-step method for achieving uniform nuclear labeling of intact mouse organs prior to serial-sectioning imaging. While promising, whole-organ validation beyond the brain currently rests on limited specimens. The protocol offers a practical reagent-based tool for whole-organ cytoarchitecture studies.",
+      "url": "https://doi.org/10.1016/j.jneumeth.2026.110971",
+      "source": "MED",
+      "doi": "10.1016/j.jneumeth.2026.110971",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43228104",
+      "topic": "AI Embeddings",
+      "title": "Computational Linguistic Alignment in Psychosis from Semi-Structured Clinical Interviews.",
+      "authors": "Olarewaju E, Voppel A, Meister F, El Mouslih C, Dzialoszynski P, Palaniyappan L.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "Something in discourse with a person experiencing psychosis often \"feels off\" before formal assessment is completed, yet this phenomenon has not been quantified at the level of ongoing dyadic conversation. Prior work has largely treated patient speech in isolation, limiting our capacity to measure how communicative disruption emerges within clinical exchange. We applied a three-level decomposition of conversational alignment in 109 patients with psychotic disorders (26 female) and 60 healthy controls (22 female) at baseline and 12 months (n = 115). Register divergence captured lexical distance between interviewer and participant; embedding-based synchrony measured semantic trajectory coupling; within-speaker coherence was computed separately for each speaker. We used linear mixed-effects models adjusted for timepoint and participant clustering. Patients showed significantly greater lexical-semantic divergence from the interviewer (d = 0.48, p < .001) and reduced embedding-based synchrony (d = -0.59, p < .001), both effects observed at each timepoint, consistent with a partially stable profile. Critically, the interviewer's within-speaker coherence was reduced during conversations with patients (d = -0.33, p = .016), indicating that the linguistic phenomenon of interest extended beyond patient speech to the interaction itself. Register divergence tracked impoverished thinking while synchrony tracked disorganized thinking (both FDR-corrected q = .038). Conversational alignment in psychosis reveals a reconfiguration of dyadic semantic coordination, marked by reduced interviewer coherence despite preserved patient narrative continuity. These transcript-derived alignment metrics offer a scalable approach to quantifying interpersonal communicative function in routine clinical encounters.",
+      "url": "https://doi.org/10.1016/j.bpsc.2026.12.001",
+      "source": "MED",
+      "doi": "10.1016/j.bpsc.2026.12.001",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PPR:PPR1400684",
       "topic": "AI Embeddings",
       "title": "A Morphology-Aware Transformer Framework for Interpretable Multi-Class ECG- Based Myocardial Infarction Classification",
@@ -1119,6 +1119,22 @@
       "is_preprint": true,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43228421",
+      "topic": "Long-acting PrEP",
+      "title": "Patient choice of same-day oral versus long-acting injectable PrEP: protocol for a pilot cohort study in a South African emergency department.",
+      "authors": "Rudolph D, Smith PJ, Varnauskas A, Singh Y, West A, Nxumalo N, Bekker LG, Hansoti B.",
+      "journal": "",
+      "date": "2026-12-21",
+      "abstract": "South Africa has expanded biomedical HIV prevention, including oral pre-exposure prophylaxis (PrEP) and novel long-acting injectable PrEP options. However, PrEP uptake and persistence remain suboptimal, and little is known about patient preferences for oral versus injectable PrEP in emergency department (ED) settings. This nested pilot study will evaluate longitudinal PrEP choice among ED patients to inform future status-neutral HIV prevention service delivery. This pilot prospective preference-based cohort study will be conducted in the EDs at Tygerberg Hospital and Gugulethu Community Health Centre in Cape Town, South Africa. Participants will be recruited from a parent Universal Test and Connect study and will include PrEP-eligible ED patients who consent to participate in longitudinal follow-up. Participants will be offered a choice of oral or injectable PrEP as part of routine ED care and followed for up to 12 months. Data collection will include participant surveys, clinic record reviews and laboratory assessments, including urine tenofovir testing for adherence among participants receiving oral PrEP and documentation of repeat injections from clinic notes for participants receiving injectable PrEP. Primary outcomes include PrEP choice and PrEP continuation at 6 months. Secondary outcomes include linkage to care, adherence, acceptability and feasibility of longitudinal follow-up. Implementation outcomes will be mapped to the Reach, Effectiveness, Adoption, Implementation, and Maintenance framework. The study has been approved by the institutional review boards of Johns Hopkins University, the University of Cape Town and Stellenbosch University. Written informed consent will be obtained from all participants prior to enrolment. Findings will be disseminated through peer-reviewed publications, conference presentations and stakeholder engagement with clinical and public health partners to inform future PrEP implementation strategies. This study is registered at ClinicalTrials.gov (NCT06408142).",
+      "url": "https://doi.org/10.1136/bmjopen-2026-128999",
+      "source": "MED",
+      "doi": "10.1136/bmjopen-2026-128999",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -2218,22 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13828330",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828187",
-      "topic": "Long-acting PrEP",
-      "title": "P-948. Implementation and Uptake of Lenacapavir Long-acting Injectable PrEP at Duke University Hospital",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828187",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
