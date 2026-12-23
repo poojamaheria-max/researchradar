@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:43:08.230922+00:00",
+  "updated": "2026-12-23T04:42:18.104417+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -1106,17 +1106,17 @@
       ]
     },
     {
-      "id": "PMC:PMC13888420",
+      "id": "PPR:PPR1400684",
       "topic": "AI Embeddings",
-      "title": "When Food Becomes Medicine: Building a Health System Response to Food Insecurity in Durham, North Carolina",
-      "authors": "",
+      "title": "A Morphology-Aware Transformer Framework for Interpretable Multi-Class ECG- Based Myocardial Infarction Classification",
+      "authors": "Saranya A, Narayan RS.",
       "journal": "",
-      "date": "2026-12-21",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13888420",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
+      "date": "2026-12-22",
+      "abstract": "<title>Abstract</title>  <p>Background  Myocardial infarction is a leading cause of cardiovascular death worldwide, necessitating rapid and accurate diagnostic support systems for prompt clinical intervention. Most existing models rely heavily on data-driven representations and have low physiological interpretability, even though recent deep learning techniques have shown significant effectiveness in electrocardiogram-based MI detection. Furthermore, insufficient modelling of small ischemic morphological changes throughout cardiac stages can impair diagnostic robustness among MI subtypes. Methods  MANT-ECG, a Morphology-Aware Transformer Network intended for clinically interpretable multi-class myocardial infarction classification, is proposed. The system combines a unique Morphological Deviation Index that specifically measures ischemia-related deviations within the ST-segment, QRS complex, and T-wave regions with deep temporal ECG embeddings. To describe long-range temporal connections while maintaining therapeutically significant phase information, phase-aware Transformer encoders are used. Results  The extensive PTB-XL clinical ECG database, which includes eight myocardial infarction subtypes, was used to test the suggested approach. MANT-ECG outperformed several current state-of-the-art ECG-based MI detection models, with an overall classification accuracy of 96.38%, macro-averaged F1-score of 93.17%, and balanced accuracy of 95.23%. Additionally, attention-based explainability analysis established a statistically significant correlation between morphological deviation measurements and persistent focus on clinically critical ECG phases, especially the ST segment. Conclusion  These results support MANT-ECG's prospective use in real-world cardiac screening and emergency decision-support systems by demonstrating that it provides a reliable, comprehensible, and clinically aligned automated myocardial infarction diagnosis.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-11598666/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-11598666/v1",
+      "is_preprint": true,
       "topics": [
         "AI Embeddings"
       ]
