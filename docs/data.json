@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:03:27.322997+00:00",
+  "updated": "2026-12-23T22:32:40.569093+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -60,6 +60,38 @@
       "url": "https://doi.org/10.1111/tct.70584",
       "source": "MED",
       "doi": "10.1111/tct.70584",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43224636",
+      "topic": "AI Embeddings",
+      "title": "Privacy-Preserving Decentralized Clinical Trial Workflows Using Homomorphic Encryption and Federated Learning: A Pilot Implementation Study.",
+      "authors": "Kang J, Shin D, Lee G, Yoon HJ, Lee S, Yu KS, Kim KH, Hwang JG, Huh KY.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "This study explored the implementation of homomorphic encryption (HE) and federated learning (FL) into a privacy-preserving decentralized clinical trial (DCT) workflow. A prospective multicenter pilot implementation study was conducted implementing three privacy-preserving methodologies: (i) HE-based remote prescreening via cardiovascular disease (CVD) risk calculation, (ii) HE-based delegated endpoint (CVD risk) calculation, and (iii) FL-based model development across study sites. Agreement between HE-generated and investigator-calculated risk values was assessed among volunteers proceeding to formal screening and at three trial visits. Post hoc, in-sample analyses examined prediction errors and agreement between FL and a feature-matched centralized model. During prescreening, 40 accounts generated 603 CVD risk calculations, and 17 volunteers subsequently underwent formal screening. HE-generated and investigator-calculated values were concordant in 15 of 17 verified prescreening cases (88.2%); two discrepancies arose from application-level errors. An additional application-use error caused one inappropriate prescreening exclusion. All 36 site-operated HE calculations were concordant with investigator-derived values. The FL implementation highlighted challenges in coordinating sequential training and validating site-level data before database lock. This pilot provides practical lessons on application validation, participant support, and data management rather than evidence of readiness for broader clinical deployment.",
+      "url": "https://doi.org/10.1111/cts.70808",
+      "source": "MED",
+      "doi": "10.1111/cts.70808",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43223564",
+      "topic": "AI Embeddings",
+      "title": "Professional Perspectives on the Barriers and Facilitators to Implementation of Early-Identification Tools in the Follow-Up of Neurodevelopmentally High-Risk Infants in the United Kingdom.",
+      "authors": "Karen M, Maw T, Palanisami B, Reshma S, Melissa G.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>Early diagnosis of cerebral palsy (CP) allows timely intervention during a critical window of neuroplasticity, improving developmental outcomes and reducing parental stress. Despite international guidelines recommending early-identification (EI) tools such as Prechtl's General Movements Assessment (GMA) and the Hammersmith Infant Neurological Examination (HINE), uptake remains limited in UK practice. This study explored the perspectives of health professionals on barriers and facilitators to implementing EI tools within two NHS trusts in Liverpool, United Kingdom.<h4>Methods</h4>We purposively recruited participants across neonatal, paediatric, physiotherapy and community services. Individual semi-structured interviews and subsequent focus groups were audio-recorded and transcribed verbatim. Data were analysed using a mixed inductive-deductive approach, guided by constructs from the Framework for Implementation Research.<h4>Results</h4>Nineteen professionals completed individual semi-structured interviews. Seven of these participants also took part in one of two focus groups. Participants acknowledged the potential benefits of EI tools for improving outcomes, enabling earlier support for families and supporting clinical decision-making. However, barriers spanned multiple CFIR domains, including uncertainty around role delineation, limited training, concerns about parental anxiety and misalignment between neonatal and community service commissioning. Resource limitations and unclear implementation pathways further hindered adoption. Facilitators included a strong culture of innovation, alignment with organisational values, interdisciplinary enthusiasm for joint working and emerging strategic opportunities such as regional pathway development. Engagement with external networks and improved dissemination of evidence were also seen as key to successful uptake.<h4>Conclusions</h4>Implementation of EI tools for CP in UK NHS settings may be supported by clear leadership, targeted training and structural alignment across services. Although professionals identified that barriers exist at individual, organisational and system levels, they expressed a strong motivation to improve long-term outcomes for high-risk infants. Local strategies, including joint working and education, alongside national guidance and evidence on cost-effectiveness, will be critical to support implementation into routine care.",
+      "url": "https://doi.org/10.1111/cch.70406",
+      "source": "MED",
+      "doi": "10.1111/cch.70406",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -642,6 +674,22 @@
       ]
     },
     {
+      "id": "MED:42478875",
+      "topic": "AI Embeddings",
+      "title": "Diabetes Care in 2050: A Human-Centered Road Map From Time in Range to Time in Happiness.",
+      "authors": "Fagherazzi G, Cosson E, Mathieu C, Mathieu C, Scibilia R, Rose KJ, Armacky K, Hood K, Torbeyns B, Bismuth E, Besancon S, Choudhary P, Mallone R, Benhamou PY, Magliano DJ, de Beaufort C, Riveline JP, Joubert M.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "By 2050, diabetes care should transform into a human-centered, technology-augmented ecosystem focused on well-being. In this work, we first present a deliberately idealistic, forward-looking scenario in which advanced treatments, artificial intelligence, and integrated care delivery significantly reduce the burden on individuals with diabetes and enable person-centered health care. In this utopian vision, success in diabetes care is measured not only by glycemic metrics such as time in range but also by time in happiness, i.e., the quality time people spend unencumbered by their condition. Second, while such idealistic progress may be unlikely by 2050 due to socioeconomic and public health constraints, we build on existing gaps to outline a road map of co-designed solutions, health system reforms, and ethical innovations to move closer to it. This work serves as a \"North Star\" document that articulates the key values and next steps for achieving an ideal diabetes prevention and care ecosystem.",
+      "url": "https://doi.org/10.2337/dci26-0059",
+      "source": "MED",
+      "doi": "10.2337/dci26-0059",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:42274101",
       "topic": "AI Embeddings",
       "title": "Learning From Successful Hospital Discharge: A Realist Evaluation in a Dutch Hospital to Gain Insight Into Its Underlying Working Mechanisms.",
@@ -687,6 +735,102 @@
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13895750",
+      "topic": "AI Embeddings",
+      "title": "Artificial intelligence for reconstructing gene regulatory networks in endometrial cancer and fertility-preserving treatment",
+      "authors": "Liang K, Zhou L, Li J, Jiang W, Hu J.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13895750",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13895888",
+      "topic": "AI Embeddings",
+      "title": "When is science a global public good? On the need for a human-rights approach to transnational science governance on plastics and toxicants",
+      "authors": "Massimi M.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13895888",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13893991",
+      "topic": "AI Embeddings",
+      "title": "PDeepPP: A Sequence-Based Language-Model Framework for Bioactive Peptide and PTM-Site Identification",
+      "authors": "Zhai J, Wang Z, Tang C, Cui C, Zhong H, Xu Z, Liu Y, Xu S, Wang J, Huang D, Wei H, Wang Z, Lu T.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13893991",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13893987",
+      "topic": "AI Embeddings",
+      "title": "Drug Discovery in the Era of Artificial Intelligence: From Target Identification to Clinical Trials",
+      "authors": "Inoue Y, Hao N, Lu Y, Fu T, Luna A.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13893987",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13893990",
+      "topic": "AI Embeddings",
+      "title": "Empowering Biofabrication with Decellularized Extracellular Matrix Bioinks and Artificial Intelligence",
+      "authors": "Shin J, Choi S, Park S, Kang R, Cha C, Kim D, Kim K.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13893990",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13895306",
+      "topic": "Long-acting PrEP",
+      "title": "An assessment of HIV pre-exposure prophylaxis access in Nova Scotia",
+      "authors": "Wahba T, Kancir J, Wilson M, Robinson A, Gibson D, O’Brien K.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13895306",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -810,22 +954,6 @@
       "date": "2026-12-22",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13890328",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13893357",
-      "topic": "AI Embeddings",
-      "title": "Neural representations supporting reuse of abstract structural knowledge in humans",
-      "authors": "Luettgau L, Chen N, Erdmann T, Veselic S, Kurth-Nelson Z, Moran R, Dolan R.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13893357",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -978,22 +1106,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13893548",
-      "topic": "AI Embeddings",
-      "title": "Sim-to-real transfer for manipulation with zero-shot embodiment augmentation via mechanical compliance",
-      "authors": "You J, Pan C, Lee S, Hughes J.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13893548",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13890087",
       "topic": "AI Embeddings",
       "title": "Modeling the Melanoma Tumor Microenvironment: From 3D Cultures to Predictive 4D In Vitro Platforms",
@@ -1021,102 +1133,6 @@
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13889783",
-      "topic": "AI Embeddings",
-      "title": "Complex-dual networks and transformers for physical AI: a layer-complete algebra for state, phase, and directional sensitivity",
-      "authors": "Pradeep A.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13889783",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43229988",
-      "topic": "AI Embeddings",
-      "title": "Polymer data extraction using hybrid deep learning architectures.",
-      "authors": "Joseph B, Rochat S.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "Polymer research is a complex area that requires detailed and accurate data on materials, synthesis, conditions and properties. As the number of polymer articles published annually has risen into the 100,000s, the manual data extraction by experts has become infeasible, and machine learning methods have become increasingly powerful to automatically extract information from scientific texts. In this work, we critically evaluate methods for information extraction from polymer research articles using named-entity recognition (NER) and relation extraction (RE) approaches. Our exploration of NER architectures combining Bidirectional Encoder Representations from Transformers (BERT), Bidirectional Long Short-Term Memory (BiLSTM) networks, and Conditional Random Field (CRF) decoders, demonstrates the importance of domain specificity and pre-trained contextual embeddings. However, it also highlights the issues arising from overlap in the vocabulary and functional roles of material entities in polymer formulations and reporting. Our best-performing hybrid BERT-BiLSTM-CRF architecture outperformed previous work by up to 3.6% in span-based micro F1 score. However, the addition of a CRF layer to BERT-BiLSTM significantly decreased performance on another dataset, highlighting that the benefits of increased architectural complexity are context-dependent and may vary according to dataset characteristics and the underlying entity recognition task. Comparison of several relation extraction methods (proximity heuristics, neural networks or large language models) applied to the output of our NER methods reveal potential benefits for future information extraction workflows and the creation of structured databases. This work contributes to an important step in polymer informatics, which will facilitate large-scale data analysis and ultimately, accelerate the discovery of new materials. Key limitations in state-of-the-art polymer NER are also discussed, including the lack of training data for conditions and synthesis related entities, which will be key to future progress.",
-      "url": "https://doi.org/10.1039/d6ra07901f",
-      "source": "MED",
-      "doi": "10.1039/d6ra07901f",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43229845",
-      "topic": "AI Embeddings",
-      "title": "Drug Discovery in the Era of Artificial Intelligence: From Target Identification to Clinical Trials.",
-      "authors": "Inoue Y, Hao N, Lu Y, Fu T, Luna A.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "Importance: Drug discovery remains costly and time-consuming, requiring substantial effort across target identification, lead optimization, and clinical validation. The rapid growth of artificial intelligence (AI) and machine learning (ML), particularly deep learning, has created new opportunities to accelerate these processes by extracting complex patterns from large-scale biological and chemical data. As diverse datasets and modeling approaches continue to expand, there is a growing need for a structured understanding of how AI/ML methods contribute across the drug discovery pipeline. Highlights: In this review, we provide a stage-wise synthesis of AI/ML applications in drug discovery, spanning target identification, target development, lead identification, lead optimization, and clinical trials. We highlight key methodological paradigms, including representation learning, graph-based modeling, and generative approaches, and discuss how different data modalities (e.g., omics, chemical structures, and pharmacogenomics) can shape computational model design and performance. We further examine critical challenges such as data bias, distributional shifts, quality, as well as the trade-off between predictive performance and mechanistic interpretability. Conclusions: Overall, while AI/ML methods have demonstrated substantial promise in accelerating drug discovery, their effectiveness remains constrained by data limitations and generalization challenges. Future progress will depend on improved data integration, robust evaluation across datasets, and the development of models that balance predictive accuracy with biological interpretability.",
-      "url": "https://doi.org/10.34133/hds.0434",
-      "source": "MED",
-      "doi": "10.34133/hds.0434",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43228300",
-      "topic": "AI Embeddings",
-      "title": "A rapid one-step immersion method for uniform cytoarchitecture labeling of intact organs compatible with serial-sectioning imaging.",
-      "authors": "Yan F, Liu Y, Wang H, Xie R, Lei Z, Deng Y, Gong H, Chen J.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "Fluorescent labeling of cytoarchitecture in intact organs is important for high-resolution three-dimensional mapping of tissue organization in neuroscience research. However, slow and uneven dye penetration remains a practical limitation for whole-organ labeling prior to serial-sectioning imaging techniques such as fluorescence micro-optical sectioning tomography (fMOST). We present ROWL (rapid one-step whole-organ immersion labeling), a simple one-step immersion protocol that enables homogeneous nuclear labeling of mouse organs. The procedure typically reaches uniform labeling within 2-4 days. An encapsulated tissue-section model was developed to monitor staining kinetics in real time and to optimize reagent concentrations. ROWL produced uniform nuclear labeling in mouse brain and in kidney, liver and spleen. Labeled organs were compatible with both agarose and paraffin embedding and yielded clear three-dimensional cytoarchitectonic reconstructions at single-cell resolution using fMOST. The protocol also showed compatibility with several nuclear dyes and partial retention of selected hydrophilic fluorescent markers. Results for non-brain organs are based on single specimens and remain preliminary. Under matched conditions on encapsulated sections, preliminary comparison showed that ROWL exhibited faster labeling kinetics than the wildDISCO and CUBIC-HV formulations tested in this study. ROWL provides a convenient and rapid one-step method for achieving uniform nuclear labeling of intact mouse organs prior to serial-sectioning imaging. While promising, whole-organ validation beyond the brain currently rests on limited specimens. The protocol offers a practical reagent-based tool for whole-organ cytoarchitecture studies.",
-      "url": "https://doi.org/10.1016/j.jneumeth.2026.110971",
-      "source": "MED",
-      "doi": "10.1016/j.jneumeth.2026.110971",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43228104",
-      "topic": "AI Embeddings",
-      "title": "Computational Linguistic Alignment in Psychosis from Semi-Structured Clinical Interviews.",
-      "authors": "Olarewaju E, Voppel A, Meister F, El Mouslih C, Dzialoszynski P, Palaniyappan L.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "Something in discourse with a person experiencing psychosis often \"feels off\" before formal assessment is completed, yet this phenomenon has not been quantified at the level of ongoing dyadic conversation. Prior work has largely treated patient speech in isolation, limiting our capacity to measure how communicative disruption emerges within clinical exchange. We applied a three-level decomposition of conversational alignment in 109 patients with psychotic disorders (26 female) and 60 healthy controls (22 female) at baseline and 12 months (n = 115). Register divergence captured lexical distance between interviewer and participant; embedding-based synchrony measured semantic trajectory coupling; within-speaker coherence was computed separately for each speaker. We used linear mixed-effects models adjusted for timepoint and participant clustering. Patients showed significantly greater lexical-semantic divergence from the interviewer (d = 0.48, p < .001) and reduced embedding-based synchrony (d = -0.59, p < .001), both effects observed at each timepoint, consistent with a partially stable profile. Critically, the interviewer's within-speaker coherence was reduced during conversations with patients (d = -0.33, p = .016), indicating that the linguistic phenomenon of interest extended beyond patient speech to the interaction itself. Register divergence tracked impoverished thinking while synchrony tracked disorganized thinking (both FDR-corrected q = .038). Conversational alignment in psychosis reveals a reconfiguration of dyadic semantic coordination, marked by reduced interviewer coherence despite preserved patient narrative continuity. These transcript-derived alignment metrics offer a scalable approach to quantifying interpersonal communicative function in routine clinical encounters.",
-      "url": "https://doi.org/10.1016/j.bpsc.2026.12.001",
-      "source": "MED",
-      "doi": "10.1016/j.bpsc.2026.12.001",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1400684",
-      "topic": "AI Embeddings",
-      "title": "A Morphology-Aware Transformer Framework for Interpretable Multi-Class ECG- Based Myocardial Infarction Classification",
-      "authors": "Saranya A, Narayan RS.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "<title>Abstract</title>  <p>Background  Myocardial infarction is a leading cause of cardiovascular death worldwide, necessitating rapid and accurate diagnostic support systems for prompt clinical intervention. Most existing models rely heavily on data-driven representations and have low physiological interpretability, even though recent deep learning techniques have shown significant effectiveness in electrocardiogram-based MI detection. Furthermore, insufficient modelling of small ischemic morphological changes throughout cardiac stages can impair diagnostic robustness among MI subtypes. Methods  MANT-ECG, a Morphology-Aware Transformer Network intended for clinically interpretable multi-class myocardial infarction classification, is proposed. The system combines a unique Morphological Deviation Index that specifically measures ischemia-related deviations within the ST-segment, QRS complex, and T-wave regions with deep temporal ECG embeddings. To describe long-range temporal connections while maintaining therapeutically significant phase information, phase-aware Transformer encoders are used. Results  The extensive PTB-XL clinical ECG database, which includes eight myocardial infarction subtypes, was used to test the suggested approach. MANT-ECG outperformed several current state-of-the-art ECG-based MI detection models, with an overall classification accuracy of 96.38%, macro-averaged F1-score of 93.17%, and balanced accuracy of 95.23%. Additionally, attention-based explainability analysis established a statistically significant correlation between morphological deviation measurements and persistent focus on clinically critical ECG phases, especially the ST segment. Conclusion  These results support MANT-ECG's prospective use in real-world cardiac screening and emergency decision-support systems by demonstrating that it provides a reliable, comprehensible, and clinically aligned automated myocardial infarction diagnosis.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11598666/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11598666/v1",
-      "is_preprint": true,
       "topics": [
         "AI Embeddings"
       ]
@@ -2218,22 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13828398",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828330",
-      "topic": "Long-acting PrEP",
-      "title": "P-980. National Teleconsultation Services for PEP and PrEP Use: Implications for Provider Education and Capacity Building",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828330",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
