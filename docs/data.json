@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:32:40.569093+00:00",
+  "updated": "2026-12-24T04:48:12.873281+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -60,6 +60,22 @@
       "url": "https://doi.org/10.1111/tct.70584",
       "source": "MED",
       "doi": "10.1111/tct.70584",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43230930",
+      "topic": "AI Embeddings",
+      "title": "Neutralizing Antibody Dynamics of SARS-CoV-2 3 Years After Vaccination and Breakthrough Infection in People Living With HIV.",
+      "authors": "Ma YM, Wang MF, Xia YH, Kong M, Yang GJ, Chen RR, Wang XJ, Wang GQ, Cheng YM, Zhu XL, Li LL, Xi J, Jiang MD, Ma MJ.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "To investigate the long-term durability and evolution of SARS-CoV-2 neutralizing antibodies in people with HIV. In this 3-year longitudinal study, we enrolled 22 adults with well-controlled HIV who received a homologous CoronaVac inactivated vaccine booster, and who subsequently experienced Omicron BA.5/BF.7 breakthrough infection in late 2022. Serum samples collected at 11 time points were tested by a pseudovirus neutralization assay against the ancestral D614G strain and 16 variants from Alpha to XEC. Principal component analysis and t-distributed stochastic neighbor embedding and unsupervised clustering were used to identify antibody-response phenotypes. The coefficient-of-variation analysis quantified inter-individual variability and temporal convergence. Neutralizing titers against most tested variants were low or undetectable after booster vaccination. BA.5/BF.7 breakthrough infection induced strong but kinetically distinct responses. Neutralization against early Alpha, Beta, Gamma, Delta, BA.1 variant enhanced post-infection, then slowly declined, whereas titers against later Omicron sublineages BA.5, XBB.1.5, JN.1, and KP.3 increased more gradually and were sustained. Notably, neutralizing activity against the recent KP.3.1.1 and XEC variants continued to increase throughout the follow-up period, albeit with delayed onset and lower peak titers. Unsupervised clustering revealed four distinct immunophenotypes (minimal, high-recall, robust-sustained, and intermediate responders). Despite this initial heterogeneity, antibody profiles showed progressive convergence over time after infection. Repeated antigen exposure through vaccination and subsequent infection drives broad, durable, increasingly convergent neutralizing antibody responses in people with HIV. These findings support extended booster intervals in this population while highlighting the need to identify minimal responders who may benefit from tailored immunization strategies.",
+      "url": "https://doi.org/10.1002/jmv.71242",
+      "source": "MED",
+      "doi": "10.1002/jmv.71242",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -562,6 +578,22 @@
       ]
     },
     {
+      "id": "MED:42978152",
+      "topic": "AI Embeddings",
+      "title": "A multi-guideline clinical agent for vascular surgery: architecture, implementation, and benchmark evaluation.",
+      "authors": "Alexiou VG, Vassiliou A, Sumpio BE, Geroulakos G, Kakkos SK.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>The clinical practice guidelines (CPGs) published by the European Society for Vascular Surgery (ESVS) span approximately 1100 pages whose simultaneous cross-referencing is impractical at the point of care. Unguarded large language models (LLMs) carry hallucination risk, motivating a guideline-locked design.<h4>Methods</h4>We describe the architecture and development of a context-aware clinical agent encompassing the full ESVS corpus of 14 CPGs. The system extends a validated single-guideline GraphRAG prototype with an LLM-driven Guideline Router, an embedded Context Gate that withholds retrieval when decision-critical parameters are absent, dual-channel retrieval, and GPT-5 synthesis under a mandatory citation template. An automated benchmark assessed the final system on 55 vignettes, scored by 2 blinded LLM judges over 3 runs (330 judgments), with clinician adjudication of every flagged claim.<h4>Results</h4>The system stayed within its locked corpus, declined all out-of-scope queries, and achieved 98.4% guideline-routing recall. The Context Gate showed 91.9% specificity and 78.6% sensitivity for underspecified queries, and all 259 cited recommendations were verifiable within the locked corpus. Automated judges flagged an unsupported claim in 18.2% of items under a sensitive screening definition; on adjudication by 2 vascular surgeons, 7.3% of items contained a clinically consequential error, none graded capable of causing harm. Clinical acceptability of complete answers was not scored and is reserved for prospective expert evaluation.<h4>Conclusion</h4>These results support the feasibility of a multi-guideline context-aware clinical agent for vascular surgery; citation traceability and locked-corpus provenance facilitate future auditability.",
+      "url": "https://doi.org/10.1093/jamia/ocag178",
+      "source": "MED",
+      "doi": "10.1093/jamia/ocag178",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:42971543",
       "topic": "AI Embeddings",
       "title": "Mental Health Staff Capability and Practice for Promoting Physical Activity: Evidence From a Mental Health Community-Managed Organisation.",
@@ -652,6 +684,22 @@
       "url": "https://doi.org/10.1007/978-1-0716-5519-1_14",
       "source": "MED",
       "doi": "10.1007/978-1-0716-5519-1_14",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:42820348",
+      "topic": "AI Embeddings",
+      "title": "Guideline-grounded large language models for extracting genome-informed clinical recommendations from electronic health records.",
+      "authors": "Xin Y, Davis KW, Su WC, Yan C, Derr T, Wagholikar KB, Maripuri DP, Weng C, Ta C, Kullo IJ, Kiryluk K, Rosenthal EA, Cimino JJ, Murphy S, Wei WQ.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>Precision medicine requires delivery and tracking of genome-informed risk assessments (GIRAs), often documented in unstructured electronic health record (EHR) notes, making large-scale evaluation reliant on labor-intensive manual chart review. Large language models (LLMs) offer a promising approach to automated extraction, but their performance in genome-informed clinical contexts remains incompletely characterized.<h4>Objectives</h4>To evaluate guideline-grounded LLM approaches for extracting genome-informed clinical recommendations from EHR notes in the eMERGE study.<h4>Materials and methods</h4>We developed an LLM-based pipeline to identify clinical recommendations associated with GIRA reports. Three LLMs (GPT-4o, LLaMA-3.3-70B, and LLaMA-3.1-8B) were evaluated using baseline prompting, guideline-aware prompting, and retrieval-augmented generation (RAG), validated against manual chart review (N = 18 participants; N = 34 documents).<h4>Results</h4>Baseline prompting showed limited performance (F1 = 0.50-0.54). Incorporating guideline knowledge improved F1 by 0.14-0.31 across models, with LLaMA-3.1-8B using RAG achieving the highest performance (F1 = 0.81).<h4>Conclusion</h4>Domain-grounded LLM approaches can support scalable extraction of genome-informed clinical recommendations from EHR data. Larger studies are needed to assess generalizability in real-world workflows.",
+      "url": "https://doi.org/10.1093/jamia/ocag171",
+      "source": "MED",
+      "doi": "10.1093/jamia/ocag171",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -812,6 +860,102 @@
       "url": "https://europepmc.org/article/PMC/PMC13893990",
       "source": "PMC",
       "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1401597",
+      "topic": "AI Embeddings",
+      "title": "An Explainable Multi-Tier Hybrid Framework for Phishing Website Detection Using Deep Autoencoder Representation, Leakage-Free Meta-Fusion, and Dual-Level Explainable AI",
+      "authors": "SHEIKH MMK, Mondal T, Saha S, Tithi FS, Yeasmin S.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "<title>Abstract</title>  <p>Automated phishing website detection is critical for enterprise cybersecurity, yet existing models often suffer from feature selection bias, target data leakage during meta-training, and black-box opacity. This study proposes an explainable multi-tier hybrid framework integrating dual-criterion Information Gain and Gain Ratio feature selection, unsupervised deep autoencoder representation learning, and a leakage-free 5-fold Out-of-Fold meta-fusion mechanism. Predictions are coupled with dual-level Explainable AI utilizing global SHAP and local LIME attributions. Evaluated on the benchmark UCI Phishing Websites dataset (n = 11,055), the proposed framework achieves 97.20% accuracy, 97.40% precision, 97.56% recall, 97.48% F1-score, and 0.9947 ROC-AUC, with an inference latency of 233.55 ms per sample. Feature attribution identifies SSLfinal_State and URL_of_Anchor as primary decision drivers, providing security operations centers with actionable, transparent threat intelligence.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-12201351/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-12201351/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1401546",
+      "topic": "AI Embeddings",
+      "title": "Development and Deployment of a Physical AI System for Manual Welding: Challenges of Acoustic Perception Under Human-in-the-Loop Variability",
+      "authors": "Mohammadpanah A, Foroutaghe SMP, Kirby B.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "<title>Abstract</title>  <p>This study presents the development, physical deployment, and evaluation of an embedded, acoustic-based Physical AI system for monitoring gas metal arc welding (GMAW). The system integrates a helmet-mounted microphone, signal conditioning, data acquisition, a Raspberry Pi 5 edge-computing platform, and a local display to acquire welding sound, process consecutive one-second segments, and provide real-time Normal/Defective classifications. An initial dataset comprising 2,450 s of welding recordings was collected, including 1,500 s of Normal and 950 s of intentionally induced Defective conditions. Initially, a Gaussian Naive Bayes (GNB) classifier based on extracted acoustic features was implemented on the edge device which achieved an 87.18% F1-score for the Defective class. Two pretrained audio-classification approaches, Pretrained Audio Neural Networks (PANNs) and the Audio Spectrogram Transformer (AST), achieved above 95% segment-level accuracy on the same Test set. However, when models trained exclusively using the baseline welder's recordings were applied to three additional welders without retraining or adaptation, their predictions were inconsistent, revealing a substantial limitation in cross-welder generalization. Complementary statistical analysis of four independent recordings per welder identified significant between-welder differences in nine of eleven acoustic features after Holm correction. These findings indicate that acoustic signatures reflect not only welding-condition information but also operator-dependent and potentially acquisition-related variability. Importantly, increasing model complexity or adopting a Transformer architecture did not, by itself, resolve this limitation. The results highlight the challenges of relying exclusively on operator-specific supervised acoustic models for practical manual welding monitoring. To address these challenges, the study identifies promising directions for future Physical AI development, including self-supervised representation learning to exploit unlabeled welding data, multimodal sensing that combines acoustic measurements with complementary physical signals such as welding-gun motion and orientation, and uncertainty-aware decision-making to recognize unfamiliar or insufficiently characterized operating conditions. Overall, this work demonstrates both the feasibility of embedded acoustic monitoring for GMAW and the need to move beyond conventional acoustic-only classification toward more adaptive, generalizable, and human-aware Physical AI architectures.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-12079529/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-12079529/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1401191",
+      "topic": "AI Embeddings",
+      "title": "Institutional Compliance Climate, Curricular Priorities, and Latent Barrier Profiles in Academic Medicine: A Multi-Stakeholder Cross-Sectional Study",
+      "authors": "Gao W, Zhang N, Zhang Y, Li J, Jia Y, Lu Y, Yang J.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "<title>Abstract</title>  <p>  Background  Institutional compliance education in academic medical centers frequently relies on process-driven lectures, resulting in a persistent disconnect between formal instruction and daily clinical practice. This study established a comprehensive empirical diagnostic mapping across the academic medicine hierarchy to evaluate baseline compliance climate, curricular priorities, systemic barrier profiles, and evaluation preferences. Methods  A stratified cross-sectional survey at a regional medical university in Southwest China (N = 4,132) evaluated five stakeholder strata: undergraduate students (n = 2,027), specialized faculty (n = 345), clinical staff (n = 988), administrators (n = 482), and auxiliary staff (n = 290). Analytical procedures utilized Confirmatory Factor Analysis (CFA), Kendall’s W, Latent Class Analysis (LCA), multivariable multinomial logistic regression (adjusting for gender and age), and multi-group Structural Equation Modeling (SEM) to examine concurrent structural associations across student and clinician cohorts. Results  Stakeholders exhibited robust ordinal consensus on curricular content demands (Kendall’s W = 0.94, p < 0.001), overwhelmingly prioritizing case-based non-compliance analysis (72.5%–86.3%). LCA identified three distinct barrier profiles (entropy = 0.88): System-Anxious (49.8%), Highly-Tolerant (40.6%), and Format-Fatigued (9.7%). Multivariable multinomial regression demonstrated that in-service cohorts had significantly lower odds of belonging to the Format-Fatigued profile than students (aOR = 0.55–0.62, all  <italic>p</italic>   < 0.05). Conversely, membership in the System-Anxious profile showed no occupational disparities (aOR = 0.74–1.16, all  <italic>p</italic>   > 0.05), revealing a cross-cutting institutional concern regarding departmental silos (Q23-A). Multi-group SEM revealed that organizational climate (  <italic>F1</italic>  ) demonstrated a dominant, positive structural association with perceived educational effectiveness (  <italic>F4</italic>  ; students standardized path coefficient b = 1.34,  <italic>p</italic>   < 0.001; clinicians b = 1.47,  <italic>p</italic>   = 0.012), whereas formal curriculum quality (  <italic>F2</italic>  ) showed no significant structural association with effectiveness in either cohort (  <italic>p</italic>   > 0.05), highlighting a perceived curricular-environment disconnect. Administrators and clinicians strongly demanded explicit observable metrics (  <italic>Q30-A</italic>  : 97.7% and 93.6%) and result utilization for career advancement (  <italic>Q30-D</italic>  : 62.6% and 60.0%), significantly exceeding student baseline levels (45.9%, χ² = 85.9,  <italic>p</italic>   < 0.001). Conclusions  Perceptions of educational efficacy are predominantly aligned with the micro-level organizational climate (the institutional \"hidden curriculum\") rather than formal classroom inputs alone. Academic health centers must transition toward collaborative institutional governance by establishing cross-departmental coordination, embedding a Clinical Ethics and Compliance Checklist (CECC) into OSCEs and annual clinical performance reviews (ACPRs), and deploying pragmatic case-based workshops.  </p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-11950166/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-11950166/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43231139",
+      "topic": "AI Embeddings",
+      "title": "Implementing the Collaborative Assessment and Management of Suicide (CAMS) at a Pediatric Hospital: Lessons Learned.",
+      "authors": "Cardeli E, Nikam P, Kaufman K, Campbell E, Carrick O, Ibeziako P.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "<h4>Background</h4>Suicide-focused treatments are recommended for the care of suicidal youth. However, hospitals are often left without a blueprint for embedding such treatments into existing practices.<h4>Objective</h4>This paper aims to describe and evaluate implementation of the Collaborative Assessment and Management of Suicidality (CAMS) framework across multiple practice settings in a pediatric hospital.<h4>Method</h4>Behavioral health clinicians in psychiatry and primary care clinical programs were invited to participate in an introductory CAMS training and subsequent learning collaborative as part of a zero suicide quality improvement initiative. Clinician surveys were administered at three training timepoints; qualitative data were gathered from survey responses and learning collaborative minutes. Pilot CAMS implementation was conducted during the learning collaborative, and quantitative data were obtained from retrospective patient chart reviews. Using a mixed-methods approach, normalization process theory was selected as the primary evaluation framework for understanding and evaluating the embedding of CAMS into routine clinical care.<h4>Results</h4>Fifty clinicians participated in a full-day introductory training, and 20 clinicians participated in a 12-month learning collaborative, achieving full CAMS training. During the pilot implementation, clinicians conducted 100 sessions with 20 patients across ambulatory and inpatient settings. Most clinicians valued the CAMS framework and felt it helped to facilitate therapeutic alliance, develop treatment plans responsive to suicide risk, and advance their clinical practice. Several identified barriers to implementation in different practice settings included time constraints, insufficient infrastructure, cultural challenges applying the framework across racial and ethnic groups, difficulties identifying appropriate patients for the intervention, and insufficient knowledge and skills to implement CAMS effectively with adolescents and caregivers after training.<h4>Conclusions</h4>This is the first study to evaluate patient, clinician, and institutional factors influencing real-world CAMS implementation across multiple care settings at a pediatric hospital. Lessons learned can inform implementation efforts at other pediatric institutions.",
+      "url": "https://doi.org/10.1080/23794925.2026.2780614",
+      "source": "MED",
+      "doi": "10.1080/23794925.2026.2780614",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43230846",
+      "topic": "AI Embeddings",
+      "title": "Construct Semantic Maps: Mapping Construct Space with Generative AI and Embeddings.",
+      "authors": "Choi J.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "",
+      "url": "https://doi.org/10.1080/00273171.2026.2777070",
+      "source": "MED",
+      "doi": "10.1080/00273171.2026.2777070",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43230852",
+      "topic": "AI Embeddings",
+      "title": "Embedding-Based Similarity Scoring for MRI Image Quality Assessment Using Self-Supervised Contrastive Learning.",
+      "authors": "Ecker V, Hönes D, Gatidis S, Yang B, Küstner T.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "<h4>Purpose</h4>Motion artifacts remain a major source of image degradation in MRI and can compromise diagnostic quality. In clinical environments with high workload or limited expertise, poor image quality may be detected only after acquisition, often requiring repeated scans that increase cost and patient discomfort. Manual quality assessment is time-consuming and difficult to scale. We propose an automated framework for MRI image quality assessment using self-supervised contrastive learning.<h4>Methods</h4>A SimCLR-based contrastive learning is proposed to explicitly learn latent representations that separate motion-free and motion-corrupted images. Image quality is defined as a continuous score by comparing latent embeddings to embeddings from a set of high-quality reference scans using cosine similarity. Training was performed on 6144 abdominal Dixon MRI scans from the UK Biobank. In-domain performance was evaluated on simulated artifacts, and out-of-domain generalization was tested on prospective motion patterns, including respiratory motion in abdominal scans and rigid head motion in brain scans, where observer-based quality scores across multiple sequences were available.<h4>Results</h4>The proposed similarity-based quality score (SimScore) showed consistent sensitivity to increasing artifact severity and strong agreement with expert quality ratings on out-of-domain brain MRI data.<h4>Conclusion</h4>Self-supervised contrastive learning provides motion-aware representations enabling similarity-based MRI quality assessment that generalizes across anatomical regions and imaging sequences.",
+      "url": "https://doi.org/10.1002/mrm.70728",
+      "source": "MED",
+      "doi": "10.1002/mrm.70728",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -994,157 +1138,13 @@
       ]
     },
     {
-      "id": "PMC:PMC13889853",
-      "topic": "AI Embeddings",
-      "title": "The implementation of England’s Population Health Agreement for inclisiran: barriers and prescribing patterns",
-      "authors": "Civitelli D, Satish K, Chavez-Montoya D, Kanavos P.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13889853",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13889759",
-      "topic": "AI Embeddings",
-      "title": "A candidate KIF26B-marked ECM-remodeling CAF state is associated with T-cell remodeling in residual luminal-B/HER2-negative breast cancer after NAC",
-      "authors": "Liu B, Xu T, Wang M, Lv Y, Kang J, Wang D, Liao W, Wu T.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13889759",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13892995",
-      "topic": "AI Embeddings",
-      "title": "NephroTox: an interpretable deep learning framework and online platform for predicting drug-induced nephrotoxicity",
-      "authors": "Zhang R, Hu S, Zhao M, Wen H, Lin Z, Li B, Zhou X.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13892995",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13892989",
-      "topic": "AI Embeddings",
-      "title": "Magnetomechanical forces from magnetic nanoparticles: mechanisms, control, and biomedical utility",
-      "authors": "Qin C, Shen Y, Wu T, Hua J, Bai R.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13892989",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13889769",
-      "topic": "AI Embeddings",
-      "title": "Teacher autonomy in human–AI interaction: self-regulation, critical evaluative agency, and professional decision-making among Chinese EFL teachers",
-      "authors": "Zu Y.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13889769",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13892922",
-      "topic": "AI Embeddings",
-      "title": "Exploring the impact of adaptive surfing on the mental health and well-being of children and young people: a multiperspectival interpretative phenomenological analysis",
-      "authors": "Hingston C, Gates L, Warren F, Clarke A.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13892922",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13892907",
-      "topic": "AI Embeddings",
-      "title": "Tiered Scribe-Assisted Training in Vascular Ultrasound for General Surgery Residents and Final-Year Medical Students",
-      "authors": "Oliveira A.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13892907",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13890087",
-      "topic": "AI Embeddings",
-      "title": "Modeling the Melanoma Tumor Microenvironment: From 3D Cultures to Predictive 4D In Vitro Platforms",
-      "authors": "Belviso I, Mazzeo F, Motti M.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890087",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13890078",
-      "topic": "AI Embeddings",
-      "title": "Complement-associated myeloid and Müller glial responses in age-related macular degeneration: integrative transcriptomic and experimental evidence",
-      "authors": "Ren B, Cao C, Gan L, Wei Z, Wang M, Li M, Zhao X, Ouyang S, Yan R, Yu W.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890078",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "MED:43228421",
       "topic": "Long-acting PrEP",
       "title": "Patient choice of same-day oral versus long-acting injectable PrEP: protocol for a pilot cohort study in a South African emergency department.",
       "authors": "Rudolph D, Smith PJ, Varnauskas A, Singh Y, West A, Nxumalo N, Bekker LG, Hansoti B.",
       "journal": "",
       "date": "2026-12-21",
-      "abstract": "South Africa has expanded biomedical HIV prevention, including oral pre-exposure prophylaxis (PrEP) and novel long-acting injectable PrEP options. However, PrEP uptake and persistence remain suboptimal, and little is known about patient preferences for oral versus injectable PrEP in emergency department (ED) settings. This nested pilot study will evaluate longitudinal PrEP choice among ED patients to inform future status-neutral HIV prevention service delivery. This pilot prospective preference-based cohort study will be conducted in the EDs at Tygerberg Hospital and Gugulethu Community Health Centre in Cape Town, South Africa. Participants will be recruited from a parent Universal Test and Connect study and will include PrEP-eligible ED patients who consent to participate in longitudinal follow-up. Participants will be offered a choice of oral or injectable PrEP as part of routine ED care and followed for up to 12 months. Data collection will include participant surveys, clinic record reviews and laboratory assessments, including urine tenofovir testing for adherence among participants receiving oral PrEP and documentation of repeat injections from clinic notes for participants receiving injectable PrEP. Primary outcomes include PrEP choice and PrEP continuation at 6 months. Secondary outcomes include linkage to care, adherence, acceptability and feasibility of longitudinal follow-up. Implementation outcomes will be mapped to the Reach, Effectiveness, Adoption, Implementation, and Maintenance framework. The study has been approved by the institutional review boards of Johns Hopkins University, the University of Cape Town and Stellenbosch University. Written informed consent will be obtained from all participants prior to enrolment. Findings will be disseminated through peer-reviewed publications, conference presentations and stakeholder engagement with clinical and public health partners to inform future PrEP implementation strategies. This study is registered at ClinicalTrials.gov (NCT06408142).",
+      "abstract": "<h4>Introduction</h4>South Africa has expanded biomedical HIV prevention, including oral pre-exposure prophylaxis (PrEP) and novel long-acting injectable PrEP options. However, PrEP uptake and persistence remain suboptimal, and little is known about patient preferences for oral versus injectable PrEP in emergency department (ED) settings. This nested pilot study will evaluate longitudinal PrEP choice among ED patients to inform future status-neutral HIV prevention service delivery.<h4>Methods and analysis</h4>This pilot prospective preference-based cohort study will be conducted in the EDs at Tygerberg Hospital and Gugulethu Community Health Centre in Cape Town, South Africa. Participants will be recruited from a parent Universal Test and Connect study and will include PrEP-eligible ED patients who consent to participate in longitudinal follow-up. Participants will be offered a choice of oral or injectable PrEP as part of routine ED care and followed for up to 12 months. Data collection will include participant surveys, clinic record reviews and laboratory assessments, including urine tenofovir testing for adherence among participants receiving oral PrEP and documentation of repeat injections from clinic notes for participants receiving injectable PrEP. Primary outcomes include PrEP choice and PrEP continuation at 6 months. Secondary outcomes include linkage to care, adherence, acceptability and feasibility of longitudinal follow-up. Implementation outcomes will be mapped to the Reach, Effectiveness, Adoption, Implementation, and Maintenance framework.<h4>Ethics and dissemination</h4>The study has been approved by the institutional review boards of Johns Hopkins University, the University of Cape Town and Stellenbosch University. Written informed consent will be obtained from all participants prior to enrolment. Findings will be disseminated through peer-reviewed publications, conference presentations and stakeholder engagement with clinical and public health partners to inform future PrEP implementation strategies.<h4>Trial registration number</h4>This study is registered at ClinicalTrials.gov (NCT06408142).",
       "url": "https://doi.org/10.1136/bmjopen-2026-128999",
       "source": "MED",
       "doi": "10.1136/bmjopen-2026-128999",
