@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:48:12.873281+00:00",
+  "updated": "2026-12-24T13:12:10.094659+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -786,14 +786,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13895750",
+      "id": "PMC:PMC13896427",
       "topic": "AI Embeddings",
-      "title": "Artificial intelligence for reconstructing gene regulatory networks in endometrial cancer and fertility-preserving treatment",
-      "authors": "Liang K, Zhou L, Li J, Jiang W, Hu J.",
+      "title": "Longitudinal multimodal profiling characterizes shared and age-associated immune dynamics following recombinant zoster vaccination",
+      "authors": "Jiang X, Jin P, Jiang G, Xue Y, Wei M, Cheng R, Wang S, Zhang Z, Li J.",
       "journal": "",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13895750",
+      "url": "https://europepmc.org/article/PMC/PMC13896427",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -802,14 +802,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13895888",
+      "id": "PMC:PMC13896442",
       "topic": "AI Embeddings",
-      "title": "When is science a global public good? On the need for a human-rights approach to transnational science governance on plastics and toxicants",
-      "authors": "Massimi M.",
+      "title": "Altered serotonin homeostasis and serotonylation capacity are associated with reactive arthritis severity in a tumor necrosis factor receptor 1-deficient murine model",
+      "authors": "Funes S, Climent F, Silva J, Distel M, Aguilera Merlo C, Cruceño A, Arce M, Gorlino C, Aguirre-Pranzoni C, Tousi D, Heinrich M, Di Genaro M, Zaiss M.",
       "journal": "",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13895888",
+      "url": "https://europepmc.org/article/PMC/PMC13896442",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -818,14 +818,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13893991",
+      "id": "PMC:PMC13895988",
       "topic": "AI Embeddings",
-      "title": "PDeepPP: A Sequence-Based Language-Model Framework for Bioactive Peptide and PTM-Site Identification",
-      "authors": "Zhai J, Wang Z, Tang C, Cui C, Zhong H, Xu Z, Liu Y, Xu S, Wang J, Huang D, Wei H, Wang Z, Lu T.",
+      "title": "Construction of a multi-factor-driven quality evaluation index for winter wheat during the jointing stage under low-temperature disaster processes",
+      "authors": "Zhang F, Sun C, Huo Z, Yang J, Wang J, Zhang Q.",
       "journal": "",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13893991",
+      "url": "https://europepmc.org/article/PMC/PMC13895988",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -834,14 +834,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13893987",
+      "id": "PMC:PMC13896209",
       "topic": "AI Embeddings",
-      "title": "Drug Discovery in the Era of Artificial Intelligence: From Target Identification to Clinical Trials",
-      "authors": "Inoue Y, Hao N, Lu Y, Fu T, Luna A.",
+      "title": "Caffeine exerts protective effects against oxidative stress in periodontitis progression: integrated in vivo and in silico evidence",
+      "authors": "Souza-Monteiro D, Nazário R, Cruz J, Frazão D, Mendes P, Balbinot G, Silva-Boghossian C, Cunha R, Maia C, Collares F, Lima R.",
       "journal": "",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13893987",
+      "url": "https://europepmc.org/article/PMC/PMC13896209",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -850,14 +850,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13893990",
+      "id": "PMC:PMC13895966",
       "topic": "AI Embeddings",
-      "title": "Empowering Biofabrication with Decellularized Extracellular Matrix Bioinks and Artificial Intelligence",
-      "authors": "Shin J, Choi S, Park S, Kang R, Cha C, Kim D, Kim K.",
+      "title": "Bidirectional longitudinal relationships between perceived physical literacy, physical activity, sedentary behavior, and psychological distress in university students: a three-wave cross-lagged panel study",
+      "authors": "Wu D, Xu R, Li R, Zhang X.",
       "journal": "",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13893990",
+      "url": "https://europepmc.org/article/PMC/PMC13895966",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -866,99 +866,275 @@
       ]
     },
     {
-      "id": "PPR:PPR1401597",
+      "id": "PMC:PMC13895970",
       "topic": "AI Embeddings",
-      "title": "An Explainable Multi-Tier Hybrid Framework for Phishing Website Detection Using Deep Autoencoder Representation, Leakage-Free Meta-Fusion, and Dual-Level Explainable AI",
-      "authors": "SHEIKH MMK, Mondal T, Saha S, Tithi FS, Yeasmin S.",
+      "title": "Automated segmentation of myocardial scar and microvascular obstruction in acute myocardial infarction using late gadolinium enhancement cardiovascular MRI",
+      "authors": "Ahmed R, Ryana Fok W, Chen H, Shanmuganthan M, Masi A, Altun I, Vavilis G, Oxford Acute Myocardial Infarction (OxAMI) Study, Channon K, Ferreira V, Piechnik S, Zhang Q.",
       "journal": "",
-      "date": "2026-12-23",
-      "abstract": "<title>Abstract</title>  <p>Automated phishing website detection is critical for enterprise cybersecurity, yet existing models often suffer from feature selection bias, target data leakage during meta-training, and black-box opacity. This study proposes an explainable multi-tier hybrid framework integrating dual-criterion Information Gain and Gain Ratio feature selection, unsupervised deep autoencoder representation learning, and a leakage-free 5-fold Out-of-Fold meta-fusion mechanism. Predictions are coupled with dual-level Explainable AI utilizing global SHAP and local LIME attributions. Evaluated on the benchmark UCI Phishing Websites dataset (n = 11,055), the proposed framework achieves 97.20% accuracy, 97.40% precision, 97.56% recall, 97.48% F1-score, and 0.9947 ROC-AUC, with an inference latency of 233.55 ms per sample. Feature attribution identifies SSLfinal_State and URL_of_Anchor as primary decision drivers, providing security operations centers with actionable, transparent threat intelligence.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-12201351/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-12201351/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1401546",
-      "topic": "AI Embeddings",
-      "title": "Development and Deployment of a Physical AI System for Manual Welding: Challenges of Acoustic Perception Under Human-in-the-Loop Variability",
-      "authors": "Mohammadpanah A, Foroutaghe SMP, Kirby B.",
-      "journal": "",
-      "date": "2026-12-23",
-      "abstract": "<title>Abstract</title>  <p>This study presents the development, physical deployment, and evaluation of an embedded, acoustic-based Physical AI system for monitoring gas metal arc welding (GMAW). The system integrates a helmet-mounted microphone, signal conditioning, data acquisition, a Raspberry Pi 5 edge-computing platform, and a local display to acquire welding sound, process consecutive one-second segments, and provide real-time Normal/Defective classifications. An initial dataset comprising 2,450 s of welding recordings was collected, including 1,500 s of Normal and 950 s of intentionally induced Defective conditions. Initially, a Gaussian Naive Bayes (GNB) classifier based on extracted acoustic features was implemented on the edge device which achieved an 87.18% F1-score for the Defective class. Two pretrained audio-classification approaches, Pretrained Audio Neural Networks (PANNs) and the Audio Spectrogram Transformer (AST), achieved above 95% segment-level accuracy on the same Test set. However, when models trained exclusively using the baseline welder's recordings were applied to three additional welders without retraining or adaptation, their predictions were inconsistent, revealing a substantial limitation in cross-welder generalization. Complementary statistical analysis of four independent recordings per welder identified significant between-welder differences in nine of eleven acoustic features after Holm correction. These findings indicate that acoustic signatures reflect not only welding-condition information but also operator-dependent and potentially acquisition-related variability. Importantly, increasing model complexity or adopting a Transformer architecture did not, by itself, resolve this limitation. The results highlight the challenges of relying exclusively on operator-specific supervised acoustic models for practical manual welding monitoring. To address these challenges, the study identifies promising directions for future Physical AI development, including self-supervised representation learning to exploit unlabeled welding data, multimodal sensing that combines acoustic measurements with complementary physical signals such as welding-gun motion and orientation, and uncertainty-aware decision-making to recognize unfamiliar or insufficiently characterized operating conditions. Overall, this work demonstrates both the feasibility of embedded acoustic monitoring for GMAW and the need to move beyond conventional acoustic-only classification toward more adaptive, generalizable, and human-aware Physical AI architectures.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-12079529/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-12079529/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1401191",
-      "topic": "AI Embeddings",
-      "title": "Institutional Compliance Climate, Curricular Priorities, and Latent Barrier Profiles in Academic Medicine: A Multi-Stakeholder Cross-Sectional Study",
-      "authors": "Gao W, Zhang N, Zhang Y, Li J, Jia Y, Lu Y, Yang J.",
-      "journal": "",
-      "date": "2026-12-23",
-      "abstract": "<title>Abstract</title>  <p>  Background  Institutional compliance education in academic medical centers frequently relies on process-driven lectures, resulting in a persistent disconnect between formal instruction and daily clinical practice. This study established a comprehensive empirical diagnostic mapping across the academic medicine hierarchy to evaluate baseline compliance climate, curricular priorities, systemic barrier profiles, and evaluation preferences. Methods  A stratified cross-sectional survey at a regional medical university in Southwest China (N = 4,132) evaluated five stakeholder strata: undergraduate students (n = 2,027), specialized faculty (n = 345), clinical staff (n = 988), administrators (n = 482), and auxiliary staff (n = 290). Analytical procedures utilized Confirmatory Factor Analysis (CFA), Kendall’s W, Latent Class Analysis (LCA), multivariable multinomial logistic regression (adjusting for gender and age), and multi-group Structural Equation Modeling (SEM) to examine concurrent structural associations across student and clinician cohorts. Results  Stakeholders exhibited robust ordinal consensus on curricular content demands (Kendall’s W = 0.94, p < 0.001), overwhelmingly prioritizing case-based non-compliance analysis (72.5%–86.3%). LCA identified three distinct barrier profiles (entropy = 0.88): System-Anxious (49.8%), Highly-Tolerant (40.6%), and Format-Fatigued (9.7%). Multivariable multinomial regression demonstrated that in-service cohorts had significantly lower odds of belonging to the Format-Fatigued profile than students (aOR = 0.55–0.62, all  <italic>p</italic>   < 0.05). Conversely, membership in the System-Anxious profile showed no occupational disparities (aOR = 0.74–1.16, all  <italic>p</italic>   > 0.05), revealing a cross-cutting institutional concern regarding departmental silos (Q23-A). Multi-group SEM revealed that organizational climate (  <italic>F1</italic>  ) demonstrated a dominant, positive structural association with perceived educational effectiveness (  <italic>F4</italic>  ; students standardized path coefficient b = 1.34,  <italic>p</italic>   < 0.001; clinicians b = 1.47,  <italic>p</italic>   = 0.012), whereas formal curriculum quality (  <italic>F2</italic>  ) showed no significant structural association with effectiveness in either cohort (  <italic>p</italic>   > 0.05), highlighting a perceived curricular-environment disconnect. Administrators and clinicians strongly demanded explicit observable metrics (  <italic>Q30-A</italic>  : 97.7% and 93.6%) and result utilization for career advancement (  <italic>Q30-D</italic>  : 62.6% and 60.0%), significantly exceeding student baseline levels (45.9%, χ² = 85.9,  <italic>p</italic>   < 0.001). Conclusions  Perceptions of educational efficacy are predominantly aligned with the micro-level organizational climate (the institutional \"hidden curriculum\") rather than formal classroom inputs alone. Academic health centers must transition toward collaborative institutional governance by establishing cross-departmental coordination, embedding a Clinical Ethics and Compliance Checklist (CECC) into OSCEs and annual clinical performance reviews (ACPRs), and deploying pragmatic case-based workshops.  </p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11950166/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11950166/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43231139",
-      "topic": "AI Embeddings",
-      "title": "Implementing the Collaborative Assessment and Management of Suicide (CAMS) at a Pediatric Hospital: Lessons Learned.",
-      "authors": "Cardeli E, Nikam P, Kaufman K, Campbell E, Carrick O, Ibeziako P.",
-      "journal": "",
-      "date": "2026-12-23",
-      "abstract": "<h4>Background</h4>Suicide-focused treatments are recommended for the care of suicidal youth. However, hospitals are often left without a blueprint for embedding such treatments into existing practices.<h4>Objective</h4>This paper aims to describe and evaluate implementation of the Collaborative Assessment and Management of Suicidality (CAMS) framework across multiple practice settings in a pediatric hospital.<h4>Method</h4>Behavioral health clinicians in psychiatry and primary care clinical programs were invited to participate in an introductory CAMS training and subsequent learning collaborative as part of a zero suicide quality improvement initiative. Clinician surveys were administered at three training timepoints; qualitative data were gathered from survey responses and learning collaborative minutes. Pilot CAMS implementation was conducted during the learning collaborative, and quantitative data were obtained from retrospective patient chart reviews. Using a mixed-methods approach, normalization process theory was selected as the primary evaluation framework for understanding and evaluating the embedding of CAMS into routine clinical care.<h4>Results</h4>Fifty clinicians participated in a full-day introductory training, and 20 clinicians participated in a 12-month learning collaborative, achieving full CAMS training. During the pilot implementation, clinicians conducted 100 sessions with 20 patients across ambulatory and inpatient settings. Most clinicians valued the CAMS framework and felt it helped to facilitate therapeutic alliance, develop treatment plans responsive to suicide risk, and advance their clinical practice. Several identified barriers to implementation in different practice settings included time constraints, insufficient infrastructure, cultural challenges applying the framework across racial and ethnic groups, difficulties identifying appropriate patients for the intervention, and insufficient knowledge and skills to implement CAMS effectively with adolescents and caregivers after training.<h4>Conclusions</h4>This is the first study to evaluate patient, clinician, and institutional factors influencing real-world CAMS implementation across multiple care settings at a pediatric hospital. Lessons learned can inform implementation efforts at other pediatric institutions.",
-      "url": "https://doi.org/10.1080/23794925.2026.2780614",
-      "source": "MED",
-      "doi": "10.1080/23794925.2026.2780614",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43230846",
-      "topic": "AI Embeddings",
-      "title": "Construct Semantic Maps: Mapping Construct Space with Generative AI and Embeddings.",
-      "authors": "Choi J.",
-      "journal": "",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "abstract": "",
-      "url": "https://doi.org/10.1080/00273171.2026.2777070",
-      "source": "MED",
-      "doi": "10.1080/00273171.2026.2777070",
+      "url": "https://europepmc.org/article/PMC/PMC13895970",
+      "source": "PMC",
+      "doi": "",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "MED:43230852",
+      "id": "PMC:PMC13895981",
       "topic": "AI Embeddings",
-      "title": "Embedding-Based Similarity Scoring for MRI Image Quality Assessment Using Self-Supervised Contrastive Learning.",
-      "authors": "Ecker V, Hönes D, Gatidis S, Yang B, Küstner T.",
+      "title": "Machine learning-assisted integration of liquid biopsy biomarkers for early detection of pancreatic cancer: opportunities and challenges",
+      "authors": "Li R, Chen J.",
       "journal": "",
-      "date": "2026-12-23",
-      "abstract": "<h4>Purpose</h4>Motion artifacts remain a major source of image degradation in MRI and can compromise diagnostic quality. In clinical environments with high workload or limited expertise, poor image quality may be detected only after acquisition, often requiring repeated scans that increase cost and patient discomfort. Manual quality assessment is time-consuming and difficult to scale. We propose an automated framework for MRI image quality assessment using self-supervised contrastive learning.<h4>Methods</h4>A SimCLR-based contrastive learning is proposed to explicitly learn latent representations that separate motion-free and motion-corrupted images. Image quality is defined as a continuous score by comparing latent embeddings to embeddings from a set of high-quality reference scans using cosine similarity. Training was performed on 6144 abdominal Dixon MRI scans from the UK Biobank. In-domain performance was evaluated on simulated artifacts, and out-of-domain generalization was tested on prospective motion patterns, including respiratory motion in abdominal scans and rigid head motion in brain scans, where observer-based quality scores across multiple sequences were available.<h4>Results</h4>The proposed similarity-based quality score (SimScore) showed consistent sensitivity to increasing artifact severity and strong agreement with expert quality ratings on out-of-domain brain MRI data.<h4>Conclusion</h4>Self-supervised contrastive learning provides motion-aware representations enabling similarity-based MRI quality assessment that generalizes across anatomical regions and imaging sequences.",
-      "url": "https://doi.org/10.1002/mrm.70728",
-      "source": "MED",
-      "doi": "10.1002/mrm.70728",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13895981",
+      "source": "PMC",
+      "doi": "",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13895965",
+      "topic": "AI Embeddings",
+      "title": "The association of the medical-education collaborative training model with clinical medicine undergraduates’ training outcomes in China: the mediating role of learning satisfaction",
+      "authors": "Xue C, Song Q, Wang Y, Guo X, Song J, Luo L, Wang X, Luo S.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13895965",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13897170",
+      "topic": "AI Embeddings",
+      "title": "Functional single-cell multi-omics in cancer immunology: from descriptive atlases to predictive and actionable immuno-oncology",
+      "authors": "Li N, Liu P, Guo J, Wang J, Mao J.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13897170",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13897200",
+      "topic": "AI Embeddings",
+      "title": "Recent advances in nanomaterial-based flexible sensors for sports health monitoring",
+      "authors": "Yao J.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13897200",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13897585",
+      "topic": "AI Embeddings",
+      "title": "Construction of a smart osteoporosis prevention and treatment information platform for county-level medical community: a strengths, weaknesses, opportunities, threats-political, economic, social, and technological analysis",
+      "authors": "Yin P.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13897585",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13897586",
+      "topic": "AI Embeddings",
+      "title": "Agriculture as public health infrastructure: an integrative conceptual framework for disease prevention through local food systems",
+      "authors": "Goryoda S.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13897586",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13897518",
+      "topic": "AI Embeddings",
+      "title": "Diagnostic value and research progress of metagenomic sequencing combined with artificial intelligence in fever of unknown origin",
+      "authors": "Wang M, Lv X.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13897518",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13896469",
+      "topic": "AI Embeddings",
+      "title": "Health-system adaptation strategies for maternal and child health under climate stress in Africa: a systematic review",
+      "authors": "Matutu D.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13896469",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13896441",
+      "topic": "AI Embeddings",
+      "title": "Evolution of imaging technologies and emerging artificial intelligence in vitreoretinal surgery: a bibliometric and knowledge-mapping analysis",
+      "authors": "Li Y, Fu X, Chen Y, Xiao L, Huang L, Chen D.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13896441",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13896529",
+      "topic": "AI Embeddings",
+      "title": "Additive spatiotemporal–spectral deep learning for cross-subject EEG decoding of poststroke gait tasks with exploratory analysis of age-related performance",
+      "authors": "Huang Y, Guo Z, Liu F, Wang G, Xiao N.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13896529",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13896494",
+      "topic": "AI Embeddings",
+      "title": "Dynamics of epigenomic landscape in response to environmental cues: implications for growth, differentiation, and adaptation",
+      "authors": "Seem K, Krishnan V, Sundaram R, Mohapatra T, Kumar S.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13896494",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13896432",
+      "topic": "AI Embeddings",
+      "title": "AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style",
+      "authors": "Shi Y, Tang C.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13896432",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13896480",
+      "topic": "AI Embeddings",
+      "title": "SVE-X: a detailed investigation on the implementation of an explainable, adaptively fused sentiment veracity enhancement approach for effective misinformation detection",
+      "authors": "Sethurajan M, Natarajan K.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13896480",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13896443",
+      "topic": "AI Embeddings",
+      "title": "Growth OS: a human-gated orchestration layer for cross-platform marketing content publishing, with a preliminary benchmark of pre-publication engagement prediction",
+      "authors": "Shiralaskar H, Puri C, Shaikh A, Kumar R.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13896443",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13897169",
+      "topic": "AI Embeddings",
+      "title": "The “crossword effect”: a conceptual framework for interpreting developing-brain proteomics",
+      "authors": "Canepa M, Mangini S, Calandrino A, Vinci F, Petretto A, Striano P, Ramenghi L.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13897169",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13899260",
+      "topic": "Long-acting PrEP",
+      "title": "2026 Annual Conference Conférence Annuelle",
+      "authors": "",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13899260",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -978,163 +1154,35 @@
       ]
     },
     {
-      "id": "PMC:PMC13890141",
-      "topic": "AI Embeddings",
-      "title": "Immune Checkpoint Blockade in Soft Tissue Sarcoma: Treatment Efficacy and Biomarker Exploration",
-      "authors": "Kokkali S, Sarantis P, Tsakirakis N, Anastasiou I, Keratsa P, Arnogiannaki N, Kyriazoglou A, Vourlakou C, Simopoulou S, Karamouzis M, Tsitsilonis O, Theocharis S.",
+      "id": "MED:43231375",
+      "topic": "Long-acting PrEP",
+      "title": "Socio-Structural HIV Vulnerability, PrEP Willingness, and PrEP Modality Preference Among Transgender Women and Transfeminine Persons in the United States: A Latent Class Analysis.",
+      "authors": "Glick JL, Wiginton JM, Sutton LA, Shehabelddin J, Schor M, Jones J, Sanchez T, Lucas IL, Caldwell JA, Valentine-Graves M, Winter S, Islek D, Atkins K, Sarkar S, de Ruiter A, Ragone L, Brown K, Vannappagari V.",
       "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890141",
-      "source": "PMC",
-      "doi": "",
+      "date": "2026-12-23",
+      "abstract": "Transgender women and transfeminine people (TWTFP) experience socio-structural HIV vulnerabilities (SSHV) linked to elevated HIV burden and suboptimal PrEP uptake. Using 2023-2024 data from a U.S. nationwide online survey (TWIST), we conducted latent class analysis with eight SSHV indicators (e.g., unstable housing, food insecurity, healthcare mistreatment, harassment, lack of gender-affirming care) among 1,569 HIV-negative TWTFP not using PrEP, examining associations with PrEP willingness and, among a PrEP-willing subsample (n = 684), modality preference (daily oral, on-demand oral, long-acting injectable). Four distinct latent classes emerged in both samples. PrEP willingness was highest among TWTFP in classes with greater overall SSHV, suggesting heightened risk awareness and motivation to seek prevention. On-demand oral PrEP was the most preferred modality across classes, despite low awareness. Findings underscore the need for socio-structural interventions (e.g., anti-discrimination policies), expanded PrEP options, and modality-specific education tailored to TWTFP with elevated SSHV to improve PrEP uptake and reduce HIV disparities.",
+      "url": "https://doi.org/10.1007/s10461-026-05374-1",
+      "source": "MED",
+      "doi": "10.1007/s10461-026-05374-1",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
-      "id": "PMC:PMC13890467",
-      "topic": "AI Embeddings",
-      "title": "Self-cleaning hollow fiber membranes via NIPS-coupled in-line electron beam immobilization of protease and lipase for filtration of protein- and lipid-rich feed streams",
-      "authors": "Leopold K, Schmidt M, Breite D, Enke D, Schulze A.",
+      "id": "PMC:PMC13897503",
+      "topic": "Long-acting PrEP",
+      "title": "The Vascular Endothelial Cell Signature Is Associated With Baricitinib Response in Disabling Pansclerotic Morphea",
+      "authors": "Shi L, Tian J, Lv X, Zhang D, Chen Z, Yang Y, Yao X, Zhao M, Lu Q.",
       "journal": "",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890467",
+      "url": "https://europepmc.org/article/PMC/PMC13897503",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
       "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13890077",
-      "topic": "AI Embeddings",
-      "title": "Truecell reproduces R Seurat’s single-cell analysis outputs natively in the Python ecosystem",
-      "authors": "Ismail N, Amarasoma S, Galeas-Pena M, Glover S.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890077",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13890957",
-      "topic": "AI Embeddings",
-      "title": "From biomass to activated carbon and functional biochar: a state-of-the-art review of carbonization, activation, and functionalization techniques and emerging applications",
-      "authors": "Talwar P, Sahil S, Singh T, Schloderer C, Tejocote-López H, Dsouza G, Nanda S.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890957",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13890600",
-      "topic": "AI Embeddings",
-      "title": "Substrate-independent single-molecule nanopipette profiling of active acetylcholinesterase via an aptamer-constrained DNA tetrahedron",
-      "authors": "Li S, Zhang Y, Liu H, Yang X, Zhang Y, Chen J, Wang D, Shao Y.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890600",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13890597",
-      "topic": "AI Embeddings",
-      "title": "Surface passivation mediated aggregation engineering in carbon dots: a facile approach for phosphor converted blue LEDs",
-      "authors": "Gopal R, P. B. A, K. K. S, T. A, Ameen M, Kizhakayil R.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890597",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13890408",
-      "topic": "AI Embeddings",
-      "title": "Group-empowerment for people with type 2 diabetes in primary care: a South African policy brief with implications for low- and middle-income countries",
-      "authors": "Mash R, Schouw D.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890408",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13890328",
-      "topic": "AI Embeddings",
-      "title": "Comprehensive phytochemical profiling and in vitro biological activity evaluation of Moltkiopsis ciliata leaves",
-      "authors": "Maodaa S, Alawwad S, Murshed M, Wang Z, Ammary A, Al Jawdah H, Alfassam H, Alatawi A.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13890328",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13891690",
-      "topic": "AI Embeddings",
-      "title": "Adult initialization and region-specific quality assessment for pediatric high-grade glioma segmentation with nnU-Net",
-      "authors": "Wang C, Chen J, Wu X, Wu Z, Huang Z, Feng Z, Wang Y.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13891690",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13889773",
-      "topic": "AI Embeddings",
-      "title": "Aesthetic and weight class pressures in sport and appraisal pathways to disordered eating",
-      "authors": "Yang K, Zhang N, Liang Z, Gorbachev S, Cui H.",
-      "journal": "",
-      "date": "2026-12-22",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13889773",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
+        "Long-acting PrEP"
       ]
     },
     {
@@ -1730,6 +1778,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13899010",
+      "topic": "Long-acting PrEP",
+      "title": "Case Report of a Cytomegalovirus Infection in Culture-Negative Sepsis",
+      "authors": "Hastings C, Richardson K, Song Y, Gedeon M, McKeown T, Saha A, Gyarmati P.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13899010",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43222614",
       "topic": "Long-acting PrEP",
       "title": "Meta-synthesis of Factors Influencing the Use of Long-Acting Injectable PrEP Among MSM.",
@@ -2170,70 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13828440",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828379",
-      "topic": "Long-acting PrEP",
-      "title": "P-905. Modelling the impact of scale-up of long-acting injectables for HIV prevention and treatment in the United States (US)",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828379",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828400",
-      "topic": "Long-acting PrEP",
-      "title": "P-984. Characteristics and perspectives of Colorado youth at risk for HIV differ by history of PrEP use",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828400",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828447",
-      "topic": "Long-acting PrEP",
-      "title": "P-932. User Experience Concepts Assessed Among People in the United States Using Long-Acting Injectable Cabotegravir for PrEP in Real-World Care: Results from the CAPTIVATE Study",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828447",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828398",
-      "topic": "Long-acting PrEP",
-      "title": "P-794. Improving Knowledge Deficits of and Attitudes Towards Prescribing Long-Acting Injectable HIV PrEP in Resident Primary Care Clinic",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828398",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
