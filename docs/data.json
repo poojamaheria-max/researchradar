@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:27:59.416452+00:00",
+  "updated": "2026-12-25T04:32:47.728802+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -770,6 +770,38 @@
       ]
     },
     {
+      "id": "MED:41989905",
+      "topic": "AI Embeddings",
+      "title": "Zero-Calibration MI Decoding via Self-Supervised Representation and Ensemble Learning.",
+      "authors": "Li Y, Su D, Wang X, Wei F, Zhao H, Zhang J.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Objective</h4>Motor Imagery (MI) is a core task in brain-computer interface (BCI) research. Zero-calibration MI decoding, which eliminates the need for training subject-specific models, significantly reduces data annotation and training time, thus attracting widespread attention. However, this paradigm demands a higher level of precision in extracting invariant features.<h4>Methods</h4>This study proposes an efficient strategy that combines self-supervised representation learning with supervised classification learning to accurately extract intrinsic invariant features from EEG signals. Specifically, through random masking and feature reconstruction mechanisms, the encoder performs self-supervised learning to uncover universal EEG signal features. Additionally, an ensemble learning classifier is used to further compress features and significantly enhance model performance through multi-branch comprehensive decision-making.<h4>Results</h4>Our method employs a pure convolutional neural network (CNN) architecture, achieves excellent performance in three MI tasks: in the complex four-class classification task, it is the only method to achieve an accuracy exceeding 60%; in the two binary classification tasks, accuracies of 85.50% and 82.98% were achieved. In the comparison, the p-values of almost all methods were less than 0.05, demonstrating significant statistical significance.<h4>Conclusion</h4>The proposed method can robustly extract invariant features from EEG signals. This study provides an innovative and efficient solution for cross-subject zero-calibration MI decoding.",
+      "url": "https://doi.org/10.1109/tbme.2026.3681334",
+      "source": "MED",
+      "doi": "10.1109/tbme.2026.3681334",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:41941814",
+      "topic": "AI Embeddings",
+      "title": "Deep Learning Driven Evaluation of MR-Guided Focused Ultrasound Ablation.",
+      "authors": "Singh A, Adams-Tew SI, Johnson S, Odeen H, Shea J, Johnson A, Day L, McOmber P, Pessin A, Payne A, Joshi S.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Objective</h4>Magnetic resonance-guided focused ultrasound (MRgFUS) therapy is a promising minimally invasive procedure for breast cancer treatment. Accurately determining the viability of treated tissue immediately after MRgFUS is crucial for assessing efficacy. Although current approaches rely on thermal and vascular MRI-derived biomarkers, no sufficiently accurate real-time method exists for assessing tissue viability during treatment. To address this, we propose a deep-learning framework that utilizes multi-parametric MRI to predict treatment efficacy at the time of treatment.<h4>Methods</h4>The model utilizes qualitative T1- and T2-weighted images, MR temperature image-derived metrics, and quantitative T1 and T2 maps to estimate treatment outcome, assessed via the non-perfused volume obtained 3 days after ablation. Model robustness was enhanced with augmentation. To train and validate this approach, an ablation study was conducted on VX2 tumor model rabbits (N = 12) that underwent MRgFUS ablation. The predictive power of MRI-derived inputs was determined by comparing the model's predictions against the three-day post-treatment non-perfused volume.<h4>Results</h4>The model trained with traditional augmentations (random rotations, cropping, label shifts, Gaussian noise) showed promising performance (Dice: 0.62, mean distance agreement: 3.7 mm), while adding PCA-based augmentation refined boundary accuracy (Dice: 0.64, mean distance agreement: 3.0 mm), performing similar to the clinical standard of non-perfused volume obtained immediately after ablation.<h4>Conclusions</h4>The results highlight the potential of a deep learning multiparametric MRI framework for predicting MRgFUS efficacy. While improvements are required to reduce MRI acquisition time before clinical use, quantitative MRI offers a pathway toward more accurate and immediate evaluation of therapy outcomes.",
+      "url": "https://doi.org/10.1109/tbme.2026.3681200",
+      "source": "MED",
+      "doi": "10.1109/tbme.2026.3681200",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:40971394",
       "topic": "AI Embeddings",
       "title": "Considering PH WINS Findings Within the Context of the Overall US Labor Market.",
@@ -780,6 +812,22 @@
       "url": "https://doi.org/10.1097/phh.0000000000002227",
       "source": "MED",
       "doi": "10.1097/phh.0000000000002227",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43237645",
+      "topic": "AI Embeddings",
+      "title": "Deep learning for gait-based Parkinson's disease identification and severity assessment: a systematic review of data acquisition, representation construction, and model architectures.",
+      "authors": "Liu Y, Zhang C, Li M, Ren Y, Dong Q, Yan Z, Zhang Q, Chen L, Li B.",
+      "journal": "",
+      "date": "2026-12-25",
+      "abstract": "<h4>Introduction</h4>This systematic review synthesizes the technical pipeline for deep learning-based gait assessment of Parkinson's disease, focusing on early-stage identification, disease identification, and severity grading, from data acquisition and preprocessing to representation construction, model architecture, validation, and clinical task.<h4>Content</h4>Searches of PubMed, Web of Science Core Collection, IEEE Xplore, and Ei Compendex identified 3,087 records; 97 studies published between 2018 and 2026 met the eligibility criteria. Evidence was synthesized across data acquisition, preprocessing, representation construction, model architectures, validation strategies, and clinical tasks.<h4>Summary and outlook</h4>Performance depended on interactions across the analytical pipeline rather than on model architecture alone. Disease identification was most frequently studied (n=73), followed by severity grading (n=46) and early-stage identification (n=11). Only 9 of the 97 included studies (9.3 %) reported external or cross-condition validation, indicating that evidence for model generalizability remains limited. Future work should prioritize diverse multicenter datasets, participant-independent validation, interpretable models, and clinically relevant tasks.",
+      "url": "https://doi.org/10.1515/bmt-2026-0693",
+      "source": "MED",
+      "doi": "10.1515/bmt-2026-0693",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1066,54 +1114,6 @@
       "date": "2026-12-24",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13896432",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13896480",
-      "topic": "AI Embeddings",
-      "title": "SVE-X: a detailed investigation on the implementation of an explainable, adaptively fused sentiment veracity enhancement approach for effective misinformation detection",
-      "authors": "Sethurajan M, Natarajan K.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13896480",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13896443",
-      "topic": "AI Embeddings",
-      "title": "Growth OS: a human-gated orchestration layer for cross-platform marketing content publishing, with a preliminary benchmark of pre-publication engagement prediction",
-      "authors": "Shiralaskar H, Puri C, Shaikh A, Kumar R.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13896443",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13897169",
-      "topic": "AI Embeddings",
-      "title": "The “crossword effect”: a conceptual framework for interpreting developing-brain proteomics",
-      "authors": "Canepa M, Mangini S, Calandrino A, Vinci F, Petretto A, Striano P, Ramenghi L.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13897169",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
