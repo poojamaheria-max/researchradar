@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:00:19.219936+00:00",
+  "updated": "2026-12-25T22:27:17.961791+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -786,22 +786,6 @@
       ]
     },
     {
-      "id": "MED:41941814",
-      "topic": "AI Embeddings",
-      "title": "Deep Learning Driven Evaluation of MR-Guided Focused Ultrasound Ablation.",
-      "authors": "Singh A, Adams-Tew SI, Johnson S, Odeen H, Shea J, Johnson A, Day L, McOmber P, Pessin A, Payne A, Joshi S.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Objective</h4>Magnetic resonance-guided focused ultrasound (MRgFUS) therapy is a promising minimally invasive procedure for breast cancer treatment. Accurately determining the viability of treated tissue immediately after MRgFUS is crucial for assessing efficacy. Although current approaches rely on thermal and vascular MRI-derived biomarkers, no sufficiently accurate real-time method exists for assessing tissue viability during treatment. To address this, we propose a deep-learning framework that utilizes multi-parametric MRI to predict treatment efficacy at the time of treatment.<h4>Methods</h4>The model utilizes qualitative T1- and T2-weighted images, MR temperature image-derived metrics, and quantitative T1 and T2 maps to estimate treatment outcome, assessed via the non-perfused volume obtained 3 days after ablation. Model robustness was enhanced with augmentation. To train and validate this approach, an ablation study was conducted on VX2 tumor model rabbits (N = 12) that underwent MRgFUS ablation. The predictive power of MRI-derived inputs was determined by comparing the model's predictions against the three-day post-treatment non-perfused volume.<h4>Results</h4>The model trained with traditional augmentations (random rotations, cropping, label shifts, Gaussian noise) showed promising performance (Dice: 0.62, mean distance agreement: 3.7 mm), while adding PCA-based augmentation refined boundary accuracy (Dice: 0.64, mean distance agreement: 3.0 mm), performing similar to the clinical standard of non-perfused volume obtained immediately after ablation.<h4>Conclusions</h4>The results highlight the potential of a deep learning multiparametric MRI framework for predicting MRgFUS efficacy. While improvements are required to reduce MRI acquisition time before clinical use, quantitative MRI offers a pathway toward more accurate and immediate evaluation of therapy outcomes.",
-      "url": "https://doi.org/10.1109/tbme.2026.3681200",
-      "source": "MED",
-      "doi": "10.1109/tbme.2026.3681200",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "MED:40971394",
       "topic": "AI Embeddings",
       "title": "Considering PH WINS Findings Within the Context of the Overall US Labor Market.",
@@ -834,134 +818,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13896427",
-      "topic": "AI Embeddings",
-      "title": "Longitudinal multimodal profiling characterizes shared and age-associated immune dynamics following recombinant zoster vaccination",
-      "authors": "Jiang X, Jin P, Jiang G, Xue Y, Wei M, Cheng R, Wang S, Zhang Z, Li J.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13896427",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13896442",
-      "topic": "AI Embeddings",
-      "title": "Altered serotonin homeostasis and serotonylation capacity are associated with reactive arthritis severity in a tumor necrosis factor receptor 1-deficient murine model",
-      "authors": "Funes S, Climent F, Silva J, Distel M, Aguilera Merlo C, Cruceño A, Arce M, Gorlino C, Aguirre-Pranzoni C, Tousi D, Heinrich M, Di Genaro M, Zaiss M.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13896442",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13895988",
-      "topic": "AI Embeddings",
-      "title": "Construction of a multi-factor-driven quality evaluation index for winter wheat during the jointing stage under low-temperature disaster processes",
-      "authors": "Zhang F, Sun C, Huo Z, Yang J, Wang J, Zhang Q.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13895988",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13896209",
-      "topic": "AI Embeddings",
-      "title": "Caffeine exerts protective effects against oxidative stress in periodontitis progression: integrated in vivo and in silico evidence",
-      "authors": "Souza-Monteiro D, Nazário R, Cruz J, Frazão D, Mendes P, Balbinot G, Silva-Boghossian C, Cunha R, Maia C, Collares F, Lima R.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13896209",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13895966",
-      "topic": "AI Embeddings",
-      "title": "Bidirectional longitudinal relationships between perceived physical literacy, physical activity, sedentary behavior, and psychological distress in university students: a three-wave cross-lagged panel study",
-      "authors": "Wu D, Xu R, Li R, Zhang X.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13895966",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13895970",
-      "topic": "AI Embeddings",
-      "title": "Automated segmentation of myocardial scar and microvascular obstruction in acute myocardial infarction using late gadolinium enhancement cardiovascular MRI",
-      "authors": "Ahmed R, Ryana Fok W, Chen H, Shanmuganthan M, Masi A, Altun I, Vavilis G, Oxford Acute Myocardial Infarction (OxAMI) Study, Channon K, Ferreira V, Piechnik S, Zhang Q.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13895970",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13895981",
-      "topic": "AI Embeddings",
-      "title": "Machine learning-assisted integration of liquid biopsy biomarkers for early detection of pancreatic cancer: opportunities and challenges",
-      "authors": "Li R, Chen J.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13895981",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13895965",
-      "topic": "AI Embeddings",
-      "title": "The association of the medical-education collaborative training model with clinical medicine undergraduates’ training outcomes in China: the mediating role of learning satisfaction",
-      "authors": "Xue C, Song Q, Wang Y, Guo X, Song J, Luo L, Wang X, Luo S.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13895965",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13897170",
       "topic": "AI Embeddings",
       "title": "Functional single-cell multi-omics in cancer immunology: from descriptive atlases to predictive and actionable immuno-oncology",
@@ -970,22 +826,6 @@
       "date": "2026-12-24",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13897170",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13897200",
-      "topic": "AI Embeddings",
-      "title": "Recent advances in nanomaterial-based flexible sensors for sports health monitoring",
-      "authors": "Yao J.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13897200",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -1042,14 +882,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13896469",
+      "id": "PMC:PMC13897044",
       "topic": "AI Embeddings",
-      "title": "Health-system adaptation strategies for maternal and child health under climate stress in Africa: a systematic review",
-      "authors": "Matutu D.",
+      "title": "Transformation of regional public health information platforms in the era of artificial intelligence: opportunities and ethical challenges",
+      "authors": "Tang H, Wang Y, Li C.",
       "journal": "",
       "date": "2026-12-24",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13896469",
+      "url": "https://europepmc.org/article/PMC/PMC13897044",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -1058,14 +898,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13896441",
+      "id": "PMC:PMC13898962",
       "topic": "AI Embeddings",
-      "title": "Evolution of imaging technologies and emerging artificial intelligence in vitreoretinal surgery: a bibliometric and knowledge-mapping analysis",
-      "authors": "Li Y, Fu X, Chen Y, Xiao L, Huang L, Chen D.",
+      "title": "Flow-field engineering for improved reproducibility in electrochemical carbon dioxide reduction",
+      "authors": "Heeschen E, Maddikunta H, Moran M, Harnisch-Weidauer L, Manav Y, Davaji B, Sanz Guillen A, Börnhorst M, Barecka M.",
       "journal": "",
       "date": "2026-12-24",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13896441",
+      "url": "https://europepmc.org/article/PMC/PMC13898962",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -1074,48 +914,112 @@
       ]
     },
     {
-      "id": "PMC:PMC13896529",
+      "id": "MED:43239876",
       "topic": "AI Embeddings",
-      "title": "Additive spatiotemporal–spectral deep learning for cross-subject EEG decoding of poststroke gait tasks with exploratory analysis of age-related performance",
-      "authors": "Huang Y, Guo Z, Liu F, Wang G, Xiao N.",
+      "title": "Toward Controllable Catalyst Inverse Design via Large-Scale Autoregressive Pretraining.",
+      "authors": "Mok DH, Na J, Back S.",
       "journal": "",
       "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13896529",
-      "source": "PMC",
-      "doi": "",
+      "abstract": "Inverse design of heterogeneous catalysts requires navigating diverse surface-adsorbate configurations across a vast chemical space. Although machine learning-based high-throughput screening has accelerated catalyst discovery, identifying candidates with desired properties and validating promising structures through high-fidelity calculations remain challenging. This motivates generative approaches that conditionally produce candidates within target property regions. Here, we present a conditional catalyst generative model based on the Generative Pretrained Transformer architecture with a numerical embedding layer that enables the generation of catalyst structures conditioned on both categorical and continuous properties within a single autoregressive framework. The model was pretrained on 133 million catalyst structures and subsequently fine-tuned on approximately 460,000 optimized structures with associated categorical properties and binding energies for conditional generation. The resulting model achieved 98% structural validity, 95% optimization validity, and high categorical condition fidelity, with a 93% joint match rate for adsorbate type and composition. For binding energy (ΔE) conditioning, the match rate of approximately 20% represents a 4-fold improvement over the unconditioned generation baseline, and joint conditioning on adsorbate identity and ΔE shifted the generated catalyst distributions toward the requested chemical and energetic regimes, increasing reaction-targeted hit rates by approximately 1.5- to 4-fold relative to adsorbate-only generation without additional fine-tuning. Furthermore, targeted fine-tuning on out-of-distribution catalyst domains, including oxide surfaces, demonstrated the capability of adapting pretrained generative models with limited domain data, although structural validity and categorical fidelity varied across model configurations and target domains. These results show that large-scale autoregressive pretraining, combined with explicit property conditioning, provides a practical route toward controllable catalyst generation and accelerated catalyst discovery.",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03121",
+      "source": "MED",
+      "doi": "10.1021/acs.jcim.6c03121",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "PMC:PMC13896494",
+      "id": "PPR:PPR1402656",
       "topic": "AI Embeddings",
-      "title": "Dynamics of epigenomic landscape in response to environmental cues: implications for growth, differentiation, and adaptation",
-      "authors": "Seem K, Krishnan V, Sundaram R, Mohapatra T, Kumar S.",
+      "title": "Comparative Evaluation of Machine Learning and Uncertainty-Aware Deep Learning Methods for Classification of Folk Costumes",
+      "authors": "Dragomir O, Dragomir F.",
       "journal": "",
       "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13896494",
-      "source": "PMC",
-      "doi": "",
+      "abstract": "<title>Abstract</title>  <p>We ask whether folk costume photographs can be assigned automatically to their region of origin, to support museum cataloguing, and which classification approach holds up best under realistic heritage conditions. Deep learning pipelines struggle here: samples are few, classes are badly imbalanced, photographs come from different sources and ethnographic expertise is scarce. We compare a neural classification head using Monte Carlo (MC) Dropout with Random Forest and AdaBoost classifiers, all operating on shared embeddings. The embeddings come from a channel-attention convolutional neural network (CNN–CA), pretrained without labels on pixel-statistic targets using 167 colour photographs from a museum archive and open-licensed Europeana records. Evaluation uses a duplicate-grouped stratified split (63 training and 22 test images, four classes). We also test Romania-to-Bulgaria transfer with Correlation Alignment (CORAL) and fine-tuning. Random Forest gave the best class balance (accuracy 0.8636, balanced accuracy 0.5833, macro-F1 0.6071), ahead of AdaBoost (macro-F1 0.4060). The unweighted neural head collapsed onto the majority class (macro-F1 0.1857). A class-weighted head trained for longer reached macro-F1 0.4715 at an accuracy of 0.8636, and its epistemic uncertainty flagged two of its three test errors. Unadapted transfer and CORAL both scored 0.0000 accuracy, while fine-tuning with a few labelled Bulgarian images reached 0.4500, showing that feature alignment cannot add classes absent from the source label set. Class and image source are strongly confounded and the test set is small, so the findings are exploratory. Even so, they give some practical guidance on model selection for heritage digitisation.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-11873091/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-11873091/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PPR:PPR1402618",
+      "topic": "AI Embeddings",
+      "title": "Spatio-Temporal Graph Neural Networks for DDoS Detection",
+      "authors": "Martín J, Encarnación AC, Soriano JS, Alba E, Carte S, Velázquez JMS.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "<title>Abstract</title>  <p>Modern network traffic exhibits spatial and temporal dependencies that challenge traditional machine learning baselines for intrusion detection. We study graph neural networks for Distributed Denial of Service detection by representing traffic as chronological sequences of flow graphs and predicting malicious hosts at the node level. The evaluation unifies malicious traffic from CSE-CIC-IDS2018-AWS, CICIDS2017, CICDoS2017, and BOUN DDoS with benign MAWI backbone traffic. For each time window, IP addresses form nodes, aggregated flows define edges with traffic-based attributes, and a graph neural network encoder produces node embeddings that are integrated over time with a recurrent module. Spatio-temporal graph learning provides an effective and unified framework for evaluating intrusion detection in dynamic networks.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-12087229/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-12087229/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43237556",
+      "topic": "AI Embeddings",
+      "title": "From explainability to justifiability in knowledge graph-based drug repurposing models: current advances and future perspectives.",
+      "authors": "Khodadadi AghGhaleh M, Gharaghani S.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "<h4>Introduction</h4>Computational drug repurposing is transforming drug discovery by identifying new therapeutic applications for approved drugs while reducing the time and cost of drug development. By integrating heterogeneous biomedical data into knowledge graphs (KGs), computational models capture relationships between biological entities. However, accurate prediction alone is insufficient; understanding model decisions is essential for building trust and supporting clinical translation. Therefore, explainable artificial intelligence has become key component of KG-based drug repurposing.<h4>Areas covered</h4>This review discusses approaches for KG development and representation learning, including traditional and neural network-based methods. It also provides an analysis of KG explanation mechanisms, including attention-based, post-hoc, and rule-based approaches, focusing on path-based and subgraph-based methods. Literature was identified through searches of PubMed, ScienceDirect, and Google Scholar, mainly focusing on publications from 2023.<h4>Expert opinion</h4>Despite significant advances, KG explanation methods remain constrained by limited ground-truth benchmarks and the absence of standardized quantitative evaluation metrics. Key challenge is establishing justification frameworks that assess whether explanations are reliable and biologically supported. Computational justification methods integrating clinical records and multi-omics data can provide a pre-assessment step before experimental testing. Recommended justification approaches can improve biological grounding and enhance the trustworthiness and clinical applicability of KG-based drug repurposing models.",
+      "url": "https://doi.org/10.1080/17460441.2026.2782816",
+      "source": "MED",
+      "doi": "10.1080/17460441.2026.2782816",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "PMC:PMC13896432",
+      "id": "MED:43237435",
       "topic": "AI Embeddings",
-      "title": "AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style",
-      "authors": "Shi Y, Tang C.",
+      "title": "Core competencies in skin cancer medicine and surgery: a narrative review of Australian general practice standards.",
+      "authors": "Jimenez Balcells C, Kimlin M.",
       "journal": "",
       "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13896432",
-      "source": "PMC",
-      "doi": "",
+      "abstract": "<h4>Background</h4>General practitioners (GPs) provide most early detection, diagnosis, and procedural management of skin cancer in Australia, yet no nationally endorsed Core Competency Standard (CCS) exists to guide training or benchmark performance. This narrative review synthesises evidence on competency domains, training variability, diagnostic and procedural performance, audit systems, and emerging technologies relevant to GP-delivered skin cancer care.<h4>Methods</h4>A narrative review of peer-reviewed literature, clinical guidelines, educational frameworks, and grey literature (2000-2025) was undertaken. An interpretive thematic synthesis integrated findings across clinical, educational, and technological domains.<h4>Results</h4>Core competency domains consistently identified included dermoscopy skills, diagnostic reasoning, biopsy technique, surgical competence, melanoma and SCC management, communication, documentation, audit literacy, and safe integration of emerging tools. Training pathways, procedural skills, and adherence to recommended margins were inconsistent. Audit systems such as SCARD improved performance but had limited uptake. System-level barriers included non-standardised referral pathways, uneven access to training, limited supervision, and variable adherence to guidelines.<h4>Conclusions</h4>Educational gaps underpin much of the variability in GP-delivered skin cancer care. Strengthening training, supervision, audit literacy, and competency-based assessment (and embedding those in a national Core Competency Standard) would support safer, more consistent and more equitable care. Implications for GP trainers and the potential impact on practice and health systems are discussed.",
+      "url": "https://doi.org/10.1080/14739879.2026.2772998",
+      "source": "MED",
+      "doi": "10.1080/14739879.2026.2772998",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43234758",
+      "topic": "AI Embeddings",
+      "title": "Implementing a Molecular Foundation Model for Optimizing Drug Discovery in Neglected Diseases: A Leishmaniasis Case Study.",
+      "authors": "Li H, Mowbray C, Sjö P, Meyer P.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "Artificial intelligence (AI)-driven approaches to small-molecule drug discovery offer opportunities to accelerate the development of new treatments for neglected diseases, such as leishmaniasis. Starting from a lead compound identified through screening of a 1.8-million-compound library against Leishmania infantum and a data set generated to further optimize potency and metabolic stability, we fine-tuned MMELON (multiview molecular embedding with late fusion), a molecular foundation model, to predict these properties, achieving AUROCs of 0.90 and 0.87, respectively. Although the lead compound, DNDI-6993, demonstrated promising properties, including high potency, low host cell toxicity, and excellent in vivo efficacy, its high metabolic clearance and low bioavailability precluded progression toward clinical development. To identify compounds with an improved drug-like profile, the fine-tuned model was applied to prioritize 10,000 enamine compounds with the highest structural similarity to the lead. On the basis of model predictions, 59 compounds were selected for experimental evaluation. Of these, 29 (49.2%) demonstrated high potency and 14 (23.7%) exhibited low metabolic clearance, consistent with model predictions. Importantly, the identified compounds included molecules structurally distinct from DNDI-6993, providing new chemical starting points for further medicinal chemistry optimization toward improved metabolic stability, clearance, and bioavailability. These findings highlight the potential of molecular foundation models to support compound prioritization and accelerate hit expansion and lead optimization for neglected diseases, such as leishmaniasis.",
+      "url": "https://doi.org/10.1021/acsinfecdis.6c00655",
+      "source": "MED",
+      "doi": "10.1021/acsinfecdis.6c00655",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43097841",
+      "topic": "AI Embeddings",
+      "title": "An adaptive gated fusion framework for Parkinson's disease detection from speech.",
+      "authors": "Kar B, Sarkar BK, Sana SS.",
+      "journal": "",
+      "date": "2026-12-24",
+      "abstract": "<i>Objective.</i>The classification of Parkinson's disease (PD) from voice recordings remains challenging because of small validation samples, non-transparent models and possible subject-level data leakage from repeated recordings. A hierarchical learning approach is proposed to classify PD under a subject-level evaluation protocol.<i>Approach.</i>The framework combines autoencoder-based latent representation learning, Gaussian mixture clustering and a gating network that fuses five tuned experts (random forest, support vector machine, logistic regression, XGBoost and LightGBM), with cluster- and confidence-adaptive weights estimated only from out-of-fold predictions of the training subjects, so each new subject is scored independently. It is tested on the UCI Parkinson's Disease Classification dataset (252 subjects, 756 recordings) with subject-level stratified group 5-fold cross-validation, and compared with each expert, a deep neural network, Autoencoder-MLP, averaging and stacking. All models are tuned with the same Optuna optimization settings, the decision threshold () is pre-specified, and fixed-weight reliability fusion and a reliability-preserving cluster-permutation control isolate the effect of latent-cluster gating.<i>Main results.</i>The proposed confidence-adaptive gated fusion (CAGF-PD) achieves ROC-AUC, balanced accuracy, sensitivity, specificityand Brier score. Its balanced accuracy is the highest of all models, and its discrimination is not significantly different from the strongest tuned baseline (LightGBM, ROC-AUC; Holm-adjusted DeLong). With subjects () as independent units, CAGF-PD is significantly better than LR and Autoencoder-MLP and exceeds stacking in two repeated partitions. Fixed-weight reliability fusion reaches ROC-AUC, so the benefit derives mainly from reliability-weighted fusion; the cluster-adaptive gate only slightly reduces squared error. A training-selected threshold raises specificity to(sensitivity).<i>Significance.</i>CAGF-PD offers a promising, leakage-controlled basis for voice-based PD classification with transparent predictions that decompose exactly into expert contributions. With modest specificity and a single public dataset, it is not ready for clinical screening or early diagnosis; external, multicentre and longitudinal validation is required.",
+      "url": "https://doi.org/10.1088/1361-6579/aec75e",
+      "source": "MED",
+      "doi": "10.1088/1361-6579/aec75e",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1138,6 +1042,102 @@
       ]
     },
     {
+      "id": "PMC:PMC13893991",
+      "topic": "AI Embeddings",
+      "title": "PDeepPP: A Sequence-Based Language-Model Framework for Bioactive Peptide and PTM-Site Identification",
+      "authors": "Zhai J, Wang Z, Tang C, Cui C, Zhong H, Xu Z, Liu Y, Xu S, Wang J, Huang D, Wei H, Wang Z, Lu T.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13893991",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13893990",
+      "topic": "AI Embeddings",
+      "title": "Empowering Biofabrication with Decellularized Extracellular Matrix Bioinks and Artificial Intelligence",
+      "authors": "Shin J, Choi S, Park S, Kang R, Cha C, Kim D, Kim K.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13893990",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43236975",
+      "topic": "AI Embeddings",
+      "title": "Augmented Reality Board Game for Adolescent Well-Being: Qualitative Study of Engagement and Perceived Psychological Mechanisms of Change.",
+      "authors": "Rubio L, Lee A, Clark H, Campbell S, Pote H.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "<h4>Background</h4>Rising rates of youth mental health difficulties have led to an increased focus on initiatives for improving the mental well-being of young people. Digital mental health interventions (DMHIs), including serious games and the use of extended reality interventions, show promise, offering novel opportunities for delivering effective, evidence-based support. However, the factors that influence engagement and mechanisms of change remain underexplored, particularly for augmented reality (AR) games.<h4>Objective</h4>This study aimed to explore processes of engagement and identify mechanisms of change in <i>Dragons of Afterlands</i>, a co-designed AR multiplayer serious game for adolescent well-being. A secondary aim was to generate a theoretical model to highlight psychological mechanisms of change that can inform future development of similar interventions.<h4>Methods</h4>A qualitative study using constructivist Grounded Theory was conducted within a mixed methods intervention trial. A total of 31 young people aged 11 to 14 years from 2 UK secondary schools participated in focus groups, live gameplay audio recordings, field observations, and written feedback regarding the 4-week intervention. Data were analyzed iteratively using line-by-line, focused, and theoretical coding to identify engagement factors and change mechanisms, and how these factors interplayed to promote well-being.<h4>Results</h4>Engagement was driven by the interaction between individual factors, social processes, digital features, and game design factors, and the environmental context. The novelty of AR gameplay, narrative immersion, interactive opportunities, and progression supported sustained motivation, although technological glitches and limited relatability of content were considered barriers to engagement. Social interactions emerged as a central engagement driver and mechanism of change. The multiplayer format fostered social development, including connection with others, communication, and confidence, and the combined digital and physical environment created a psychologically safe space for disclosure, shared problem-solving, and rehearsal of coping strategies, with some evidence of skill transfer beyond sessions. Cognitive-emotional development was facilitated through challenges embedded in the game, storytelling, and structured choices that promoted reflection, perspective-taking, emotional awareness, and problem-solving. Positive affect arose from enjoyment from playing and spending time with others in a calm and supportive environment. This functioned both as reinforcement for engagement and a psychological mechanism of change. Together, social, cognitive-emotional, and affective processes cited may contribute to hedonic and eudaimonic aspects of well-being.<h4>Conclusions</h4>This study provides the first qualitative model integrating engagement processes and psychological mechanisms within an AR serious game for adolescent well-being. Findings suggest that combining immersive digital features with real-world social interaction may enhance both sustained engagement and therapeutic impact. Robust technology, personalization, and relatable content appear important for optimizing change processes. The proposed model offers a framework to guide refinement and future evaluation of AR-based well-being interventions.",
+      "url": "https://doi.org/10.2196/94441",
+      "source": "MED",
+      "doi": "10.2196/94441",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43234280",
+      "topic": "AI Embeddings",
+      "title": "A guide for embedding sex and gender in population health research.",
+      "authors": "Peters SAE, Hockham C, Witt A, van Daal M, Womersley K, Woodward M.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "Sex and gender are important drivers of health and wellbeing. However, evidence informing today's health policies and practices is still largely obtained from studies that do not adequately account for sex and gender. Whilst publishers and funders of health research increasingly encourage, or mandate, routine uptake of sex- and gender-based research, the actual uptake remains low and suboptimal. Essential knowledge and skills on how to conduct high-quality sex- and gender-based research are often lacking. In this paper, we provide a guide on how to conduct sex- and gender-based health research in humans. We identify seven consecutive components of a population health study: (1) introduction and rationale, (2) research question, (3) study design, (4) study population and sample size, (5) data collection, (6) statistical analysis, and (7) interpretation and reporting. For each of these components, we describe key sex and gender considerations and guidance for implementation, including a checklist with worked examples and assessment criteria. A complementary interactive eLearning module provides further examples and practical guidance across these components and is available at https://e-learning.messageproject.co.uk/. This guide aims to support health researchers to generate high-quality evidence on the role of sex and gender in health and wellbeing, to inform health education, policies and practices.",
+      "url": "https://doi.org/10.1016/j.jclinepi.2026.112637",
+      "source": "MED",
+      "doi": "10.1016/j.jclinepi.2026.112637",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43233368",
+      "topic": "AI Embeddings",
+      "title": "A No-Fine-Tuning Open-Weight Language Model Framework for Anatomy-Based Classification of Prenatal Ultrasound Anomaly Reports: 5-fold Internal and External Validation.",
+      "authors": "Zhong W, Sun M, Yan H, Liu Y, Liu Y, Yang K, Fu X, Yao Z, Shang W, Yan Y, Yin C.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "<h4>Background</h4>Prenatal ultrasound reports document fetal findings with varying degrees of certainty. Converting clinician-selected excerpts into standardized labels could facilitate cohort analysis and secondary data use; however, the accuracy of open-weight language models without task-specific fine-tuning requires evaluation.<h4>Objective</h4>The study aims to evaluate open-weight large language models (LLMs) for anatomical-category and category-certainty classification of prenatal ultrasound abnormality excerpts and to determine the incremental benefit of retrieval-augmented generation (RAG).<h4>Methods</h4>This 2-center methodological study included 504 clinician-extracted, deidentified Chinese abnormality excerpts: 254 internal and 250 external cases. Two physicians independently annotated 12 anatomical categories and 3 certainty labels (present, suspected, and uncertain), with disagreements adjudicated by a senior physician. DeepSeek-V4-Flash, Qwen3.6-35B-A3B (Alibaba Cloud), Qwen3-14B, and Qwen3.5-9B were evaluated in fast and thinking modes using fixed English instructions and structured JSON output. Four frameworks were compared: zero-shot prompting, nearest-neighbor label transfer, random-case RAG, and similarity-based RAG. Internal evaluation used 5-fold cross-validation; external evaluation used only internal cases as retrieval references. The primary end point was microaveraged joint <i>F</i><sub>1</sub>-scores; supplementary outcomes included macroaveraged category <i>F</i><sub>1</sub>-scores and strict case-level joint exact-match accuracy, requiring all category-certainty pairs to match. Case-level bootstrap intervals and multiplicity-adjusted paired tests were used to assess comparative performance.<h4>Results</h4>Experts annotated 673 findings; preadjudication joint-set agreement was 437 out of 504 (86.7%), with a category-assignment κ of 0.934 and a category-certainty κ of 0.907. The highest internal joint <i>F</i><sub>1</sub>-score was 0.957 for DeepSeek-V4-Flash fast with similarity-based RAG; the highest external score was 0.981 for Qwen3.6-35B-A3B fast with similarity-based RAG. The best LLM configurations across frameworks had overlapping 95% CIs. Nearest-neighbor scores were 0.714 and 0.541, respectively. Qwen3.5-9B fast zero-shot achieved internal/external microcategory <i>F</i><sub>1</sub>-scores of 0.985/0.971, macrocategory <i>F</i><sub>1</sub>-scores of 0.948/0.978, and joint <i>F</i><sub>1</sub>-scores of 0.899/0.923. Similarity-based RAG increased its internal joint <i>F</i><sub>1</sub>-score to 0.939 (difference 0.040, 95% CI 0.019-0.063; Holm-adjusted <i>P</i>=.002) and external joint <i>F</i><sub>1</sub>-score to 0.934 (difference 0.011, 95% CI -0.008 to 0.034; adjusted <i>P</i>>.99). Random-case RAG also improved the internal joint <i>F</i><sub>1</sub>-score to 0.932 (adjusted <i>P</i>=.02). Similarity-based RAG was not statistically superior to random-case RAG in either cohort. Thinking mode scored numerically higher in 4 of 24 (16.7%) paired comparisons. Format failures occurred in 0 of 6048 (0%) fast-mode outputs, compared with 628 of 1512 (41.5%) Qwen3.5-9B thinking-mode outputs and 308 of 1512 (20.4%) Qwen3.6-35B-A3B thinking-mode outputs. Certainty-only disagreements accounted for 38 of 57 (66.7%) Qwen3.5-9B fast zero-shot joint exact-match errors, whereas present-to-suspected accounted for 26 of 42 (61.9%) certainty-confusion events.<h4>Conclusions</h4>Open-weight models achieved high anatomical classification accuracy without fine-tuning on clinician-prepared prenatal ultrasound abnormality excerpts. Qwen3.5-9B fast provided a strong zero-shot baseline. RAG improved its internal joint-label performance, whereas external gains were modest and not statistically established. Fast mode produced more consistently valid structured outputs under the tested settings.",
+      "url": "https://doi.org/10.2196/106942",
+      "source": "MED",
+      "doi": "10.2196/106942",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43233066",
+      "topic": "AI Embeddings",
+      "title": "A patient and public involvement investigation to inform a study exploring the relationship between low energy availability and cardiovascular health in physically active females.",
+      "authors": "Pope L, Roche DM, Marshall ZA, Alwan N, Webb RJ.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "Low energy availability occurs when insufficient dietary energy remains after exercise to support normal physiological functions. Research examining the relationship between low energy availability and cardiovascular health in physically active females must consider participant burden and sensitive discussions about eating behaviours. However, few published patient and public involvement investigations have informed study design in sport and exercise science. This patient and public involvement investigation aimed to inform the design of a proposed research study examining low energy availability and cardiovascular health in physically active females. A qualitative descriptive design was adopted, involving semi-structured interviews with ten physically active females aged 19-29 years from a range of sports and competitive levels. Interviews were conducted online or in person following a presentation introducing low energy availability and the proposed research study. Data were analysed using reflexive thematic analysis. Three themes were developed: (i) Piecing It Together: Making Sense of low energy availability; (ii) Weighing Up the Study: Motivations and Concerns; and (iii) Making It Work: Practical Needs and Preferences. Public contributors reported limited previous awareness of low energy availability and related the information presented to personal experiences. They valued the proposed research study but raised concerns about the time demands and the sensitive nature of discussing eating behaviours. Recommendations for the proposed research study included reducing procedural burden, maintaining clear communication, offering access to a female tester, and providing financial incentives. Insights informed protocol refinements to the proposed research study, including removing selected laboratory assessments, shortening dietary and activity monitoring from seven to five days, and revising plans for participant communication and support. This patient and public involvement investigation informed participant-centred refinements to the proposed research study investigating low energy availability and cardiovascular health in physically active females.",
+      "url": "https://doi.org/10.1371/journal.pone.0364782",
+      "source": "MED",
+      "doi": "10.1371/journal.pone.0364782",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13895306",
       "topic": "Long-acting PrEP",
       "title": "An assessment of HIV pre-exposure prophylaxis access in Nova Scotia",
@@ -1148,6 +1148,22 @@
       "url": "https://europepmc.org/article/PMC/PMC13895306",
       "source": "PMC",
       "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43232951",
+      "topic": "Long-acting PrEP",
+      "title": "Improving access to HIV prevention pre-exposure prophylaxis: A qualitative study of key recommendations from vulnerable adolescent girls and young women in Tanzania.",
+      "authors": "Mwakilasa MT, Temba P, Mwijage A, Mushy S, Amour M, Sirili N, Balandya E, Kwesigabo G, Kidenya B, Mshana SE, Lyamuya E, Mmbaga B, Sunguya B, Bartlett J.",
+      "journal": "",
+      "date": "2026-12-23",
+      "abstract": "<h4>Background</h4>The HIV epidemic remains more pronounced among women, especially adolescents and young women in sub-Saharan Africa (SSA). Despite the scale-up of HIV prevention Pre-Exposure Prophylaxis (PrEP) programs, there is limited evidence on how to tailor services based on the lived experiences and preferences of vulnerable adolescent girls and young women (vAGYW). This study explores recommendations from vAGYW to increase access to PrEP.<h4>Methods</h4>This study analyzed secondary data from a qualitative study of vAGYW accessing PrEP services in healthcare facilities located in Dar es Salaam and Tanga, Tanzania. Using 52 semi‑structured, in‑depth interviews, data were examined through framework content analysis and interpreted using Levesque's conceptual framework for healthcare access. NVivo software supported the coding and analysis process, ensuring systematic and rigorous findings.<h4>Results</h4>On the aspect of approachability, vAGYW emphasized the need to strengthen and modify the PrEP delivery model, enhance community awareness, and encourage peer-to-peer support to promote service utilization. Regarding acceptability, participants suggested incorporating peer healthcare providers (HCPs) to serve youth and integrate PrEP services into ART to reduce stigma and increase comfort. Concerning availability and accommodation, vAGYW recommended increasing the number of HCPs and reducing the distance to healthcare facilities to enhance accessibility. For affordability, providing transportation assistance was identified as a crucial step in minimizing financial barriers. Lastly, under appropriateness, vAGYW stressed the importance of tailoring PrEP services to meet their specific needs and preferences, ensuring they are relevant, youth-friendly, and accessible.<h4>Conclusions</h4>Vulnerable adolescent girls and young women highlighted the need for more youth-friendly, decentralized, and stigma-free PrEP services to enhance access and uptake. Strengthening community awareness, integrating peer-led service delivery, and reducing financial and geographic barriers are critical. Tailored approaches that prioritize the unique needs and preferences of vAGYW will be essential for optimizing HIV prevention efforts.",
+      "url": "https://doi.org/10.1371/journal.pone.0359309",
+      "source": "MED",
+      "doi": "10.1371/journal.pone.0359309",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1180,6 +1196,22 @@
       "url": "https://europepmc.org/article/PMC/PMC13897503",
       "source": "PMC",
       "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43233366",
+      "topic": "Long-acting PrEP",
+      "title": "Case Report of a Cytomegalovirus Infection in Culture-Negative Sepsis.",
+      "authors": "Hastings C, Richardson K, Song Y, Gedeon M, McKeown T, Saha A, Gyarmati P.",
+      "journal": "",
+      "date": "2026-12-22",
+      "abstract": "<h4>Background</h4>Sepsis is a major cause of mortality in patients with leukemias due to the underlying condition and therapy-associated myelosuppression. Blood culture is the clinical reference standard for bloodstream infection, but it has limited sensitivity and a limited target range.<h4>Case presentation</h4>We investigated the utility of shotgun sequencing for sepsis diagnosis from whole blood and plasma using samples from a pediatric patient undergoing treatment for B-cell acute lymphoblastic leukemia with culture-negative sepsis during recurrent febrile episodes. Four febrile episodes were recorded in the patient, and all blood cultures were negative for bacterial infection. The putative pathogen (cytomegalovirus [CMV]) was identified from the fourth plasma sample using a commercial metagenomics service. Retrospectively, CMV was detected at every timepoint from whole blood using an in-house shotgun metagenomics pipeline.<h4>Conclusions</h4>The results led to CMV-directed therapy resulting in clinical improvement. Whole blood shotgun metagenomics may provide earlier detection of intracellular viral DNAemia.",
+      "url": "https://doi.org/10.1097/cce.0000000000001530",
+      "source": "MED",
+      "doi": "10.1097/cce.0000000000001530",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1778,22 +1810,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13899010",
-      "topic": "Long-acting PrEP",
-      "title": "Case Report of a Cytomegalovirus Infection in Culture-Negative Sepsis",
-      "authors": "Hastings C, Richardson K, Song Y, Gedeon M, McKeown T, Saha A, Gyarmati P.",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13899010",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
       "id": "MED:43222614",
       "topic": "Long-acting PrEP",
       "title": "Meta-synthesis of Factors Influencing the Use of Long-Acting Injectable PrEP Among MSM.",
@@ -2218,22 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13828316",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828440",
-      "topic": "Long-acting PrEP",
-      "title": "P-925. Oral vs Injectable HIV PrEP: Adherence and Persistence after Initiation in U.S. Claims",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828440",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
