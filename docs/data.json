@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:51:58.154863+00:00",
+  "updated": "2026-12-28T04:40:39.338695+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -476,6 +476,22 @@
       "url": "https://doi.org/10.1111/1467-9566.70292",
       "source": "MED",
       "doi": "10.1111/1467-9566.70292",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43077448",
+      "topic": "AI Embeddings",
+      "title": "Nutrition-Related Knowledge, Attitudes, and Practices of Oncology Nurses: A Cross-Sectional Study.",
+      "authors": "Su T, Chen S, Qi X, Luo W, Zhou T.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>Nutritional support is an essential component of comprehensive cancer care, and oncology nurses serve as key implementers. Yet the nutrition-related knowledge, attitudes, and practices (KAP) of these nurses, as well as influencing factors, remain insufficiently explored.<h4>Purpose</h4>This study aimed to investigate nutrition-related KAP among clinical oncology nurses, analyze the impact of demographic and organizational variables, and propose targeted management strategies.<h4>Methods</h4>A descriptive cross-sectional design was employed. Participants were oncology nurses recruited from three tertiary hospitals in China via convenience sampling. Data were collected through a self-administered structured questionnaire. Statistical analyses included descriptive statistics, independent samples t tests (with Bonferroni correction for multiple comparisons), one-way analysis of variance tests (followed by post hoc Tukey HSD [honest significant difference] tests), Spearman correlation analysis, and multiple linear regression.<h4>Results</h4>Of the 412 eligible nurses who were invited, 362 completed the questionnaire (response rate, 87.9%). The mean total KAP score was 71.2, with mean subscale scores of 23.1 for knowledge, 23.8 for attitudes, and 24.3 for practices; these subscale means represent, retrospectively, 72%, 79%, and 64% of maximum possible totals, suggesting a relative weakness in the practices dimension. Significant positive correlations were detected between total KAP scores and number of nutrition-related trainings in the past year, possession of nutrition-related professional certification, presence of a designated clinical dietitian in the department, number of years working in oncology, research project participation, professional title, and age. Multiple linear regression revealed seven independent predictors, with an adjusted R2 f 0.468, accounting for 46.8% of the total variance: number of nutrition-related trainings in the past year (standardized β = 0.30), number of years working in oncology (standardized β = 0.25), presence of a designated clinical dietitian (standardized β = 0.22), research project participation (standardized β = 0.20), possession of nutrition-related professional certification (standardized β = 0.18), professional title (standardized β = 0.15), and age (standardized β = 0.12). Post hoc power analysis (for a regression model with 11 predictors, α = 0.05, R2 0.468, N = 362) indicated a power greater than 0.99.<h4>Conclusions</h4>The clinical oncology nurses in this study exhibited moderately high levels of nutrition-related KAP; yet a discernible knowledge-practice gap was evident. Improving the nutrition management capabilities of oncology nurses demands integrative strategies that combine ongoing individual professional development and robust institutional support. Key recommendations include implementing tiered training programs, embedding clinical dietitians in oncology care teams, promoting nurses' active research involvement, and developing specialized nutrition-related certification pathways.",
+      "url": "https://doi.org/10.1097/ajn.0000000000000432",
+      "source": "MED",
+      "doi": "10.1097/ajn.0000000000000432",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1116,22 +1132,6 @@
       "url": "https://doi.org/10.2196/106942",
       "source": "MED",
       "doi": "10.2196/106942",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43233066",
-      "topic": "AI Embeddings",
-      "title": "A patient and public involvement investigation to inform a study exploring the relationship between low energy availability and cardiovascular health in physically active females.",
-      "authors": "Pope L, Roche DM, Marshall ZA, Alwan N, Webb RJ.",
-      "journal": "",
-      "date": "2026-12-23",
-      "abstract": "Low energy availability occurs when insufficient dietary energy remains after exercise to support normal physiological functions. Research examining the relationship between low energy availability and cardiovascular health in physically active females must consider participant burden and sensitive discussions about eating behaviours. However, few published patient and public involvement investigations have informed study design in sport and exercise science. This patient and public involvement investigation aimed to inform the design of a proposed research study examining low energy availability and cardiovascular health in physically active females. A qualitative descriptive design was adopted, involving semi-structured interviews with ten physically active females aged 19-29 years from a range of sports and competitive levels. Interviews were conducted online or in person following a presentation introducing low energy availability and the proposed research study. Data were analysed using reflexive thematic analysis. Three themes were developed: (i) Piecing It Together: Making Sense of low energy availability; (ii) Weighing Up the Study: Motivations and Concerns; and (iii) Making It Work: Practical Needs and Preferences. Public contributors reported limited previous awareness of low energy availability and related the information presented to personal experiences. They valued the proposed research study but raised concerns about the time demands and the sensitive nature of discussing eating behaviours. Recommendations for the proposed research study included reducing procedural burden, maintaining clear communication, offering access to a female tester, and providing financial incentives. Insights informed protocol refinements to the proposed research study, including removing selected laboratory assessments, shortening dietary and activity monitoring from seven to five days, and revising plans for participant communication and support. This patient and public involvement investigation informed participant-centred refinements to the proposed research study investigating low energy availability and cardiovascular health in physically active females.",
-      "url": "https://doi.org/10.1371/journal.pone.0364782",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0364782",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
