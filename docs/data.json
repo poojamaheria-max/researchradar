@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:31:22.735200+00:00",
+  "updated": "2026-12-29T01:28:01.870234+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -60,6 +60,22 @@
       "url": "https://doi.org/10.1111/tct.70584",
       "source": "MED",
       "doi": "10.1111/tct.70584",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43244847",
+      "topic": "AI Embeddings",
+      "title": "Large-Sample Case-Control Multimodal Integration of Structural-Functional Connectivity and Cortical Functional Gradients in Primary Dystonia.",
+      "authors": "Xu J, Zhang H, Gong S, Lin J, Lu Y, Zhang J, Shen H, Zhong L, Liu H, Ou Z, Yan Z, Zhang W, Peng K, Liu G.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Dystonia (DYT) is a heterogeneous movement disorder involving widespread network dysfunction across basal ganglia-cerebellum-thalamus-cortex circuits. Structural-functional coupling (SFC) may serve as a marker of such dysfunction, but its spatial distribution and relation to cortical hierarchy remain unclear. To characterize regional SFC abnormalities and assess their alignment with cortical gradients, aiming to clarify network-level pathophysiology in DYT. We enrolled 208 patients with primary DYT, including 101 blepharospasm (BSP), 41 blepharospasm-oromandibular dystonia (BOM), 53 cervical dystonia (CD), and 13 other subtypes of dystonia, as well as 150 matched healthy controls (HCs). All underwent multimodal MRI. Connectomes were constructed using the Schaefer 400-parcel atlas. SFC was quantified via Spearman correlations between structural and functional connectivity. Cortical gradients were derived using diffusion map embedding. Group differences were assessed with general linear models (FDR-corrected). Compared to HCs, DYT patients showed significant altered SFC in 11 cortical regions spanning salience, attention, limbic, visual, and default mode networks. Functional gradients revealed reduced values in visual and default networks, but increased values in attention and control networks in the DYT patients. Structural gradients were not significantly altered in the DYT but altered in several brain regions in the BSP. We also found significant associations between SFC and functional gradients one/functional gradients two/structural gradients one in HCs, DYT, and its subtypes. DYT involves widespread altered SFC and cortical hierarchy, indicating impaired integrative processing across distributed networks. These findings support a hierarchical dysfunction model of DYT and highlight gradient-informed SFC mapping as a potential framework for network-based classification and therapeutic targeting.",
+      "url": "https://doi.org/10.1002/hbm.70712",
+      "source": "MED",
+      "doi": "10.1002/hbm.70712",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -818,6 +834,54 @@
       ]
     },
     {
+      "id": "MED:43245329",
+      "topic": "AI Embeddings",
+      "title": "DualCausal: A Dual-Chain Causality-Inspired Disentanglement Framework for Domain Generalization in Chest X-ray Image Analysis.",
+      "authors": "Zhang L, Qiang Y, Chu S, Wang J, Zhao H, Chen Q, Wei Y, Zhao J.",
+      "journal": "",
+      "date": "2026-12-28",
+      "abstract": "Unlike traditional domain generalization (DG) methods that rely on statistical correlations, causality-inspired DG approaches aim to reduce reliance on spurious domain-specific cues and learn representations that remain robust under distribution shifts. However, these methods often exhibit degraded performance in the context of medical image DG. This degradation is primarily attributed to inherent characteristics of medical images, including blurred lesion boundaries and high visual similarity between lesions and normal tissues, which significantly complicates the distinction between disease-relevant evidence and domain-specific appearance variations. To overcome these limitations, this paper proposes DualCausal, a Dual-Chain Causality-Inspired Disentanglement Framework, which facilitates cross-domain generalization in medical scenarios by encouraging disease-relevant representation learning and prediction stability under domain-specific appearance variations. The proposed framework adopts a dual-chain architecture to jointly model disease-relevant and style-related representations. Specifically, DualCausal first employs a dual-encoder structure to initially separate disease-relevant and style-related representations from the input images. To enhance disease-relevant feature extraction, we design a Prior-Guided Causal Reinforcement (PGCR) module that utilizes internal knowledge retrieval to augment class activation maps, thereby facilitating more effective representation learning. Furthermore, we introduce a Hierarchical Expert Non-Causal Intervention (HENCI) module, which perturbs and mixes style-related representations through hierarchical expert routing, thereby encouraging prediction stability under feature-level style variations. Extensive experiments were conducted on MIMIC-CXR, CheXpert, NIH ChestX-ray14, PadChest, and a private pneumoconiosis dataset. All experiments used the ResNet-50 backbone adopted in this study and followed a leave-one-domain-out protocol. DualCausal achieves superior overall performance compared with the evaluated baselines in these cross-domain generalization scenarios.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3768351",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3768351",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43245114",
+      "topic": "AI Embeddings",
+      "title": "Picking Ionic Liquid for Low-Energy CO&lt;sub&gt;2&lt;/sub&gt; Capture Process.",
+      "authors": "Liu X, Chu J, Wang D, Zhang Y, Huang S, Wang P, Huang W, Liu Y, Xu X, Lu Z, Kontogeorgis GM, Liang X, Meng L, Yuan J, He M.",
+      "journal": "",
+      "date": "2026-12-28",
+      "abstract": "The urgent need for sustainable CO<sub>2</sub> capture technologies has driven extensive exploration of ionic liquids (ILs) as green solvents, owing to their tunable properties and numerous inherent advantages. Strategies for IL design to reduce energy consumption (EC) in CO<sub>2</sub> capture are stagnated by the intricate structure-property-EC interdependencies, raising a desire of a methodological development in generative design technology. Yet their implementation faces challenges: 1) oversimplified optimization through individual property tuning, neglecting systemic energy impacts; 2) conflict between property-condition and generation-condition. Addressing these gaps, we establish a Process-Conditioned Ionic Diffusion (PCID) framework. It drives high-accuracy missing-value imputation coupled with high generation efficiency, and innovatively resolves the input-output contradiction through the embedding model, which aligns ion structures with property targets. Crucially, the PCID framework reverse-engineers the simulator-derived property combinations into generative conditions, enabling systematic EC minimization originated from multi-properties. PCID demonstrates a proof-of-concept case in performance by designing 4-ethyl-1-propylpyridinium tetrafluoroborate, whose experimentally measured properties yield a simulated EC 17.8% lower than state-of-the-art analog (1.52 GJ·tCO<sub>2</sub> <sup>-1</sup> vs. 1.85 GJ·tCO<sub>2</sub> <sup>-1</sup>) by concurrently satisfying the EC target (3.9% deviation). It represents a significant advance beyond prior single-target approaches, demonstrating how process-level energy simulation can systematically constrain artificial intelligence-driven molecular generation.",
+      "url": "https://doi.org/10.1002/advs.78819",
+      "source": "MED",
+      "doi": "10.1002/advs.78819",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43245003",
+      "topic": "AI Embeddings",
+      "title": "Climatic Drivers of Malaria Transmission in Kano Metropolis, Nigeria: A Nine-Year Statistical Modelling Study.",
+      "authors": "Abdullahi HG, Verma S, Awasthi G, Mubashshir M.",
+      "journal": "",
+      "date": "2026-12-28",
+      "abstract": "<h4>Background</h4>Malaria continues to be a major public health burden across sub-Saharan Africa. Although climate is widely acknowledged to shape how malaria spreads, detailed local evidence for urban communities in northern Nigeria remains scarce.<h4>Aim</h4>This study sought to measure how temperature, rainfall, and relative humidity relate to confirmed malaria cases in Kano Metropolis over nine years (2014-2022), and to build a statistical model that can guide climate-sensitive control efforts.<h4>Methods</h4>Monthly malaria case records were sourced from the State Primary Healthcare Management Board and Kano State Ministry of Health, with population figures obtained from the National Population Commission. Climate data were drawn from the World Bank Climate Knowledge Portal. Pearson correlation, multiple linear regression with standardized coefficients, variance inflation factor testing, and ANOVA were all applied using SPSS version 25.0. All datasets were secondary, anonymized, and aggregated.<h4>Results</h4>Both rainfall (r = 0.428, P < 0.001) and relative humidity (r = 0.424, P < 0.001) showed meaningful positive links with malaria occurrence, whereas temperature produced only a weak, non-significant negative association (r = -0.048, P = 0.622). Together, the three climatic variables accounted for 20.1% of monthly case variation (R² = 0.201; F = 8.738, P < 0.001). Relative humidity emerged as the strongest individual predictor (β = 0.270), with rainfall close behind (β = 0.192).<h4>Conclusion</h4>Humidity and rainfall are the dominant climatic drivers of malaria in Kano, while temperature alone does not predict transmission. Embedding rainfall and humidity indices into surveillance systems across northern Nigeria would help anticipate seasonal peaks and trigger timely interventions.",
+      "url": "https://doi.org/10.4103/njcp.njcp_439_26",
+      "source": "MED",
+      "doi": "10.4103/njcp.njcp_439_26",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43237645",
       "topic": "AI Embeddings",
       "title": "Deep learning for gait-based Parkinson's disease identification and severity assessment: a systematic review of data acquisition, representation construction, and model architectures.",
@@ -1068,70 +1132,6 @@
       "url": "https://europepmc.org/article/PMC/PMC13893991",
       "source": "PMC",
       "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13893990",
-      "topic": "AI Embeddings",
-      "title": "Empowering Biofabrication with Decellularized Extracellular Matrix Bioinks and Artificial Intelligence",
-      "authors": "Shin J, Choi S, Park S, Kang R, Cha C, Kim D, Kim K.",
-      "journal": "",
-      "date": "2026-12-23",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13893990",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43236975",
-      "topic": "AI Embeddings",
-      "title": "Augmented Reality Board Game for Adolescent Well-Being: Qualitative Study of Engagement and Perceived Psychological Mechanisms of Change.",
-      "authors": "Rubio L, Lee A, Clark H, Campbell S, Pote H.",
-      "journal": "",
-      "date": "2026-12-23",
-      "abstract": "<h4>Background</h4>Rising rates of youth mental health difficulties have led to an increased focus on initiatives for improving the mental well-being of young people. Digital mental health interventions (DMHIs), including serious games and the use of extended reality interventions, show promise, offering novel opportunities for delivering effective, evidence-based support. However, the factors that influence engagement and mechanisms of change remain underexplored, particularly for augmented reality (AR) games.<h4>Objective</h4>This study aimed to explore processes of engagement and identify mechanisms of change in <i>Dragons of Afterlands</i>, a co-designed AR multiplayer serious game for adolescent well-being. A secondary aim was to generate a theoretical model to highlight psychological mechanisms of change that can inform future development of similar interventions.<h4>Methods</h4>A qualitative study using constructivist Grounded Theory was conducted within a mixed methods intervention trial. A total of 31 young people aged 11 to 14 years from 2 UK secondary schools participated in focus groups, live gameplay audio recordings, field observations, and written feedback regarding the 4-week intervention. Data were analyzed iteratively using line-by-line, focused, and theoretical coding to identify engagement factors and change mechanisms, and how these factors interplayed to promote well-being.<h4>Results</h4>Engagement was driven by the interaction between individual factors, social processes, digital features, and game design factors, and the environmental context. The novelty of AR gameplay, narrative immersion, interactive opportunities, and progression supported sustained motivation, although technological glitches and limited relatability of content were considered barriers to engagement. Social interactions emerged as a central engagement driver and mechanism of change. The multiplayer format fostered social development, including connection with others, communication, and confidence, and the combined digital and physical environment created a psychologically safe space for disclosure, shared problem-solving, and rehearsal of coping strategies, with some evidence of skill transfer beyond sessions. Cognitive-emotional development was facilitated through challenges embedded in the game, storytelling, and structured choices that promoted reflection, perspective-taking, emotional awareness, and problem-solving. Positive affect arose from enjoyment from playing and spending time with others in a calm and supportive environment. This functioned both as reinforcement for engagement and a psychological mechanism of change. Together, social, cognitive-emotional, and affective processes cited may contribute to hedonic and eudaimonic aspects of well-being.<h4>Conclusions</h4>This study provides the first qualitative model integrating engagement processes and psychological mechanisms within an AR serious game for adolescent well-being. Findings suggest that combining immersive digital features with real-world social interaction may enhance both sustained engagement and therapeutic impact. Robust technology, personalization, and relatable content appear important for optimizing change processes. The proposed model offers a framework to guide refinement and future evaluation of AR-based well-being interventions.",
-      "url": "https://doi.org/10.2196/94441",
-      "source": "MED",
-      "doi": "10.2196/94441",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43234280",
-      "topic": "AI Embeddings",
-      "title": "A guide for embedding sex and gender in population health research.",
-      "authors": "Peters SAE, Hockham C, Witt A, van Daal M, Womersley K, Woodward M.",
-      "journal": "",
-      "date": "2026-12-23",
-      "abstract": "Sex and gender are important drivers of health and wellbeing. However, evidence informing today's health policies and practices is still largely obtained from studies that do not adequately account for sex and gender. Whilst publishers and funders of health research increasingly encourage, or mandate, routine uptake of sex- and gender-based research, the actual uptake remains low and suboptimal. Essential knowledge and skills on how to conduct high-quality sex- and gender-based research are often lacking. In this paper, we provide a guide on how to conduct sex- and gender-based health research in humans. We identify seven consecutive components of a population health study: (1) introduction and rationale, (2) research question, (3) study design, (4) study population and sample size, (5) data collection, (6) statistical analysis, and (7) interpretation and reporting. For each of these components, we describe key sex and gender considerations and guidance for implementation, including a checklist with worked examples and assessment criteria. A complementary interactive eLearning module provides further examples and practical guidance across these components and is available at https://e-learning.messageproject.co.uk/. This guide aims to support health researchers to generate high-quality evidence on the role of sex and gender in health and wellbeing, to inform health education, policies and practices.",
-      "url": "https://doi.org/10.1016/j.jclinepi.2026.112637",
-      "source": "MED",
-      "doi": "10.1016/j.jclinepi.2026.112637",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43233368",
-      "topic": "AI Embeddings",
-      "title": "A No-Fine-Tuning Open-Weight Language Model Framework for Anatomy-Based Classification of Prenatal Ultrasound Anomaly Reports: 5-fold Internal and External Validation.",
-      "authors": "Zhong W, Sun M, Yan H, Liu Y, Liu Y, Yang K, Fu X, Yao Z, Shang W, Yan Y, Yin C.",
-      "journal": "",
-      "date": "2026-12-23",
-      "abstract": "<h4>Background</h4>Prenatal ultrasound reports document fetal findings with varying degrees of certainty. Converting clinician-selected excerpts into standardized labels could facilitate cohort analysis and secondary data use; however, the accuracy of open-weight language models without task-specific fine-tuning requires evaluation.<h4>Objective</h4>The study aims to evaluate open-weight large language models (LLMs) for anatomical-category and category-certainty classification of prenatal ultrasound abnormality excerpts and to determine the incremental benefit of retrieval-augmented generation (RAG).<h4>Methods</h4>This 2-center methodological study included 504 clinician-extracted, deidentified Chinese abnormality excerpts: 254 internal and 250 external cases. Two physicians independently annotated 12 anatomical categories and 3 certainty labels (present, suspected, and uncertain), with disagreements adjudicated by a senior physician. DeepSeek-V4-Flash, Qwen3.6-35B-A3B (Alibaba Cloud), Qwen3-14B, and Qwen3.5-9B were evaluated in fast and thinking modes using fixed English instructions and structured JSON output. Four frameworks were compared: zero-shot prompting, nearest-neighbor label transfer, random-case RAG, and similarity-based RAG. Internal evaluation used 5-fold cross-validation; external evaluation used only internal cases as retrieval references. The primary end point was microaveraged joint <i>F</i><sub>1</sub>-scores; supplementary outcomes included macroaveraged category <i>F</i><sub>1</sub>-scores and strict case-level joint exact-match accuracy, requiring all category-certainty pairs to match. Case-level bootstrap intervals and multiplicity-adjusted paired tests were used to assess comparative performance.<h4>Results</h4>Experts annotated 673 findings; preadjudication joint-set agreement was 437 out of 504 (86.7%), with a category-assignment κ of 0.934 and a category-certainty κ of 0.907. The highest internal joint <i>F</i><sub>1</sub>-score was 0.957 for DeepSeek-V4-Flash fast with similarity-based RAG; the highest external score was 0.981 for Qwen3.6-35B-A3B fast with similarity-based RAG. The best LLM configurations across frameworks had overlapping 95% CIs. Nearest-neighbor scores were 0.714 and 0.541, respectively. Qwen3.5-9B fast zero-shot achieved internal/external microcategory <i>F</i><sub>1</sub>-scores of 0.985/0.971, macrocategory <i>F</i><sub>1</sub>-scores of 0.948/0.978, and joint <i>F</i><sub>1</sub>-scores of 0.899/0.923. Similarity-based RAG increased its internal joint <i>F</i><sub>1</sub>-score to 0.939 (difference 0.040, 95% CI 0.019-0.063; Holm-adjusted <i>P</i>=.002) and external joint <i>F</i><sub>1</sub>-score to 0.934 (difference 0.011, 95% CI -0.008 to 0.034; adjusted <i>P</i>>.99). Random-case RAG also improved the internal joint <i>F</i><sub>1</sub>-score to 0.932 (adjusted <i>P</i>=.02). Similarity-based RAG was not statistically superior to random-case RAG in either cohort. Thinking mode scored numerically higher in 4 of 24 (16.7%) paired comparisons. Format failures occurred in 0 of 6048 (0%) fast-mode outputs, compared with 628 of 1512 (41.5%) Qwen3.5-9B thinking-mode outputs and 308 of 1512 (20.4%) Qwen3.6-35B-A3B thinking-mode outputs. Certainty-only disagreements accounted for 38 of 57 (66.7%) Qwen3.5-9B fast zero-shot joint exact-match errors, whereas present-to-suspected accounted for 26 of 42 (61.9%) certainty-confusion events.<h4>Conclusions</h4>Open-weight models achieved high anatomical classification accuracy without fine-tuning on clinician-prepared prenatal ultrasound abnormality excerpts. Qwen3.5-9B fast provided a strong zero-shot baseline. RAG improved its internal joint-label performance, whereas external gains were modest and not statistically established. Fast mode produced more consistently valid structured outputs under the tested settings.",
-      "url": "https://doi.org/10.2196/106942",
-      "source": "MED",
-      "doi": "10.2196/106942",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -2242,7 +2242,5 @@
       ]
     }
   ],
-  "errors": [
-    "Long-acting PrEP: HTTP Error 503: "
-  ]
+  "errors": []
 }
