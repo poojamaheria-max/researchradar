@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:29:53.200483+00:00",
+  "updated": "2026-12-29T23:03:07.654146+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -12,6 +12,22 @@
       "url": "https://doi.org/10.1142/s0129065727500262",
       "source": "MED",
       "doi": "10.1142/s0129065727500262",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43244060",
+      "topic": "AI Embeddings",
+      "title": "Synthesis, Spectroscopic Characterization and In Silico Exploration of a Thiazolidin-4-One Scaffold as a Putative Binder of Clostridium difficile Alanine Racemase.",
+      "authors": "Milionis O, Petsas E, Karvela A, Vassiliou S, Chasapis CT.",
+      "journal": "",
+      "date": "2027-02-01",
+      "abstract": "Alanine racemase (Alr) from Clostridium difficile is an attractive antibacterial target due to its essential role in peptidoglycan biosynthesis and absence in mammalian hosts. In this study, a mono-carbonyl thiazolidin-4-one analog (AK-93) was synthesized and structurally characterized (TLC, NMR, ESI-MS) as a streamlined scaffold inspired by potent di-carbonyl thiadiazolidinone Alr inhibitors. Induced-fit docking and 200 ns molecular dynamics simulations in Alr structure suggest that AK-93 can occupy the same active-site cavity as two reference thiadiazolidinone derivatives, which are reported in the literature as potent inhibitors of mycobacterial Alr, but relies on a different balance of noncovalent interactions, dominated by a key cation-π contact and an extensive hydrophobic enclosure. Comparative in silico ADMET profiling reveals that this core simplification maintains favorable predicted active-site complementarity while shifting pharmacokinetic properties toward higher intestinal absorption, increased blood-brain barrier penetration, and altered CYP3A4/CYP2D6 interaction profiles. Conceived as a hypothesis-generating structural exploration, these findings provide a preliminary framework for the computational and chemical exploration of thiazolidin-4-one derivatives prior to future biochemical validation.",
+      "url": "https://doi.org/10.1002/psc.70175",
+      "source": "MED",
+      "doi": "10.1002/psc.70175",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -66,6 +82,22 @@
       ]
     },
     {
+      "id": "MED:43245055",
+      "topic": "AI Embeddings",
+      "title": "Altered Symptom-Specific Coupling of Structural and Functional Connectivity in Autism.",
+      "authors": "Qing P, Liu Q, Wang Z, Le J, Ma X, Jiang X, Li F, Kendrick K, Feng T, Zhao W.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Objective</h4>Autism spectrum disorder (ASD) is a neurodevelopmental condition characterized by impaired social communication and restricted, repetitive behaviors (RRB), accompanied with atypical brain connectivity patterns whose underlying neurobiological mechanisms remain incompletely understood. While previous neuroimaging studies of brain connectivity have primarily relied on single-modality analyzes, potentially neglecting structure-function interactions.<h4>Method</h4>We employed a novel multimodal approach integrating diffusion tensor imaging (DTI) and resting-state fMRI data to examine differences in the structure and functional connectivity (SC-FC) coupling between individuals with ASD (N = 82) and typically developing controls (N = 60) from the Autism Brain Imaging Data Exchange-II (ABIDE-II) dataset (discovery cohort). By combining principal component analysis of structural connectivity matrices with functional connectivity regression modeling, we identified distinct network-specific coupling abnormalities in ASD. To assess clinical relevance, we evaluated correlations between SC-FC coupling patterns and Autism Diagnostic Observation Schedule-2 (ADOS-2) subscale scores using Spearman rank correlations. Cortical enrichment was evaluated across seven cortical networks using 5000 spherical rotations, excluding the subcortical (SUB) network. Finally, we validated these associations in an independent test cohort (N = 22) using supervised machine learning.<h4>Results</h4>Our results demonstrated distinct, network-specific alterations in SC-FC coupling in ASD compared to neurotypical controls: enhanced SC-FC coupling in visual (VIS) and subcortical (SUB) networks, while reduced SC-FC coupling in the default mode network (DMN). Crucially, among these networks, regional associations linked social affect symptoms to SUB areas, whereas RRB severity correlated with the VIS network. Symptom-prediction models showed significant performance in the independent ASD cohort.<h4>Conclusion</h4>Our findings not only provide novel insights into the neurobiological underpinnings of ASD heterogeneity but also suggest SC-FC coupling as a potential biomarker for guiding targeted neuromodulation of symptom-specific neural circuits.",
+      "url": "https://doi.org/10.1002/cns.71355",
+      "source": "MED",
+      "doi": "10.1002/cns.71355",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43244847",
       "topic": "AI Embeddings",
       "title": "Large-Sample Case-Control Multimodal Integration of Structural-Functional Connectivity and Cortical Functional Gradients in Primary Dystonia.",
@@ -76,6 +108,38 @@
       "url": "https://doi.org/10.1002/hbm.70712",
       "source": "MED",
       "doi": "10.1002/hbm.70712",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43244323",
+      "topic": "AI Embeddings",
+      "title": "ChemSpace Copilot: Agentic AI for Interactive Visualization and Exploration of Chemical Space.",
+      "authors": "Orlov AA, Volkov M, Milova ES, Horvath D, Varnek A.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Chemography provides a foundational approach to exploring chemical space by compressing high-dimensional representations of chemical structures into two-dimensional maps, enabling clearer interpretation of similarity, diversity, and activity. Such maps support core chemoinformatics tasks-structure-activity relationship analysis, library design, virtual screening, and de novo design. In practice, effective use of chemography relies on manual application of data analysis tools and expert-driven interpretation of the resulting landscapes for hypothesis generation. To support chemography-guided exploration, we introduce ChemSpace Copilot-an agentic AI application that encapsulates standard chemographic workflows based on the nonlinear dimensionality reduction technique generative topographic mapping (GTM). ChemSpace Copilot enables researchers to perform chemographic tasks end-to-end through an intuitive, chatbot-style interface. Its modular toolkit integrates chemical data retrieval from ChEMBL, GTM parameter optimization, chemotype analysis, and report generation. We further demonstrate the extensibility of the framework by integrating generative deep learning models with synthesis planning, enabling illustrative end-to-end molecular discovery from design to synthetic feasibility. We demonstrate its utility across four tasks: exploration of ChEMBL's chemical space, chemography-guided compound generation, synthesis prediction, and peptide design.",
+      "url": "https://doi.org/10.1002/minf.70070",
+      "source": "MED",
+      "doi": "10.1002/minf.70070",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43244147",
+      "topic": "AI Embeddings",
+      "title": "Reduced Multiscale Entropy of Glucose Fluctuations Is Associated With Remission After Intensive Insulin Therapy: A Window Into the Dynamics of Metabolic Recovery.",
+      "authors": "Ye W, Xu C, Tang S, Zheng Z, Liu J, Li Y, Liu L.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Aims</h4>Glucose complexity reflects the dynamic properties of glucose fluctuations. This study evaluated whether glucose complexity was associated with diabetes remission independently of conventional glycemic metrics in patients receiving short-term intensive insulin therapy (SIIT).<h4>Methods</h4>We included 93 patients with newly diagnosed type 2 diabetes mellitus (T2DM) who received SIIT and continuous glucose monitoring during SIIT, with posttreatment follow-up for at least 1 year. Glucose complexity was quantified using multiscale entropy (MSE) across four time scales (15, 30, 45, and 60 min; MSE<sub>1</sub>-MSE<sub>4</sub>).<h4>Results</h4>The 1-year diabetes remission rate was 54.8% (51/93). Patients who achieved remission exhibited lower glucose complexity during SIIT despite comparable overall glycemic exposure. Lower MSE was also associated with greater improvements in glycemic control and β-cell function. Logistic regression analyses demonstrated graded inverse associations independent of conventional CGM metrics. Taking MSE<sub>2</sub> as an example, compared with the lowest tertile, the remission odds were significantly lower in the intermediate (OR 0.19, 95% CI 0.05-0.69) and highest tertiles (OR 0.13, 95% CI 0.04-0.47). Restricted cubic spline analyses showed L-shaped associations between MSE<sub>1-4</sub> and diabetes remission (all nonlinear p < 0.05), with inflection points at 0.43, 0.67, 0.83 and 0.96, respectively.<h4>Conclusions</h4>Reduced glucose complexity was associated with a higher likelihood of diabetes remission after SIIT. These findings suggest that glucose complexity may provide a dynamic window into metabolic recovery, offering complementary insights beyond conventional glycemic metrics.",
+      "url": "https://doi.org/10.1111/1753-0407.70328",
+      "source": "MED",
+      "doi": "10.1111/1753-0407.70328",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -834,272 +898,240 @@
       ]
     },
     {
-      "id": "MED:43245329",
+      "id": "MED:43243984",
+      "topic": "Long-acting PrEP",
+      "title": "Research Progress of MicroRNAs in the Diagnosis and Treatment of Androgenetic Alopecia: From Mechanism to Clinical Translation.",
+      "authors": "Yingxuan C, Yige Z, Zigang Z.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Androgenetic alopecia (AGA) is a prevalent condition characterized by the gradual miniaturization of hair follicles, driven by complex factors such as abnormal androgen metabolism and hair follicle stem cell dysfunction. Micro ribonucleic acids (miRNAs) play a crucial role in regulating gene expression related to hair follicle development and homeostasis by targeting specific mRNAs. This review examines the significant role of miRNAs in AGA's pathogenesis, including their involvement in androgen-miRNA feedback loops, networks affecting stem cell fate, and regulation of the follicular microenvironment. Clinical applications of miRNAs are also discussed, such as non-invasive biomarkers, targeted therapies and improved delivery systems. In conclusion, this review highlights current technical challenges and future research directions to create a theoretical framework for advancements in the field.",
+      "url": "https://doi.org/10.1111/jcmm.71486",
+      "source": "MED",
+      "doi": "10.1111/jcmm.71486",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "PMC:PMC13916269",
       "topic": "AI Embeddings",
-      "title": "DualCausal: A Dual-Chain Causality-Inspired Disentanglement Framework for Domain Generalization in Chest X-ray Image Analysis.",
-      "authors": "Zhang L, Qiang Y, Chu S, Wang J, Zhao H, Chen Q, Wei Y, Zhao J.",
+      "title": "Acupuncture and related acupoint-based interventions for cancer-related depression: a structured narrative evidence synthesis and a hypothesis-generating brain-gut-tumor axis framework",
+      "authors": "Wang Z, Jiang H, Tan X.",
+      "journal": "",
+      "date": "2026-12-29",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13916269",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13916304",
+      "topic": "AI Embeddings",
+      "title": "“The world will just have to adapt”: naturalisation and legitimation in technology CEO interviews on YouTube (2016–2025)",
+      "authors": "Alibri R.",
+      "journal": "",
+      "date": "2026-12-29",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13916304",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13917070",
+      "topic": "AI Embeddings",
+      "title": "Hepatoprotective and cognitive effects of wild blackberry (R. sanctus) extract following bile duct ligation: associations with oxidative stress and inflammatory markers",
+      "authors": "TERZİOĞLU BEBİTOĞLU B, OĞUZ E, ŞENER G, KAM Ö, ŞEN A, DOĞAN A, ERTAŞ B, KILIÇKAP A, ERDOĞAN N, ÇEVİK Ö, ABAS B, ERCAN F, ÜNLÜ H, KOYUNCUOĞLU T, UĞURLUEL S, MISIRLI D, ELMASTAŞ M.",
+      "journal": "",
+      "date": "2026-12-29",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13917070",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13916194",
+      "topic": "AI Embeddings",
+      "title": "Rapid and Reliable Structural Modeling of Adaptive Immune Receptors Using an Optimized AlphaFold3 Workflow",
+      "authors": "Jann A, Perez M, Zoete V.",
+      "journal": "",
+      "date": "2026-12-29",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13916194",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13916232",
+      "topic": "AI Embeddings",
+      "title": "Characterizing tumor microenvironment from expression atlas to functional state landscape based on single-cell RNA-protein multi-omics",
+      "authors": "Yu Y, Wang Y, Wang F, Li Y, Zeng T.",
+      "journal": "",
+      "date": "2026-12-29",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13916232",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13916302",
+      "topic": "AI Embeddings",
+      "title": "Microglial phenotypic transformation and immunometabolic reprogramming in neuroplasticity and functional recovery after stroke: molecular mechanisms and rehabilitation implications",
+      "authors": "Han Z, Yang B, Fang Y, Zhang Y, Xie G, Jin Y.",
+      "journal": "",
+      "date": "2026-12-29",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13916302",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43250115",
+      "topic": "AI Embeddings",
+      "title": "Aspect-based financial sentiment analysis via numeral and affective knowledge augmented networks.",
+      "authors": "Qin C, Yu C, Jiang X, Chang J.",
       "journal": "",
       "date": "2026-12-28",
-      "abstract": "Unlike traditional domain generalization (DG) methods that rely on statistical correlations, causality-inspired DG approaches aim to reduce reliance on spurious domain-specific cues and learn representations that remain robust under distribution shifts. However, these methods often exhibit degraded performance in the context of medical image DG. This degradation is primarily attributed to inherent characteristics of medical images, including blurred lesion boundaries and high visual similarity between lesions and normal tissues, which significantly complicates the distinction between disease-relevant evidence and domain-specific appearance variations. To overcome these limitations, this paper proposes DualCausal, a Dual-Chain Causality-Inspired Disentanglement Framework, which facilitates cross-domain generalization in medical scenarios by encouraging disease-relevant representation learning and prediction stability under domain-specific appearance variations. The proposed framework adopts a dual-chain architecture to jointly model disease-relevant and style-related representations. Specifically, DualCausal first employs a dual-encoder structure to initially separate disease-relevant and style-related representations from the input images. To enhance disease-relevant feature extraction, we design a Prior-Guided Causal Reinforcement (PGCR) module that utilizes internal knowledge retrieval to augment class activation maps, thereby facilitating more effective representation learning. Furthermore, we introduce a Hierarchical Expert Non-Causal Intervention (HENCI) module, which perturbs and mixes style-related representations through hierarchical expert routing, thereby encouraging prediction stability under feature-level style variations. Extensive experiments were conducted on MIMIC-CXR, CheXpert, NIH ChestX-ray14, PadChest, and a private pneumoconiosis dataset. All experiments used the ResNet-50 backbone adopted in this study and followed a leave-one-domain-out protocol. DualCausal achieves superior overall performance compared with the evaluated baselines in these cross-domain generalization scenarios.",
-      "url": "https://doi.org/10.1109/jbhi.2026.3768351",
+      "abstract": "Aspect-Based Financial Sentiment Analysis (ABFSA) is a fine-grained task that can enrich and sharpen financial analysis by identifying sentiments towards specific entities. While extensive research has been conducted on sentiment analysis in general domains, its application within the financial sector remains challenging due to the requirement for domain knowledge. Specifically, current approaches often fail to effectively capture the numerical information in financial texts, which is critical for accurate financial sentiment analysis. In addition, most studies on external knowledge incorporation disregard necessary domain-specific connotations or suffer from the low coverage issue. To overcome these challenges, in this paper, we propose a novel Numeral and Affective Knowledge Augmented Networks (NumAKAN) for fine-grained financial sentiment analysis. We design a numeral-oriented adaptive pre-training strategy to enhance the model's capability for numeral understanding through category classification and magnitude comparison tasks. Subsequently, a dual-encoder framework is proposed to capture syntactic and contextual information. Furthermore, we design a multi-source affective knowledge fusion strategy for hybrid lexicon construction and incorporation, which can guide the model to capture significant financial sentiment clues. Extensive experiments on two datasets show that our NumAKAN model outperforms all state-of-the-art baselines. Compared with the strongest baseline, NumAKAN achieves up to a 0.0172 gain in Cosine Similarity and a 0.0096 reduction in Mean Squared Error across the four evaluation subsets, confirming its effectiveness.",
+      "url": "https://doi.org/10.1371/journal.pone.0364463",
       "source": "MED",
-      "doi": "10.1109/jbhi.2026.3768351",
+      "doi": "10.1371/journal.pone.0364463",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "MED:43245114",
+      "id": "MED:43250099",
       "topic": "AI Embeddings",
-      "title": "Picking Ionic Liquid for Low-Energy CO&lt;sub&gt;2&lt;/sub&gt; Capture Process.",
-      "authors": "Liu X, Chu J, Wang D, Zhang Y, Huang S, Wang P, Huang W, Liu Y, Xu X, Lu Z, Kontogeorgis GM, Liang X, Meng L, Yuan J, He M.",
+      "title": "Understanding and improving care with medicines provided by pharmacist prescribers for people with mental illness in the community: A sequential multi-method study.",
+      "authors": "Alsaeed BA, Hall J, Rashid Z, Keers RN.",
       "journal": "",
       "date": "2026-12-28",
-      "abstract": "The urgent need for sustainable CO<sub>2</sub> capture technologies has driven extensive exploration of ionic liquids (ILs) as green solvents, owing to their tunable properties and numerous inherent advantages. Strategies for IL design to reduce energy consumption (EC) in CO<sub>2</sub> capture are stagnated by the intricate structure-property-EC interdependencies, raising a desire of a methodological development in generative design technology. Yet their implementation faces challenges: 1) oversimplified optimization through individual property tuning, neglecting systemic energy impacts; 2) conflict between property-condition and generation-condition. Addressing these gaps, we establish a Process-Conditioned Ionic Diffusion (PCID) framework. It drives high-accuracy missing-value imputation coupled with high generation efficiency, and innovatively resolves the input-output contradiction through the embedding model, which aligns ion structures with property targets. Crucially, the PCID framework reverse-engineers the simulator-derived property combinations into generative conditions, enabling systematic EC minimization originated from multi-properties. PCID demonstrates a proof-of-concept case in performance by designing 4-ethyl-1-propylpyridinium tetrafluoroborate, whose experimentally measured properties yield a simulated EC 17.8% lower than state-of-the-art analog (1.52 GJ·tCO<sub>2</sub> <sup>-1</sup> vs. 1.85 GJ·tCO<sub>2</sub> <sup>-1</sup>) by concurrently satisfying the EC target (3.9% deviation). It represents a significant advance beyond prior single-target approaches, demonstrating how process-level energy simulation can systematically constrain artificial intelligence-driven molecular generation.",
-      "url": "https://doi.org/10.1002/advs.78819",
+      "abstract": "With rising demand for mental health support, pharmacist prescribing services have been introduced to improve access to care. Yet, little is known about how patients with mental illness and their carers view these services. Understanding their experiences is important as pharmacists' roles in mental health care expand to guide their optimal design and delivery. Two stages were adopted by (i) conducting a remote semi-structured interviews with 13 patients with mental illness and their carers who had received care from pharmacist prescribers in the community to explore their experience; (ii) conducting three remote consensus-building workshops involving patients/carers and pharmacist prescribers to identify priority areas for improvement. Stage one findings informed idea generation in Stage two, with data analysed thematically. In stage one, three main themes were identified from interviewing patients with mental illness and their carers: consultation experience, care environment and accessibility, and awareness of pharmacist prescribing service. Within consultation, subthemes included consultation length, holistic approach, medication expertise, collaboration, and communication style. Most participants valued longer consultations, which enabled a more thorough and holistic discussions. Pharmacist prescribing services were seen as more accessible than standard care. Although most accounts were positive, some patients/carers reported limited personal benefit and felt excluded from their own care. In the second stage, three workshops were conducted, involving a total of 19 participants (11 pharmacist prescribers, and 8 patients with mental illness and their carers). There was broad agreement across workshops that enhancing training and education, strengthening collaborative and integrated care, improving consultation approaches to support holistic and patient-centred care, and raising awareness of pharmacist prescribing services were the priorities for improvement. This multi-method study explored experiences of patients with mental illness and their carers receiving care from pharmacist prescribers in community settings, alongside generating stakeholder-led priorities for service improvement. Overall, pharmacist prescribing was well received, reflecting the potential of pharmacists to enhance mental health care. Stakeholders highlighted the need to strengthen mental health training, consultation skills, and opportunities for collaboration with other healthcare professionals.",
+      "url": "https://doi.org/10.1371/journal.pone.0364900",
       "source": "MED",
-      "doi": "10.1002/advs.78819",
+      "doi": "10.1371/journal.pone.0364900",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "MED:43245003",
+      "id": "MED:43250095",
       "topic": "AI Embeddings",
-      "title": "Climatic Drivers of Malaria Transmission in Kano Metropolis, Nigeria: A Nine-Year Statistical Modelling Study.",
-      "authors": "Abdullahi HG, Verma S, Awasthi G, Mubashshir M.",
+      "title": "Leakage-aware multiscale wavelet and quality-filtered conditional WGAN-GP for cross-condition rotating-machinery fault diagnosis.",
+      "authors": "Chen L, Ma X.",
       "journal": "",
       "date": "2026-12-28",
-      "abstract": "<h4>Background</h4>Malaria continues to be a major public health burden across sub-Saharan Africa. Although climate is widely acknowledged to shape how malaria spreads, detailed local evidence for urban communities in northern Nigeria remains scarce.<h4>Aim</h4>This study sought to measure how temperature, rainfall, and relative humidity relate to confirmed malaria cases in Kano Metropolis over nine years (2014-2022), and to build a statistical model that can guide climate-sensitive control efforts.<h4>Methods</h4>Monthly malaria case records were sourced from the State Primary Healthcare Management Board and Kano State Ministry of Health, with population figures obtained from the National Population Commission. Climate data were drawn from the World Bank Climate Knowledge Portal. Pearson correlation, multiple linear regression with standardized coefficients, variance inflation factor testing, and ANOVA were all applied using SPSS version 25.0. All datasets were secondary, anonymized, and aggregated.<h4>Results</h4>Both rainfall (r = 0.428, P < 0.001) and relative humidity (r = 0.424, P < 0.001) showed meaningful positive links with malaria occurrence, whereas temperature produced only a weak, non-significant negative association (r = -0.048, P = 0.622). Together, the three climatic variables accounted for 20.1% of monthly case variation (R² = 0.201; F = 8.738, P < 0.001). Relative humidity emerged as the strongest individual predictor (β = 0.270), with rainfall close behind (β = 0.192).<h4>Conclusion</h4>Humidity and rainfall are the dominant climatic drivers of malaria in Kano, while temperature alone does not predict transmission. Embedding rainfall and humidity indices into surveillance systems across northern Nigeria would help anticipate seasonal peaks and trigger timely interventions.",
-      "url": "https://doi.org/10.4103/njcp.njcp_439_26",
+      "abstract": "Reliable fault diagnosis of rotating machinery is essential for the safe, stable, and uninterrupted operation of industrial processes. However, practical deployment remains challenging because of severe class imbalance, variation in operating loads, noise contamination, and distribution shifts that can substantially degrade diagnostic performance. Current evaluation practices can overestimate diagnostic performance when information leaks between signal segments, while the fidelity of generated minority-class signals is often insufficiently assessed. This study develops a leakage-aware framework that combines multiscale wavelet representations, quality-filtered conditional Wasserstein generative adversarial network with gradient penalty (WGAN-GP) augmentation, and domain-adaptive diagnosis. All models were evaluated on public datasets using five independent runs, and synthetic signals were assessed using spectral, envelope, wavelet-energy, and classifier-consistency measures. The proposed framework achieved 96.8% Macro-F1 and maintained 70.6% Macro-F1 at a 50:1 imbalance, compared with 58.3% for the unfiltered conditional WGAN-GP. For the unseen 3 hp condition, the 0-1 hp multi-load model achieved 76.8% Macro-F1, while domain adaptation reduced source-target feature distances by 68.8-69.8%. Under -5 dB noise, Macro-F1 decreased to 77.3% and the global expected calibration error increased from 0.026 to 0.128. These results indicate that leakage control, physically screened synthetic generation, and cross-condition adaptation can improve the reliability of rotating-machinery diagnosis. Extension to compound faults, variable-speed transients, and online adaptation remains a subject for future work.",
+      "url": "https://doi.org/10.1371/journal.pone.0364352",
       "source": "MED",
-      "doi": "10.4103/njcp.njcp_439_26",
+      "doi": "10.1371/journal.pone.0364352",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "MED:43237645",
+      "id": "MED:43250069",
       "topic": "AI Embeddings",
-      "title": "Deep learning for gait-based Parkinson's disease identification and severity assessment: a systematic review of data acquisition, representation construction, and model architectures.",
-      "authors": "Liu Y, Zhang C, Li M, Ren Y, Dong Q, Yan Z, Zhang Q, Chen L, Li B.",
+      "title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
+      "authors": "Zhao Y, Xu Z, Tao B, Wu J, Niu Y, He Y, Shi L, Wang L.",
       "journal": "",
-      "date": "2026-12-25",
-      "abstract": "<h4>Introduction</h4>This systematic review synthesizes the technical pipeline for deep learning-based gait assessment of Parkinson's disease, focusing on early-stage identification, disease identification, and severity grading, from data acquisition and preprocessing to representation construction, model architecture, validation, and clinical task.<h4>Content</h4>Searches of PubMed, Web of Science Core Collection, IEEE Xplore, and Ei Compendex identified 3,087 records; 97 studies published between 2018 and 2026 met the eligibility criteria. Evidence was synthesized across data acquisition, preprocessing, representation construction, model architectures, validation strategies, and clinical tasks.<h4>Summary and outlook</h4>Performance depended on interactions across the analytical pipeline rather than on model architecture alone. Disease identification was most frequently studied (n=73), followed by severity grading (n=46) and early-stage identification (n=11). Only 9 of the 97 included studies (9.3 %) reported external or cross-condition validation, indicating that evidence for model generalizability remains limited. Future work should prioritize diverse multicenter datasets, participant-independent validation, interpretable models, and clinically relevant tasks.",
-      "url": "https://doi.org/10.1515/bmt-2026-0693",
+      "date": "2026-12-28",
+      "abstract": "Interstitial cystitis/bladder pain syndrome (IC/BPS) is a chronic inflammatory bladder disease that lacks objective diagnostic markers and effective therapies. Here, we integrated single-cell and bulk transcriptomics, weighted gene co-expression network analysis (WGCNA), and machine learning to identify diagnostic markers and drug-repurposing candidates for IC. After quality control and normalization, single-cell RNA-sequencing (scRNA-seq) and bulk transcriptomic datasets from bladder tissues of patients with IC and healthy controls were analyzed using high-dimensional and conventional WGCNA (hdWGCNA/WGCNA) to identify IC- and T-cell-associated modules. Twenty-two module genes differentially expressed in GSE28242 were subjected to LASSO regression, yielding a 10-gene diagnostic model (EPS15, NCK1, RALGAPA1, CCDC186, TSTD1, HTATIP2, NECAP2, ZMAT2, BRAF, SLU7) with an area under the curve (AUC) of 0.865. Six key genes were cross-validated using an external validation dataset (GSE28242) and Human Protein Atlas immunohistochemistry. T-cell subclustering identified eight subsets with dynamic expression of key genes along pseudotime trajectories. In silico gene perturbation (scTenifoldKnk/scTenifoldOE) suggested that knockdown of upregulated EPS15 and NCK1 was associated with leukocyte aggregation, neutrophil migration, and IL-17/NF-κB/chemokine signaling, whereas overexpression of downregulated BRAF, CCDC186, SLU7, and TSTD1 was linked to translational, ribosomal, and estrogen signaling. DrugReflector screening and molecular dynamics simulations nominated flunarizine as a candidate compound with favorable predicted binding affinity for BRAF. Together, these findings provide a multi-level computational framework for IC diagnosis and offer specific, testable candidates for therapeutic development that await experimental validation.",
+      "url": "https://doi.org/10.1371/journal.pone.0358175",
       "source": "MED",
-      "doi": "10.1515/bmt-2026-0693",
+      "doi": "10.1371/journal.pone.0358175",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "PMC:PMC13897170",
+      "id": "MED:43250068",
       "topic": "AI Embeddings",
-      "title": "Functional single-cell multi-omics in cancer immunology: from descriptive atlases to predictive and actionable immuno-oncology",
-      "authors": "Li N, Liu P, Guo J, Wang J, Mao J.",
+      "title": "Study on geometric and materially nonlinear truss structure analysis using Ising machine and factorization machine.",
+      "authors": "Kaji T, Kadowaki T, Suzuki Y, Terada K, Muramatsu M, Endo K.",
       "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13897170",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13897585",
-      "topic": "AI Embeddings",
-      "title": "Construction of a smart osteoporosis prevention and treatment information platform for county-level medical community: a strengths, weaknesses, opportunities, threats-political, economic, social, and technological analysis",
-      "authors": "Yin P.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13897585",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13897586",
-      "topic": "AI Embeddings",
-      "title": "Agriculture as public health infrastructure: an integrative conceptual framework for disease prevention through local food systems",
-      "authors": "Goryoda S.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13897586",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13897518",
-      "topic": "AI Embeddings",
-      "title": "Diagnostic value and research progress of metagenomic sequencing combined with artificial intelligence in fever of unknown origin",
-      "authors": "Wang M, Lv X.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13897518",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13897044",
-      "topic": "AI Embeddings",
-      "title": "Transformation of regional public health information platforms in the era of artificial intelligence: opportunities and ethical challenges",
-      "authors": "Tang H, Wang Y, Li C.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13897044",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13898962",
-      "topic": "AI Embeddings",
-      "title": "Flow-field engineering for improved reproducibility in electrochemical carbon dioxide reduction",
-      "authors": "Heeschen E, Maddikunta H, Moran M, Harnisch-Weidauer L, Manav Y, Davaji B, Sanz Guillen A, Börnhorst M, Barecka M.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13898962",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43239876",
-      "topic": "AI Embeddings",
-      "title": "Toward Controllable Catalyst Inverse Design via Large-Scale Autoregressive Pretraining.",
-      "authors": "Mok DH, Na J, Back S.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "Inverse design of heterogeneous catalysts requires navigating diverse surface-adsorbate configurations across a vast chemical space. Although machine learning-based high-throughput screening has accelerated catalyst discovery, identifying candidates with desired properties and validating promising structures through high-fidelity calculations remain challenging. This motivates generative approaches that conditionally produce candidates within target property regions. Here, we present a conditional catalyst generative model based on the Generative Pretrained Transformer architecture with a numerical embedding layer that enables the generation of catalyst structures conditioned on both categorical and continuous properties within a single autoregressive framework. The model was pretrained on 133 million catalyst structures and subsequently fine-tuned on approximately 460,000 optimized structures with associated categorical properties and binding energies for conditional generation. The resulting model achieved 98% structural validity, 95% optimization validity, and high categorical condition fidelity, with a 93% joint match rate for adsorbate type and composition. For binding energy (ΔE) conditioning, the match rate of approximately 20% represents a 4-fold improvement over the unconditioned generation baseline, and joint conditioning on adsorbate identity and ΔE shifted the generated catalyst distributions toward the requested chemical and energetic regimes, increasing reaction-targeted hit rates by approximately 1.5- to 4-fold relative to adsorbate-only generation without additional fine-tuning. Furthermore, targeted fine-tuning on out-of-distribution catalyst domains, including oxide surfaces, demonstrated the capability of adapting pretrained generative models with limited domain data, although structural validity and categorical fidelity varied across model configurations and target domains. These results show that large-scale autoregressive pretraining, combined with explicit property conditioning, provides a practical route toward controllable catalyst generation and accelerated catalyst discovery.",
-      "url": "https://doi.org/10.1021/acs.jcim.6c03121",
+      "date": "2026-12-28",
+      "abstract": "This paper presents a novel application of Ising machines to nonlinear structural analysis. Accurate structural analysis requires careful consideration of various nonlinear behaviors in solid mechanics. In nonlinear finite element analysis, structural mechanics problems are reduced to solving nonlinear systems of algebraic equations, which are conventionally addressed using gradient-based solvers such as the Newton-Raphson (NR) method. However, the NR method has inherent limitations, including convergence issues that depend on the initial conditions and the specific characteristics of the problem. Ising machines, including quantum annealers and quantum-inspired digital solvers, have the potential to efficiently obtain near-optimal solutions to combinatorial optimization problems. By leveraging a non-gradient QUBO search framework, Ising-based optimization can help address the convergence difficulties encountered in the NR method. In this study, we propose a nonlinear continuous optimization framework based on factorization machines with annealing (FMA) using domain-wall encoding, enabling the analysis of structures considering nonlinearity in solid mechanics. The proposed method was tested on three truss systems. In single-variable nonlinear structural analyses-where the NR method may fail to converge-the proposed approach produced solutions almost identical to those obtained by the NR method when it converged. Furthermore, proof-of-concept studies on two multivariable nonlinear structural analysis problems demonstrated the applicability of the proposed method beyond single-variable cases. Comparisons with NR, grid-search, and brute-force QUBO references showed that the method can provide approximate candidates when NR fails to converge from particular initial values, while also clarifying the effects of the FM-based QUBO surrogate and the DW discretization on the obtained solutions.",
+      "url": "https://doi.org/10.1371/journal.pone.0361935",
       "source": "MED",
-      "doi": "10.1021/acs.jcim.6c03121",
+      "doi": "10.1371/journal.pone.0361935",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "PPR:PPR1402656",
+      "id": "MED:43250062",
       "topic": "AI Embeddings",
-      "title": "Comparative Evaluation of Machine Learning and Uncertainty-Aware Deep Learning Methods for Classification of Folk Costumes",
-      "authors": "Dragomir O, Dragomir F.",
+      "title": "A cognition-aware large language model framework for student cognitive profiling and personalized learning feedback in higher education and online learning.",
+      "authors": "Li Z, Ren Y, Lu F.",
       "journal": "",
-      "date": "2026-12-24",
-      "abstract": "<title>Abstract</title>  <p>We ask whether folk costume photographs can be assigned automatically to their region of origin, to support museum cataloguing, and which classification approach holds up best under realistic heritage conditions. Deep learning pipelines struggle here: samples are few, classes are badly imbalanced, photographs come from different sources and ethnographic expertise is scarce. We compare a neural classification head using Monte Carlo (MC) Dropout with Random Forest and AdaBoost classifiers, all operating on shared embeddings. The embeddings come from a channel-attention convolutional neural network (CNN–CA), pretrained without labels on pixel-statistic targets using 167 colour photographs from a museum archive and open-licensed Europeana records. Evaluation uses a duplicate-grouped stratified split (63 training and 22 test images, four classes). We also test Romania-to-Bulgaria transfer with Correlation Alignment (CORAL) and fine-tuning. Random Forest gave the best class balance (accuracy 0.8636, balanced accuracy 0.5833, macro-F1 0.6071), ahead of AdaBoost (macro-F1 0.4060). The unweighted neural head collapsed onto the majority class (macro-F1 0.1857). A class-weighted head trained for longer reached macro-F1 0.4715 at an accuracy of 0.8636, and its epistemic uncertainty flagged two of its three test errors. Unadapted transfer and CORAL both scored 0.0000 accuracy, while fine-tuning with a few labelled Bulgarian images reached 0.4500, showing that feature alignment cannot add classes absent from the source label set. Class and image source are strongly confounded and the test set is small, so the findings are exploratory. Even so, they give some practical guidance on model selection for heritage digitisation.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-11873091/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-11873091/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PPR:PPR1402618",
-      "topic": "AI Embeddings",
-      "title": "Spatio-Temporal Graph Neural Networks for DDoS Detection",
-      "authors": "Martín J, Encarnación AC, Soriano JS, Alba E, Carte S, Velázquez JMS.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "<title>Abstract</title>  <p>Modern network traffic exhibits spatial and temporal dependencies that challenge traditional machine learning baselines for intrusion detection. We study graph neural networks for Distributed Denial of Service detection by representing traffic as chronological sequences of flow graphs and predicting malicious hosts at the node level. The evaluation unifies malicious traffic from CSE-CIC-IDS2018-AWS, CICIDS2017, CICDoS2017, and BOUN DDoS with benign MAWI backbone traffic. For each time window, IP addresses form nodes, aggregated flows define edges with traffic-based attributes, and a graph neural network encoder produces node embeddings that are integrated over time with a recurrent module. Spatio-temporal graph learning provides an effective and unified framework for evaluating intrusion detection in dynamic networks.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-12087229/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-12087229/v1",
-      "is_preprint": true,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43237556",
-      "topic": "AI Embeddings",
-      "title": "From explainability to justifiability in knowledge graph-based drug repurposing models: current advances and future perspectives.",
-      "authors": "Khodadadi AghGhaleh M, Gharaghani S.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "<h4>Introduction</h4>Computational drug repurposing is transforming drug discovery by identifying new therapeutic applications for approved drugs while reducing the time and cost of drug development. By integrating heterogeneous biomedical data into knowledge graphs (KGs), computational models capture relationships between biological entities. However, accurate prediction alone is insufficient; understanding model decisions is essential for building trust and supporting clinical translation. Therefore, explainable artificial intelligence has become key component of KG-based drug repurposing.<h4>Areas covered</h4>This review discusses approaches for KG development and representation learning, including traditional and neural network-based methods. It also provides an analysis of KG explanation mechanisms, including attention-based, post-hoc, and rule-based approaches, focusing on path-based and subgraph-based methods. Literature was identified through searches of PubMed, ScienceDirect, and Google Scholar, mainly focusing on publications from 2023.<h4>Expert opinion</h4>Despite significant advances, KG explanation methods remain constrained by limited ground-truth benchmarks and the absence of standardized quantitative evaluation metrics. Key challenge is establishing justification frameworks that assess whether explanations are reliable and biologically supported. Computational justification methods integrating clinical records and multi-omics data can provide a pre-assessment step before experimental testing. Recommended justification approaches can improve biological grounding and enhance the trustworthiness and clinical applicability of KG-based drug repurposing models.",
-      "url": "https://doi.org/10.1080/17460441.2026.2782816",
+      "date": "2026-12-28",
+      "abstract": "Large language models (LLMs) provide new opportunities for personalized learning support in higher education and related online learning contexts, but their feedback is often weakly grounded in students' cognitive states and may contain vague suggestions or direct answer leakage. This study proposes the Cognitive Profile-guided Large Language Model framework for Personalized Learning Feedback (CPLF-LLM), a cognition-aware framework for student cognitive profiling and personalized learning feedback. CPLF-LLM constructs learner profiles from interaction records by modeling concept mastery, misconception tendency, engagement state, and uncertainty; updates learning states through dynamic profile memory; generates feedback through profile-guided planning; and applies a verification module to control feedback quality and answer leakage. Experiments used six public benchmarks: the Open University Learning Analytics Dataset (OULAD), ASSISTments 2009-2010 Skill Builder (ASSIST2009), EdNet, MathDial, CodeWorkout, and CodeStream. On the student-level held-out test partitions of OULAD (5,750 learners), ASSIST2009 (783 learners), and EdNet (10,000 learners), CPLF-LLM achieved mean area under the receiver operating characteristic curve (AUC) scores of 0.891, 0.866, and 0.823, respectively. Feedback quality was evaluated separately on 1,800 held-out interaction-level cases, with 600 cases from each of MathDial, CodeWorkout, and CodeStream. Using Qwen2.5-7B-Instruct as the common generator, the same-backbone Direct LLM baseline (without cognitive-profile guidance, retrieval planning, or verification) obtained a feedback quality score (FQS) of 0.700, whereas CPLF-LLM obtained an FQS of 0.840. On the same 1,800 feedback cases, verification reduced mean answer-leakage risk from 0.113 before verification to 0.062 after verification. Ablation and robustness analyses further examined the contribution of cognitive profiling, dynamic memory, retrieval planning, uncertainty modeling, and feedback verification. These results suggest that explicit learner modeling can improve the reliability, interpretability, and pedagogical value of LLM-based personalized learning feedback under the evaluated benchmark settings.",
+      "url": "https://doi.org/10.1371/journal.pone.0354648",
       "source": "MED",
-      "doi": "10.1080/17460441.2026.2782816",
+      "doi": "10.1371/journal.pone.0354648",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "MED:43237435",
+      "id": "MED:43250057",
       "topic": "AI Embeddings",
-      "title": "Core competencies in skin cancer medicine and surgery: a narrative review of Australian general practice standards.",
-      "authors": "Jimenez Balcells C, Kimlin M.",
+      "title": "Generation of use case specifications and abstract test cases using large language models.",
+      "authors": "Imtiaz Malik M, Azam Sindhu M.",
       "journal": "",
-      "date": "2026-12-24",
-      "abstract": "<h4>Background</h4>General practitioners (GPs) provide most early detection, diagnosis, and procedural management of skin cancer in Australia, yet no nationally endorsed Core Competency Standard (CCS) exists to guide training or benchmark performance. This narrative review synthesises evidence on competency domains, training variability, diagnostic and procedural performance, audit systems, and emerging technologies relevant to GP-delivered skin cancer care.<h4>Methods</h4>A narrative review of peer-reviewed literature, clinical guidelines, educational frameworks, and grey literature (2000-2025) was undertaken. An interpretive thematic synthesis integrated findings across clinical, educational, and technological domains.<h4>Results</h4>Core competency domains consistently identified included dermoscopy skills, diagnostic reasoning, biopsy technique, surgical competence, melanoma and SCC management, communication, documentation, audit literacy, and safe integration of emerging tools. Training pathways, procedural skills, and adherence to recommended margins were inconsistent. Audit systems such as SCARD improved performance but had limited uptake. System-level barriers included non-standardised referral pathways, uneven access to training, limited supervision, and variable adherence to guidelines.<h4>Conclusions</h4>Educational gaps underpin much of the variability in GP-delivered skin cancer care. Strengthening training, supervision, audit literacy, and competency-based assessment (and embedding those in a national Core Competency Standard) would support safer, more consistent and more equitable care. Implications for GP trainers and the potential impact on practice and health systems are discussed.",
-      "url": "https://doi.org/10.1080/14739879.2026.2772998",
+      "date": "2026-12-28",
+      "abstract": "The large language model introduces substantial progress in the software engineering field. Despite these advancements, the literature shows that approaches for generating test cases from use case specifications make use of model-based techniques, rely on formalism or are semi-automated in nature. In this paper, we present a method to generate use case specification. Our approach also automatically creates abstract test cases from the use case specifications. We have utilized the retrieval augment generation technique to generate use case specifications. We have fine-tuned several large language models on the custom dataset and defined a set of rules using semantic role labeling for test case generation. Our proposed approach generates use case specifications that not only provide the relevant responses to the query but also reveal accurate results. Our proposed approach achieves 95% weighted average F1-score for classification of test data and expected output sentences by fine-tuning the BERT, DistilBERT, and RoBERTa models. With the defined rules using semantic role labeling, our approach achieves 99.7% precision, 99.8% recall, and 99.7% F-measure for abstract test data generation and 98.3% precision, 99.2% recall, and 98.7% F-measure for abstract expected output generation, indicating the outstanding performance of our proposed approach. The evaluation from industrial practitioners also reveals effectiveness of our proposed approach for the generation of use case specification and abstract test cases.",
+      "url": "https://doi.org/10.1371/journal.pone.0364698",
       "source": "MED",
-      "doi": "10.1080/14739879.2026.2772998",
+      "doi": "10.1371/journal.pone.0364698",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
       ]
     },
     {
-      "id": "MED:43234758",
+      "id": "MED:43250039",
       "topic": "AI Embeddings",
-      "title": "Implementing a Molecular Foundation Model for Optimizing Drug Discovery in Neglected Diseases: A Leishmaniasis Case Study.",
-      "authors": "Li H, Mowbray C, Sjö P, Meyer P.",
+      "title": "Through their eyes: Lessons from frontline study implementers in a novel paediatric tuberculosis diagnostic trial from India.",
+      "authors": "Mohan BR, Purohit V, Mitra A, Shaikh A, Sriraman K, Mistry N.",
       "journal": "",
-      "date": "2026-12-24",
-      "abstract": "Artificial intelligence (AI)-driven approaches to small-molecule drug discovery offer opportunities to accelerate the development of new treatments for neglected diseases, such as leishmaniasis. Starting from a lead compound identified through screening of a 1.8-million-compound library against Leishmania infantum and a data set generated to further optimize potency and metabolic stability, we fine-tuned MMELON (multiview molecular embedding with late fusion), a molecular foundation model, to predict these properties, achieving AUROCs of 0.90 and 0.87, respectively. Although the lead compound, DNDI-6993, demonstrated promising properties, including high potency, low host cell toxicity, and excellent in vivo efficacy, its high metabolic clearance and low bioavailability precluded progression toward clinical development. To identify compounds with an improved drug-like profile, the fine-tuned model was applied to prioritize 10,000 enamine compounds with the highest structural similarity to the lead. On the basis of model predictions, 59 compounds were selected for experimental evaluation. Of these, 29 (49.2%) demonstrated high potency and 14 (23.7%) exhibited low metabolic clearance, consistent with model predictions. Importantly, the identified compounds included molecules structurally distinct from DNDI-6993, providing new chemical starting points for further medicinal chemistry optimization toward improved metabolic stability, clearance, and bioavailability. These findings highlight the potential of molecular foundation models to support compound prioritization and accelerate hit expansion and lead optimization for neglected diseases, such as leishmaniasis.",
-      "url": "https://doi.org/10.1021/acsinfecdis.6c00655",
+      "date": "2026-12-28",
+      "abstract": "Globally, over 1.2 million children are affected by tuberculosis (TB) annually, and yet only half of them are diagnosed and treated, primarily due to challenges in diagnosing TB in paediatric population. While TB diagnostics have rapidly advanced, paediatric TB diagnosis has received limited prioritization, and the non-clinical determinants affecting diagnostic trial implementation have rarely been discussed. Our study documented the implementation challenges of evaluating a novel, non-invasive, and non-sputum-based TB diagnostic technology, called SMaRT-PCR, in children across four urban health facilities in India. These challenges extended beyond the technical aspects of diagnostic evaluation to include relational, child-centred, operational, and health-system considerations. We captured the experiences of frontline study implementers of SMaRT-PCR technology using in-depth interviews. A total of 15 in-depth interviews were conducted with 11 frontline study implementers. Our analysis indicated four key non-technical dimensions for successful implementation: Relational trust communication with caregivers and children; Adaptation to children's developmental and emotional needs; Navigating infrastructure and workload constraints in overcrowded hospitals; and Retention strategies grounded in continuity, flexibility and sustained engagement. Key findings emphasized the need for empathetic listening and motivating language for sustained parental engagement. Children's participation requires age-tailored approaches with parental involvement and a child-friendly environment for younger children, play-based methods for middle-aged children, and more participatory strategies for adolescents. Follow-up success depended on relationship-based engagement, including supportive phone calls and aligning study visits with routine clinical appointments. Ongoing training, mentorship, and feedback further strengthened implementation capacity. Our study highlights the importance of participant-centred design, dedicated paediatric spaces, continuous capacity building, and operational adaptability in paediatric TB diagnostic studies. Integrating these insights into future trials can advance paediatric TB diagnostics that function effectively in real-world settings, particularly in resource-limited contexts.",
+      "url": "https://doi.org/10.1371/journal.pgph.0006868",
       "source": "MED",
-      "doi": "10.1021/acsinfecdis.6c00655",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43097841",
-      "topic": "AI Embeddings",
-      "title": "An adaptive gated fusion framework for Parkinson's disease detection from speech.",
-      "authors": "Kar B, Sarkar BK, Sana SS.",
-      "journal": "",
-      "date": "2026-12-24",
-      "abstract": "<i>Objective.</i>The classification of Parkinson's disease (PD) from voice recordings remains challenging because of small validation samples, non-transparent models and possible subject-level data leakage from repeated recordings. A hierarchical learning approach is proposed to classify PD under a subject-level evaluation protocol.<i>Approach.</i>The framework combines autoencoder-based latent representation learning, Gaussian mixture clustering and a gating network that fuses five tuned experts (random forest, support vector machine, logistic regression, XGBoost and LightGBM), with cluster- and confidence-adaptive weights estimated only from out-of-fold predictions of the training subjects, so each new subject is scored independently. It is tested on the UCI Parkinson's Disease Classification dataset (252 subjects, 756 recordings) with subject-level stratified group 5-fold cross-validation, and compared with each expert, a deep neural network, Autoencoder-MLP, averaging and stacking. All models are tuned with the same Optuna optimization settings, the decision threshold () is pre-specified, and fixed-weight reliability fusion and a reliability-preserving cluster-permutation control isolate the effect of latent-cluster gating.<i>Main results.</i>The proposed confidence-adaptive gated fusion (CAGF-PD) achieves ROC-AUC, balanced accuracy, sensitivity, specificityand Brier score. Its balanced accuracy is the highest of all models, and its discrimination is not significantly different from the strongest tuned baseline (LightGBM, ROC-AUC; Holm-adjusted DeLong). With subjects () as independent units, CAGF-PD is significantly better than LR and Autoencoder-MLP and exceeds stacking in two repeated partitions. Fixed-weight reliability fusion reaches ROC-AUC, so the benefit derives mainly from reliability-weighted fusion; the cluster-adaptive gate only slightly reduces squared error. A training-selected threshold raises specificity to(sensitivity).<i>Significance.</i>CAGF-PD offers a promising, leakage-controlled basis for voice-based PD classification with transparent predictions that decompose exactly into expert contributions. With modest specificity and a single public dataset, it is not ready for clinical screening or early diagnosis; external, multicentre and longitudinal validation is required.",
-      "url": "https://doi.org/10.1088/1361-6579/aec75e",
-      "source": "MED",
-      "doi": "10.1088/1361-6579/aec75e",
+      "doi": "10.1371/journal.pgph.0006868",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1119,22 +1151,6 @@
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13893991",
-      "topic": "AI Embeddings",
-      "title": "PDeepPP: A Sequence-Based Language-Model Framework for Bioactive Peptide and PTM-Site Identification",
-      "authors": "Zhai J, Wang Z, Tang C, Cui C, Zhong H, Xu Z, Liu Y, Xu S, Wang J, Huang D, Wei H, Wang Z, Lu T.",
-      "journal": "",
-      "date": "2026-12-23",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13893991",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
       ]
     },
     {
@@ -1228,6 +1244,22 @@
       "url": "https://doi.org/10.1136/bmjopen-2026-128999",
       "source": "MED",
       "doi": "10.1136/bmjopen-2026-128999",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "PMC:PMC13916800",
+      "topic": "Long-acting PrEP",
+      "title": "Machine Learning Approach for Predicting PrEP Awareness Among HIV-Negative Individuals in Sub-Saharan Africa: a Multi-country Analysis With Explainable AI",
+      "authors": "",
+      "journal": "",
+      "date": "2026-12-18",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13916800",
+      "source": "PMC",
+      "doi": "",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1362,6 +1394,22 @@
       ]
     },
     {
+      "id": "MED:43249802",
+      "topic": "Long-acting PrEP",
+      "title": "From broad seeding to selective persistence: how acute HIV-1 infection and early antiretroviral therapy shape the rebound-relevant reservoir.",
+      "authors": "Ji J, Zhu L, Liu Z, Liu Y, Guo C, Wei J, Cao A, Zhang T.",
+      "journal": "",
+      "date": "2026-12-14",
+      "abstract": "Antiretroviral therapy (ART) does not eradicate HIV-1, and viraemia usually returns after analytical treatment interruption (ATI). Previous reviews have defined the early timing of persistent infection and the quantitative benefits of early ART. The unresolved question is which initially infected cells and proviruses become durably persistent and contribute to rebound. We conducted a structured narrative review and critical synthesis of PubMed/MEDLINE from inception to 6 August 2026, supplemented by reference tracing and publisher verification. Adult longitudinal, tissue, early-ART and ATI studies were prioritized. Chronic human, nonhuman-primate, ex vivo and in vitro studies addressed unresolved mechanisms. Overlapping cohorts were treated as evidence families, and discordant findings were presented in parallel. Broad multisite seeding occurs rapidly, with infected cells and proviruses detected in blood and lymphoid tissues during the earliest diagnostic stages; detection, however, does not establish durable or rebound-relevant persistence. Genetically intact and defective proviruses coexist early within a heterogeneous proviral landscape. Beginning during untreated acute infection and accelerating after ART initiation, differential attrition removes many infected cells, while a smaller population becomes relatively enriched in cellular, anatomical and genomic contexts compatible with persistence. Active selection and passive enrichment are both plausible. Early ART most consistently lowers bulk infected-cell and total proviral burden and changes decay kinetics, whereas effects on genetically intact, inducible, expressed and rebound-relevant components vary by assay, population, treatment timing, tissue and sampling depth. Reservoir quantity, proviral integrity, inducibility, expression, replication competence and rebound contribution are therefore overlapping but non-equivalent dimensions. This dynamic-filtering framework separates broad seeding from selective persistence and prevents early detection or a single assay from being conflated with long-term relevance. Studies should combine burden, sequence structure, expression or inducibility, cellular and anatomical context and, when justified, governed ATI outcomes. Early ART has the strongest evidence for lowering the starting burden and altering subsequent kinetics, but it does not guarantee ART-free remission. Priority studies should link proviral sequence, integration site, expression state, host-cell phenotype and tissue origin to persistence and rebound across HIV-1 subtypes and populations.",
+      "url": "https://doi.org/10.3389/fimmu.2026.2005627",
+      "source": "MED",
+      "doi": "10.3389/fimmu.2026.2005627",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43186055",
       "topic": "Long-acting PrEP",
       "title": "Sexual health services and HIV prevention for men in South African barbershops: owner, barber, and client perceptions.",
@@ -1436,6 +1484,38 @@
       "url": "https://doi.org/10.1007/s11096-026-02232-x",
       "source": "MED",
       "doi": "10.1007/s11096-026-02232-x",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43248444",
+      "topic": "Long-acting PrEP",
+      "title": "Editorial: Exploring healthcare access in low- and middle income countries: achievements, synergies, opportunities and challenges.",
+      "authors": "Otekunrin OA, Ewemooje OS, Osuolale KA, Ezemelue PNA.",
+      "journal": "",
+      "date": "2026-12-11",
+      "abstract": "",
+      "url": "https://doi.org/10.3389/fpubh.2026.2030691",
+      "source": "MED",
+      "doi": "10.3389/fpubh.2026.2030691",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43246178",
+      "topic": "Long-acting PrEP",
+      "title": "Spatiotemporal heterogeneity and associated factors of reported AIDS incidence in mainland China: a study based on the GTWR model.",
+      "authors": "Jia L, Zhou H, Wang J, Mao J, Dai J.",
+      "journal": "",
+      "date": "2026-12-11",
+      "abstract": "To analyze the spatiotemporal evolution characteristics of reported Acquired Immunodeficiency Syndrome (AIDS) incidence in Mainland China from 2005 to 2023 and the spatiotemporal non-stationarity of its patterns of association, and to provide evidence for precise prevention and control strategies. Based on panel data from 31 provincial-level regions in Mainland China, Joinpoint regression (JPR) was used to analyze temporal incidence trends, spatial autocorrelation to reveal clustering patterns and evolutionary characteristics, and a Geographically and Temporally Weighted Regression (GTWR) model to explore the spatiotemporal heterogeneity of associated factors. Comparative analyses were further conducted across distinct stages divided by significant joinpoint identified from the JPR. Reported AIDS incidence in mainland China showed a phased upward trend, increasing from 0.43/100,000 in 2005 to 4.18/100,000 in 2023 (Average Annual Percentage Change (AAPC) = 14.32%), with a two-stage evolution of \"rapid increase followed by non-significantly decelerated growth\" (APCs: 28.70% and 1.55%) and 2014 as the significant joinpoint. Spatially, the distribution shifted from random dispersion to significant positive agglomeration, while the longstanding \"hot-southwest, cold-north\" pattern remained stable, though Guangdong emerged as a new hotspot in 2021 and Hainan was re-identified as a hotspot in 2020. GTWR was selected as the primary model, and its local estimates revealed significant spatiotemporal non-stationarity and spatial scale dependence. During 2015-2023, local estimates for medical institutions per 10,000 population opposed their global estimates, and population density - globally non-significant - had statistically significant local estimates in 86.38% of spatiotemporal units. This indicates that global models may mask true local risks, with other factors exhibiting stage-specific shifts around 2014. China's AIDS epidemic has entered a new phase characterized by spatially agglomerated consolidation and a shifting epidemic center. The effects of associated factors show significant scale dependence and stage-specific evolution. Future prevention and control should transcend provincial administrative boundaries. By leveraging spatiotemporal analytical techniques, differentiated and precision-targeted interventions should be designed according to the predominant risk types in long-term southwestern hotspots and low-incidence cold spots. A cross-regional joint prevention mechanism grounded in the actual risk landscape should be established.",
+      "url": "https://doi.org/10.3389/fpubh.2026.1961897",
+      "source": "MED",
+      "doi": "10.3389/fpubh.2026.1961897",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1810,6 +1890,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13910175",
+      "topic": "Long-acting PrEP",
+      "title": "Use of Transthoracic Electroporation for Durable Gene Transfer to the Airways",
+      "authors": "Delemos D, Barravecchia M, Schiralli Lester G, Zhou R, Yee M, O’Reilly M, Young J, Porter J, Lueck J, Dean D.",
+      "journal": "",
+      "date": "2026-12-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13910175",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43222614",
       "topic": "Long-acting PrEP",
       "title": "Meta-synthesis of Factors Influencing the Use of Long-Acting Injectable PrEP Among MSM.",
@@ -2138,102 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13827959",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13827895",
-      "topic": "Long-acting PrEP",
-      "title": "P-993. Effectiveness and Outcomes of Long-Acting Cabotegravir (CAB-LA) Administration for HIV Prevention via an Infusion Center-Based Model (ICBM)",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13827895",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13827948",
-      "topic": "Long-acting PrEP",
-      "title": "P-939. Documenting Pre-Implementation Adaptations for an Oral and Long-Acting Injectable Pre-exposure Prophylaxis Scale-Up Strategy for Latino Gay and Bisexual Men Using FRAME-IS",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13827948",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13827816",
-      "topic": "Long-acting PrEP",
-      "title": "OA-2418.3. Trends in Drug Payments for HIV Preexposure Prophylaxis in the United States, 2019–2025: The Generic and Long-Acting Era",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13827816",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828389",
-      "topic": "Long-acting PrEP",
-      "title": "P-952. High Incidence of HIV in Countries Excluded from Lenacapavir Access Programme",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828389",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828351",
-      "topic": "Long-acting PrEP",
-      "title": "P-997. Real-World Persistence and Adherence to On-Time Injections of Long-Acting Cabotegravir for HIV Pre-Exposure Prophylaxis",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828351",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828316",
-      "topic": "Long-acting PrEP",
-      "title": "P-968. PrEP Modality Preferences among Women in the Southern United States",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828316",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
