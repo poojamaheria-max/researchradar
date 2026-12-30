@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:03:07.654146+00:00",
+  "updated": "2026-12-30T04:51:53.894289+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -76,6 +76,22 @@
       "url": "https://doi.org/10.1111/tct.70584",
       "source": "MED",
       "doi": "10.1111/tct.70584",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43251892",
+      "topic": "AI Embeddings",
+      "title": "Gap Analysis of Quality of Care and Caregiver Burden in Critically Ill Patients Through the Donabedian Model: A Structural Equation Modelling Approach.",
+      "authors": "Abdelrahman SMFA, Abdallah HMM, Abdelgawad ME.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>Caregiver burden and quality of care are interconnected determinants of patient outcomes in critical care. Despite the Donabedian model's established utility for evaluating healthcare quality, few studies have used structural equation modelling (SEM) to examine how caregiver burden dimensions affect quality of care, particularly in Egyptian intensive care units (ICUs).<h4>Aim</h4>The objective of the study was to determine the connection between quality of care and caregiver burden in the ICU nurse population, based on the Donabedian model.<h4>Methods</h4>A descriptive correlational cross-sectional study was carried out in 108 registered ICU nurses of the Alexandria Main University Hospital in Egypt. Two instruments that have demonstrated validity were used to collect data in the period between April and June 2024: the Donabedian Quality of Care Scale (35 items; 0.896) and the Burden Scale for Family Caregivers-Short Version (BSFC-s; 10 items; 0.844). Translation, content validation, exploratory factor analysis (EFA) and confirmatory factor analysis (CFA) of the two tools were done with the help of AMOS 23. Pearson correlation, hierarchical linear regression and SEM were used as statistical analyses.<h4>Results</h4>Gap analysis demonstrated that the structure domain was the least rated in terms of quality (mean = 2.80 ± 0.61), which was the most severe deficiency, whereas the outcome domain was a bit more stable (mean = 3.42 ± 0.92). Caregiver burden was moderate in general (mean = 3.45 ± 0.42) and the subjective burden was the highest (mean = 3.69 ± 0.63). There was a strong negative relationship between the overall caregiver burden and overall quality of care (r = -0.685, p < 0.001). The strongest negative predictor was structural burden (-0.428, p < 0.001) with 47% variance (R<sup>2</sup> = 0.470). SEM fit the data (CFI = 0.934; IFI = 0.937; RMSEA = 0.063), and the direct negative effect of caregiver burden on the quality of care was established.<h4>Conclusion</h4>Structural caregiver burden is the main contributor to substantial gaps in the quality of care in ICU. Organizational factors, leadership practices and resource allocation are critical issues that need to be addressed to improve the level of nursing performance and patient care outcomes.<h4>Relevance to clinical practice</h4>Nurse managers and healthcare administrators should routinely screen ICU nurses for caregiver burden and prioritize structural improvements, including safe nurse-to-patient ratios, adequate resources and supportive supervision, alongside peer support, post-incident debriefing and leadership training. Embedding burden surveillance and quality-gap indices in ICU quality management systems can help close care gaps and improve outcomes for critically ill patients.",
+      "url": "https://doi.org/10.1111/nicc.70821",
+      "source": "MED",
+      "doi": "10.1111/nicc.70821",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1010,6 +1026,54 @@
       ]
     },
     {
+      "id": "PPR:PPR1404254",
+      "topic": "AI Embeddings",
+      "title": "ECG foundation model embeddings identify elevated natriuretic peptide levels in type 2 diabetes",
+      "authors": "Widmann S, Idowu K, Olaleye E.",
+      "journal": "",
+      "date": "2026-12-29",
+      "abstract": "<title>Abstract</title>  <p>Natriuretic peptide testing screens for early heart failure in type 2 diabetes mellitus (T2DM), but is underused. We asked whether an existing electrocardiogram (ECG) can identify elevated N-terminal pro-B-type natriuretic peptide (NT-proBNP). In 1,848 AI-READI development participants, we trained linear probes on frozen embeddings from xECG, a public foundation model, to estimate NT-proBNP. In 339 test-set participants, the estimate had an area under the receiver operating characteristic curve (AUROC) of 0.802 for NT-proBNP ≥125 pg/mL, and its correlation with NT-proBNP was 0.377 after adjustment for clinical factors, including kidney function and heart rate. Among 169 participants with medication-treated T2DM, its AUROC was 0.829, against 0.676 for WATCH-DM, a heart failure risk score. In external validation in 13,818 MIMIC-IV hospital patients in sinus rhythm, it had an AUROC of 0.836 and, in those with diabetes, was associated with ejection fraction below 50%. Existing ECGs could help prioritize NT-proBNP testing in T2DM.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-12177959/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-12177959/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43252715",
+      "topic": "Long-acting PrEP",
+      "title": "Implementing pre-exposure prophylaxis among gay, bisexual, and other men who have sex with men in Romania: A randomized controlled trial of a live counseling and app-based adherence intervention.",
+      "authors": "Lelutiu-Weinberger C, Zavodszky AM, Filimon ML, Fang X, Li F, Lixandru M, Hanu L, Luculescu S, Fierbinteanu C, Patrascu R, Streinu-Cercel A, Bora M, Filipescu I, Jianu C, Hightow-Weidman LB, Rochelle A, Yi B, Buckner N, Golub SA, Seager van Dyk I, Burge J, Pachankis JE.",
+      "journal": "",
+      "date": "2026-12-29",
+      "abstract": "<h4>Background</h4>Gay, bisexual, and other men who have sex with men (GBM) are at high risk for HIV in Romania. They have little formal access to but strong interest in HIV pre-exposure prophylaxis (PrEP). This study tested Prepare Romania, an intervention involving live PrEP counseling and app-based adherence support for GBM in Romania.<h4>Setting</h4>This trial took place in two HIV care clinics in Bucharest and Cluj-Napoca, Romania, respectively.<h4>Methods</h4>GBM at risk for HIV were randomized to receive Prepare Romania (n = 63) or a PrEP education control condition that delivered PrEP education during medical visits (n = 57); all received tenofovir/emtricitabine (PrEP) tablets at baseline and 3 months post-randomization. PrEP adherence (≥ 1000 fmol/punch tenofovir-diphosphate) at 3-month and 6-month follow-up visits served as the primary outcome; potential mediators of intervention efficacy (e.g., PrEP motivation) served as secondary outcomes.<h4>Results</h4>Receiving Prepare Romania was associated with significantly higher odds of PrEP adherence at 3-month follow-up (OR = 3.72, 95% CI: 1.01-13.62), but not at 6-month follow-up (OR = 3.01, 95% CI: 0.86-10.52). Participants across conditions did not differ on any secondary outcomes other than significantly higher PrEP motivation across the follow-up period among participants in the treatment condition.<h4>Conclusion</h4>This counseling and adherence intervention shows promise for supporting national PrEP implementation. Future implementation of Prepare Romania can assess scale-up across diverse settings, such as community-based organizations, and other PrEP modalities (e.g., long-acting injectable).",
+      "url": "https://doi.org/10.1097/qai.0000000000004013",
+      "source": "MED",
+      "doi": "10.1097/qai.0000000000004013",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43251160",
+      "topic": "AI Embeddings",
+      "title": "Governance without usability: a mixed-methods work systems analysis of local clinical guideline development, safety and user testing.",
+      "authors": "Mankoo J, Ahmed Mk Halawa M, Baker R, Punn J, Jones MD.",
+      "journal": "",
+      "date": "2026-12-28",
+      "abstract": "<h4>Background</h4>Local clinical guidelines are used in only one organisation. They are intended to support consistent, high-quality and safe care, but difficulties finding or understanding them may contribute to delays, unwarranted variation and non-guideline-concordant care. User testing and revision improve guideline usability and reduce guideline-related errors. However, little is known about current local guideline development processes or the prospective acceptability of introducing user testing.<h4>Objectives</h4>To develop a sociotechnical understanding of local guideline development in UK healthcare organisations and explore the acceptability of embedding user testing into this process.<h4>Methods</h4>A convergent parallel mixed methods study. National Health Service organisations provided policies describing processes for developing, reviewing and approving local clinical guidelines. Policy content was analysed using content analysis. Semistructured interviews were conducted with staff involved in local guideline development. The first interview section, focused on current processes, was analysed using reflexive thematic analysis; the second, focused on user testing acceptability, was analysed deductively using the Theoretical Framework of Acceptability. Findings were integrated using SEIPS (Systems Engineering Initiative for Patient Safety) 3.0, producing a work systems analysis.<h4>Results</h4>Seventy-one of the 186 organisations provided policies. Policies commonly required evidence-based content, standard templates, consultation and committee approval, but rarely required consultation with guideline users, feedback mechanisms or user testing. Nineteen interview participants described guideline development as a well-specified procedure that robustly produces evidence-based content, but often slow, under-resourced and poorly aligned with user needs. Work systems analysis identified a mismatch between guideline development and guideline use, with in-use risks related to lack of clarity and poor findability. User testing was anticipated to be acceptable and likely to improve safety, but constrained by time, resources and implementation support.<h4>Conclusion</h4>Local guideline systems prioritise governance and evidence assurance over usability and safety. A SEIPS-informed, risk-proportionate user testing model is proposed that may lead to safer local guidelines use.",
+      "url": "https://doi.org/10.1136/bmjqs-2026-021123",
+      "source": "MED",
+      "doi": "10.1136/bmjqs-2026-021123",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43250115",
       "topic": "AI Embeddings",
       "title": "Aspect-based financial sentiment analysis via numeral and affective knowledge augmented networks.",
@@ -1032,7 +1096,7 @@
       "authors": "Alsaeed BA, Hall J, Rashid Z, Keers RN.",
       "journal": "",
       "date": "2026-12-28",
-      "abstract": "With rising demand for mental health support, pharmacist prescribing services have been introduced to improve access to care. Yet, little is known about how patients with mental illness and their carers view these services. Understanding their experiences is important as pharmacists' roles in mental health care expand to guide their optimal design and delivery. Two stages were adopted by (i) conducting a remote semi-structured interviews with 13 patients with mental illness and their carers who had received care from pharmacist prescribers in the community to explore their experience; (ii) conducting three remote consensus-building workshops involving patients/carers and pharmacist prescribers to identify priority areas for improvement. Stage one findings informed idea generation in Stage two, with data analysed thematically. In stage one, three main themes were identified from interviewing patients with mental illness and their carers: consultation experience, care environment and accessibility, and awareness of pharmacist prescribing service. Within consultation, subthemes included consultation length, holistic approach, medication expertise, collaboration, and communication style. Most participants valued longer consultations, which enabled a more thorough and holistic discussions. Pharmacist prescribing services were seen as more accessible than standard care. Although most accounts were positive, some patients/carers reported limited personal benefit and felt excluded from their own care. In the second stage, three workshops were conducted, involving a total of 19 participants (11 pharmacist prescribers, and 8 patients with mental illness and their carers). There was broad agreement across workshops that enhancing training and education, strengthening collaborative and integrated care, improving consultation approaches to support holistic and patient-centred care, and raising awareness of pharmacist prescribing services were the priorities for improvement. This multi-method study explored experiences of patients with mental illness and their carers receiving care from pharmacist prescribers in community settings, alongside generating stakeholder-led priorities for service improvement. Overall, pharmacist prescribing was well received, reflecting the potential of pharmacists to enhance mental health care. Stakeholders highlighted the need to strengthen mental health training, consultation skills, and opportunities for collaboration with other healthcare professionals.",
+      "abstract": "<h4>Introduction</h4>With rising demand for mental health support, pharmacist prescribing services have been introduced to improve access to care. Yet, little is known about how patients with mental illness and their carers view these services. Understanding their experiences is important as pharmacists' roles in mental health care expand to guide their optimal design and delivery.<h4>Methods</h4>Two stages were adopted by (i) conducting a remote semi-structured interviews with 13 patients with mental illness and their carers who had received care from pharmacist prescribers in the community to explore their experience; (ii) conducting three remote consensus-building workshops involving patients/carers and pharmacist prescribers to identify priority areas for improvement. Stage one findings informed idea generation in Stage two, with data analysed thematically.<h4>Results</h4>In stage one, three main themes were identified from interviewing patients with mental illness and their carers: consultation experience, care environment and accessibility, and awareness of pharmacist prescribing service. Within consultation, subthemes included consultation length, holistic approach, medication expertise, collaboration, and communication style. Most participants valued longer consultations, which enabled a more thorough and holistic discussions. Pharmacist prescribing services were seen as more accessible than standard care. Although most accounts were positive, some patients/carers reported limited personal benefit and felt excluded from their own care. In the second stage, three workshops were conducted, involving a total of 19 participants (11 pharmacist prescribers, and 8 patients with mental illness and their carers). There was broad agreement across workshops that enhancing training and education, strengthening collaborative and integrated care, improving consultation approaches to support holistic and patient-centred care, and raising awareness of pharmacist prescribing services were the priorities for improvement.<h4>Conclusion</h4>This multi-method study explored experiences of patients with mental illness and their carers receiving care from pharmacist prescribers in community settings, alongside generating stakeholder-led priorities for service improvement. Overall, pharmacist prescribing was well received, reflecting the potential of pharmacists to enhance mental health care. Stakeholders highlighted the need to strengthen mental health training, consultation skills, and opportunities for collaboration with other healthcare professionals.",
       "url": "https://doi.org/10.1371/journal.pone.0364900",
       "source": "MED",
       "doi": "10.1371/journal.pone.0364900",
@@ -1084,54 +1148,6 @@
       "url": "https://doi.org/10.1371/journal.pone.0361935",
       "source": "MED",
       "doi": "10.1371/journal.pone.0361935",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43250062",
-      "topic": "AI Embeddings",
-      "title": "A cognition-aware large language model framework for student cognitive profiling and personalized learning feedback in higher education and online learning.",
-      "authors": "Li Z, Ren Y, Lu F.",
-      "journal": "",
-      "date": "2026-12-28",
-      "abstract": "Large language models (LLMs) provide new opportunities for personalized learning support in higher education and related online learning contexts, but their feedback is often weakly grounded in students' cognitive states and may contain vague suggestions or direct answer leakage. This study proposes the Cognitive Profile-guided Large Language Model framework for Personalized Learning Feedback (CPLF-LLM), a cognition-aware framework for student cognitive profiling and personalized learning feedback. CPLF-LLM constructs learner profiles from interaction records by modeling concept mastery, misconception tendency, engagement state, and uncertainty; updates learning states through dynamic profile memory; generates feedback through profile-guided planning; and applies a verification module to control feedback quality and answer leakage. Experiments used six public benchmarks: the Open University Learning Analytics Dataset (OULAD), ASSISTments 2009-2010 Skill Builder (ASSIST2009), EdNet, MathDial, CodeWorkout, and CodeStream. On the student-level held-out test partitions of OULAD (5,750 learners), ASSIST2009 (783 learners), and EdNet (10,000 learners), CPLF-LLM achieved mean area under the receiver operating characteristic curve (AUC) scores of 0.891, 0.866, and 0.823, respectively. Feedback quality was evaluated separately on 1,800 held-out interaction-level cases, with 600 cases from each of MathDial, CodeWorkout, and CodeStream. Using Qwen2.5-7B-Instruct as the common generator, the same-backbone Direct LLM baseline (without cognitive-profile guidance, retrieval planning, or verification) obtained a feedback quality score (FQS) of 0.700, whereas CPLF-LLM obtained an FQS of 0.840. On the same 1,800 feedback cases, verification reduced mean answer-leakage risk from 0.113 before verification to 0.062 after verification. Ablation and robustness analyses further examined the contribution of cognitive profiling, dynamic memory, retrieval planning, uncertainty modeling, and feedback verification. These results suggest that explicit learner modeling can improve the reliability, interpretability, and pedagogical value of LLM-based personalized learning feedback under the evaluated benchmark settings.",
-      "url": "https://doi.org/10.1371/journal.pone.0354648",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0354648",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43250057",
-      "topic": "AI Embeddings",
-      "title": "Generation of use case specifications and abstract test cases using large language models.",
-      "authors": "Imtiaz Malik M, Azam Sindhu M.",
-      "journal": "",
-      "date": "2026-12-28",
-      "abstract": "The large language model introduces substantial progress in the software engineering field. Despite these advancements, the literature shows that approaches for generating test cases from use case specifications make use of model-based techniques, rely on formalism or are semi-automated in nature. In this paper, we present a method to generate use case specification. Our approach also automatically creates abstract test cases from the use case specifications. We have utilized the retrieval augment generation technique to generate use case specifications. We have fine-tuned several large language models on the custom dataset and defined a set of rules using semantic role labeling for test case generation. Our proposed approach generates use case specifications that not only provide the relevant responses to the query but also reveal accurate results. Our proposed approach achieves 95% weighted average F1-score for classification of test data and expected output sentences by fine-tuning the BERT, DistilBERT, and RoBERTa models. With the defined rules using semantic role labeling, our approach achieves 99.7% precision, 99.8% recall, and 99.7% F-measure for abstract test data generation and 98.3% precision, 99.2% recall, and 98.7% F-measure for abstract expected output generation, indicating the outstanding performance of our proposed approach. The evaluation from industrial practitioners also reveals effectiveness of our proposed approach for the generation of use case specification and abstract test cases.",
-      "url": "https://doi.org/10.1371/journal.pone.0364698",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0364698",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43250039",
-      "topic": "AI Embeddings",
-      "title": "Through their eyes: Lessons from frontline study implementers in a novel paediatric tuberculosis diagnostic trial from India.",
-      "authors": "Mohan BR, Purohit V, Mitra A, Shaikh A, Sriraman K, Mistry N.",
-      "journal": "",
-      "date": "2026-12-28",
-      "abstract": "Globally, over 1.2 million children are affected by tuberculosis (TB) annually, and yet only half of them are diagnosed and treated, primarily due to challenges in diagnosing TB in paediatric population. While TB diagnostics have rapidly advanced, paediatric TB diagnosis has received limited prioritization, and the non-clinical determinants affecting diagnostic trial implementation have rarely been discussed. Our study documented the implementation challenges of evaluating a novel, non-invasive, and non-sputum-based TB diagnostic technology, called SMaRT-PCR, in children across four urban health facilities in India. These challenges extended beyond the technical aspects of diagnostic evaluation to include relational, child-centred, operational, and health-system considerations. We captured the experiences of frontline study implementers of SMaRT-PCR technology using in-depth interviews. A total of 15 in-depth interviews were conducted with 11 frontline study implementers. Our analysis indicated four key non-technical dimensions for successful implementation: Relational trust communication with caregivers and children; Adaptation to children's developmental and emotional needs; Navigating infrastructure and workload constraints in overcrowded hospitals; and Retention strategies grounded in continuity, flexibility and sustained engagement. Key findings emphasized the need for empathetic listening and motivating language for sustained parental engagement. Children's participation requires age-tailored approaches with parental involvement and a child-friendly environment for younger children, play-based methods for middle-aged children, and more participatory strategies for adolescents. Follow-up success depended on relationship-based engagement, including supportive phone calls and aligning study visits with routine clinical appointments. Ongoing training, mentorship, and feedback further strengthened implementation capacity. Our study highlights the importance of participant-centred design, dedicated paediatric spaces, continuous capacity building, and operational adaptability in paediatric TB diagnostic studies. Integrating these insights into future trials can advance paediatric TB diagnostics that function effectively in real-world settings, particularly in resource-limited contexts.",
-      "url": "https://doi.org/10.1371/journal.pgph.0006868",
-      "source": "MED",
-      "doi": "10.1371/journal.pgph.0006868",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1400,7 +1416,7 @@
       "authors": "Ji J, Zhu L, Liu Z, Liu Y, Guo C, Wei J, Cao A, Zhang T.",
       "journal": "",
       "date": "2026-12-14",
-      "abstract": "Antiretroviral therapy (ART) does not eradicate HIV-1, and viraemia usually returns after analytical treatment interruption (ATI). Previous reviews have defined the early timing of persistent infection and the quantitative benefits of early ART. The unresolved question is which initially infected cells and proviruses become durably persistent and contribute to rebound. We conducted a structured narrative review and critical synthesis of PubMed/MEDLINE from inception to 6 August 2026, supplemented by reference tracing and publisher verification. Adult longitudinal, tissue, early-ART and ATI studies were prioritized. Chronic human, nonhuman-primate, ex vivo and in vitro studies addressed unresolved mechanisms. Overlapping cohorts were treated as evidence families, and discordant findings were presented in parallel. Broad multisite seeding occurs rapidly, with infected cells and proviruses detected in blood and lymphoid tissues during the earliest diagnostic stages; detection, however, does not establish durable or rebound-relevant persistence. Genetically intact and defective proviruses coexist early within a heterogeneous proviral landscape. Beginning during untreated acute infection and accelerating after ART initiation, differential attrition removes many infected cells, while a smaller population becomes relatively enriched in cellular, anatomical and genomic contexts compatible with persistence. Active selection and passive enrichment are both plausible. Early ART most consistently lowers bulk infected-cell and total proviral burden and changes decay kinetics, whereas effects on genetically intact, inducible, expressed and rebound-relevant components vary by assay, population, treatment timing, tissue and sampling depth. Reservoir quantity, proviral integrity, inducibility, expression, replication competence and rebound contribution are therefore overlapping but non-equivalent dimensions. This dynamic-filtering framework separates broad seeding from selective persistence and prevents early detection or a single assay from being conflated with long-term relevance. Studies should combine burden, sequence structure, expression or inducibility, cellular and anatomical context and, when justified, governed ATI outcomes. Early ART has the strongest evidence for lowering the starting burden and altering subsequent kinetics, but it does not guarantee ART-free remission. Priority studies should link proviral sequence, integration site, expression state, host-cell phenotype and tissue origin to persistence and rebound across HIV-1 subtypes and populations.",
+      "abstract": "<h4>Introduction</h4>Antiretroviral therapy (ART) does not eradicate HIV-1, and viraemia usually returns after analytical treatment interruption (ATI). Previous reviews have defined the early timing of persistent infection and the quantitative benefits of early ART. The unresolved question is which initially infected cells and proviruses become durably persistent and contribute to rebound.<h4>Scope and literature-search approach</h4>We conducted a structured narrative review and critical synthesis of PubMed/MEDLINE from inception to 6 August 2026, supplemented by reference tracing and publisher verification. Adult longitudinal, tissue, early-ART and ATI studies were prioritized. Chronic human, nonhuman-primate, ex vivo and <i>in vitro</i> studies addressed unresolved mechanisms. Overlapping cohorts were treated as evidence families, and discordant findings were presented in parallel.<h4>Results</h4>Broad multisite seeding occurs rapidly, with infected cells and proviruses detected in blood and lymphoid tissues during the earliest diagnostic stages; detection, however, does not establish durable or rebound-relevant persistence. Genetically intact and defective proviruses coexist early within a heterogeneous proviral landscape. Beginning during untreated acute infection and accelerating after ART initiation, differential attrition removes many infected cells, while a smaller population becomes relatively enriched in cellular, anatomical and genomic contexts compatible with persistence. Active selection and passive enrichment are both plausible. Early ART most consistently lowers bulk infected-cell and total proviral burden and changes decay kinetics, whereas effects on genetically intact, inducible, expressed and rebound-relevant components vary by assay, population, treatment timing, tissue and sampling depth. Reservoir quantity, proviral integrity, inducibility, expression, replication competence and rebound contribution are therefore overlapping but non-equivalent dimensions.<h4>Discussion</h4>This dynamic-filtering framework separates broad seeding from selective persistence and prevents early detection or a single assay from being conflated with long-term relevance. Studies should combine burden, sequence structure, expression or inducibility, cellular and anatomical context and, when justified, governed ATI outcomes.<h4>Conclusions</h4>Early ART has the strongest evidence for lowering the starting burden and altering subsequent kinetics, but it does not guarantee ART-free remission. Priority studies should link proviral sequence, integration site, expression state, host-cell phenotype and tissue origin to persistence and rebound across HIV-1 subtypes and populations.",
       "url": "https://doi.org/10.3389/fimmu.2026.2005627",
       "source": "MED",
       "doi": "10.3389/fimmu.2026.2005627",
@@ -1512,7 +1528,7 @@
       "authors": "Jia L, Zhou H, Wang J, Mao J, Dai J.",
       "journal": "",
       "date": "2026-12-11",
-      "abstract": "To analyze the spatiotemporal evolution characteristics of reported Acquired Immunodeficiency Syndrome (AIDS) incidence in Mainland China from 2005 to 2023 and the spatiotemporal non-stationarity of its patterns of association, and to provide evidence for precise prevention and control strategies. Based on panel data from 31 provincial-level regions in Mainland China, Joinpoint regression (JPR) was used to analyze temporal incidence trends, spatial autocorrelation to reveal clustering patterns and evolutionary characteristics, and a Geographically and Temporally Weighted Regression (GTWR) model to explore the spatiotemporal heterogeneity of associated factors. Comparative analyses were further conducted across distinct stages divided by significant joinpoint identified from the JPR. Reported AIDS incidence in mainland China showed a phased upward trend, increasing from 0.43/100,000 in 2005 to 4.18/100,000 in 2023 (Average Annual Percentage Change (AAPC) = 14.32%), with a two-stage evolution of \"rapid increase followed by non-significantly decelerated growth\" (APCs: 28.70% and 1.55%) and 2014 as the significant joinpoint. Spatially, the distribution shifted from random dispersion to significant positive agglomeration, while the longstanding \"hot-southwest, cold-north\" pattern remained stable, though Guangdong emerged as a new hotspot in 2021 and Hainan was re-identified as a hotspot in 2020. GTWR was selected as the primary model, and its local estimates revealed significant spatiotemporal non-stationarity and spatial scale dependence. During 2015-2023, local estimates for medical institutions per 10,000 population opposed their global estimates, and population density - globally non-significant - had statistically significant local estimates in 86.38% of spatiotemporal units. This indicates that global models may mask true local risks, with other factors exhibiting stage-specific shifts around 2014. China's AIDS epidemic has entered a new phase characterized by spatially agglomerated consolidation and a shifting epidemic center. The effects of associated factors show significant scale dependence and stage-specific evolution. Future prevention and control should transcend provincial administrative boundaries. By leveraging spatiotemporal analytical techniques, differentiated and precision-targeted interventions should be designed according to the predominant risk types in long-term southwestern hotspots and low-incidence cold spots. A cross-regional joint prevention mechanism grounded in the actual risk landscape should be established.",
+      "abstract": "<h4>Objective</h4>To analyze the spatiotemporal evolution characteristics of reported Acquired Immunodeficiency Syndrome (AIDS) incidence in Mainland China from 2005 to 2023 and the spatiotemporal non-stationarity of its patterns of association, and to provide evidence for precise prevention and control strategies.<h4>Methods</h4>Based on panel data from 31 provincial-level regions in Mainland China, Joinpoint regression (JPR) was used to analyze temporal incidence trends, spatial autocorrelation to reveal clustering patterns and evolutionary characteristics, and a Geographically and Temporally Weighted Regression (GTWR) model to explore the spatiotemporal heterogeneity of associated factors. Comparative analyses were further conducted across distinct stages divided by significant joinpoint identified from the JPR.<h4>Results</h4>Reported AIDS incidence in mainland China showed a phased upward trend, increasing from 0.43/100,000 in 2005 to 4.18/100,000 in 2023 (Average Annual Percentage Change (AAPC) = 14.32%), with a two-stage evolution of \"rapid increase followed by non-significantly decelerated growth\" (APCs: 28.70% and 1.55%) and 2014 as the significant joinpoint. Spatially, the distribution shifted from random dispersion to significant positive agglomeration, while the longstanding \"hot-southwest, cold-north\" pattern remained stable, though Guangdong emerged as a new hotspot in 2021 and Hainan was re-identified as a hotspot in 2020. GTWR was selected as the primary model, and its local estimates revealed significant spatiotemporal non-stationarity and spatial scale dependence. During 2015-2023, local estimates for medical institutions per 10,000 population opposed their global estimates, and population density - globally non-significant - had statistically significant local estimates in 86.38% of spatiotemporal units. This indicates that global models may mask true local risks, with other factors exhibiting stage-specific shifts around 2014.<h4>Conclusion</h4>China's AIDS epidemic has entered a new phase characterized by spatially agglomerated consolidation and a shifting epidemic center. The effects of associated factors show significant scale dependence and stage-specific evolution. Future prevention and control should transcend provincial administrative boundaries. By leveraging spatiotemporal analytical techniques, differentiated and precision-targeted interventions should be designed according to the predominant risk types in long-term southwestern hotspots and low-incidence cold spots. A cross-regional joint prevention mechanism grounded in the actual risk landscape should be established.",
       "url": "https://doi.org/10.3389/fpubh.2026.1961897",
       "source": "MED",
       "doi": "10.3389/fpubh.2026.1961897",
@@ -2218,22 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13827949",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13827959",
-      "topic": "Long-acting PrEP",
-      "title": "P-940. Delivering Long-Acting HIV PrEP in Oregon: A Tele-PrEP and Home Infusion Pharmacy Partnership Model",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13827959",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
