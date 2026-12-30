@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:51:53.894289+00:00",
+  "updated": "2026-12-30T13:38:16.189278+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -76,6 +76,22 @@
       "url": "https://doi.org/10.1111/tct.70584",
       "source": "MED",
       "doi": "10.1111/tct.70584",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43254813",
+      "topic": "AI Embeddings",
+      "title": "DeepCardia: An Attention-Guided Deep Learning Framework With Categorical Embeddings and Focal Loss for Robust Heart Disease Diagnosis.",
+      "authors": "Priyadharshini M, Sharma YK, Murugesh V, Panwar A, Abdelhamid AA, Ghith ES, Abdallah HA, Khan MDM, Smerat A, Simaiya S.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Heart disease is a major global health concern, highlighting the need for reliable computational methods for early detection. Traditional machine-learning approaches may struggle to capture complex, nonlinear relationships among clinical variables. This study investigates an Attention-Guided Deep Learning (AGDL) architecture that combines categorical embeddings, fully connected representation-learning layers, feature-level attention, focal-loss optimisation, and regularisation for heart disease prediction. Continuous variables were standardised, while categorical variables such as disease status, gender, and education level were transformed using trainable embedding layers. The resulting representations were concatenated and processed through fully connected layers, with attention mechanisms emphasising informative features. Dropout, L2 regularisation, and early stopping were employed to reduce overfitting, while focal loss emphasised difficult-to-classify cases. Experiments were conducted on 302 unique patient records using a stratified 80:20 train-test split. AGDL achieved 81.97% accuracy, 80.56% precision, 87.88% recall, 84.06% F1-score, and 0.8864 ROC-AUC. Compared with Logistic Regression, AGDL improved accuracy, recall, F1-score, and ROC-AUC. These findings demonstrate the potential of attention-based representation learning for structured heart disease prediction, although validation on larger, independent clinical cohorts is needed.",
+      "url": "https://doi.org/10.1049/syb2.70097",
+      "source": "MED",
+      "doi": "10.1049/syb2.70097",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -930,14 +946,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13916269",
+      "id": "PMC:PMC13919388",
       "topic": "AI Embeddings",
-      "title": "Acupuncture and related acupoint-based interventions for cancer-related depression: a structured narrative evidence synthesis and a hypothesis-generating brain-gut-tumor axis framework",
-      "authors": "Wang Z, Jiang H, Tan X.",
+      "title": "Bridging the Evidence-to-Practice Gap in Cardiorenal-Metabolic Care: A Kuwait Expert Opinion on Optimizing Chronic Kidney Disease Management in Patients With Type 2 Diabetes",
+      "authors": "AlDahi W, Alrajab H, Al Yousef A, Al Qallaf A, Al Moemen M, Al Ajmi F, Al Awadi H, Al Hajery T.",
       "journal": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13916269",
+      "url": "https://europepmc.org/article/PMC/PMC13919388",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -946,14 +962,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13916304",
+      "id": "PMC:PMC13917360",
       "topic": "AI Embeddings",
-      "title": "“The world will just have to adapt”: naturalisation and legitimation in technology CEO interviews on YouTube (2016–2025)",
-      "authors": "Alibri R.",
+      "title": "GABBR1 attenuates pancreatic injury in streptozotocin-induced type 1 diabetes mellitus mice through suppressing cGAS-STING signaling pathway by regulating mitochondrial oxidative stress",
+      "authors": "Zhao B, Yang R, Shan T, Ma J, Li Y, Peng L, Wang X, Xi Q, Sun F, Zou L, Chen X.",
       "journal": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13916304",
+      "url": "https://europepmc.org/article/PMC/PMC13917360",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -962,14 +978,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13917070",
+      "id": "PMC:PMC13917375",
       "topic": "AI Embeddings",
-      "title": "Hepatoprotective and cognitive effects of wild blackberry (R. sanctus) extract following bile duct ligation: associations with oxidative stress and inflammatory markers",
-      "authors": "TERZİOĞLU BEBİTOĞLU B, OĞUZ E, ŞENER G, KAM Ö, ŞEN A, DOĞAN A, ERTAŞ B, KILIÇKAP A, ERDOĞAN N, ÇEVİK Ö, ABAS B, ERCAN F, ÜNLÜ H, KOYUNCUOĞLU T, UĞURLUEL S, MISIRLI D, ELMASTAŞ M.",
+      "title": "Personal and organizational resource profiles and psychological well-being among Chilean teachers: a person-centered approach",
+      "authors": "Céspedes C, Bustos J, Fuentealba-Urra S, Roy D, de Morais A, Inostroza Correa M, Echeverri-Alvarez J, Morejón L, Horno A.",
       "journal": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13917070",
+      "url": "https://europepmc.org/article/PMC/PMC13917375",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -978,14 +994,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13916194",
+      "id": "PMC:PMC13919533",
       "topic": "AI Embeddings",
-      "title": "Rapid and Reliable Structural Modeling of Adaptive Immune Receptors Using an Optimized AlphaFold3 Workflow",
-      "authors": "Jann A, Perez M, Zoete V.",
+      "title": "Diffusion model-enhanced neoantigen landscape profiling prioritizes candidate neoantigens in glioblastoma across diverse populations",
+      "authors": "Fan Y, Ma X, Guo R, Zhang Y, Shi Z, Wang D.",
       "journal": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13916194",
+      "url": "https://europepmc.org/article/PMC/PMC13919533",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -994,14 +1010,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13916232",
+      "id": "PMC:PMC13918108",
       "topic": "AI Embeddings",
-      "title": "Characterizing tumor microenvironment from expression atlas to functional state landscape based on single-cell RNA-protein multi-omics",
-      "authors": "Yu Y, Wang Y, Wang F, Li Y, Zeng T.",
+      "title": "Rapid review of the implementation and impact of patient-reported outcome measures in health systems",
+      "authors": "Yahya R, Goodwin N, Sumner J, Koh W, Loy E, Valderas J.",
       "journal": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13916232",
+      "url": "https://europepmc.org/article/PMC/PMC13918108",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -1010,14 +1026,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13916302",
+      "id": "PMC:PMC13918199",
       "topic": "AI Embeddings",
-      "title": "Microglial phenotypic transformation and immunometabolic reprogramming in neuroplasticity and functional recovery after stroke: molecular mechanisms and rehabilitation implications",
-      "authors": "Han Z, Yang B, Fang Y, Zhang Y, Xie G, Jin Y.",
+      "title": "Integrative multi-omics defines a reproducible NCAPG-associated malignant molecular state in hepatocellular carcinoma",
+      "authors": "Liu P, Zhao M, Zhang X, Fan M, Wang C, Ji C, Yan R, Qiu J, Liu H.",
       "journal": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13916302",
+      "url": "https://europepmc.org/article/PMC/PMC13918199",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -1026,19 +1042,115 @@
       ]
     },
     {
-      "id": "PPR:PPR1404254",
+      "id": "PMC:PMC13918380",
       "topic": "AI Embeddings",
-      "title": "ECG foundation model embeddings identify elevated natriuretic peptide levels in type 2 diabetes",
-      "authors": "Widmann S, Idowu K, Olaleye E.",
+      "title": "Multi-omics dissection reveals a vasculogenic mimicry signature-associated epithelial state linked to immune dysfunction and a proposed HDAC1-associated gastric–gut axis in gastric cancer",
+      "authors": "Zhao L, Hong Y, Tan Y, Zhou K, Zhang J, Hu H, Xu Y, Hu N, Wu F.",
       "journal": "",
-      "date": "2026-12-29",
-      "abstract": "<title>Abstract</title>  <p>Natriuretic peptide testing screens for early heart failure in type 2 diabetes mellitus (T2DM), but is underused. We asked whether an existing electrocardiogram (ECG) can identify elevated N-terminal pro-B-type natriuretic peptide (NT-proBNP). In 1,848 AI-READI development participants, we trained linear probes on frozen embeddings from xECG, a public foundation model, to estimate NT-proBNP. In 339 test-set participants, the estimate had an area under the receiver operating characteristic curve (AUROC) of 0.802 for NT-proBNP ≥125 pg/mL, and its correlation with NT-proBNP was 0.377 after adjustment for clinical factors, including kidney function and heart rate. Among 169 participants with medication-treated T2DM, its AUROC was 0.829, against 0.676 for WATCH-DM, a heart failure risk score. In external validation in 13,818 MIMIC-IV hospital patients in sinus rhythm, it had an AUROC of 0.836 and, in those with diabetes, was associated with ejection fraction below 50%. Existing ECGs could help prioritize NT-proBNP testing in T2DM.</p>",
-      "url": "https://doi.org/10.21203/rs.3.rs-12177959/v1",
-      "source": "PPR",
-      "doi": "10.21203/rs.3.rs-12177959/v1",
-      "is_preprint": true,
+      "date": "2026-12-30",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13918380",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
       "topics": [
         "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13918342",
+      "topic": "AI Embeddings",
+      "title": "When errors disappear: masked stabilization and the observability of learner development in AI-mediated writing",
+      "authors": "Ahn H, Han N.",
+      "journal": "",
+      "date": "2026-12-30",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13918342",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13918340",
+      "topic": "AI Embeddings",
+      "title": "Governing the human context gap in intelligent social network analysis: a human-centered framework for AI-driven systems",
+      "authors": "Abdallah R, Sno A.",
+      "journal": "",
+      "date": "2026-12-30",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13918340",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13918465",
+      "topic": "AI Embeddings",
+      "title": "Prevention of late postpancreatectomy hemorrhage: integrating risk prediction and stratified intervention",
+      "authors": "Geng D, Zhuang H.",
+      "journal": "",
+      "date": "2026-12-30",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13918465",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13918518",
+      "topic": "AI Embeddings",
+      "title": "Data-Driven Inverse Design of Ionically Conductive Hydrogel Formulations via Generative and Graph-Based Learning",
+      "authors": "",
+      "journal": "",
+      "date": "2026-12-30",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13918518",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13917668",
+      "topic": "AI Embeddings",
+      "title": "TBX3 knockdown partially recapitulates transcriptional features of a hirschsprung disease-associated glial-enriched state",
+      "authors": "Chen L, Yan X, Liu W, Hua M.",
+      "journal": "",
+      "date": "2026-12-30",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13917668",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13917640",
+      "topic": "Long-acting PrEP",
+      "title": "Alterations in sputum and fecal microbiota and their associations with systemic inflammation in patients with acute exacerbation of COPD: an exploratory cross-sectional study",
+      "authors": "Lv N, Liu M, Zhang J, Zhang W, Li P, Li S, Bao H.",
+      "journal": "",
+      "date": "2026-12-30",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13917640",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
       ]
     },
     {
@@ -1055,102 +1167,6 @@
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "MED:43251160",
-      "topic": "AI Embeddings",
-      "title": "Governance without usability: a mixed-methods work systems analysis of local clinical guideline development, safety and user testing.",
-      "authors": "Mankoo J, Ahmed Mk Halawa M, Baker R, Punn J, Jones MD.",
-      "journal": "",
-      "date": "2026-12-28",
-      "abstract": "<h4>Background</h4>Local clinical guidelines are used in only one organisation. They are intended to support consistent, high-quality and safe care, but difficulties finding or understanding them may contribute to delays, unwarranted variation and non-guideline-concordant care. User testing and revision improve guideline usability and reduce guideline-related errors. However, little is known about current local guideline development processes or the prospective acceptability of introducing user testing.<h4>Objectives</h4>To develop a sociotechnical understanding of local guideline development in UK healthcare organisations and explore the acceptability of embedding user testing into this process.<h4>Methods</h4>A convergent parallel mixed methods study. National Health Service organisations provided policies describing processes for developing, reviewing and approving local clinical guidelines. Policy content was analysed using content analysis. Semistructured interviews were conducted with staff involved in local guideline development. The first interview section, focused on current processes, was analysed using reflexive thematic analysis; the second, focused on user testing acceptability, was analysed deductively using the Theoretical Framework of Acceptability. Findings were integrated using SEIPS (Systems Engineering Initiative for Patient Safety) 3.0, producing a work systems analysis.<h4>Results</h4>Seventy-one of the 186 organisations provided policies. Policies commonly required evidence-based content, standard templates, consultation and committee approval, but rarely required consultation with guideline users, feedback mechanisms or user testing. Nineteen interview participants described guideline development as a well-specified procedure that robustly produces evidence-based content, but often slow, under-resourced and poorly aligned with user needs. Work systems analysis identified a mismatch between guideline development and guideline use, with in-use risks related to lack of clarity and poor findability. User testing was anticipated to be acceptable and likely to improve safety, but constrained by time, resources and implementation support.<h4>Conclusion</h4>Local guideline systems prioritise governance and evidence assurance over usability and safety. A SEIPS-informed, risk-proportionate user testing model is proposed that may lead to safer local guidelines use.",
-      "url": "https://doi.org/10.1136/bmjqs-2026-021123",
-      "source": "MED",
-      "doi": "10.1136/bmjqs-2026-021123",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43250115",
-      "topic": "AI Embeddings",
-      "title": "Aspect-based financial sentiment analysis via numeral and affective knowledge augmented networks.",
-      "authors": "Qin C, Yu C, Jiang X, Chang J.",
-      "journal": "",
-      "date": "2026-12-28",
-      "abstract": "Aspect-Based Financial Sentiment Analysis (ABFSA) is a fine-grained task that can enrich and sharpen financial analysis by identifying sentiments towards specific entities. While extensive research has been conducted on sentiment analysis in general domains, its application within the financial sector remains challenging due to the requirement for domain knowledge. Specifically, current approaches often fail to effectively capture the numerical information in financial texts, which is critical for accurate financial sentiment analysis. In addition, most studies on external knowledge incorporation disregard necessary domain-specific connotations or suffer from the low coverage issue. To overcome these challenges, in this paper, we propose a novel Numeral and Affective Knowledge Augmented Networks (NumAKAN) for fine-grained financial sentiment analysis. We design a numeral-oriented adaptive pre-training strategy to enhance the model's capability for numeral understanding through category classification and magnitude comparison tasks. Subsequently, a dual-encoder framework is proposed to capture syntactic and contextual information. Furthermore, we design a multi-source affective knowledge fusion strategy for hybrid lexicon construction and incorporation, which can guide the model to capture significant financial sentiment clues. Extensive experiments on two datasets show that our NumAKAN model outperforms all state-of-the-art baselines. Compared with the strongest baseline, NumAKAN achieves up to a 0.0172 gain in Cosine Similarity and a 0.0096 reduction in Mean Squared Error across the four evaluation subsets, confirming its effectiveness.",
-      "url": "https://doi.org/10.1371/journal.pone.0364463",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0364463",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43250099",
-      "topic": "AI Embeddings",
-      "title": "Understanding and improving care with medicines provided by pharmacist prescribers for people with mental illness in the community: A sequential multi-method study.",
-      "authors": "Alsaeed BA, Hall J, Rashid Z, Keers RN.",
-      "journal": "",
-      "date": "2026-12-28",
-      "abstract": "<h4>Introduction</h4>With rising demand for mental health support, pharmacist prescribing services have been introduced to improve access to care. Yet, little is known about how patients with mental illness and their carers view these services. Understanding their experiences is important as pharmacists' roles in mental health care expand to guide their optimal design and delivery.<h4>Methods</h4>Two stages were adopted by (i) conducting a remote semi-structured interviews with 13 patients with mental illness and their carers who had received care from pharmacist prescribers in the community to explore their experience; (ii) conducting three remote consensus-building workshops involving patients/carers and pharmacist prescribers to identify priority areas for improvement. Stage one findings informed idea generation in Stage two, with data analysed thematically.<h4>Results</h4>In stage one, three main themes were identified from interviewing patients with mental illness and their carers: consultation experience, care environment and accessibility, and awareness of pharmacist prescribing service. Within consultation, subthemes included consultation length, holistic approach, medication expertise, collaboration, and communication style. Most participants valued longer consultations, which enabled a more thorough and holistic discussions. Pharmacist prescribing services were seen as more accessible than standard care. Although most accounts were positive, some patients/carers reported limited personal benefit and felt excluded from their own care. In the second stage, three workshops were conducted, involving a total of 19 participants (11 pharmacist prescribers, and 8 patients with mental illness and their carers). There was broad agreement across workshops that enhancing training and education, strengthening collaborative and integrated care, improving consultation approaches to support holistic and patient-centred care, and raising awareness of pharmacist prescribing services were the priorities for improvement.<h4>Conclusion</h4>This multi-method study explored experiences of patients with mental illness and their carers receiving care from pharmacist prescribers in community settings, alongside generating stakeholder-led priorities for service improvement. Overall, pharmacist prescribing was well received, reflecting the potential of pharmacists to enhance mental health care. Stakeholders highlighted the need to strengthen mental health training, consultation skills, and opportunities for collaboration with other healthcare professionals.",
-      "url": "https://doi.org/10.1371/journal.pone.0364900",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0364900",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43250095",
-      "topic": "AI Embeddings",
-      "title": "Leakage-aware multiscale wavelet and quality-filtered conditional WGAN-GP for cross-condition rotating-machinery fault diagnosis.",
-      "authors": "Chen L, Ma X.",
-      "journal": "",
-      "date": "2026-12-28",
-      "abstract": "Reliable fault diagnosis of rotating machinery is essential for the safe, stable, and uninterrupted operation of industrial processes. However, practical deployment remains challenging because of severe class imbalance, variation in operating loads, noise contamination, and distribution shifts that can substantially degrade diagnostic performance. Current evaluation practices can overestimate diagnostic performance when information leaks between signal segments, while the fidelity of generated minority-class signals is often insufficiently assessed. This study develops a leakage-aware framework that combines multiscale wavelet representations, quality-filtered conditional Wasserstein generative adversarial network with gradient penalty (WGAN-GP) augmentation, and domain-adaptive diagnosis. All models were evaluated on public datasets using five independent runs, and synthetic signals were assessed using spectral, envelope, wavelet-energy, and classifier-consistency measures. The proposed framework achieved 96.8% Macro-F1 and maintained 70.6% Macro-F1 at a 50:1 imbalance, compared with 58.3% for the unfiltered conditional WGAN-GP. For the unseen 3 hp condition, the 0-1 hp multi-load model achieved 76.8% Macro-F1, while domain adaptation reduced source-target feature distances by 68.8-69.8%. Under -5 dB noise, Macro-F1 decreased to 77.3% and the global expected calibration error increased from 0.026 to 0.128. These results indicate that leakage control, physically screened synthetic generation, and cross-condition adaptation can improve the reliability of rotating-machinery diagnosis. Extension to compound faults, variable-speed transients, and online adaptation remains a subject for future work.",
-      "url": "https://doi.org/10.1371/journal.pone.0364352",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0364352",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43250069",
-      "topic": "AI Embeddings",
-      "title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
-      "authors": "Zhao Y, Xu Z, Tao B, Wu J, Niu Y, He Y, Shi L, Wang L.",
-      "journal": "",
-      "date": "2026-12-28",
-      "abstract": "Interstitial cystitis/bladder pain syndrome (IC/BPS) is a chronic inflammatory bladder disease that lacks objective diagnostic markers and effective therapies. Here, we integrated single-cell and bulk transcriptomics, weighted gene co-expression network analysis (WGCNA), and machine learning to identify diagnostic markers and drug-repurposing candidates for IC. After quality control and normalization, single-cell RNA-sequencing (scRNA-seq) and bulk transcriptomic datasets from bladder tissues of patients with IC and healthy controls were analyzed using high-dimensional and conventional WGCNA (hdWGCNA/WGCNA) to identify IC- and T-cell-associated modules. Twenty-two module genes differentially expressed in GSE28242 were subjected to LASSO regression, yielding a 10-gene diagnostic model (EPS15, NCK1, RALGAPA1, CCDC186, TSTD1, HTATIP2, NECAP2, ZMAT2, BRAF, SLU7) with an area under the curve (AUC) of 0.865. Six key genes were cross-validated using an external validation dataset (GSE28242) and Human Protein Atlas immunohistochemistry. T-cell subclustering identified eight subsets with dynamic expression of key genes along pseudotime trajectories. In silico gene perturbation (scTenifoldKnk/scTenifoldOE) suggested that knockdown of upregulated EPS15 and NCK1 was associated with leukocyte aggregation, neutrophil migration, and IL-17/NF-κB/chemokine signaling, whereas overexpression of downregulated BRAF, CCDC186, SLU7, and TSTD1 was linked to translational, ribosomal, and estrogen signaling. DrugReflector screening and molecular dynamics simulations nominated flunarizine as a candidate compound with favorable predicted binding affinity for BRAF. Together, these findings provide a multi-level computational framework for IC diagnosis and offer specific, testable candidates for therapeutic development that await experimental validation.",
-      "url": "https://doi.org/10.1371/journal.pone.0358175",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0358175",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43250068",
-      "topic": "AI Embeddings",
-      "title": "Study on geometric and materially nonlinear truss structure analysis using Ising machine and factorization machine.",
-      "authors": "Kaji T, Kadowaki T, Suzuki Y, Terada K, Muramatsu M, Endo K.",
-      "journal": "",
-      "date": "2026-12-28",
-      "abstract": "This paper presents a novel application of Ising machines to nonlinear structural analysis. Accurate structural analysis requires careful consideration of various nonlinear behaviors in solid mechanics. In nonlinear finite element analysis, structural mechanics problems are reduced to solving nonlinear systems of algebraic equations, which are conventionally addressed using gradient-based solvers such as the Newton-Raphson (NR) method. However, the NR method has inherent limitations, including convergence issues that depend on the initial conditions and the specific characteristics of the problem. Ising machines, including quantum annealers and quantum-inspired digital solvers, have the potential to efficiently obtain near-optimal solutions to combinatorial optimization problems. By leveraging a non-gradient QUBO search framework, Ising-based optimization can help address the convergence difficulties encountered in the NR method. In this study, we propose a nonlinear continuous optimization framework based on factorization machines with annealing (FMA) using domain-wall encoding, enabling the analysis of structures considering nonlinearity in solid mechanics. The proposed method was tested on three truss systems. In single-variable nonlinear structural analyses-where the NR method may fail to converge-the proposed approach produced solutions almost identical to those obtained by the NR method when it converged. Furthermore, proof-of-concept studies on two multivariable nonlinear structural analysis problems demonstrated the applicability of the proposed method beyond single-variable cases. Comparisons with NR, grid-search, and brute-force QUBO references showed that the method can provide approximate candidates when NR fails to converge from particular initial values, while also clarifying the effects of the FM-based QUBO surrogate and the DW discretization on the obtained solutions.",
-      "url": "https://doi.org/10.1371/journal.pone.0361935",
-      "source": "MED",
-      "doi": "10.1371/journal.pone.0361935",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
       ]
     },
     {
@@ -1506,6 +1522,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13919300",
+      "topic": "Long-acting PrEP",
+      "title": "Rapid and Minimally Instrumented Enzymatic Assay for Measuring Cumulative and Recent HIV Drug Exposure",
+      "authors": "",
+      "journal": "",
+      "date": "2026-12-11",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13919300",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43248444",
       "topic": "Long-acting PrEP",
       "title": "Editorial: Exploring healthcare access in low- and middle income countries: achievements, synergies, opportunities and challenges.",
@@ -1644,6 +1676,22 @@
       "url": "https://doi.org/10.1097/qai.0000000000004017",
       "source": "MED",
       "doi": "10.1097/qai.0000000000004017",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "PMC:PMC13919338",
+      "topic": "Long-acting PrEP",
+      "title": "Toward implementation of broadly neutralizing antibodies for HIV prevention",
+      "authors": "",
+      "journal": "",
+      "date": "2026-12-09",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13919338",
+      "source": "PMC",
+      "doi": "",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2186,54 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13828126",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828111",
-      "topic": "Long-acting PrEP",
-      "title": "P-1007. Real-World Implementation of Long-Acting Injectable Antiretroviral Therapy for HIV Treatment and Prevention: Adherence, Retention, and Outcomes",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828111",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828132",
-      "topic": "Long-acting PrEP",
-      "title": "P-978. Early Expectations of Cabotegravir Every 4 Month Injections for HIV Pre-Exposure Prophylaxis among Individuals Using Cabotegravir Every 2 Month Injectable",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828132",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13827949",
-      "topic": "Long-acting PrEP",
-      "title": "P-944. Association of substance use with pre-exposure prophylaxis outcomes among men who have sex with men in the United States: results from the American Men’s Internet Survey (AMIS) 2024–2025",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13827949",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
