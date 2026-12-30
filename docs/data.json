@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:38:16.189278+00:00",
+  "updated": "2026-12-30T23:14:56.226066+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -12,6 +12,22 @@
       "url": "https://doi.org/10.1142/s0129065727500262",
       "source": "MED",
       "doi": "10.1142/s0129065727500262",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43252878",
+      "topic": "AI Embeddings",
+      "title": "Implementing and evaluating a support package for parents of children with disability in paediatric practice: Evidence of positive changes for clinicians and parents.",
+      "authors": "Bourke-Taylor H, Ryan J, Odgers S, Joy A, Clark L, Tirlea L.",
+      "journal": "",
+      "date": "2027-02-01",
+      "abstract": "<h4>Background</h4>Parents of children with disability face health and wellbeing challenges secondary to higher stress and reduced time for health maintenance and wellbeing. Paediatric clinicians have regular contact with families and are well placed to promote parental health and wellbeing. Barriers such as lack of confidence, training, and scope of practice limitations impact clinicians. This study aimed to implement a Parent Support Package (PSP) based on the evidence-based Healthy Mothers Healthy Families to change practice.<h4>Methods</h4>A hybrid implementation-effectiveness design guided the 12-month process to measure effectiveness, supports, and barriers. An iterative approach was taken to tailor the PSP to change clinician skill, parent experience, and optimise uptake of the PSP. Data were collected before and after implementation of the PSP. The PSP aimed to educate clinicians (occupational therapists and speech pathologists) to better support parent health and wellbeing. Parent changes were measured with the Health Promoting Activities Scale and the K10. Both parents' experiences of support and clinicians' self-perceived knowledge and skills to better support parents were measured using specifically designed scales.<h4>Results</h4>Changes in clinician knowledge and skills were measured over three time points with significant improvement (P = 0.010). Ninety per cent of parents had a child who was a National Disability Insurance Scheme participant. Changes for parents were measured over two time points with significant improvement in experience of support (P = 0.035), lowered distress (P = 0.003), and increased health-promoting activities (P = 0.005). Parents and clinicians rated the importance of child-need items higher than parent-need items. Face-to-face workshops and supervision facilitated clinician change. Barriers around time and resources persisted.<h4>Conclusion</h4>Participants benefitted from the PSP over 12 months. Wider implementation of programmes that improve the knowledge and skills of clinicians and the culture of support within paediatric practices to better promote parent health and wellbeing is warranted.",
+      "url": "https://doi.org/10.1111/1440-1630.70153",
+      "source": "MED",
+      "doi": "10.1111/1440-1630.70153",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -98,6 +114,38 @@
       ]
     },
     {
+      "id": "MED:43253251",
+      "topic": "AI Embeddings",
+      "title": "Nanoengineered Rapamycin Delivery Systems for Targeted Breast Cancer Therapy: Mechanistic Insights, Challenges, and Translational Perspectives.",
+      "authors": "Verma AK, Leharwani M, Gupta G, Goh KW, Sahebkar A, Kesharwani P.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Breast cancer is one of the leading causes of cancer death, and while many patients may initially respond to treatment, tumor heterogeneity, systemic toxicity, and acquired resistance often limit treatment outcomes. The mTOR pathway is often dysregulated in breast cancer, especially aggressive subtypes such as triple-negative and HER2-positive tumors, which positions rapamycin (sirolimus) as an attractive potential therapeutic agent. Significantly, rapamycin serves mainly as an allosteric inhibitor of mTORC1 with little direct inhibition of mTORC2. Nevertheless, its clinical utility is limited by low aqueous solubility, poor oral bioavailability (~14%), rapid systemic clearance, and dose-limiting toxicities. Polymeric nanoparticles, liposomes, and ligand-functionalized platforms for nanocarrier-based delivery systems are being developed to address these shortcomings. These systems enhance encapsulation efficiencies 70%-90%, prolonged circulation, and increase tumor accumulation via passive or active targeting. In preclinical models, tumor inhibition (approximately two to fivefold) was enhanced over free drug, especially in combination with chemotherapeutics, endocrine therapy, or immune checkpoint inhibitors. Disparities in therapeutic outcomes arise by breast cancer subtype. The synergistic efficacy of HER2-targeted immunoliposomes in HER2-positive tumors and the potential of combination nanoplatforms for triple-negative breast cancer. For luminal subtypes, rapamycin nanocarriers act as endocrine resistance overcoming agents. Owing to these advancements, most of the systems are still in preclinical development and have minimal clinical translation. This review critically and quantitatively summarizes subtype-specific strategies of nanocarrier-mediated delivery for rapamycin highlighting key requisite translational obstacles in treating breast cancer.",
+      "url": "https://doi.org/10.1002/cam4.72544",
+      "source": "MED",
+      "doi": "10.1002/cam4.72544",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43252389",
+      "topic": "AI Embeddings",
+      "title": "BOLDSimNet: Functionally Informed Alignment for Comparing Brain Networks With Multivariate Transfer Entropy.",
+      "authors": "Kim B, Chakladar DD, Chung H, Jang I.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Task-based and resting-state functional magnetic resonance imaging (fMRI) often exhibit different active network configurations, making direct graph comparison difficult when the detected active node sets differ. We propose BOLDSimNet, a functionally informed fMRI graph similarity framework for multivariate transfer entropy (MTE)-derived BOLD-level directed networks. BOLDSimNet compares state-specific MTE graphs using a dual-component score that combines functionally informed node-edit alignment with eigenvector-centrality-based hub reconfiguration. On the HCP-YA dataset, BOLDSimNet achieved the largest separation between within-state and cross-state network pairs among the graph-similarity methods evaluated in this study. In the CMI-HBN cohort, adolescents showed lower task-rest similarity than younger children, with group-summary visualizations indicating reconfiguration involving the dorsal attention network (DAN) and default mode network (DMN). These results suggest that BOLDSimNet provides an interpretable framework for quantifying state-dependent fMRI network similarity.",
+      "url": "https://doi.org/10.1002/hbm.70689",
+      "source": "MED",
+      "doi": "10.1002/hbm.70689",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43251892",
       "topic": "AI Embeddings",
       "title": "Gap Analysis of Quality of Care and Caregiver Burden in Critically Ill Patients Through the Donabedian Model: A Structural Equation Modelling Approach.",
@@ -108,6 +156,70 @@
       "url": "https://doi.org/10.1111/nicc.70821",
       "source": "MED",
       "doi": "10.1111/nicc.70821",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43251710",
+      "topic": "AI Embeddings",
+      "title": "LAM/TREM2&lt;sup&gt;+&lt;/sup&gt; Macrophages Manage Lipid Overload by Exporting Lipid Droplets Through the Generation of Pores in the Plasma Membrane.",
+      "authors": "Tacconi S, Giudetti AM, Dinarelli S, Karimova M, Vardanyan D, Blangero F, Meugnier E, Eljaafari A, Lanuti P, d'Ascanio F, Longo S, Angilé F, Fanizzi FP, Binetti N, Repellin M, Canaple L, Jalabert A, Vasan SB, Manganelli V, Garofalo T, Errazuriz-Cerda E, Cassin C, Pichon J, Kereselidze D, Zuccotti M, Alfieri A, Lollo G, Juban G, Rouger K, Vidal H, Dini L, Rome S.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Macrophages are central to tissue homeostasis and repair, in part through the release of extracellular vesicles (EVs) that shape immune responses. Among macrophage subpopulations, TREM2-expressing lipid-associated macrophages (LAMs) act as metabolic sinks to buffer excess lipids in tissues. However, because EVs are lipid-rich, their release may paradoxically re-expose neighbouring cells to lipid stress, highlighting a conceptual tension between lipid sequestration and dissemination for LAM/TREM2<sup>+</sup> macrophages. Here we show that FFA exposure induced lipid droplet (LD) accumulation beneath the plasma membrane of LAM/TREM2<sup>+</sup> macrophages, spatially segregated from mitochondria. This lipid storage-oriented state was associated with a reduction of EV diversity. Ultrastructural and biophysical analyses revealed that LDs exert localized mechanical pressure, particularly at interfaces between lipid-rafts and CD81-enriched tetraspanin domains, where membrane cholesterol composition and curvature differ. Pharmacological inhibition of lipid-rafts or CD81 silencing suggested that CD81 plays a role in the subplasmalemmal positioning of LDs. This positioning may help buffer plasma membrane lipid fluctuations and limit free FFA-induced lipotoxicity. However, this protective metabolic adaptation comes at a cost: LD pressure induced local plasma membrane rupture accompanied by LD extrusion in the macrophage extracellular microenvironment. LD export induced macrophage swelling, but not death, and the release of IL-10 and HMGB1. Lipid tracing with <sup>14</sup>C-palmitate demonstrated that only FFA-20K vesicles contained LDs, conversely to the 100K vesicles, which were incorporated and metabolized by recipient macrophages, promoting a reparative TREM2<sup>+</sup> M2-like phenotype. In vivo, FFA-20K vesicles containing LDs increased the M2/M1 macrophage ratio during the early phase of muscle regeneration and reduced the proportion of pro-inflammatory macrophages, compared with the LD-depleted 20K vesicles. In myotubes, FFA-20K vesicles modulated the expression of genes encoding extracellular matrix components, versus the LD-depleted 20K vesicles. These findings uncover a metabolic mechanism by which LAM/TREM2<sup>+</sup> macrophages may couple lipid buffering to intercellular communication in lipid-rich environments.",
+      "url": "https://doi.org/10.1002/jev2.70445",
+      "source": "MED",
+      "doi": "10.1002/jev2.70445",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43251713",
+      "topic": "AI Embeddings",
+      "title": "ENO2 promotes pancreatic cancer metastasis through neutrophil recruitment and NET formation.",
+      "authors": "Chen X, Gao Z, Song Y, Feng Z, Han L, Ma Q, Wu Z, Wang Z, Qian W.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>Pancreatic cancer is highly metastatic, and neutrophil extracellular traps (NETs) contribute to disease progression. This study investigated the role and mechanism of enolase 2 (ENO2) in regulating NET formation and pancreatic cancer metastasis.<h4>Methods</h4>Single-cell RNA sequencing, spatial transcriptomics, immunohistochemistry, and immunofluorescence were used to characterise ENO2 expression and neutrophil infiltration/NET formation. ENO2 was knocked out using CRISPR-Cas9 in pancreatic cancer cells, and its effects were evaluated by in vitro assays and orthotopic pancreatic tumour models. Glycolysis, macrophage migration inhibitory factor (MIF) secretion, and downstream signalling pathways were investigated through molecular analyses and rescue experiments.<h4>Results</h4>Eno2 deficiency reduced cancer-cell migration, NET formation, tumour growth, liver metastasis, and neutrophil infiltration. Mechanistically, Eno2 deficiency reduced the expression of WNT/c-Myc-HIF-1α and MIF. ChIP-qPCR further supported HIF-1α occupancy at the Mif promoter, which was reduced after Eno2 depletion. Together with the pharmacological inhibition and recombinant-MIF rescue experiments, these findings support an ENO2-associated WNT/c-Myc-HIF-1α/MIF regulatory axis that contributes to neutrophil recruitment and NET formation.<h4>Conclusions</h4>ENO2 is associated with pancreatic cancer metastasis and may promote neutrophil recruitment and NET formation through a WNT/c-Myc-HIF-1α/MIF regulatory program. These findings identify ENO2 as a potential biomarker and therapeutic target, although the direct causal relationships within this pathway require further validation.",
+      "url": "https://doi.org/10.1002/ctm2.70915",
+      "source": "MED",
+      "doi": "10.1002/ctm2.70915",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43251530",
+      "topic": "AI Embeddings",
+      "title": "Integrated pan-cancer single-cell and spatial transcriptomics uncover TPI1&lt;sup&gt;+&lt;/sup&gt; cancer-associated fibroblasts contribute to CD8&lt;sup&gt;+&lt;/sup&gt; T exhaustion via PIAS3-JAK2-STAT3 axis to dampen anti-PD-1 efficacy in lung adenocarcinoma.",
+      "authors": "Li S, Yang B, Song H, Chen L, Lu Y, Yue J, Liu K, Li W.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Introduction</h4>The diverse phenotypic and functional states of cancer-associated fibroblasts (CAFs) are shown to shape responses to immune checkpoint inhibitor (ICI) therapy. However, the role of inflammatory CAFs (iCAFs) in modulating immunotherapeutic efficacy remains unexplored.<h4>Methods</h4>Leveraging 11 pan-cancer scRNA-seq and spatial transcriptomics datasets, we characterize significant function and spatial context of iCAF in ICI treatment. The 16 pan-cancer RNA-seq cohorts enable development of iCAF-Immunotherapy Signature (ICIS), predicting ICI response with machine learning. Mechanistic investigation was elucidated through primary tumour-CAF-CD8<sup>+</sup> T-cell co-culture systems, with CCK-8, EdU, colony formation, wound healing and Transwell assays in tumour-CAF co-culture systems. We performed qRT-PCR, Western blotting, co-immunoprecipitation, ubiquitination and protein stability assays to clarify TPI1-PIAS3-JAK2-STAT3 axis. We used murine syngeneic model to validate in vivo antitumour efficacy of CAF-expressing triosephosphate isomerase 1 (TPI1) silencing with anti-PD-1 immunotherapy, analysing tumour growth, survival and immune infiltration. Flow cytometry and enzyme-linked immunosorbent assay were applied to quantify CD8<sup>+</sup> T effector cytokines and exhaustion markers.<h4>Results</h4>The scRNA-seq analysis revealed significantly higher iCAF proportions in non-responders, with ICIS exhibited robust predictive capacity for ICI efficacy. Spatial transcriptomics revealed spatial proximity and cell-cell interactions between iCAFs and exhausted CD8<sup>+</sup> T cells were correlated with ICI outcomes. In vitro co-culture assays confirmed TPI1 knockdown in CAFs markedly restored effector function of CD8<sup>+</sup> T cells, upregulating GZMB, IFN-γ, perforin and TNF-α while downregulating exhaustion markers. Mechanistically, TPI1 interacts with PIAS3 and mediates PIAS3 deubiquitination to stabilize PIAS3 protein, thereby suppressing JAK2-STAT3 signalling cascade. In LUAD mouse models, combined CAF-expressing TPI1 silencing and anti-PD-1 treatment profoundly suppressed tumour progression, prolonged survival and increased proportion of functional CD8<sup>+</sup> GZMB<sup>+</sup>/IFN-γ<sup>+</sup> T while alleviating immune exhaustion.<h4>Conclusion</h4>Our study established a high-performance ICIS for ICI patient stratification. Collectively, we expand fundamental understanding of iCAF-mediated immunotherapy resistance and propose CAF-TPI1 inhibition as a promising combinatorial strategy to potentiate anti-PD-1 immunotherapy in LUAD.",
+      "url": "https://doi.org/10.1002/ctm2.70956",
+      "source": "MED",
+      "doi": "10.1002/ctm2.70956",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43251515",
+      "topic": "AI Embeddings",
+      "title": "Targeting the C1QBP-FOXM1-PLK1-LDHB axis with exosome-coated siRNA nanocarriers sensitises breast cancer to PD-1/PD-L1 blockade.",
+      "authors": "Chu Y, Zhao L, Fu Z, Liu Y, Tian HD, Zhang Y, Ma X, Gong Y, Jin S, Fan Q, Zhang X, Zhang Y, Wang N, Yang Z, Li J, Li H, Yu Y, Hou J, Jin M, Wang Y, Sun W, Zhang X, Pang D, Huang Q, Wu H.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Breast cancer (BC) responds poorly to immune checkpoint blockade (ICB) owing to an immunosuppressive tumour microenvironment (TME), and effective strategies to overcome this resistance remain an urgent clinical need. Through integrative analyses of public datasets, syngeneic mouse models, and multi-omics profiling, we identified complement component 1q-binding protein (C1QBP) as an important regulator associated with immunosuppressive remodelling and reduced responsiveness to ICB. Mechanistically, C1QBP sustains a FOXM1‑PLK1‑LDHB axis that upregulates lactate production, suppressing antitumour immunity. Genetic or pharmacological inhibition of C1QBP reduced tumour growth, enhanced CD4<sup>+</sup> and CD8<sup>+</sup> cell infiltration, and sensitised BC to PD-1/PD-L1 inhibitor (BMS-1) in mouse models. We further developed an exosome membrane‑coated ZIF‑8 metal‑organic framework nanoparticle for tumour‑targeted co‑delivery of C1QBP siRNA and BMS-1. The engineered nanoparticles exhibited pH‑responsive release, preferentially accumulated in tumours, effectively silenced C1QBP expression, and remodelled the TME towards an immune‑inflamed phenotype. The nanoformulation exhibited potent antitumour activity with favourable biosafety. Our findings identify C1QBP as a potential regulator of metabolic-immune interactions and provide preclinical evidence supporting nanoparticle-mediated C1QBP targeting as a strategy to improve immunotherapy responses in BC. KEY POINTS: C1QBP drives immunosuppression in BC via a FOXM1-PLK1-LDHB-lactate axis. Genetic or pharmacological targeting of C1QBP remodels the TME towards an immune-inflamed phenotype and enhances the antitumour effects of BMS-1. Exosome-coated biomimetic nanoparticles achieve tumour-targeted co-delivery of C1QBP siRNA and BMS-1, enhancing antitumour immunity with favourable tolerability.",
+      "url": "https://doi.org/10.1002/ctm2.70965",
+      "source": "MED",
+      "doi": "10.1002/ctm2.70965",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -172,6 +284,22 @@
       "url": "https://doi.org/10.1111/1753-0407.70328",
       "source": "MED",
       "doi": "10.1111/1753-0407.70328",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43237221",
+      "topic": "AI Embeddings",
+      "title": "Exploring microbial terra incognita: cryo-EM and AI-enabled visual proteomics of uncultured microbes.",
+      "authors": "Troman L, Kundapura SS, Ghosal D.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Recent advances in metagenomics have revealed that large portions of microbial diversity are represented by uncultured and consequently poorly characterised microorganisms. Their genomes are often heavily unannotated, and they are largely refractory to genetic manipulation, posing fundamental challenges for conventional molecular and structural characterisation. Here, we use visual proteomics to describe an approach whereby protein-level structural information is mapped directly from native biological material, bypassing the identification and purification steps required by conventional structural biology. Recent advances in cryo-electron microscopy (cryo-EM), deep-learning-based model building, and structural databases increasingly allow candidate protein identities to be inferred from cryo-EM density without prior knowledge of the target. We review the potential of this approach for characterising unexplored microorganisms, the microbial terra incognita, with reference to three examples spanning ribosome-based organism identification in Asgard archaeal co-culture, discovery of a novel pilus system in candidate phyla radiation bacteria, and structural discovery from mixed environmental samples. We outline how combining cryo-EM with metagenomic surveys of the same samples could reconnect structural discoveries to their genomic background, making it possible to map biological function across the vast unexplored reaches of microbial diversity.",
+      "url": "https://doi.org/10.1042/bst20260483",
+      "source": "MED",
+      "doi": "10.1042/bst20260483",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -946,6 +1074,22 @@
       ]
     },
     {
+      "id": "PMC:PMC13917975",
+      "topic": "AI Embeddings",
+      "title": "From toxicity to ecosystem: Onco-Rheumatology as an emerging domain, a multidisciplinary guide for risk stratification and standardized management",
+      "authors": "Marotto D, Putignano G, Pirtoli L, Martinelli C, Fioravanti A, Gimigliano F, Iolascon G, Maggio M, Mutti L, Amato P, Baglio G, Giordani B, Calugi G, Fiorillo A, Franchina T, Bentivenga C, Giordano A.",
+      "journal": "",
+      "date": "2026-12-30",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13917975",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "PMC:PMC13919388",
       "topic": "AI Embeddings",
       "title": "Bridging the Evidence-to-Practice Gap in Cardiorenal-Metabolic Care: A Kuwait Expert Opinion on Optimizing Chronic Kidney Disease Management in Patients With Type 2 Diabetes",
@@ -994,150 +1138,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13919533",
-      "topic": "AI Embeddings",
-      "title": "Diffusion model-enhanced neoantigen landscape profiling prioritizes candidate neoantigens in glioblastoma across diverse populations",
-      "authors": "Fan Y, Ma X, Guo R, Zhang Y, Shi Z, Wang D.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13919533",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13918108",
-      "topic": "AI Embeddings",
-      "title": "Rapid review of the implementation and impact of patient-reported outcome measures in health systems",
-      "authors": "Yahya R, Goodwin N, Sumner J, Koh W, Loy E, Valderas J.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13918108",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13918199",
-      "topic": "AI Embeddings",
-      "title": "Integrative multi-omics defines a reproducible NCAPG-associated malignant molecular state in hepatocellular carcinoma",
-      "authors": "Liu P, Zhao M, Zhang X, Fan M, Wang C, Ji C, Yan R, Qiu J, Liu H.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13918199",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13918380",
-      "topic": "AI Embeddings",
-      "title": "Multi-omics dissection reveals a vasculogenic mimicry signature-associated epithelial state linked to immune dysfunction and a proposed HDAC1-associated gastric–gut axis in gastric cancer",
-      "authors": "Zhao L, Hong Y, Tan Y, Zhou K, Zhang J, Hu H, Xu Y, Hu N, Wu F.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13918380",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13918342",
-      "topic": "AI Embeddings",
-      "title": "When errors disappear: masked stabilization and the observability of learner development in AI-mediated writing",
-      "authors": "Ahn H, Han N.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13918342",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13918340",
-      "topic": "AI Embeddings",
-      "title": "Governing the human context gap in intelligent social network analysis: a human-centered framework for AI-driven systems",
-      "authors": "Abdallah R, Sno A.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13918340",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13918465",
-      "topic": "AI Embeddings",
-      "title": "Prevention of late postpancreatectomy hemorrhage: integrating risk prediction and stratified intervention",
-      "authors": "Geng D, Zhuang H.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13918465",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13918518",
-      "topic": "AI Embeddings",
-      "title": "Data-Driven Inverse Design of Ionically Conductive Hydrogel Formulations via Generative and Graph-Based Learning",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13918518",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13917668",
-      "topic": "AI Embeddings",
-      "title": "TBX3 knockdown partially recapitulates transcriptional features of a hirschsprung disease-associated glial-enriched state",
-      "authors": "Chen L, Yan X, Liu W, Hua M.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13917668",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13917640",
       "topic": "Long-acting PrEP",
       "title": "Alterations in sputum and fecal microbiota and their associations with systemic inflammation in patients with acute exacerbation of COPD: an exploratory cross-sectional study",
@@ -1148,6 +1148,22 @@
       "url": "https://europepmc.org/article/PMC/PMC13917640",
       "source": "PMC",
       "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43253351",
+      "topic": "Long-acting PrEP",
+      "title": "Substance-using men who have sex with men's perceptions of a smartphone digital phenotyping app for engagement in sexual health behavior change.",
+      "authors": "Sundar KH, Weinstein ER, Loynd E, Linder M, Huh J, Barrett E, Carreiro S, O'Cleirigh C, Venkatasubramanian K, Dumas A, Mayer KH, Chai PR.",
+      "journal": "",
+      "date": "2026-12-29",
+      "abstract": "Digital phenotyping, a strategy that utilizes smartphone sensor data to develop patterns of smartphone use that correspond to specific health behaviors, has the potential to be a powerful tool in understanding behavioral patterns associated with PrEP adherence in men who have sex with men (MSM) who use substances. However, given concerns around privacy and engagement, perceptions of digital phenotyping must be studied to identify barriers and opportunities. This study explores perceptions of a digital phenotyping app used in a research context among MSM who use substances. Qualitative data yielded four general thematic domains: (1) overall user experience with operating the digital phenotyping app, (2) clarity around what digital phenotyping is and how it works, (3) general privacy considerations, and (4) barriers and facilitators to engaging with this type of digital phenotyping tool in the future. These findings suggest that future digital phenotyping studies should emphasize transparency about the process and purpose of digital phenotyping to improve acceptability and engagement in key populations with increased risk of HIV.",
+      "url": "https://doi.org/10.1371/journal.pdig.0001897",
+      "source": "MED",
+      "doi": "10.1371/journal.pdig.0001897",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1276,6 +1292,22 @@
       "url": "https://doi.org/10.1136/bmjopen-2026-128999",
       "source": "MED",
       "doi": "10.1136/bmjopen-2026-128999",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "MED:43222410",
+      "topic": "Long-acting PrEP",
+      "title": "Do standard model assumptions realistically represent HIV dynamics in sex workers? A modelling analysis of South African data.",
+      "authors": "Anderegg N, Egger M, Buthelezi K, Sinqu Y, Slabbert M, Johnson LF.",
+      "journal": "",
+      "date": "2026-12-21",
+      "abstract": "Female sex workers (FSW) in sub-Saharan Africa experience disproportionately high risks of HIV infection. Mathematical models are widely used to assess the contribution of sex workers and other key populations to HIV transmission dynamics and to inform targeted programmes. However, many rely on simplifying assumptions, such as stable sex worker characteristics and constant client-to-FSW HIV transmission risk over time. These assumptions may be unrealistic and could bias modelled estimates. We used the South African Thembisa model to assess how alternative assumptions about FSW age, duration of sex work, and client-to-FSW transmission risk affect modelled HIV outcomes. We compared six scenarios that combined constant and increasing FSW age and sex work duration with constant and early-epidemic declining (exponentially or selection-adjusted) transmission risk. Each scenario was calibrated to HIV prevalence data from population-based and sex worker-specific surveys. Scenarios that allowed both FSW characteristics and transmission risk to vary over time showed the best agreement with external data, most closely reproducing HIV incidence, prevalence, and viral suppression estimates from a 2019 national sex worker survey (incidence 4.6 per 100 person-years, prevalence 62.1%, viral suppression 58.9%), and producing incidence rate ratios more consistent with estimates from the broader eastern and southern Africa region. By contrast, the scenario assuming constant FSW characteristics and transmission risk overestimated HIV incidence and underestimated prevalence and viral suppression. At the same time, this time-invariant specification attributed a much larger share of new HIV infections to sex work, with commercial sex work accounting for more than 20% of new infections in 2025, compared with 10-16% under time-varying assumptions. Overall, our findings show that HIV model estimates for sex workers are sensitive to modelling assumptions. Incorporating time-varying FSW parameters yields estimates that are more consistent with empirical data and support more reliable programme planning and evaluation.",
+      "url": "https://doi.org/10.1371/journal.pcbi.1015029",
+      "source": "MED",
+      "doi": "10.1371/journal.pcbi.1015029",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -2202,38 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13827322",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13827306",
-      "topic": "Long-acting PrEP",
-      "title": "OA-2418.4. Same-Day Initiation of Long-Acting Cabotegravir for HIV Pre-Exposure Prophylaxis in a Multi-Site Clinic Network: Real-World Persistence, Demographic Outcomes, and Prior Oral PrEP Regimen Analysis",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13827306",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13828126",
-      "topic": "Long-acting PrEP",
-      "title": "P-1114. Baseline Characteristics and Substance Use Among People Who Inject Drugs (PWID) with Evidence of Active Use in HPTN 103/PURPOSE 4: a Phase 2 Study of Twice-Yearly Subcutaneous (SC) Lenacapavir (LEN) for Pre-exposure Prophylaxis (PrEP)",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13828126",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
