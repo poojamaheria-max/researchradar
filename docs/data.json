@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T04:55:35.707278+00:00",
+  "updated": "2026-12-31T13:52:03.246597+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -98,6 +98,54 @@
       ]
     },
     {
+      "id": "MED:43256770",
+      "topic": "AI Embeddings",
+      "title": "Evaluating Changes Following the Implementation of an On-The-Job Training Case Conference Model in Public Health Nursing Care: A Mixed-Methods Study.",
+      "authors": "Sato T.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Objective</h4>This study aimed to explore changes following the implementation of an on-the-job training (OJT) case conference model in public health nursing practice, focusing on public health nurses' self-reported caring abilities, team processes, and their perceptions of care delivery and client responses.<h4>Design</h4>A convergent mixed-methods study.<h4>Method</h4>Public health nurses in supervisory positions were asked to utilize the model for 6 months across four health centers between July 2023 and March 2024. To obtain quantitative data, public health nurses (excluding those in supervisory positions) completed questionnaire surveys before and after 6 months. Qualitative data were obtained from group interviews conducted after 6 months.<h4>Results</h4>Cooperation was obtained from four health centers (n = 29 for pre-post questionnaires; n = 31 for group interviews). Quantitative data analysis revealed a significant increase in public health nurses' self-reported caring abilities (d = 0.50) and team-process scores (d = 0.40), although descriptive center-level patterns varied across the four sites. Qualitative data analysis complemented these quantitative findings and indicated that nurses perceived positive changes in their care delivery and in clients' responses.<h4>Conclusions</h4>Implementation of the OJT case conference model was associated with positive changes in nurses' self-reported caring abilities and team processes, while qualitative findings suggested perceived enhancements in care delivery; however, findings varied across centers and require confirmation in controlled studies.<h4>Implications for nursing practice</h4>Public health nurse managers may consider this structured OJT case conference model as a feasible, preliminary framework to support peer consultation and client-centered assessment in everyday workplace practice.",
+      "url": "https://doi.org/10.1002/nop2.71178",
+      "source": "MED",
+      "doi": "10.1002/nop2.71178",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43255081",
+      "topic": "AI Embeddings",
+      "title": "Single-Cell Sequencing Reveals Cell Heterogeneity and Key Regulatory Networks Associated With Pulmonary Arterial Hypertension.",
+      "authors": "Huang GW, He ZY, Lu XT, Chang KL, Zhou X, Yang HJ, Dai HL.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Pulmonary arterial hypertension (PAH) is a progressive vascular disorder marked by intricate cellular diversity within the pulmonary vasculature. This study re-analysed a previously published single-cell RNA sequencing (scRNA-seq) dataset derived from isolated pulmonary arteries of patients with PAH and healthy controls to systematically delineate cell-type-specific alterations and regulatory networks linked to disease progression. Through integrative single-cell analytical methodologies, we discerned unique transcriptional alterations in endothelial cells, smooth muscle cells, fibroblasts and immune cell types in PAH. Pathway and network analysis indicated dysregulated signalling associated with inflammation, cellular proliferation and vascular remodelling. HSPH1 has been identified as a highly variable gene and a possible regulatory hub associated with TGF-β signalling. The computational results were corroborated by immunohistochemistry validation in a monocrotaline-induced pulmonary arterial hypertension rat model. This study emphasises the importance of re-evaluating public scRNA-seq datasets to reveal new genetic insights into PAH pathophysiology and identifies HSPH1 as a potential factor in pulmonary vascular remodelling.",
+      "url": "https://doi.org/10.1049/syb2.70064",
+      "source": "MED",
+      "doi": "10.1049/syb2.70064",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43254836",
+      "topic": "AI Embeddings",
+      "title": "Epidermal Appendage Bioengineering Through Hair Follicle and Sweat Gland Fate Specification.",
+      "authors": "Oubiña H, Del Río M, Abaci HE, Velasco D, Quílez C.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Epidermal appendages, including hair follicles (HFs) and sweat glands (SGs), are specialized skin mini-organs essential for tissue homeostasis, regeneration and thermoregulation. Despite significant advances in skin tissue engineering, the generation of fully functional epidermal appendages in vitro remains a major challenge. Current models can reproduce partial appendage-like structures but fail to fully recapitulate the coordinated epithelial-mesenchymal interactions, dynamic signalling environments and multicellular complexity that govern appendage development in vivo. In this review, we discuss the developmental principles underlying epidermal appendage morphogenesis, focusing on the shared mechanisms that regulate hair follicle and sweat gland specification. We examine how epidermal cell fate emerges through the spatiotemporal integration of conserved signalling pathways, including WNT, BMP, FGF, SHH and EDA/EDAR signalling, together with epithelial competence and reciprocal epithelial-mesenchymal communication. We further analyse current in vitro approaches for appendage engineering, including the use of distinct cellular sources, biomaterials and advanced culture systems. Although these strategies have improved structural organization and partial functional maturation, they remain limited by their inability to reproduce developmental signalling dynamics and tissue-context regulation.",
+      "url": "https://doi.org/10.1111/exd.70418",
+      "source": "MED",
+      "doi": "10.1111/exd.70418",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43254813",
       "topic": "AI Embeddings",
       "title": "DeepCardia: An Attention-Guided Deep Learning Framework With Categorical Embeddings and Focal Loss for Robust Heart Disease Diagnosis.",
@@ -108,6 +156,22 @@
       "url": "https://doi.org/10.1049/syb2.70097",
       "source": "MED",
       "doi": "10.1049/syb2.70097",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43254731",
+      "topic": "AI Embeddings",
+      "title": "Glycosylation‑Guided Engineered Extracellular Vesicles as a Platform for Uterine Endometrial Drug Delivery.",
+      "authors": "Yu M, Cai J, Li H, Jiang W, Chen J, Li M, Xiao T, Wang H, Chai D, Zhang JV.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Customizable surface modifications of extracellular vesicles (EVs) hold promise for tissue-specific targeting, yet how glycosylation on EV scaffold proteins governs tropism remains poorly understood. This study demonstrates that Lamp2B-engineered EVs (EVs<sup>Lamp2B</sup>), produced from HEK293F cells stably expressing Lamp2B, show markedly enriched accumulation in the uterus relative to control EVs in mice, with pronounced deposition in endometrial stromal cells (ESCs). Integrated bioinformatic and functional studies reveal that galectin-1, a lectin abundantly expressed on ESCs, acts as a key receptor mediating this uterine enrichment. Using advanced N-glycoproteomics, it is discovered that Lamp2B on these EVs is decorated with N-Acetyllactosamine (LacNAc)-terminated N-glycans, which act as high-affinity motifs for galectin-1, providing a molecular basis for glycan-dependent uterine enrichment. It is further shown that ST6GAL1-mediated α2,6-sialylation of these LacNAc motifs on EV-associated Lamp2B disrupts ESC uptake and uterine accumulation by blocking galectin-1 binding. Repeated systemic administration of EVs<sup>Lamp2B</sup> does not elicit detectable toxicity in mice, and loading these EVs with Igf1-targeting siRNA achieves efficient gene silencing in the uterine endometrium, supporting their biocompatibility and therapeutic utility. These findings uncover a glycosylation-dependent mechanism governing engineered EV tropism and provide a proof-of-concept platform for targeted uterine therapies.",
+      "url": "https://doi.org/10.1002/jev2.70426",
+      "source": "MED",
+      "doi": "10.1002/jev2.70426",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -1074,70 +1138,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13917975",
-      "topic": "AI Embeddings",
-      "title": "From toxicity to ecosystem: Onco-Rheumatology as an emerging domain, a multidisciplinary guide for risk stratification and standardized management",
-      "authors": "Marotto D, Putignano G, Pirtoli L, Martinelli C, Fioravanti A, Gimigliano F, Iolascon G, Maggio M, Mutti L, Amato P, Baglio G, Giordani B, Calugi G, Fiorillo A, Franchina T, Bentivenga C, Giordano A.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13917975",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13919388",
-      "topic": "AI Embeddings",
-      "title": "Bridging the Evidence-to-Practice Gap in Cardiorenal-Metabolic Care: A Kuwait Expert Opinion on Optimizing Chronic Kidney Disease Management in Patients With Type 2 Diabetes",
-      "authors": "AlDahi W, Alrajab H, Al Yousef A, Al Qallaf A, Al Moemen M, Al Ajmi F, Al Awadi H, Al Hajery T.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13919388",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13917360",
-      "topic": "AI Embeddings",
-      "title": "GABBR1 attenuates pancreatic injury in streptozotocin-induced type 1 diabetes mellitus mice through suppressing cGAS-STING signaling pathway by regulating mitochondrial oxidative stress",
-      "authors": "Zhao B, Yang R, Shan T, Ma J, Li Y, Peng L, Wang X, Xi Q, Sun F, Zou L, Chen X.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13917360",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13917375",
-      "topic": "AI Embeddings",
-      "title": "Personal and organizational resource profiles and psychological well-being among Chilean teachers: a person-centered approach",
-      "authors": "Céspedes C, Bustos J, Fuentealba-Urra S, Roy D, de Morais A, Inostroza Correa M, Echeverri-Alvarez J, Morejón L, Horno A.",
-      "journal": "",
-      "date": "2026-12-30",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13917375",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13917640",
       "topic": "Long-acting PrEP",
       "title": "Alterations in sputum and fecal microbiota and their associations with systemic inflammation in patients with acute exacerbation of COPD: an exploratory cross-sectional study",
@@ -1330,14 +1330,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13916800",
+      "id": "PMC:PMC13925825",
       "topic": "Long-acting PrEP",
-      "title": "Machine Learning Approach for Predicting PrEP Awareness Among HIV-Negative Individuals in Sub-Saharan Africa: a Multi-country Analysis With Explainable AI",
-      "authors": "",
+      "title": "Reached but underserved: intersectional and structural inequities across the HIV testing and PrEP cascades among migrants in ten European countries — a community-led cross-sectional study",
+      "authors": "Wang H, Majdoub H, Flaherty-Gupta A, Isip K, Sanchez P, Nigro L, Charilaou Y, Krasidis C, M'Bayo R, Amoah S, Kouadio T, Kibet Ouko Babu R, Piercy A, Ajomale A, Yapha M, Gbedo L, Jonas K, Onyango D, Zimmermann H.",
       "journal": "",
       "date": "2026-12-18",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13916800",
+      "url": "https://europepmc.org/article/PMC/PMC13925825",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
