@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:14:56.226066+00:00",
+  "updated": "2026-12-31T04:55:35.707278+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -1154,6 +1154,22 @@
       ]
     },
     {
+      "id": "MED:43256789",
+      "topic": "Long-acting PrEP",
+      "title": "Lessons from LMIC contraceptive rollouts for injectable HIV pre-exposure prophylaxis implementation - a scoping review.",
+      "authors": "Yeboah ED, Yen CS, Watts T, Saleem H, Duroseau B, Nonyane BAS.",
+      "journal": "",
+      "date": "2026-12-30",
+      "abstract": "<h4>Background</h4>Long-acting injectable pre-exposure prophylaxis (LAI-PrEP) represents a major advancement in HIV prevention, and existing evidence suggests that these products are highly acceptable to potential users. However, acceptability alone does not guarantee equitable uptake. Social and health system barriers have historically limited the scale-up of biomedical prevention technologies. We examined facilitators and barriers to injectable contraceptive uptake in low- and middle-income countries (LMICs) to identify implementation lessons applicable to LAI-PrEP rollout.<h4>Methods</h4>The reporting of this scoping review is in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for scoping reviews (PRISMA-ScR) guidelines. We searched the following bibliographic databases: MEDLINE (via PubMed and EBSCO), Embase, Cochrane Library, Web of Science, and LILACS. Three independent reviewers conducted title and abstract review, with discrepancies resolved through discussion. Full-text screening was completed by two independent reviewers, with disagreements resolved by a third reviewer. We applied a socio-ecological framework to categorise the facilitators and barriers to injectable contraceptive uptake at the individual, interpersonal, community, and health system levels.<h4>Results</h4>A total of 120 studies were included, predominantly from Africa (66.7%) and Asia (22.5%). Fifty-three studies identified facilitators of uptake and adherence, while 88 described barriers to use and persistence. Frequently identified facilitators included method discretion, perceived effectiveness, dosing convenience, and partner support. Commonly discussed barriers included perceived side effects, partner opposition, fertility intentions, and system challenges such as stockouts and cost.<h4>Conclusions</h4>The facilitators and barriers shaping injectable contraceptive use closely parallel emerging evidence on LAI-PrEP. Translating lessons from LMIC contraceptive delivery, particularly community-based distribution, task-sharing, integrated service delivery, high-quality counseling, and affordability strategies, may support more equitable LAI-PrEP implementation and contribute to sustained HIV prevention impact.",
+      "url": "https://doi.org/10.7189/jogh.16.04402",
+      "source": "MED",
+      "doi": "10.7189/jogh.16.04402",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43253351",
       "topic": "Long-acting PrEP",
       "title": "Substance-using men who have sex with men's perceptions of a smartphone digital phenotyping app for engagement in sexual health behavior change.",
@@ -2218,22 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13827549",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13827322",
-      "topic": "Long-acting PrEP",
-      "title": "LB-2301.2. Low Rate of HIV Acquisition on Cabotegravir Pre-Exposure Prophylaxis in OPERA: Possible Long-Acting Early Viral Inhibition Observed",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13827322",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
