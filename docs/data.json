@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:07:36.523555+00:00",
+  "updated": "2027-01-01T05:16:16.265439+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -1122,6 +1122,22 @@
       ]
     },
     {
+      "id": "MED:43259621",
+      "topic": "Long-acting PrEP",
+      "title": "Advancing HIV Implementation Science at NIH: Broadening the Lens, Accelerating Impact and Leveraging Reciprocal Learning.",
+      "authors": "Donenberg G, Pulerwitz J, Sturke R, Gordon C, Lee S, Mandt R, Lee-Winn A.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Introduction</h4>Despite extraordinary advances in HIV prevention, treatment and care, substantial gaps remain between scientific discovery and population-level impact in the United States. More than 38,000 new HIV diagnoses occur annually, and many people with HIV are not engaged in care or virally suppressed. NIH-supported innovations-including antiretroviral therapy, long-acting pre-exposure prophylaxis and differentiated service delivery-have transformed what is possible. Yet, the public health impact of these advances depends on reaching the populations who could benefit from them. Implementation science is, therefore, increasingly critical for progress towards ending the HIV epidemic.<h4>Discussion</h4>Building on longstanding NIH investments, the NIH Office of AIDS Research (OAR), established by congressional mandate in 1988 to coordinate the federal investment in HIV research, is amplifying implementation science as a priority within the HIV research portfolio. OAR advances a broad implementation science lens that incorporates implementation considerations earlier and throughout the research-to-practice continuum, from intervention and product design through dissemination, scale-up and sustainability. This approach seeks to generate knowledge about how interventions can be made feasible, acceptable, accessible, scalable and sustainable in real-world settings. To accelerate this work, OAR launched Advancing Research in Implementation Science to End HIV (ARISE-HIV), a cross-NIH strategy to catalyse innovative science, strengthen coordination and partnerships, build implementation science capacity and disseminate learning. The next generation of HIV implementation science must also address emerging challenges, including effective and equitable delivery of long-acting prevention and treatment; integrated services; HIV-related comorbidities and syndemics; persistent disparities; digital delivery; and strategies for scale-up and rapid learning. Findings and discussions at the 2026 International AIDS Conference reinforced these priorities, highlighting the importance of delivery capacity, choice, equitable access, supply chains and integrated services. Global implementation experience also offers opportunities for reciprocal learning, with innovations developed internationally informing HIV prevention, treatment and care in the United States.<h4>Conclusion</h4>Future HIV breakthroughs will create new opportunities, but achieving their full population-level benefit will require effective, equitable and sustainable delivery of both existing and emerging interventions. By accelerating implementation science and incorporating implementation considerations throughout the research-to-practice continuum, NIH can help ensure that scientific discovery translates more rapidly into sustained public health impact.",
+      "url": "https://doi.org/10.1002/jia2.70246",
+      "source": "MED",
+      "doi": "10.1002/jia2.70246",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
       "id": "MED:43243984",
       "topic": "Long-acting PrEP",
       "title": "Research Progress of MicroRNAs in the Diagnosis and Treatment of Androgenetic Alopecia: From Mechanism to Clinical Translation.",
@@ -2218,22 +2234,6 @@
       "date": "2026-12-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13827659",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13827549",
-      "topic": "Long-acting PrEP",
-      "title": "OA-2418.1. Early Real-World Adoption Patterns of Long-Acting Lenacapavir for HIV PrEP in the United States (June 2025–March 2026)",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13827549",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
