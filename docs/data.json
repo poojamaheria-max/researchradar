@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:16:16.265439+00:00",
+  "updated": "2027-01-01T14:28:12.301759+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -12,6 +12,22 @@
       "url": "https://doi.org/10.1142/s0129065727500262",
       "source": "MED",
       "doi": "10.1142/s0129065727500262",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43259242",
+      "topic": "AI Embeddings",
+      "title": "Exploring the Need for Genetic Counseling Among Uninsured People in America: A Quantitative Pilot Study.",
+      "authors": "Bauer SA, Delgado N, Brandt R, Austin J.",
+      "journal": "",
+      "date": "2027-02-01",
+      "abstract": "Genetic counseling (GC) can help people understand and adapt to genetic conditions, promoting knowledge, empowerment, and improved health behaviors. Access to GC remains inequitable, particularly for uninsured, low-income, and non-White individuals, and prior assessments of access to and uptake of GC typically overlook those who have not yet accessed GC. We surveyed patients at a primary care clinic serving uninsured, low-income individuals in Wake County, North Carolina, using a tool developed by the National Society of Genetic Counselors to identify individuals who could potentially benefit from GC, and other purpose-designed items to assess potential barriers to GC access. English and Spanish surveys were distributed via QR codes, tablets, and paper copies in the clinic's waiting room from November 2024 to June 2025. Of the 102 participants, 68% were women, 67% were over age 50, and 88% were Spanish-speaking. Approximately 61% of participant responses reflected a need for GC, mainly due to conditions like diabetes or cancer. Although some reported no barriers to either virtual or in-person care (N = 15; 24%), the most frequent challenge was taking time off work (N = 29; 47%) regardless of the care delivery mechanism. Participants recommended offering appointments outside of regular business hours to enhance access to in-person visits, which were slightly preferred over virtual options, despite facing more barriers compared to virtual visits. These findings emphasize the need for further research to address the unmet GC needs of uninsured populations.",
+      "url": "https://doi.org/10.1002/jgc4.70354",
+      "source": "MED",
+      "doi": "10.1002/jgc4.70354",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -92,6 +108,854 @@
       "url": "https://doi.org/10.1111/tct.70584",
       "source": "MED",
       "doi": "10.1111/tct.70584",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13928374",
+      "topic": "AI Embeddings",
+      "title": "From synthesis to diagnosis: class-conditional generative augmentation and architecture-matched explainability for oesophageal endoscopy",
+      "authors": "Anwar Ibrahim H, Balachandran W, Huda M.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13928374",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931495",
+      "topic": "AI Embeddings",
+      "title": "Understanding antimicrobial use and the implementation of a multicomponent early-life prevention protocol on Colombian pig farms: a qualitative study",
+      "authors": "Ospina Deaza J, Hernández G, Mendoza C, Naranjo Rativa J, Osbjer K, Ortiz De Leo M, Soraci A, Dalsgaard A, Pineda Ortiz M.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931495",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931386",
+      "topic": "AI Embeddings",
+      "title": "Half-Metallicity in Transition-Metal-Embedded g‑C6N6 Monolayers: A Combined Effect of Ferromagnetic and Synergetic Interactions",
+      "authors": "Alghoul I, Othman W, Jabri A, Albalooshi H, Alnaamani A, Tit N.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931386",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931490",
+      "topic": "AI Embeddings",
+      "title": "Artificial intelligence for biomedical hydrogels from material design to clinical translation",
+      "authors": "Xu J.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931490",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931431",
+      "topic": "AI Embeddings",
+      "title": "Nanoengineered Graphene–PVDF Composites for High-Efficiency EMI Shielding and Energy Storage",
+      "authors": "Orasugh J, Temane L, Ray S.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931431",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931412",
+      "topic": "AI Embeddings",
+      "title": "Toward Multiscale Molecular Representation Learning through Geometry-Based Fragmentation for Polymer Property Prediction",
+      "authors": "Takamoto M, Sampara C, Zaverkin V, Oñoro-Rubio D, Niepert M.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931412",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931415",
+      "topic": "AI Embeddings",
+      "title": "Electroacupuncture Coupled with Conductive Hydrogel Promotes Angiogenesis by Activating Piezo1 for Traumatic Brain Injury Treatment",
+      "authors": "Shan J, Chi W, Sun D, Zhou Y, Gu Y, Li C, Zhuang Y, Chi X.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931415",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931411",
+      "topic": "AI Embeddings",
+      "title": "Current advances in therapeutic development in Sjögren’s disease",
+      "authors": "Berry J, Ng W.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931411",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931382",
+      "topic": "AI Embeddings",
+      "title": "An Injectable Microgel Composite Electronic Skin for Proactive Management of Early-Stage Pressure Ulcers: Combining Antibacterial and Anti-Inflammatory Functions with Real-Time Sensing",
+      "authors": "Chang S, Zhang S, Huang X, Wang P, Wu X, Yu Y, Li Q.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931382",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931391",
+      "topic": "AI Embeddings",
+      "title": "Caspase-1-associated mucosal-associated invariant T-cell pyroptosis shapes interleukin-18-T-bet-Granzyme B cytotoxic reprogramming in acute drug-induced liver injury",
+      "authors": "Liu Z, Deng Z, Zhai X, Li S, Zhu Y, Xie H, Chang B, Zhao X, Huang X, Wang D, Zhang M, Liang Q, Chen S, Ma H, Huang A, Lu Y, Sun Y, Bai Z, Aithal G, Zou Z.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931391",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931429",
+      "topic": "AI Embeddings",
+      "title": "Mass Cytometry-Compatible Chemical Probes for Single-Cell Metalloprotease Activity Profiling",
+      "authors": "Al Mamun A, Majchrzak M, Nguyen J, Ćwilichowska-Puślecka N, Matkowski R, Poręba M.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931429",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931396",
+      "topic": "AI Embeddings",
+      "title": "Mutational profiles and outcomes in acute myeloid leukemia patients with myelodysplasia-related gene mutations undergoing allogeneic hematopoietic cell transplantation",
+      "authors": "Guo L, Chang Y, Zhao X, Mo X, Sun Y, Cheng Y, Lyu M, Xu L, Zhang X, Huang X, Wang Y.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931396",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13928166",
+      "topic": "AI Embeddings",
+      "title": "Pharmacological evidence implicating TRPV2 in myocardial fibrosis and adverse ventricular remodeling after acute myocardial infarction",
+      "authors": "Zheng X, Xiao H, Luo M, Lu W, Guo Y.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13928166",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927007",
+      "topic": "AI Embeddings",
+      "title": "The prevention gap between adolescent and adult health programmes in India: a policy analysis and the case for a National University Health Programme",
+      "authors": "Aggarwal P, Bera O, Santhosh V.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927007",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13928116",
+      "topic": "AI Embeddings",
+      "title": "LGWAmamba: low-frequency guided wavelet attention state space model for Water Lily disease diagnosis",
+      "authors": "He F, Liu Y, Bai L.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13928116",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931617",
+      "topic": "AI Embeddings",
+      "title": "The role of Sema3A in traumatic brain injury: Mechanisms, therapeutic targets, and future directions",
+      "authors": "Zhou L, Wang B, Lyu C, Zhao J, Zhang C.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931617",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927144",
+      "topic": "AI Embeddings",
+      "title": "Miquelianin regulates glycolysis to restore inflammatory-angiogenic synergy under hyperglycemic conditions",
+      "authors": "Li T, Chen Y, Zhong Y, Liu W, Zhou J, Wang J, Chen L, Ding Y.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927144",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927157",
+      "topic": "AI Embeddings",
+      "title": "Staged and strategy-dependent engagement of early visual cortex during mental rotation: time-resolved fMRI-CPCA evidence for a hierarchical predictive account",
+      "authors": "Ye X, Zhang D.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927157",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927115",
+      "topic": "AI Embeddings",
+      "title": "DTX4 negatively regulates TBK1-associated antiviral signaling during HSV-1 corneal infection",
+      "authors": "Jia W, Xie P, Qian W, Chen C, Deng B.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927115",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927123",
+      "topic": "AI Embeddings",
+      "title": "Associations between emotional competence and psychological resilience among Chinese senior high school students: a cross-sectional serial mediation analysis of exercise-related basic psychological needs satisfaction and coping self-efficacy",
+      "authors": "Li B, Chen J, Cui H.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927123",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927514",
+      "topic": "AI Embeddings",
+      "title": "Receipt-backed, self-auditing literature-based discovery in an agentic workbench (Claude Science): prioritizing and stress-testing Perturb-seq hypotheses",
+      "authors": "Wijesinghe D, Alshammari S, McInnes B.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927514",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927158",
+      "topic": "AI Embeddings",
+      "title": "The SP110–ERN1–mTOR–ULK1 axis decouples bulk pyroptotic signatures from single-cell apoptotic and necroptotic fates in human tuberculosis",
+      "authors": "Gou Y, Luo T, Zhang X, Zhang B, Chen J, Yang Y, Zhao Y, Lv M, Li M, Xiao C, Wu J, Li Q.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927158",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927135",
+      "topic": "AI Embeddings",
+      "title": "Association between glycosylated hemoglobin A1c levels and Achilles tendinopathy in patients with type 2 diabetes mellitus: a case-control study",
+      "authors": "Luo Y, Shi Y, Cao H.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927135",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927505",
+      "topic": "AI Embeddings",
+      "title": "A taxonomy of integrals for pharmacometrics: what machine learning and artificial intelligence change, and what they cannot",
+      "authors": "Gilzad Kohan H, Kim S.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927505",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931494",
+      "topic": "AI Embeddings",
+      "title": "A Bacillus-based direct-fed microbial matches the growth benefits of bacitracin and lowers stress indicators in heat-stressed Pekin ducks",
+      "authors": "Jiral E, Allensworth C, Villarreal I, Leyva-Jimenez H, Dirks B, Delago F, Simmons J, Archer G.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931494",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927107",
+      "topic": "AI Embeddings",
+      "title": "Eye Hear You: an Aboriginal-led rural eye-care study protocol integrating workplace-based research training",
+      "authors": "Dunworth J, Towney T, Guisard Y, Amrizal H, Strasser S, Strasser R, Ward K, Gerstl B.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927107",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927091",
+      "topic": "AI Embeddings",
+      "title": "EEG microstate sequences as potential Brain–Computer Interface triggers derived from motor imagery classification",
+      "authors": "Wollmann A, Goldhacker M.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927091",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927097",
+      "topic": "AI Embeddings",
+      "title": "Shared core, divergent boundaries: how English-, Chinese-, and Arabic-language viewers categorize aesthetic emotions in 45,621 paintings",
+      "authors": "Wang Y, Yan L.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927097",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927064",
+      "topic": "AI Embeddings",
+      "title": "The Nova Scotia transcultural mental health program: a descriptive implementation case study of community-embedded psychiatric care",
+      "authors": "Agyapong B, Cassidy K, Awara M, Oguntade J, Agyapong V.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927064",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13927063",
+      "topic": "AI Embeddings",
+      "title": "Single-cell immune landscape identifies the TLR4/NF-κB–CXCL8 axis as a systemic–central inflammatory hub in migraine",
+      "authors": "Gui Y, Zhao J, Yan Z, Wang H, Zhu R, Li J, Zhang Z, Zhang P, Cui J, Zhao G.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13927063",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13928388",
+      "topic": "AI Embeddings",
+      "title": "Otsu Gaussian Weight Wild Horse Optimization (OTSU-GWWHO) segmentation and deep learning framework for Alzheimer's disease diagnosis using MRI images",
+      "authors": "Amuthan S, Senthilkumar N.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13928388",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13928274",
+      "topic": "AI Embeddings",
+      "title": "Acceptability of a domain-specific AI Chatbot for thyroid eye disease education among junior doctors: a TAME-ChatGPT technology acceptance study",
+      "authors": "Yip C, Xie J, Lee S, Chow M, Khoo O, Koh T, Ye J.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13928274",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13928858",
+      "topic": "AI Embeddings",
+      "title": "A pathway toward language equity: reimagining the science of early language promotion through community and cultural engagement",
+      "authors": "Payne T, Carta J, Darcy Mahoney A, Stapel-Wax J, Bigelow K, Goldstein H, Kaiser A, Brasher S.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13928858",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13930765",
+      "topic": "AI Embeddings",
+      "title": "Integrated application of non-invasive brain stimulation (rTMS/tDCS) in Parkinson’s disease rehabilitation: mechanisms and clinical evidence",
+      "authors": "Chen P, Gao M, An Y, Li X, Shi Q, Liang Y.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13930765",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13930916",
+      "topic": "AI Embeddings",
+      "title": "A Comparative Histomorphological Evaluation of Human Anterior Lens Capsules Fixed in Different Formalin Preparations: A Pilot Study",
+      "authors": "Laskar S, Bag S, Gupta C.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13930916",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13930566",
+      "topic": "AI Embeddings",
+      "title": "A quantitative experimental–computational pipeline for evaluating anticancer treatments in glioblastoma spheroids",
+      "authors": "Aiello L, Ceccarelli G, Benedetti L, Fantinato A, Fiorentino G, Zuccotti M, Rossino G, Collina S, Magni P, Tosca E.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13930566",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13931138",
+      "topic": "AI Embeddings",
+      "title": "Exploring barriers and facilitators for value-based healthcare implementation: a qualitative study within the OECD breast cancer PROMs working group",
+      "authors": "Gorostiza A, Kendir C, Sandelin K, Svenson C, Leon S, Fougo J, Skandarajah A, Saunders C, Massa I, Balzi W, Maltoni R, Dominici L, Ferrè F, Koppert L, Morales-Pancorbo D, Rigabert A, García-Garrido S, Alonso Martínez M, Ismael J, de la Fuente E, Worcel J, Viniegra M, Fabiano V, Rubio I, de Bienassis K, Barrenho E, Fullaondo A.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13931138",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13930849",
+      "topic": "AI Embeddings",
+      "title": "Rethinking evidence generation for pediatric very rare tumors: a diagnostic uncertainty framework applied to differentiated thyroid carcinoma and adrenocortical carcinoma",
+      "authors": "Kuhlen M, Bisogno G, Lopez-Almaraz R, Bien E, Ben-Ami T, Abele M, Reguerre Y, Cesen Mazic M, Krawczyk M, Ferrari A, Schneider D, Brecht I, Virgone C, Orbach D.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13930849",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13930772",
+      "topic": "AI Embeddings",
+      "title": "Recent advances in multimodal deep learning and machine learning fusion for prostate cancer classification",
+      "authors": "Sumathi N, Pradeepa M.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13930772",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13930547",
+      "topic": "AI Embeddings",
+      "title": "+AGIL Barcelona: Integrated Care for Community-Dwelling Older Adults with Reduced Intrinsic Capacity – a Protocol for Implementation-Research",
+      "authors": "Mazzarone T, Farré L, Soto-Bagaria L, Baró S, Cristina Ferrara M, Ribera A, Sitjà-Rabert M, Espí P, Gómez A, Falo A, Mónica Pérez L, Inzitari M.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13930547",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13928454",
+      "topic": "AI Embeddings",
+      "title": "SKConv channel-attentive fusion of triple-layer graph convolutional networks for drug-disease association prediction",
+      "authors": "Li Z, Yuan H, Hong S, Lyu Y, Hu Y, Liu H.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13928454",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13928280",
+      "topic": "AI Embeddings",
+      "title": "Diagnosis-consistent sign reporting for multi-task assessment of fetal neural tube defects in ultrasound",
+      "authors": "Liang B, Li Y, Jiang Y, Wang L, Zheng M, Peng G, Liu X, Wei Y, Zhu Q, Tan Y, Qin Y, Ma W, Li S.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13928280",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13930771",
+      "topic": "AI Embeddings",
+      "title": "Machine learning-driven strategies for untargeted screening and prevention of fentanyl-related substance abuse: a critical review",
+      "authors": "Du K, Hou C, Fan J, Ma R, Su H, Cong B, Yun K, Zhao Z.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13930771",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13930859",
+      "topic": "AI Embeddings",
+      "title": "Comparative evaluation of pretrained large language models for veterinary question answering: model-specific fine-tuning and a shared evaluation benchmark",
+      "authors": "Ozturk T, Yuksel M, Sevgen S, Kayar A.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13930859",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13928477",
+      "topic": "AI Embeddings",
+      "title": "Artificial intelligence-based analysis of FDA warning letters issued to Chinese manufacturers of gastrointestinal and hepatic pharmaceuticals",
+      "authors": "Wang Y, Liu X, Yang L, Yang Y.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13928477",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13928469",
+      "topic": "AI Embeddings",
+      "title": "The predictive effect of psychological capital on EFL learners’ learning engagement in AI-enabled environments: the role of emotion regulation as a second-stage mediator",
+      "authors": "Liang H, Wang H.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13928469",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43262109",
+      "topic": "AI Embeddings",
+      "title": "Polysaccharides From Armillariella tabescens Mycelia Ameliorate Myocardial Injury in Type 2 Diabetic Mice Possibly via Regulating Gut Microbiota-Myocardial Inflammation Axis.",
+      "authors": "Yang R, Qi L, Han H, Huang Y, Zhang Y, Yang X, Mehmood S, Chen J, Jia Q.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Polysaccharides isolated from Armillariella tabescens mycelia (AT) exert potent bioactivities in the organisms. This study aimed to evaluate the protective effects of AT against myocardial injury in type 2 diabetic mice. Mice were divided into four groups: normal (NOR), diabetes (T2DM), T2DM + 150 mg/kg AT (ATL), and T2DM + 300 mg/kg AT (ATH). Compared with the NOR group, the T2DM group exhibited elevated fasting blood glucose and serum lipopolysaccharide levels, accompanied by aggravated cardiac dysfunction, myocardial morphopathological changes, fibrosis, and apoptosis. Additionally, the T2DM group exhibited elevated levels of cardiac cytokines, NLRP3, CD86, and increased protein expression of TLR4 and NF-κB. Concurrently, T2DM mice presented with gut microbiota dysbiosis, along with impaired colonic barrier function. After six weeks of AT supplementation, the ATH group exhibited significant improvements in the aforementioned indicators. The ATL group showed moderate beneficial changes, although these effects were less pronounced than the improvements observed in the ATH group. In summary, these results suggested that AT alleviated myocardial injury in T2DM mice possibly via regulating the composition of gut microbiota, improving the colonic mucosal barrier, and reducing serum lipopolysaccharide levels, thereby modulating myocardial macrophage polarization, inhibiting myocardial inflammation and cardiomyocyte apoptosis through the TLR4/NF-κB pathway.",
+      "url": "https://doi.org/10.1002/cbdv.72002",
+      "source": "MED",
+      "doi": "10.1002/cbdv.72002",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43262104",
+      "topic": "AI Embeddings",
+      "title": "LC-MS/MS Characterization and In Vivo Acute and 28-Day Toxicity Assessment of Ethanolic Extract From Juniperus oxycedrus With Exploratory In Silico PTK2 Docking.",
+      "authors": "Messalem R, Kara Ali W, Hamli S, Benhenia K, Zaghbib I, Aouachria S, Kara M, Bouafia A, M S Abdullah M, Eddine Laouini S, Abdullah JAA.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Juniperus oxycedrus L. (J. oxycedrus) has traditionally been used for its antimicrobial, metabolic, and anti-inflammatory effects; however, data on its systemic safety remain limited. This study characterizes the polyphenolic composition of the J. oxycedrus ethanolic extract (JOEE) and evaluates its oral toxicity. Liquid chromatography-tandem mass spectrometry (LC-MS/MS) profiling identified various phenolic acids, flavan-3-ols, flavonols, and biflavonoids. In the acute oral toxicity study, no mortality or significant clinical signs were observed after a single administration at 5000 mg/kg. In the 28-day repeated-dose study, no marked adverse effects were observed at low and moderate doses within the tested conditions, whereas the highest dose (1000 mg/kg/day) was associated with exploratory organ-specific histopathological observations, especially in females. In silico prediction suggested possible immunotoxicity, cardiotoxicity, and mutagenicity associated with flavonoids. Molecular docking simulations predicted favorable interactions between the flavonoid glycosides and the protein tyrosine kinase 2 (PTK2) active site, suggesting a possible target for further investigation. Overall, JOEE showed no overt acute toxicity at the tested single doses, but repeated high-dose exposure may cause organ-specific effects, particularly in females; its safety profile appears to depend on both the duration and the dose.",
+      "url": "https://doi.org/10.1002/cbdv.72142",
+      "source": "MED",
+      "doi": "10.1002/cbdv.72142",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43262088",
+      "topic": "AI Embeddings",
+      "title": "Extract of Cyperus rotundus Alleviates Acute Liver Injury in Mice by Inhibiting the Activation of IL-6/JAK2/STAT3 Signaling.",
+      "authors": "Lou J, Wu Y, Yang X, Sun W, Fan B, Zhang R, Lai Q, Zeng G.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "This study aims to determine the protective effects of Cyperus rotundus extract against acute liver injury (ALI) in mice and to investigate the underlying mechanisms. The active components of the Fr.G fraction from the extract of C. rotundus were isolated and identified. Additionally, potential targets and signaling pathways involved in the treatment of liver injury were predicted through network pharmacology. The HEK293T-SIE cell model was established, and active fractions were screened using a dual-luciferase reporter assay. Immunofluorescence and protein analysis the effects of Fr.G on the IL-6-induced JAK2/STAT3 pathway. In vivo experiments were conducted using an LPS/D-GalN-induced ALI model to evaluate liver function markers (AST/ALT), histopathological changes, and inflammatory factors, as well as to analyze the IL-6/JAK2/STAT3 pathway. Network pharmacology analysis indicates that Fr.G could regulate the IL-6/JAK2/STAT3 signaling pathway. In vitro experiments confirmed that Fr.G inhibited IL-6-induced activation of the JAK2/STAT3 signaling pathway. In vivo studies have confirmed that Fr.G attenuates ALI in mice, reduces serum ALT and AST levels, ameliorates pathological liver damage, and suppresses expression of pro-inflammatory cytokines in liver tissue. These results collectively suggest that Fr.G exerts anti-inflammatory and liver-protective effects by inhibiting the activation of the IL-6/JAK2/STAT3 signaling pathway.",
+      "url": "https://doi.org/10.1002/cbdv.72059",
+      "source": "MED",
+      "doi": "10.1002/cbdv.72059",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43261898",
+      "topic": "AI Embeddings",
+      "title": "Mechanism of Fuzheng Sanjie Formula in Reversing Osimertinib Resistance in NSCLC by Regulating the CAF-EMT Axis.",
+      "authors": "Wang Y, Peng Q, Guan H, Zhang Y, Wang H, Peng T, Zhu J, Zhou J.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Acquired resistance to osimertinib limits treatment of EGFR-mutant non-small cell lung cancer (NSCLC). Cancer-associated fibroblasts (CAFs) and epithelial-mesenchymal transition (EMT) may contribute to this resistance, but the role of Fuzheng Sanjie formula (FZSJF) remains unclear. We tested whether FZSJF could counter osimertinib resistance by modulating CAFs and EMT. We integrated chemical profiling, network pharmacology, molecular docking, The Cancer Genome Atlas analysis, cellular assays, and xenograft experiments. Cell growth, invasion, migration, and EMT markers were assessed in H1975OR cells and TGF-β-induced CAFs, while tumor growth was evaluated in xenografts. Twenty-nine constituents were identified, and E-cadherin, N-cadherin, and vimentin emerged as EMT-related targets. The osimertinib IC<sub>50</sub> of H1975OR cells increased from 0.023 to 2.916 µM, alongside enhanced invasion, migration, and mesenchymal marker expression. CAF induction and coculture enhanced EMT-like changes and invasion. FZSJF, alone or combined with osimertinib, inhibited resistant-cell proliferation, colony formation, invasion, and migration, and suppressed EMT-associated changes in H1975OR cells and CAFs. In xenografts, FZSJF reduced tumor growth, Ki-67 staining, and mesenchymal marker expression without affecting body weight. These findings suggest that CAF-like activation may contribute to EMT-related phenotypes and may be involved in osimertinib resistance. FZSJF may help counter resistance by regulating CAFs and inhibiting EMT.",
+      "url": "https://doi.org/10.1002/cbdv.72113",
+      "source": "MED",
+      "doi": "10.1002/cbdv.72113",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43259565",
+      "topic": "AI Embeddings",
+      "title": "Developing a Conceptual Framework for Person-Centred Family Planning Services Using mHealth Applications.",
+      "authors": "Ayamolowo LB, Rall N, James S.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Aim</h4>To develop a conceptual framework for strengthening person-centred family planning (FP) services through mobile health (mHealth) applications in rural southwestern Nigeria.<h4>Design</h4>Concurrent mixed-methods design.<h4>Methods</h4>Quantitative data were obtained from 388 postpartum women and men using a questionnaire, while qualitative data were through semi-structured interviews with 14 midwives as part of the parent mixed-methods study. Findings from the parent study were reviewed, extracted, compared and triangulated, then grouped into concepts and synthesised into themes. These concepts and relationships were organised into six practice-oriented elements: agent, recipient, context, procedure, dynamics and terminus to develop the conceptual framework.<h4>Results</h4>Five interrelated themes were synthesised from the parent mixed-methods findings: individual and behavioural factors, provider-related factors, health system factors, mHealth readiness and implementation support. Individual and behavioural factors encompassed knowledge, misconceptions, sociocultural influences, partner involvement in FP. Provider-related factors included provider competence, communication, counselling and attitudes. Health system factors comprised infrastructure, resources, staffing, commodities, leadership and policy support. mHealth readiness encompassed digital literacy, mobile-phone access, infrastructure, acceptability and stakeholder readiness. Implementation support included supportive policies, stakeholder collaboration, resource mobilisation and community participation. These findings informed the conceptual framework, with person-centred care conceptualised as the foundation and mHealth as a complementary strategy for strengthening FP service delivery.<h4>Conclusion</h4>This study contributes to implementation science by developing a context-specific, theory-informed conceptual framework for strengthening person-centred FP through digitally enabled healthcare delivery. The framework provides a basis for integrating mHealth into primary healthcare systems and offers policy-relevant guidance for improving FP services in rural settings. Future research should assess its feasibility, acceptability, implementation and effectiveness.<h4>Implications for nursing practice</h4>The framework offers guidance for integrating mHealth into person-centred FP practice. Its application requires provider training and digital competency, supportive supervision, reliable infrastructure and contraceptive commodity availability.<h4>Patient or public contribution</h4>Postpartum women and men contributed quantitative data on factors influencing FP and mHealth use, while midwives provided qualitative perspectives on service delivery, barriers and opportunities for mHealth integration. These perspectives informed framework development.",
+      "url": "https://doi.org/10.1002/nop2.71153",
+      "source": "MED",
+      "doi": "10.1002/nop2.71153",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43258038",
+      "topic": "AI Embeddings",
+      "title": "Drama-Based Reflective Learning for Therapeutic Communication in Nursing Education: A Qualitative Study.",
+      "authors": "Park J, Lee H.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Aim</h4>This study explored how nursing students interpreted and reflected on therapeutic communication through a drama-based learning activity.<h4>Design</h4>A qualitative descriptive study.<h4>Methods</h4>Reflective reports written by 88 undergraduate nursing students at a nursing college in South Korea after viewing selected scenes from a Korean medical drama depicting therapeutic and non-therapeutic communication were analysed using qualitative content analysis.<h4>Results</h4>Four interrelated dimensions were identified: relational and contextual interpretation of clinical communication, emotional attunement in therapeutic communication, relational responsibility in clinical communication, and professional self-reflection in communication practice. Students interpreted therapeutic communication as a relational practice encompassing information exchange, empathy, clinical context, professional accountability, and responsiveness to patients' and caregivers' needs.<h4>Conclusion</h4>The findings illustrate how nursing students interpreted and reflected on the relational, emotional, contextual, and professional dimensions of therapeutic communication. Drama-based reflective activities may provide a supplementary approach for exploring these dimensions in nursing education.<h4>Implications for the profession and/or patient care</h4>Nursing educators may use selected medical drama scenes to facilitate structured reflection and discussion on patient-centered communication, empathy, and professional responsibilities. Further research is needed to evaluate their effects on actual communication behaviours and competencies.<h4>Impact</h4>This study provides qualitative insights into nursing students' interpretations of therapeutic communication following a drama-based reflective activity. The findings highlight the potential value of medical dramas as supplementary educational resources for exploring communication within clinical and relational contexts.<h4>Reporting method</h4>This study adhered to the Standards for Reporting Qualitative Research (SRQR).<h4>Patient or public contribution</h4>No patient or public contribution. Patients or members of the public were not involved in the design, conduct, analysis, interpretation, or reporting of this study.",
+      "url": "https://doi.org/10.1002/nop2.71176",
+      "source": "MED",
+      "doi": "10.1002/nop2.71176",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43257722",
+      "topic": "AI Embeddings",
+      "title": "Metabolite-Characterized Cosmos caudatus Extract Attenuates Doxorubicin-Induced Pulmonary Toxicity in Female Wistar Rats.",
+      "authors": "Soetedjo FA, Kristijanto JAF, Triadi A, Wiedagdo SA.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Doxorubicin (DOX) can cause pulmonary toxicity through oxidative stress, inflammation, and apoptosis. This study investigated whether Cosmos caudatus extract (CCE) mitigates these effects in female Wistar rats. CCE was characterized by phenolic and flavonoid contents, DPPH, ABTS, FRAP antioxidant assays, and untargeted LC-HRMS profiling. Rats were allocated to six groups (n = 5/group): control, DOX, CCE200, CCE400, DOX+CCE200, and DOX+CCE400. Outcomes included pulmonary function, bronchoalveolar lavage fluid inflammatory markers, lung histopathology, oxidative stress indices, total caspase-3 and vascular endothelial growth factor A (VEGF-A) concentrations, and expression of genes associated with apoptosis, antioxidant defense, and tissue repair. CCE showed antioxidant activity in cell-free assays, while LC-HRMS enabled tentative annotation of metabolites. Compared with DOX, both CCE doses improved pulmonary function, inflammatory and redox profiles, histopathological findings, and selected molecular measures. These results suggest CCE attenuates DOX-associated lung injury. Further studies should assess underlying mechanisms, bioavailability, DOX pharmacokinetics, antitumor efficacy, and long-term pulmonary remodeling.",
+      "url": "https://doi.org/10.1002/cbdv.72077",
+      "source": "MED",
+      "doi": "10.1002/cbdv.72077",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"
@@ -258,870 +1122,6 @@
       ]
     },
     {
-      "id": "MED:43251530",
-      "topic": "AI Embeddings",
-      "title": "Integrated pan-cancer single-cell and spatial transcriptomics uncover TPI1&lt;sup&gt;+&lt;/sup&gt; cancer-associated fibroblasts contribute to CD8&lt;sup&gt;+&lt;/sup&gt; T exhaustion via PIAS3-JAK2-STAT3 axis to dampen anti-PD-1 efficacy in lung adenocarcinoma.",
-      "authors": "Li S, Yang B, Song H, Chen L, Lu Y, Yue J, Liu K, Li W.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Introduction</h4>The diverse phenotypic and functional states of cancer-associated fibroblasts (CAFs) are shown to shape responses to immune checkpoint inhibitor (ICI) therapy. However, the role of inflammatory CAFs (iCAFs) in modulating immunotherapeutic efficacy remains unexplored.<h4>Methods</h4>Leveraging 11 pan-cancer scRNA-seq and spatial transcriptomics datasets, we characterize significant function and spatial context of iCAF in ICI treatment. The 16 pan-cancer RNA-seq cohorts enable development of iCAF-Immunotherapy Signature (ICIS), predicting ICI response with machine learning. Mechanistic investigation was elucidated through primary tumour-CAF-CD8<sup>+</sup> T-cell co-culture systems, with CCK-8, EdU, colony formation, wound healing and Transwell assays in tumour-CAF co-culture systems. We performed qRT-PCR, Western blotting, co-immunoprecipitation, ubiquitination and protein stability assays to clarify TPI1-PIAS3-JAK2-STAT3 axis. We used murine syngeneic model to validate in vivo antitumour efficacy of CAF-expressing triosephosphate isomerase 1 (TPI1) silencing with anti-PD-1 immunotherapy, analysing tumour growth, survival and immune infiltration. Flow cytometry and enzyme-linked immunosorbent assay were applied to quantify CD8<sup>+</sup> T effector cytokines and exhaustion markers.<h4>Results</h4>The scRNA-seq analysis revealed significantly higher iCAF proportions in non-responders, with ICIS exhibited robust predictive capacity for ICI efficacy. Spatial transcriptomics revealed spatial proximity and cell-cell interactions between iCAFs and exhausted CD8<sup>+</sup> T cells were correlated with ICI outcomes. In vitro co-culture assays confirmed TPI1 knockdown in CAFs markedly restored effector function of CD8<sup>+</sup> T cells, upregulating GZMB, IFN-γ, perforin and TNF-α while downregulating exhaustion markers. Mechanistically, TPI1 interacts with PIAS3 and mediates PIAS3 deubiquitination to stabilize PIAS3 protein, thereby suppressing JAK2-STAT3 signalling cascade. In LUAD mouse models, combined CAF-expressing TPI1 silencing and anti-PD-1 treatment profoundly suppressed tumour progression, prolonged survival and increased proportion of functional CD8<sup>+</sup> GZMB<sup>+</sup>/IFN-γ<sup>+</sup> T while alleviating immune exhaustion.<h4>Conclusion</h4>Our study established a high-performance ICIS for ICI patient stratification. Collectively, we expand fundamental understanding of iCAF-mediated immunotherapy resistance and propose CAF-TPI1 inhibition as a promising combinatorial strategy to potentiate anti-PD-1 immunotherapy in LUAD.",
-      "url": "https://doi.org/10.1002/ctm2.70956",
-      "source": "MED",
-      "doi": "10.1002/ctm2.70956",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43251515",
-      "topic": "AI Embeddings",
-      "title": "Targeting the C1QBP-FOXM1-PLK1-LDHB axis with exosome-coated siRNA nanocarriers sensitises breast cancer to PD-1/PD-L1 blockade.",
-      "authors": "Chu Y, Zhao L, Fu Z, Liu Y, Tian HD, Zhang Y, Ma X, Gong Y, Jin S, Fan Q, Zhang X, Zhang Y, Wang N, Yang Z, Li J, Li H, Yu Y, Hou J, Jin M, Wang Y, Sun W, Zhang X, Pang D, Huang Q, Wu H.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Breast cancer (BC) responds poorly to immune checkpoint blockade (ICB) owing to an immunosuppressive tumour microenvironment (TME), and effective strategies to overcome this resistance remain an urgent clinical need. Through integrative analyses of public datasets, syngeneic mouse models, and multi-omics profiling, we identified complement component 1q-binding protein (C1QBP) as an important regulator associated with immunosuppressive remodelling and reduced responsiveness to ICB. Mechanistically, C1QBP sustains a FOXM1‑PLK1‑LDHB axis that upregulates lactate production, suppressing antitumour immunity. Genetic or pharmacological inhibition of C1QBP reduced tumour growth, enhanced CD4<sup>+</sup> and CD8<sup>+</sup> cell infiltration, and sensitised BC to PD-1/PD-L1 inhibitor (BMS-1) in mouse models. We further developed an exosome membrane‑coated ZIF‑8 metal‑organic framework nanoparticle for tumour‑targeted co‑delivery of C1QBP siRNA and BMS-1. The engineered nanoparticles exhibited pH‑responsive release, preferentially accumulated in tumours, effectively silenced C1QBP expression, and remodelled the TME towards an immune‑inflamed phenotype. The nanoformulation exhibited potent antitumour activity with favourable biosafety. Our findings identify C1QBP as a potential regulator of metabolic-immune interactions and provide preclinical evidence supporting nanoparticle-mediated C1QBP targeting as a strategy to improve immunotherapy responses in BC. KEY POINTS: C1QBP drives immunosuppression in BC via a FOXM1-PLK1-LDHB-lactate axis. Genetic or pharmacological targeting of C1QBP remodels the TME towards an immune-inflamed phenotype and enhances the antitumour effects of BMS-1. Exosome-coated biomimetic nanoparticles achieve tumour-targeted co-delivery of C1QBP siRNA and BMS-1, enhancing antitumour immunity with favourable tolerability.",
-      "url": "https://doi.org/10.1002/ctm2.70965",
-      "source": "MED",
-      "doi": "10.1002/ctm2.70965",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43245055",
-      "topic": "AI Embeddings",
-      "title": "Altered Symptom-Specific Coupling of Structural and Functional Connectivity in Autism.",
-      "authors": "Qing P, Liu Q, Wang Z, Le J, Ma X, Jiang X, Li F, Kendrick K, Feng T, Zhao W.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Objective</h4>Autism spectrum disorder (ASD) is a neurodevelopmental condition characterized by impaired social communication and restricted, repetitive behaviors (RRB), accompanied with atypical brain connectivity patterns whose underlying neurobiological mechanisms remain incompletely understood. While previous neuroimaging studies of brain connectivity have primarily relied on single-modality analyzes, potentially neglecting structure-function interactions.<h4>Method</h4>We employed a novel multimodal approach integrating diffusion tensor imaging (DTI) and resting-state fMRI data to examine differences in the structure and functional connectivity (SC-FC) coupling between individuals with ASD (N = 82) and typically developing controls (N = 60) from the Autism Brain Imaging Data Exchange-II (ABIDE-II) dataset (discovery cohort). By combining principal component analysis of structural connectivity matrices with functional connectivity regression modeling, we identified distinct network-specific coupling abnormalities in ASD. To assess clinical relevance, we evaluated correlations between SC-FC coupling patterns and Autism Diagnostic Observation Schedule-2 (ADOS-2) subscale scores using Spearman rank correlations. Cortical enrichment was evaluated across seven cortical networks using 5000 spherical rotations, excluding the subcortical (SUB) network. Finally, we validated these associations in an independent test cohort (N = 22) using supervised machine learning.<h4>Results</h4>Our results demonstrated distinct, network-specific alterations in SC-FC coupling in ASD compared to neurotypical controls: enhanced SC-FC coupling in visual (VIS) and subcortical (SUB) networks, while reduced SC-FC coupling in the default mode network (DMN). Crucially, among these networks, regional associations linked social affect symptoms to SUB areas, whereas RRB severity correlated with the VIS network. Symptom-prediction models showed significant performance in the independent ASD cohort.<h4>Conclusion</h4>Our findings not only provide novel insights into the neurobiological underpinnings of ASD heterogeneity but also suggest SC-FC coupling as a potential biomarker for guiding targeted neuromodulation of symptom-specific neural circuits.",
-      "url": "https://doi.org/10.1002/cns.71355",
-      "source": "MED",
-      "doi": "10.1002/cns.71355",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43244847",
-      "topic": "AI Embeddings",
-      "title": "Large-Sample Case-Control Multimodal Integration of Structural-Functional Connectivity and Cortical Functional Gradients in Primary Dystonia.",
-      "authors": "Xu J, Zhang H, Gong S, Lin J, Lu Y, Zhang J, Shen H, Zhong L, Liu H, Ou Z, Yan Z, Zhang W, Peng K, Liu G.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Dystonia (DYT) is a heterogeneous movement disorder involving widespread network dysfunction across basal ganglia-cerebellum-thalamus-cortex circuits. Structural-functional coupling (SFC) may serve as a marker of such dysfunction, but its spatial distribution and relation to cortical hierarchy remain unclear. To characterize regional SFC abnormalities and assess their alignment with cortical gradients, aiming to clarify network-level pathophysiology in DYT. We enrolled 208 patients with primary DYT, including 101 blepharospasm (BSP), 41 blepharospasm-oromandibular dystonia (BOM), 53 cervical dystonia (CD), and 13 other subtypes of dystonia, as well as 150 matched healthy controls (HCs). All underwent multimodal MRI. Connectomes were constructed using the Schaefer 400-parcel atlas. SFC was quantified via Spearman correlations between structural and functional connectivity. Cortical gradients were derived using diffusion map embedding. Group differences were assessed with general linear models (FDR-corrected). Compared to HCs, DYT patients showed significant altered SFC in 11 cortical regions spanning salience, attention, limbic, visual, and default mode networks. Functional gradients revealed reduced values in visual and default networks, but increased values in attention and control networks in the DYT patients. Structural gradients were not significantly altered in the DYT but altered in several brain regions in the BSP. We also found significant associations between SFC and functional gradients one/functional gradients two/structural gradients one in HCs, DYT, and its subtypes. DYT involves widespread altered SFC and cortical hierarchy, indicating impaired integrative processing across distributed networks. These findings support a hierarchical dysfunction model of DYT and highlight gradient-informed SFC mapping as a potential framework for network-based classification and therapeutic targeting.",
-      "url": "https://doi.org/10.1002/hbm.70712",
-      "source": "MED",
-      "doi": "10.1002/hbm.70712",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43244323",
-      "topic": "AI Embeddings",
-      "title": "ChemSpace Copilot: Agentic AI for Interactive Visualization and Exploration of Chemical Space.",
-      "authors": "Orlov AA, Volkov M, Milova ES, Horvath D, Varnek A.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Chemography provides a foundational approach to exploring chemical space by compressing high-dimensional representations of chemical structures into two-dimensional maps, enabling clearer interpretation of similarity, diversity, and activity. Such maps support core chemoinformatics tasks-structure-activity relationship analysis, library design, virtual screening, and de novo design. In practice, effective use of chemography relies on manual application of data analysis tools and expert-driven interpretation of the resulting landscapes for hypothesis generation. To support chemography-guided exploration, we introduce ChemSpace Copilot-an agentic AI application that encapsulates standard chemographic workflows based on the nonlinear dimensionality reduction technique generative topographic mapping (GTM). ChemSpace Copilot enables researchers to perform chemographic tasks end-to-end through an intuitive, chatbot-style interface. Its modular toolkit integrates chemical data retrieval from ChEMBL, GTM parameter optimization, chemotype analysis, and report generation. We further demonstrate the extensibility of the framework by integrating generative deep learning models with synthesis planning, enabling illustrative end-to-end molecular discovery from design to synthetic feasibility. We demonstrate its utility across four tasks: exploration of ChEMBL's chemical space, chemography-guided compound generation, synthesis prediction, and peptide design.",
-      "url": "https://doi.org/10.1002/minf.70070",
-      "source": "MED",
-      "doi": "10.1002/minf.70070",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43244147",
-      "topic": "AI Embeddings",
-      "title": "Reduced Multiscale Entropy of Glucose Fluctuations Is Associated With Remission After Intensive Insulin Therapy: A Window Into the Dynamics of Metabolic Recovery.",
-      "authors": "Ye W, Xu C, Tang S, Zheng Z, Liu J, Li Y, Liu L.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Aims</h4>Glucose complexity reflects the dynamic properties of glucose fluctuations. This study evaluated whether glucose complexity was associated with diabetes remission independently of conventional glycemic metrics in patients receiving short-term intensive insulin therapy (SIIT).<h4>Methods</h4>We included 93 patients with newly diagnosed type 2 diabetes mellitus (T2DM) who received SIIT and continuous glucose monitoring during SIIT, with posttreatment follow-up for at least 1 year. Glucose complexity was quantified using multiscale entropy (MSE) across four time scales (15, 30, 45, and 60 min; MSE<sub>1</sub>-MSE<sub>4</sub>).<h4>Results</h4>The 1-year diabetes remission rate was 54.8% (51/93). Patients who achieved remission exhibited lower glucose complexity during SIIT despite comparable overall glycemic exposure. Lower MSE was also associated with greater improvements in glycemic control and β-cell function. Logistic regression analyses demonstrated graded inverse associations independent of conventional CGM metrics. Taking MSE<sub>2</sub> as an example, compared with the lowest tertile, the remission odds were significantly lower in the intermediate (OR 0.19, 95% CI 0.05-0.69) and highest tertiles (OR 0.13, 95% CI 0.04-0.47). Restricted cubic spline analyses showed L-shaped associations between MSE<sub>1-4</sub> and diabetes remission (all nonlinear p < 0.05), with inflection points at 0.43, 0.67, 0.83 and 0.96, respectively.<h4>Conclusions</h4>Reduced glucose complexity was associated with a higher likelihood of diabetes remission after SIIT. These findings suggest that glucose complexity may provide a dynamic window into metabolic recovery, offering complementary insights beyond conventional glycemic metrics.",
-      "url": "https://doi.org/10.1111/1753-0407.70328",
-      "source": "MED",
-      "doi": "10.1111/1753-0407.70328",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43237221",
-      "topic": "AI Embeddings",
-      "title": "Exploring microbial terra incognita: cryo-EM and AI-enabled visual proteomics of uncultured microbes.",
-      "authors": "Troman L, Kundapura SS, Ghosal D.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Recent advances in metagenomics have revealed that large portions of microbial diversity are represented by uncultured and consequently poorly characterised microorganisms. Their genomes are often heavily unannotated, and they are largely refractory to genetic manipulation, posing fundamental challenges for conventional molecular and structural characterisation. Here, we use visual proteomics to describe an approach whereby protein-level structural information is mapped directly from native biological material, bypassing the identification and purification steps required by conventional structural biology. Recent advances in cryo-electron microscopy (cryo-EM), deep-learning-based model building, and structural databases increasingly allow candidate protein identities to be inferred from cryo-EM density without prior knowledge of the target. We review the potential of this approach for characterising unexplored microorganisms, the microbial terra incognita, with reference to three examples spanning ribosome-based organism identification in Asgard archaeal co-culture, discovery of a novel pilus system in candidate phyla radiation bacteria, and structural discovery from mixed environmental samples. We outline how combining cryo-EM with metagenomic surveys of the same samples could reconnect structural discoveries to their genomic background, making it possible to map biological function across the vast unexplored reaches of microbial diversity.",
-      "url": "https://doi.org/10.1042/bst20260483",
-      "source": "MED",
-      "doi": "10.1042/bst20260483",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43230930",
-      "topic": "AI Embeddings",
-      "title": "Neutralizing Antibody Dynamics of SARS-CoV-2 3 Years After Vaccination and Breakthrough Infection in People Living With HIV.",
-      "authors": "Ma YM, Wang MF, Xia YH, Kong M, Yang GJ, Chen RR, Wang XJ, Wang GQ, Cheng YM, Zhu XL, Li LL, Xi J, Jiang MD, Ma MJ.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "To investigate the long-term durability and evolution of SARS-CoV-2 neutralizing antibodies in people with HIV. In this 3-year longitudinal study, we enrolled 22 adults with well-controlled HIV who received a homologous CoronaVac inactivated vaccine booster, and who subsequently experienced Omicron BA.5/BF.7 breakthrough infection in late 2022. Serum samples collected at 11 time points were tested by a pseudovirus neutralization assay against the ancestral D614G strain and 16 variants from Alpha to XEC. Principal component analysis and t-distributed stochastic neighbor embedding and unsupervised clustering were used to identify antibody-response phenotypes. The coefficient-of-variation analysis quantified inter-individual variability and temporal convergence. Neutralizing titers against most tested variants were low or undetectable after booster vaccination. BA.5/BF.7 breakthrough infection induced strong but kinetically distinct responses. Neutralization against early Alpha, Beta, Gamma, Delta, BA.1 variant enhanced post-infection, then slowly declined, whereas titers against later Omicron sublineages BA.5, XBB.1.5, JN.1, and KP.3 increased more gradually and were sustained. Notably, neutralizing activity against the recent KP.3.1.1 and XEC variants continued to increase throughout the follow-up period, albeit with delayed onset and lower peak titers. Unsupervised clustering revealed four distinct immunophenotypes (minimal, high-recall, robust-sustained, and intermediate responders). Despite this initial heterogeneity, antibody profiles showed progressive convergence over time after infection. Repeated antigen exposure through vaccination and subsequent infection drives broad, durable, increasingly convergent neutralizing antibody responses in people with HIV. These findings support extended booster intervals in this population while highlighting the need to identify minimal responders who may benefit from tailored immunization strategies.",
-      "url": "https://doi.org/10.1002/jmv.71242",
-      "source": "MED",
-      "doi": "10.1002/jmv.71242",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43224636",
-      "topic": "AI Embeddings",
-      "title": "Privacy-Preserving Decentralized Clinical Trial Workflows Using Homomorphic Encryption and Federated Learning: A Pilot Implementation Study.",
-      "authors": "Kang J, Shin D, Lee G, Yoon HJ, Lee S, Yu KS, Kim KH, Hwang JG, Huh KY.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "This study explored the implementation of homomorphic encryption (HE) and federated learning (FL) into a privacy-preserving decentralized clinical trial (DCT) workflow. A prospective multicenter pilot implementation study was conducted implementing three privacy-preserving methodologies: (i) HE-based remote prescreening via cardiovascular disease (CVD) risk calculation, (ii) HE-based delegated endpoint (CVD risk) calculation, and (iii) FL-based model development across study sites. Agreement between HE-generated and investigator-calculated risk values was assessed among volunteers proceeding to formal screening and at three trial visits. Post hoc, in-sample analyses examined prediction errors and agreement between FL and a feature-matched centralized model. During prescreening, 40 accounts generated 603 CVD risk calculations, and 17 volunteers subsequently underwent formal screening. HE-generated and investigator-calculated values were concordant in 15 of 17 verified prescreening cases (88.2%); two discrepancies arose from application-level errors. An additional application-use error caused one inappropriate prescreening exclusion. All 36 site-operated HE calculations were concordant with investigator-derived values. The FL implementation highlighted challenges in coordinating sequential training and validating site-level data before database lock. This pilot provides practical lessons on application validation, participant support, and data management rather than evidence of readiness for broader clinical deployment.",
-      "url": "https://doi.org/10.1111/cts.70808",
-      "source": "MED",
-      "doi": "10.1111/cts.70808",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43223564",
-      "topic": "AI Embeddings",
-      "title": "Professional Perspectives on the Barriers and Facilitators to Implementation of Early-Identification Tools in the Follow-Up of Neurodevelopmentally High-Risk Infants in the United Kingdom.",
-      "authors": "Karen M, Maw T, Palanisami B, Reshma S, Melissa G.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>Early diagnosis of cerebral palsy (CP) allows timely intervention during a critical window of neuroplasticity, improving developmental outcomes and reducing parental stress. Despite international guidelines recommending early-identification (EI) tools such as Prechtl's General Movements Assessment (GMA) and the Hammersmith Infant Neurological Examination (HINE), uptake remains limited in UK practice. This study explored the perspectives of health professionals on barriers and facilitators to implementing EI tools within two NHS trusts in Liverpool, United Kingdom.<h4>Methods</h4>We purposively recruited participants across neonatal, paediatric, physiotherapy and community services. Individual semi-structured interviews and subsequent focus groups were audio-recorded and transcribed verbatim. Data were analysed using a mixed inductive-deductive approach, guided by constructs from the Framework for Implementation Research.<h4>Results</h4>Nineteen professionals completed individual semi-structured interviews. Seven of these participants also took part in one of two focus groups. Participants acknowledged the potential benefits of EI tools for improving outcomes, enabling earlier support for families and supporting clinical decision-making. However, barriers spanned multiple CFIR domains, including uncertainty around role delineation, limited training, concerns about parental anxiety and misalignment between neonatal and community service commissioning. Resource limitations and unclear implementation pathways further hindered adoption. Facilitators included a strong culture of innovation, alignment with organisational values, interdisciplinary enthusiasm for joint working and emerging strategic opportunities such as regional pathway development. Engagement with external networks and improved dissemination of evidence were also seen as key to successful uptake.<h4>Conclusions</h4>Implementation of EI tools for CP in UK NHS settings may be supported by clear leadership, targeted training and structural alignment across services. Although professionals identified that barriers exist at individual, organisational and system levels, they expressed a strong motivation to improve long-term outcomes for high-risk infants. Local strategies, including joint working and education, alongside national guidance and evidence on cost-effectiveness, will be critical to support implementation into routine care.",
-      "url": "https://doi.org/10.1111/cch.70406",
-      "source": "MED",
-      "doi": "10.1111/cch.70406",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43222744",
-      "topic": "AI Embeddings",
-      "title": "Abstracts from the 22nd Annual Meeting of The British Association for Gynaecological Pathologists (BAGP) held in London, UK. June 4-5, 2026.",
-      "authors": "",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://doi.org/10.1097/pgp.0000000000001230",
-      "source": "MED",
-      "doi": "10.1097/pgp.0000000000001230",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43219214",
-      "topic": "AI Embeddings",
-      "title": "Fast 3D scintillation dosimetry using single view deep learning reconstruction.",
-      "authors": "Horik A, Drouin N, Thibault S, Archambault L.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>With the growing complexity of external beam radiation therapy (RT), the need for comprehensive three-dimensional (3D) quality assurance (QA) has become increasingly evident. Although clinical QA relies on one- and two-dimensional dose measurements, it has been demonstrated that explicit 3D dose measurements with high spatial and temporal resolution are necessary for the satisfactory verification of RT treatments.<h4>Purpose</h4>To develop a novel scintillation-based real-time 3D dosimeter for the QA of linear accelerators used in external beam RT.<h4>Methods</h4>The experimental setup used a 1000  cm3 cubic polyvinyltoluene-based scintillator, two planar mirrors positioned to capture three orthogonal views of the scintillator in a single image, and a CCD camera. To retrieve the 3D dose distributions absorbed within the scintillator, a deep learning model leveraging the advantages of transformers and convolutional neural networks (CNNs) was trained to reconstruct the 3D light distribution from a single image. Training of the model was performed in a supervised manner and included two phases: pretraining and fine-tuning. In the pretraining phase, 35,000 sets of synthetic orthogonal projections (70%/15%/15% split: training, validation, and testing, respectively) were generated through ray tracing techniques implemented in Python, whereas 249 experimental projections (70%/18%/12% split) were used for fine-tuning. Ground truth dose distributions obtained from an empirical depth-dose equation convolved with a Gaussian kernel and from treatment planning system (TPS) calculations were employed for pretraining and fine-tuning, respectively. Evaluations were performed on 30 test experimental distributions, for which beam profiles (BPs) and percentage depth dose (PDD) curves were compared to TPS calculations and film measurements. 3D evaluation metrics, namely the structural similarity index measure (SSIM), the root mean square error (RMSE), and the Pearson correlation coefficient, as well as 3D gamma analysis, were used to assess the reconstruction quality.<h4>Results</h4>The proposed deep learning model accurately reconstructed 3D dose distributions from single images, showing strong agreement with TPS calculations. On 30 test treatment plans, it achieved a mean gamma pass rate (GPR) of 91.7% (3%/3 mm criterion and 10% dose threshold), increasing to 96.5% when excluding two outliers. Mean SSIM, RMSE, and Pearson correlation values of 0.90, 0.065, and 0.969 were obtained, respectively. PDD and BP comparisons confirmed accurate depth-dose deposition and field shape reproduction, with RMSE values between 0.7% and 9.3%. The prototype achieved a spatial resolution of 1×1×1   mm3 and a temporal resolution of 4 s, with a model inference time of 15.5±0.9  ms. Ablation experiments showed that pretraining, as well as the inclusion of all three orthogonal views, positional encoding, and the CNN patch embedding, were essential, as omitting these components reduced all metric values.<h4>Conclusions</h4>The scintillation-based prototype proposed in this work successfully reconstructed the 3D dose distribution absorbed within the volume. By combining the imaging of a volumetric plastic scintillator with a transformer-CNN deep learning reconstruction network, this work introduces a fully linac-independent, fast, water-equivalent, and scalable 3D dosimetry system suitable for QA applications in external beam RT.",
-      "url": "https://doi.org/10.1002/mp.70804",
-      "source": "MED",
-      "doi": "10.1002/mp.70804",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43188989",
-      "topic": "AI Embeddings",
-      "title": "The Distance Between Us: Mapping Inequality in Guangzhou's AI Healthcare Landscape.",
-      "authors": "Guo Z.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "This article examines how AI-assisted triage reshapes access to healthcare in Guangzhou. While online booking lets patients arrange a visit, AI-assisted triage uses symptoms entered in a hospital app to suggest which outpatient department to approach. The study combines a 2023 survey of 523 residents with interviews and field observations. Younger respondents, those with more education, and those living in central districts more often reported using AI-mediated healthcare and finding it easy to navigate. In one observed encounter, reception staff used the app's recommendation to direct a patient to the appropriate registration desk. Another resident, unable to obtain a recommendation through the app, travelled to the hospital to ask staff which department to visit. Some residents relied on family members to navigate the app or interpret its instructions. The benefits of AI-assisted triage depend on whether residents can obtain guidance before reaching the hospital and whether staff can help them act on it. When the app fails to provide usable guidance, patients may have to travel to ask in person, family members may step in, and reception staff may take on the work of directing patients.",
-      "url": "https://doi.org/10.1111/1467-9566.70310",
-      "source": "MED",
-      "doi": "10.1111/1467-9566.70310",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43187978",
-      "topic": "AI Embeddings",
-      "title": "Artificial Intelligence in Food Allergy: A Cross-Domain Translational Framework From Molecular Prediction to Population Health.",
-      "authors": "Hussain Y, Zeb A, Waqas M, Waterhouse GIN, Raghavan V, Wang J.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Food allergies impose a considerable socioeconomic and clinical burden, posing a major global health concern. Their increasing prevalence places additional demands on healthcare resources for diagnosis and treatment. Current diagnostic tools lack the necessary predictive resolution for proactive-tailored therapy. This narrative review proposes a food-allergy-specific, five-level translational framework connecting molecular prediction, precision diagnosis, treatment optimization, real-time monitoring, and population health, with particular emphasis on cross-domain integration and evidence requirements. Furthermore, this review integrates novel artificial intelligence (AI) applications across five interconnected domains: (i) prediction/identification of allergen and binding of T-cell receptors using deep learning; (ii) precision diagnostics through natural language processing (NLP) and multi-omics integration; (iii) treatment-response prediction using clinical and molecular biomarkers, alongside the prospective applications of causal inference and reinforcement learning (RL) for personalized immunotherapy optimization; (iv) investigation of wearable technologies for early recognition of anaphylaxis-associated physiological changes; and (v) prospective applications of federated learning in population-level surveillance and equitable healthcare research. The framework identifies critical gaps in data standardization, pediatric-specific model validation, and the prospective integration of molecular biomarkers with real-time physiological monitoring. The review concludes by providing a strategic roadmap for shifting food allergy management from a reactive clinical approach toward proactive, AI-driven precision medicine. This transition could improve diagnostic accuracy, treatment personalization, patient safety, and quality of life across affected populations.",
-      "url": "https://doi.org/10.1111/1541-4337.70738",
-      "source": "MED",
-      "doi": "10.1111/1541-4337.70738",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43183003",
-      "topic": "AI Embeddings",
-      "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2027.",
-      "authors": "American Diabetes Association Professional Practice Committee for Diabetes*\n.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "The American Diabetes Association (ADA) \"Standards of Care in Diabetes\" includes the ADA's current clinical practice recommendations and is intended to provide the components of diabetes care, general treatment goals and guidelines, and tools to evaluate quality of care. Members of the ADA Professional Practice Committee for Diabetes, an interprofessional expert committee, are responsible for updating the Standards of Care annually. For a detailed description of ADA standards, statements, and reports, as well as the evidence-grading system for ADA's clinical practice recommendations and a full list of Professional Practice Committee members, please refer to Introduction and Methodology. Readers who wish to comment on the Standards of Care are invited to do so at professional.diabetes.org/SOC.",
-      "url": "https://doi.org/10.2337/dc27-s016",
-      "source": "MED",
-      "doi": "10.2337/dc27-s016",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43179404",
-      "topic": "AI Embeddings",
-      "title": "Protocols for Immunohistochemistry and Immunofluorescence Studies of Wound Healing in Porcine Cornea and Skin.",
-      "authors": "Sandoval-Castellanos AM, Ke Y, Zhu K, Recendez C, Yang HY, Gallegos A, Lin K, Soulika A, Rolandi M, Isseroff R, Wang XJ, Zhao M.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "The porcine model is a highly valued translational model for human cornea and skin wound healing. However, detailed cellular and spatial analysis of the healing process is often hampered by technical challenges, particularly in immunofluorescent and immunohistochemistry staining of formalin-fixed paraffin-embedded (FFPE) tissues. FFPE preservation is standard in clinical settings but typically poses difficulties due to harsh fixation and antigen masking. Here, we present a robust, optimized protocol for immunohistochemistry on FFPE porcine cornea sections and multiplex immunofluorescence on thick, FFPE porcine skin sections. These methods allow for the simultaneous identification and spatial analysis of key cellular players in wound healing, including inflammation and fibrosis markers (COX-2, FN1), macrophage subtypes (M1/M2), angiogenic blood vessels, and regenerating nerve fibers. This practical method in staining FFPE pig skin and cornea not only enhances preclinical wound healing research but also provides a direct methodological bridge for analyzing archived porcine samples and human clinical FFPE samples.",
-      "url": "https://doi.org/10.1007/978-1-0716-5614-3_5",
-      "source": "MED",
-      "doi": "10.1007/978-1-0716-5614-3_5",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43179370",
-      "topic": "AI Embeddings",
-      "title": "Single-Cell Analysis in Python: A Practical Pipeline from Data Preprocessing to Clustering.",
-      "authors": "Higashi K.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Single-cell RNA sequencing (scRNA-seq) has become an essential approach for studying heterogeneous cell populations during embryonic development. Cranial neural crest cells represent a particularly informative system, as they undergo rapid fate diversification during early embryogenesis. This chapter provides a practical, Python-based workflow for analyzing publicly available scRNA-seq data of mouse embryonic day 8.25 cranial tissues, focusing on the identification of premigratory neural crest cell subpopulations. Using the Scanpy framework, we demonstrate a step-by-step analysis pipeline, including data loading from 10× Genomics-formatted files, quality control, normalization, dimensionality reduction, and graph-based clustering. We first visualize the global cellular landscape and then extract neural crest-enriched clusters based on canonical marker gene expression. Subsequent visualizations reveal two transcriptionally distinct premigratory neural crest subpopulations, corresponding to lineage-biased states reported in previous studies. Throughout the chapter, we emphasize practical considerations for data interpretation, including parameter sensitivity and limitations of low-dimensional embeddings such as UMAP. This chapter is intended for wet-lab researchers with basic Python experience who wish to perform reproducible scRNA-seq analysis and gain hands-on insight into neural crest cell heterogeneity.",
-      "url": "https://doi.org/10.1007/978-1-0716-5679-2_11",
-      "source": "MED",
-      "doi": "10.1007/978-1-0716-5679-2_11",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43177726",
-      "topic": "AI Embeddings",
-      "title": "Interdisciplinary Cognitive Functional Therapy (CFT+): Development of an Integrated Physiotherapy and Psychology Intervention for Complex Spinal Pain.",
-      "authors": "Schütze R, Smith A, Vaegter HB, Caneiro JP, Sterling M, Nicholas M, Sikora L, O'Sullivan P.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>Spinal pain is a leading cause of disability globally and psychosocial risk factors (\"yellow flags\") predict poor prognosis. Clinical guidelines therefore recommend combined physical and psychological treatments for complex presentations. However, there are multilevel barriers to delivering interdisciplinary biopsychosocial treatments to prevent and treat chronicity, contributing to poor health outcomes and increased societal burden.<h4>Methods</h4>Following the Six Steps in Quality Intervention Development (6SQuID) framework, an intervention development study was undertaken to create an interdisciplinary biopsychosocial treatment model for multifactorial spinal pain that can be co-delivered by physiotherapists and psychologists in various settings.<h4>Results</h4>Interdisciplinary cognitive functional therapy (CFT+), a physiotherapy and psychology co-care intervention, was iteratively developed based on cognitive functional therapy (CFT), an existing physiotherapy treatment with large durable effects for disabling low back pain. CFT+ uses a person-centered, process-based approach and common clinical reasoning framework to target transdiagnostic modifiable risk factors using evidence-based intervention components such as: pain reconceptualization, graded exposure, behavioral activation, relaxation training, social engagement, emotion regulation training, and lifestyle modification. Stakeholder feedback guided development of CFT+, which is illustrated in a case study of someone with traumatic onset acute spinal pain. A cohort of physiotherapists and psychologists was trained, but a planned feasibility trial could not be completed due to recruitment challenges. Possible reasons and lessons learned are discussed.<h4>Conclusions</h4>An interdisciplinary version of CFT using a common clinical reasoning framework may have promise for addressing multifactorial spinal pain. Further research addressing participation barriers is needed to establish efficacy and implementation feasibility.",
-      "url": "https://doi.org/10.1111/papr.70238",
-      "source": "MED",
-      "doi": "10.1111/papr.70238",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43162370",
-      "topic": "AI Embeddings",
-      "title": "Safety First: Flight Speed Control Policies for Safe and Coordinated Drone-Truck Scheduling in Densely Populated Areas.",
-      "authors": "Sun X, Li Q, Choi TM, Chung SH.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Developing safe and efficient drone delivery operations is critical for the large-scale deployment of unmanned aerial vehicles (UAVs), especially in densely populated urban areas. Existing studies mainly focus on flight-path safety and mid-air collision avoidance, while the potential risks associated with UAV hovering states in coordinated delivery operations have received limited attention. In drone-truck coordinated delivery systems, temporal synchronization among the drone and truck may inevitably lead to UAV hovering and waiting behaviors, thereby increasing operational risks and energy consumption. To address this issue, we propose a drone-truck coordinated scheduling problem with flight speed control (DTC-FSC). First, the energy consumption associated with UAV hovering states is explicitly modeled to better capture the operational characteristics of real-world coordinated delivery systems. The nonlinear relationship among UAV flight speed, weight, and energy consumption is then incorporated into the coordinated scheduling framework and formulated as a mixed-integer second-order cone programming (MISOCP) model that can be solved to optimality. A tailored two-phase metaheuristic algorithm is further developed to efficiently solve large-scale instances. To further investigate operational safety under practical regulatory requirements, the Target Level of Safety (TLOS) defined in the Specific Operations Risk Assessment (SORA) framework is integrated into the model to quantitatively evaluate operational safety under different population density conditions. Extensive computational experiments demonstrate that the proposed model effectively reduces synchronization risks and operational costs while improving energy efficiency. The results further reveal that population density and UAV category significantly influence feasible flight speed and deployment decisions under safety constraints. The findings provide valuable insights for UAV manufacturers, operators and regulatory authorities regarding UAV design, safety-aware operational planning, and low-altitude airspace management.",
-      "url": "https://doi.org/10.1111/risa.70424",
-      "source": "MED",
-      "doi": "10.1111/risa.70424",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43160320",
-      "topic": "AI Embeddings",
-      "title": "A Fully Open-Source Framework for Streaming and Cloud-Processing of Low-Field MRI Data.",
-      "authors": "Guallart-Naval T, Stairs J, Algarín JM, Xue H, Benlloch J, Benlloch P, Borreguero J, Conejero J, Galve F, García-Cristóbal P, Lacalle M, Lena B, Porcar L, Schiff SJ, Webb A, Hansen M, Alonso J.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Here, we present a fully open-source framework for quasi-real-time streaming and cloud-based processing of low-field (LF) MRI data, addressing the growing computational demands of advanced reconstruction and post-processing pipelines in portable and affordable MRI systems. The proposed framework integrates open-source scanner control software with a network-enabled streaming architecture, allowing for raw data to be transmitted directly from the MRI console to remote compute resources. Cloud-based processing modules support image reconstruction and advanced post-processing, including computationally intensive physics- and learning-based methods, while maintaining compatibility with low-cost on-device control hardware. The system enables continuous acquisition-to-reconstruction workflows in LF-MRI without requiring specialized high-performance console architectures. Selected example applications include deep-learning-based denoising, field-induced distortion correction, and non-Cartesian image reconstruction. Experimental demonstrations show reliable streaming performance. We conclude that open-source streaming and cloud-processing provide an effective pathway to overcome the computational limitations of embedded LF-MRI consoles. By decoupling acquisition hardware from intensive reconstruction workloads, the proposed framework supports scalable deployment of advanced algorithms while preserving the affordability and portability that motivate LF-MRI.",
-      "url": "https://doi.org/10.1002/nbm.70464",
-      "source": "MED",
-      "doi": "10.1002/nbm.70464",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43147886",
-      "topic": "AI Embeddings",
-      "title": "Negotiating Responsibility and Participation in Cancer Care: A Critical Discourse Analysis of Patient and Oncology Staff Accounts.",
-      "authors": "Jørgensen K, Holmstrøm K, Hansen HEB, Heine KJ, Schuster S, Pappot H, Piil K, Rendtorff JD.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "People with concurrent cancer and mental health conditions face inequities in cancer care, yet less is known about how language shapes expectations of participation and responsibility. This study used Fairclough-informed critical discourse analysis (CDA) to re-analyse interview accounts from 11 patients with cancer and pre-existing mental health conditions and 12 oncology staff members. Patient and staff corpora were examined separately and then compared across textual, discursive-practice and social-practice levels. Five interacting discourses constructed participation and legitimate care in competing ways. Biomedical and managerial discourses foregrounded safety, attendance, symptom reporting and pathway completion, while psychiatric discourse could make vulnerability, capacity and credibility salient. Person-centred and relational discourses redistributed responsibility by presenting continuity, recognition, practical assistance and flexible communication as conditions for participation. Standardised pathways could therefore individualise disruption as non-compliance or incapacity when treatment workload exceeded patients' available capacity. Equitable oncology care requires making pathway demands visible and embedding continuity, coordination and adaptation as ordinary components of safe care rather than exceptional concessions. Trial Registration: Not applicable.",
-      "url": "https://doi.org/10.1111/nin.70196",
-      "source": "MED",
-      "doi": "10.1111/nin.70196",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43147748",
-      "topic": "AI Embeddings",
-      "title": "Co-Production of STEPS: A Training Package for Speech and Language Therapists Working With Caregivers and Their Children With Speech Sound Disorder to Support Effective Home Practice.",
-      "authors": "Pritchard K, Stojanovik V, Titterington J, Strutt C, Rueda SO, Pagnamenta E.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>Working with those who experience healthcare settings is central to health research policy in the UK. One way that this can be done is through co-production. People who have speech, language and communication needs are underserved in co-production, and the involvement of young children with these needs remains particularly limited. Previous research with parents and speech and language therapists (SLTs) has highlighted the need for the development of training for SLTs working with parents to increase the effectiveness and efficiency of intervention for children with speech sound disorder (SSD). This paper outlines how a training tool (STEPS-SLTs Empowering Parents and Carers for Speech) was co-produced with service users and SLTs.<h4>Aim</h4>To work with SLTs, parents, and children with SSD to co-produce a detailed specification and core content for a training package for SLTs to support them to work successfully with caregivers and their children with SSD to increase the cumulative intensity of intervention targeting increased dose frequency and the dose provided within each session.<h4>Methods and procedures</h4>Four paediatric SLTs, four parents of children with SSD, six children aged four to six years with SSD and three researchers, worked together to develop a detailed specification and core content for the STEPS training package. SLTs, parents and researchers attended three co-production workshops, five children attended four patient and public involvement (PPI) sessions, and one parent-child dyad worked with the lead researcher during two home visits to verify the work from the co-production and pilot key resources from STEPS. Drawings from the six children were analysed using focal point analysis. Findings were mapped onto the Theoretical Domains Framework to inform the development of the specification and content for STEPS.<h4>Outcomes and results</h4>Three key elements were co-produced: 1. Logic model detailing what is needed for the training to be a success. 2. Core content for STEPS. 3. Specification for the delivery method.<h4>Conclusions and implications</h4>This study demonstrates a rigorous method for co-production motivated and underpinned by theory highlighting the importance of involving all key stakeholders in the design of a complex intervention. Findings suggest that spending time building relationships, engaging children and parents in fun sessions and supporting parents to understand the rationale behind an intervention are all key to successful home practice. Capturing the users' voice through co-production and embedding it into the design of a training package for SLTs, improves the acceptability and applicability of STEPS. The paper highlights how innovative and creative methods can facilitate the meaningful inclusion of different stakeholders, including young children, in co-production and PPI.<h4>What this paper adds</h4>What is already known on this subject Co-production and patient and public involvement work are central to rigorous health research, intervention development and ongoing service improvement. Involving a range of stakeholders is seen as essential in health and research policies and priorities in the UK.What this study adds to existing knowledge This paper describes and evaluates a co-production methodology to develop a training package for Speech and Language Therapists (SLTs) supporting them to enable parents to work effectively at home with their child with speech sound disorder (SSD). Co-production works well when innovative approaches are used to support collaboration, power sharing and meaningful inclusion, especially when including young children. Spending time building relationships, engaging children and parents in fun sessions and supporting parents to understand the rationale behind an intervention are core elements in ensuring effective home practice for speech.What are the clinical implications of this study? SLTs supporting parents of children with SSD need to spend time building relationships and supporting parents to fully understand why they are completing home practice. Flexible methods for co-production, that are grounded in theory and include all key stakeholders allow for the sharing of power and decision making. The methods used to develop STEPS, as detailed in this paper could be utilised by researchers and clinicians to support them to make intentional and meaningful decisions that will have a lasting impact on the interventions that they are designing and service they work in.",
-      "url": "https://doi.org/10.1111/1460-6984.70376",
-      "source": "MED",
-      "doi": "10.1111/1460-6984.70376",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43145593",
-      "topic": "AI Embeddings",
-      "title": "Caregiver Narratives as Signals of System Reliability in the Paediatric Intensive Care Unit: A Secondary Reflexive Thematic Analysis.",
-      "authors": "Tcharmtchi J, Coss-Bu JA, Tcharmtchi MH.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>Caregiver experience in the paediatric intensive care unit (PICU) is commonly assessed through satisfaction surveys; however, narrative feedback is rarely analysed as experiential data capable of identifying system-level strengths and vulnerabilities. The Family Care Journal (FCJ) is a structured nursing intervention designed to enhance communication, transparency and partnership with families.<h4>Aims</h4>To examine caregiver-reported experiences of communication and support in the PICU and identify actionable system-level targets for improving family-centred care through a secondary qualitative analysis of caregiver narratives following FCJ implementation.<h4>Study design</h4>We conducted a secondary qualitative analysis of 172 caregiver narratives collected between 2016 and 2020 following implementation of the FCJ in a quaternary PICU. Narrative comments were obtained through Press Ganey free-text responses and REDCap. Data were analysed using inductive reflexive thematic analysis following Braun and Clarke's six-phase approach. Narratives were coded iteratively and organised into themes reflecting patterns in relational care, communication, coordination, environmental supports and operational system processes.<h4>Findings</h4>Analysis of the 172 caregiver narratives identified five interrelated themes: (1) relational presence and clinically excellent care, (2) communication continuity and informational clarity, (3) coordination and continuity across teams, (4) environmental and practical supports and (5) language access and system-level throughput pressures. Caregivers consistently expressed trust in individual clinicians while identifying variability in communication and coordination, particularly during transitions and across teams. Positive experiences were associated with consistent communication and visible coordination, whereas negative experiences reflected delays, inconsistent messaging and structural constraints.<h4>Conclusions</h4>Caregiver narratives provide early qualitative indicators of relational and operational reliability in the PICU. Beyond measuring satisfaction, structured narrative feedback can identify system-level vulnerabilities and support targeted improvements in communication, coordination and family-centred care. Embedding narrative analysis within quality improvement frameworks may enhance both caregiver experience and system performance.<h4>Relevance to clinical practice</h4>Nurses can use the Family Care Journal to identify caregiver questions and concerns, support meaningful participation in interdisciplinary rounds and communicate unresolved needs during shift handoffs. Using the Family Care Journal Clinical teams should provide clear, consistent family updates and timely interpreter access, with particular attention to changes in the care plan and transitions between teams or units. Regular review of caregiver feedback may help PICU teams identify recurring communication and coordination gaps, select priorities for quality improvement and assess whether families experience more consistent care.",
-      "url": "https://doi.org/10.1111/nicc.70775",
-      "source": "MED",
-      "doi": "10.1111/nicc.70775",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43144942",
-      "topic": "AI Embeddings",
-      "title": "Bridging the Implementation Gap: A Comparative Analysis of National Guidance on Drowning Prevention, Climate and Disaster Risk and International Student Safety in Australia.",
-      "authors": "Derainne EF, Peden AE, Rutherford S, Franklin RC.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Issue addressed</h4>International students are a population at elevated risk of drowning in Australia, including during disasters. This study examines the extent to which selected Australian national guidance documents support implementation of the priorities established in the Australian Water Safety Strategy (AWSS 2030) for preventing drowning among international students.<h4>Methods</h4>A qualitative comparative analysis was undertaken of four national guidance documents spanning drowning prevention, international education, disaster risk reduction and climate adaptation. The documents were deductively analysed using eight analytical domains derived from the Intersectionality-Based Policy Analysis (IBPA) Framework, informed by the Progress-Plus equity framework.<h4>Results</h4>The AWSS 2030 was the only guidance document to explicitly recognise international students as a priority population for drowning prevention; the others addressed complementary policy areas (e.g., climate adaptation and disaster risk) but did not directly connect international students with drowning prevention. Across all four guidance documents, interventions were predominantly universal, equity considerations were broadly framed and limited integration was evident between domains of water safety, international education, disaster risk reduction or climate adaptation. Responsibility for implementation of protective factors for international students remains fragmented across guidance documents.<h4>Conclusions</h4>Findings suggest the AWSS 2030 provides a clear policy mandate for action, but its priorities are not yet translated into the national international education, disaster risk reduction and climate adaptation guidance documents needed to implement prevention. SO WHAT?: International student drowning prevention should be explicitly embedded within Australia's international education, disaster risk reduction, climate adaptation and water safety guidance, with stronger cross-sector coordination to translate AWSS 2030 priorities into action.",
-      "url": "https://doi.org/10.1002/hpja.70276",
-      "source": "MED",
-      "doi": "10.1002/hpja.70276",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43142745",
-      "topic": "AI Embeddings",
-      "title": "Longitudinal SARS-CoV-2 Antibody Kinetics in Healthcare Workers: A Systematic Review and Prospective Cohort Study in the Pre-Vaccination Era.",
-      "authors": "Van Nedervelde E, De Cock D, Vancutsem E, De Geyter D, Van Laere S, Pazmino S, Aerts JL, Laeremans T, Allard SD.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "The durability of SARS-CoV-2-specific antibody responses following natural infection remains central to understanding immunity and informing seroepidemiologic strategies. We conducted a systematic literature review (SLR) of longitudinal studies assessing SARS-CoV-2 antibody kinetics in healthcare workers (HCWs) and analysed original prospective antibody data from a cohort of HCWs at Universitair Ziekenhuis (UZ) Brussel, followed from early 2020 through the pre-vaccination period. Quantitative measurements of anti-nucleocapsid IgG, anti-spike IgG, and neutralising antibodies were assessed across repeated timepoints. Forty-five publications reporting longitudinal antibody kinetics were included in the SLR. Across both the literature and the UZ Brussel cohort, a consistent hierarchy of antibody durability was observed. Anti-nucleocapsid IgG declined rapidly over time, with levels approaching the assay positivity threshold within months. Anti-spike IgG showed a more gradual decline, while neutralising antibody activity remained relatively stable. In the UZ Brussel cohort, longitudinal mixed-effects modelling confirmed significant exponential declines in both anti-nucleocapsid and anti-spike IgG. Notably, neutralising activity remained comparatively stable during later follow-up (8 months after first detected positivity), despite declining binding antibody titres. Fever at the time of infection was associated with higher anti-spike IgG levels. SARS-CoV-2 antibody responses following natural infection show distinct kinetic patterns, with rapid waning of anti-nucleocapsid IgG, more durable anti-spike IgG responses, and preserved neutralising activity. These findings have implications for serological surveillance and interpretation of infection-induced immunity in the pre-vaccination era.",
-      "url": "https://doi.org/10.1002/rmv.70234",
-      "source": "MED",
-      "doi": "10.1002/rmv.70234",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43140322",
-      "topic": "AI Embeddings",
-      "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
-      "authors": "Tap SC, de Leeuw K, Venema SD, Schellekens AFA, Schoevers RA, Spoelstra SK.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Introduction</h4>Psychedelic-assisted therapy (PAT) is increasingly investigated for substance use disorders (SUD), though evidence remains preliminary. Addiction care professionals, who would deliver such treatment, have not been studied as a distinct group and existing research is almost exclusively from the United States and United Kingdom. This study estimated their attitudes towards PAT, the correlates of these attitudes and reasons for openness and hesitancy.<h4>Methods</h4>Convergent parallel mixed-methods design in the Dutch addiction care setting, April-June 2025. An online survey (n = 199; 67.3% female; mean age 41.7 years) assessed attitudes towards PAT, familiarity with eight compounds, perceived support, knowledge, risk confidence and evidence strength, analysed by ordinary least squares regression with multiple imputation. Semi-structured interviews (n = 15) were analysed thematically.<h4>Results</h4>Professionals reported moderately positive attitudes (M = 3.81, SD = 0.85) alongside low self-rated knowledge (M = 2.28, SD = 1.12). Psilocybin and MDMA were rated most promising. The model explained 68% of the variance; attitudes were most strongly associated with confidence in managing risks, personal psychedelic experience and perceived organisational support. Interviews yielded four themes: openness despite limited knowledge; risks for a vulnerable population; preconditions for safe delivery and the perceived paradox of treating SUDs with psychoactive substances.<h4>Discussion and conclusions</h4>Dutch addiction care professionals are cautiously open to PAT for SUDs, tempered by concerns about safety, limited knowledge and patient selection. Risk confidence, organisational support and knowledge are modifiable. Professionals made implementation conditional on stronger trial evidence, standardised training, clinical guidelines and clearly defined eligibility criteria.",
-      "url": "https://doi.org/10.1111/dar.70311",
-      "source": "MED",
-      "doi": "10.1111/dar.70311",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43122588",
-      "topic": "AI Embeddings",
-      "title": "First Bite: Increasing Children's Vegetable Intake in Early Childhood Education and Care Services in Areas of High Socio-Economic Disadvantage-A Process Evaluation of the Randomised Control Trial.",
-      "authors": "Duncan SF, Hammersley ML, Norman J, Bestman A, Cook RJ, Davies E, Ryan ST, Jeong S, Kelly B.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Issue addressed</h4>First Bite was an 8-week, multicomponent intervention designed to increase vegetable consumption in children aged 3-5 years attending Early Childhood Education and Care (ECEC) services in socio-economically disadvantaged communities in New South Wales (NSW).<h4>Methods</h4>A realist mixed methods process evaluation, guided by the United Kingdom, Medical Research Council (MRC) framework, was undertaken. Quantitative data from educator implementation logs identifying fidelity and director time-cost outcomes were integrated with categorical and qualitative survey and interview responses. Implementation dose, fidelity, reach, adaptations, mechanisms of impact and contextual factors influencing delivery were examined via thematic analysis of surveys and interviews.<h4>Results</h4>Implementation fidelity varied across services with half achieving high-fidelity delivery. Mechanisms supporting implementation included resource provision, educator training and staff engagement, curriculum alignment with the Early Years Learning Framework (EYLF). Barriers included time constraints, staffing capacity, competing curriculum demands and variable staff food knowledge. The intervention increased educator confidence, vegetable-focused experiential learning, nutrition-related communication with families and changes to ECEC programming. Unanticipated outcomes included service policy changes, community vegetable-sharing initiatives and increased recognition of cultural influences on vegetable preparation and role modelling. Improvements in lunchbox practices were generally constrained by broader socio-economic and household factors.<h4>Conclusions</h4>The evaluation of First Bite found that the programme was acceptable and feasible for integration into routine ECEC practice for the services reviewed. These findings support the continued refinement and broader implementation of the intervention, with future research directed towards optimising implementation strategies and assessing its effectiveness in real-world settings.<h4>So what</h4>Implementation support is critical for intervention fidelity, sustainability and scale-up in ECEC settings. These findings inform strategies to strengthen nutrition promotion and improve population health impact.<h4>Trial registration</h4>Australian New Zealand Clinical Trials Registry (ANZCTR): 12624000249550 (14/03/2024).",
-      "url": "https://doi.org/10.1002/hpja.70292",
-      "source": "MED",
-      "doi": "10.1002/hpja.70292",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43116903",
-      "topic": "AI Embeddings",
-      "title": "Which Person and Whose Knowledge? A Norm-Critical Inquiry Into Person-Centred Care and Racialisation.",
-      "authors": "Björklund S, Garnow T.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Health care encounters are shaped by norms and assumptions that influence how patients, their experiences, and their needs are understood. Such norms may be shaped by racialising processes that operate across individual, institutional, and societal contexts. Person-centred care seeks to reorient health care towards the person, their experiences and knowledge, and their participation in health care relationships. However, questions arise regarding how its philosophical and epistemological foundations account for racialising processes and the inequalities they may produce. This article offers a norm-critical inquiry into these foundations of person-centred care, informed by postcolonial and critical race perspectives. The inquiry examines how the philosophical and epistemological foundations of person-centred care shape understandings of persons, experience, knowledge, and health care relationships in relation to racialising processes. It highlights that person-centred care provides important resources for challenging biomedical reductionism, professional dominance, and unequal participation, while giving less explicit attention to the racialised conditions through which persons, knowledge, and health care relationships are constituted. Subjecting the normative premises of person-centred care to critical inquiry through the lens of racialisation challenges assumptions of universality and highlights the need to keep its philosophical and epistemological foundations open to continued critical scrutiny.",
-      "url": "https://doi.org/10.1111/nin.70193",
-      "source": "MED",
-      "doi": "10.1111/nin.70193",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43112153",
-      "topic": "AI Embeddings",
-      "title": "A Novel In Vitro Assay for Quantifying Endothelial Cell and Pericyte Interactions.",
-      "authors": "Csordas DJ, Cucuzzella LC, Kim JS, Peirce SM.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Objective</h4>Structural adaptations of capillary networks, through angiogenesis, arterialization, and regression, are implicated in many diseases, and gaining a better understanding of the cell-cell interactions that underpin these adaptations may lead to novel therapeutic discoveries for disease management. Endothelial cells and pericytes are the two cell types that comprise capillary networks. Experimental model systems have been developed to study the dynamic interactions between endothelial cells and pericytes, providing valuable insights into capillary development, cell-to-cell communication, and responses to growth factors and therapeutic agents.<h4>Methods</h4>In this study, we present a novel and simple coculture system that uses commercially available primary human endothelial cells and pericytes, does not require microfluidic perfusion, and allows simultaneous observation of cell morphologies and interactions over time in 60 samples, enabling high-throughput analysis of multiple culture conditions with replicates.<h4>Results</h4>Image analysis pipelines were created to quantify microvascular adaptations, including one to measure colocalization between endothelial cells and pericytes, capturing dynamic interactions associated with capillary stability, angiogenesis, and regression. We validated the ability of our coculture system to reproducibly represent the effects of fibrotic and angiogenic activation signals, including with an FDA-approved drug, on endothelial cells, pericytes, and their colocalization.<h4>Conclusion</h4>This novel, high-throughput microvascular screening assay enables quantification of microvascular dynamics in response to disease-relevant stimuli and therapeutics in a repeatable, real-time manner.",
-      "url": "https://doi.org/10.1111/micc.70110",
-      "source": "MED",
-      "doi": "10.1111/micc.70110",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43102782",
-      "topic": "AI Embeddings",
-      "title": "Hybridization-Based Library Preparation for Targeted Sequencing of Clinical Specimens.",
-      "authors": "Sargolzaeiaval F, James KN, Murray SS, Chousal JN.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Next-generation sequencing (NGS) is now widely implemented in clinical laboratories to profile tumors for diagnostic, prognostic, and therapeutically targetable genomic alterations, including sequence variants, copy number alterations, and gene fusions. The sequencing workflow begins with extraction of nucleic acids of sufficient quality and quantity from clinical specimens, followed by construction of libraries representing genomic or transcriptomic regions of interest, ranging from a few genes to the entire exome. Common specimen types include formalin-fixed, paraffin-embedded (FFPE) tissue and hematologic specimens such as peripheral blood and bone marrow, each presenting distinct preanalytical and analytical considerations that can affect nucleic acid integrity and downstream performance. Specimen-specific factors, particularly degradation associated with FFPE processing or decalcification, require careful quality assessment and may necessitate protocol optimization. Hybridization-based capture is one of the most commonly used approaches for targeted DNA and RNA sequencing in clinical practice. This multi-step process involves nucleic acid fragmentation (DNA) or cDNA synthesis (RNA), adapter ligation, hybridization with probe pools targeting regions of interest, enrichment of captured regions, and amplification to generate sequencing-ready libraries. In this chapter, we provide a practical guide to the preparation of hybrid-capture libraries from DNA derived from FFPE tissue and hematologic specimens for Illumina sequencing, with additional discussion of RNA-based workflows for fusion detection, and highlight key quality control considerations for clinical laboratory implementation.",
-      "url": "https://doi.org/10.1007/978-1-0716-5711-9_2",
-      "source": "MED",
-      "doi": "10.1007/978-1-0716-5711-9_2",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43102021",
-      "topic": "AI Embeddings",
-      "title": "Do we Need a Pan-Canadian Approach to Advancing and Sustaining Innovations in Cancer Care? Making a Case for Implementation Science.",
-      "authors": "Sampalli T, Tomblin Murphy G, Peacock S, Domm D, Navaratnam S, MacKenzie K.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Canadian health systems, including cancer care, are facing mounting challenges with rising patient complexity, workforce shortages, and increasing pressure to improve care equity, access, and outcomes. At the same time, innovations in cancer care are accelerating in the post-pandemic era with virtual care, AI and digital innovations, expanded team-based models and closer to home strategies emerging in response equitable access and workforce shortage issues. However, these innovations can often take an isolated approach becoming limited to a pilot exploration due to many factors including a lack of structured evaluation that can inform scalability and sustainability. This commentary argues that implementation science is critical to closing the gap between innovation, scalability and sustainable transformation. A review of cancer care innovations led by the Canadian Association of Provincial Cancer Agencies (CAPCA) that is putting an emphasis on implementation science and a pan-Canadian approach. The findings from the CAPCA review that span over 30 implemented innovations highlight the need for implementation details including examination of key enablers and barriers for implementation and scaling at a pan-Canadian level. The review also highlights the need for a pan-Canadian approach and for implementation science to support innovations and transformations in cancer care. Two case examples-Denmark's home infusion model of care and AI scheduling tools and predictive analytics- have been included to help illustrate the central role of implementation science in addressing workforce shortages and improving equitable access to care. The CAPCA work is enabling cross-jurisdictional learning, coordinated evaluation to inform scalable adoption of promising cancer care models.",
-      "url": "https://doi.org/10.1002/hpm.70138",
-      "source": "MED",
-      "doi": "10.1002/hpm.70138",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43097334",
-      "topic": "AI Embeddings",
-      "title": "Comet Assay for Detecting DNA Degradation in Biological Samples.",
-      "authors": "Bhoyar L, Chavali K, Negi SS, Shukla AK, Mehar P.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "The comet assay, also known as single-cell gel electrophoresis, is a sensitive and versatile method for detecting DNA damage and degradation in individual cells. In biological samples, DNA fragmentation caused by apoptosis, necrosis, or environmental stressors can be seen as comet-like structures, allowing for both qualitative and quantitative evaluation of genomic integrity. This technique involves embedding cells in agarose, lysing the membranes, and running the nuclei through electrophoresis, where damaged DNA migrates to create a \"tail\" proportional to the damage level. Due to its simplicity, low sample requirements, and high sensitivity, the comet assay has become a valuable tool in forensic, biomedical, and environmental research for monitoring DNA integrity, understanding degradation processes, and supporting applications such as postmortem interval estimation and exposure assessment.",
-      "url": "https://doi.org/10.1007/978-1-0716-5707-2_14",
-      "source": "MED",
-      "doi": "10.1007/978-1-0716-5707-2_14",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43081830",
-      "topic": "AI Embeddings",
-      "title": "Bringing the Everyday World Beyond the Palliative Care Ward Into Care: An Ethnographic Study in Malta.",
-      "authors": "Cassar K.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "This paper explores how the everyday routines and rhythms that nurses bring into the ward subtly shape the daily contours of inpatient palliative care in Malta. Although such personal experiences are often marginalised or seen as incongruent with clinical norms, I argue that they are essential to how nurses engage with palliative care work. The paper delineates three interrelated modalities through which these experiences are integrated into professional practice: (1) as a modality of attunement to the demands and tempo of care work, (2) as a modality of tempering the affective intensity of clinical encounters and (3) as a modality of cultivating relational nearness with patients and their families. These modalities challenge reductive interpretations that cast outside-everyday experiences as trivial or mere psychological defence or denial. Instead, they reveal how everyday gestures are foundational to sustaining care, allowing nurses, patients, and relatives to remain in relation and coexist with mortality. Ultimately, these practices highlight the interconnectedness of life inside the ward and beyond it, showing how engagement with the everyday outside the ward setting can support the coexistence of life and death within it.",
-      "url": "https://doi.org/10.1111/1467-9566.70292",
-      "source": "MED",
-      "doi": "10.1111/1467-9566.70292",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43077448",
-      "topic": "AI Embeddings",
-      "title": "Nutrition-Related Knowledge, Attitudes, and Practices of Oncology Nurses: A Cross-Sectional Study.",
-      "authors": "Su T, Chen S, Qi X, Luo W, Zhou T.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>Nutritional support is an essential component of comprehensive cancer care, and oncology nurses serve as key implementers. Yet the nutrition-related knowledge, attitudes, and practices (KAP) of these nurses, as well as influencing factors, remain insufficiently explored.<h4>Purpose</h4>This study aimed to investigate nutrition-related KAP among clinical oncology nurses, analyze the impact of demographic and organizational variables, and propose targeted management strategies.<h4>Methods</h4>A descriptive cross-sectional design was employed. Participants were oncology nurses recruited from three tertiary hospitals in China via convenience sampling. Data were collected through a self-administered structured questionnaire. Statistical analyses included descriptive statistics, independent samples t tests (with Bonferroni correction for multiple comparisons), one-way analysis of variance tests (followed by post hoc Tukey HSD [honest significant difference] tests), Spearman correlation analysis, and multiple linear regression.<h4>Results</h4>Of the 412 eligible nurses who were invited, 362 completed the questionnaire (response rate, 87.9%). The mean total KAP score was 71.2, with mean subscale scores of 23.1 for knowledge, 23.8 for attitudes, and 24.3 for practices; these subscale means represent, retrospectively, 72%, 79%, and 64% of maximum possible totals, suggesting a relative weakness in the practices dimension. Significant positive correlations were detected between total KAP scores and number of nutrition-related trainings in the past year, possession of nutrition-related professional certification, presence of a designated clinical dietitian in the department, number of years working in oncology, research project participation, professional title, and age. Multiple linear regression revealed seven independent predictors, with an adjusted R2 f 0.468, accounting for 46.8% of the total variance: number of nutrition-related trainings in the past year (standardized β = 0.30), number of years working in oncology (standardized β = 0.25), presence of a designated clinical dietitian (standardized β = 0.22), research project participation (standardized β = 0.20), possession of nutrition-related professional certification (standardized β = 0.18), professional title (standardized β = 0.15), and age (standardized β = 0.12). Post hoc power analysis (for a regression model with 11 predictors, α = 0.05, R2 0.468, N = 362) indicated a power greater than 0.99.<h4>Conclusions</h4>The clinical oncology nurses in this study exhibited moderately high levels of nutrition-related KAP; yet a discernible knowledge-practice gap was evident. Improving the nutrition management capabilities of oncology nurses demands integrative strategies that combine ongoing individual professional development and robust institutional support. Key recommendations include implementing tiered training programs, embedding clinical dietitians in oncology care teams, promoting nurses' active research involvement, and developing specialized nutrition-related certification pathways.",
-      "url": "https://doi.org/10.1097/ajn.0000000000000432",
-      "source": "MED",
-      "doi": "10.1097/ajn.0000000000000432",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43074481",
-      "topic": "AI Embeddings",
-      "title": "EffNetV2M-ViT: A Hybrid Deep Learning Model for MRI-Based Differentiation of Glioblastoma and Brain Metastasis.",
-      "authors": "Berg M, Haleva E, Ben-Eliezer N, Artzi M.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Noninvasive differentiation between glioblastoma (GBM) and brain metastasis (BM) remains challenging because of substantial overlap in their MRI appearance. Existing deep learning (DL) approaches have primarily relied on either convolutional neural networks (CNNs), which capture local spatial features, or transformer-based models, which capture long-range contextual relationships. However, the complementary value of combining these representations for GBM-BM discrimination has not been sufficiently investigated, using independently validated multicenter data. This study aimed to develop and evaluate a hybrid CNN-Vision Transformer (ViT) framework for automated differentiation of GBM from BM. The framework integrates EfficientNet-based convolutional feature extraction with ViT-based global feature modeling through parallel fusion. Enhancing tumor was automatically segmented using 3D U-Net, with segmentations visually reviewed and manually corrected when necessary. T2-weighted (T2W) and contrast enhanced T1-weighted (CE-T1W) MRI sequences were used as inputs. A modality ablation study was performed to identify the optimal contrast combination among T1W, CE-T1W, T2W, and FLAIR. The framework was evaluated in a retrospective cohort of 344 patients with histologically confirmed tumors using cross-validation and ensemble methods, with performance further assessed in an independent multicenter external validation cohort from different institutions, MRI scanner platforms, and patient populations. The hybrid EffNetV2M-ViT framework achieved an accuracy of 95.4%, F1-score of 96.2%, and AUC of 98.4% on the internal test set, and 90.9%, 92.7%, and 96.8% on external validation, with sensitivity, specificity of 96.2%, 93.9% and 90.5%, 91.7%, respectively. The hybrid model outperformed the standalone CNN and ViT models across both datasets, with the largest performance gains observed in the external validation cohort, support its generalizability. Ablation analysis confirmed that the paired CE-T1W + T2W input yielded the most consistent performance across both cohorts, with additional contrasts providing no added benefit. These findings suggest that combining local convolutional features with global contextual representations improves automated GBM-BM discrimination, offering a noninvasive, standardized approach for MRI-based tumor classification that may support clinical decision-making.",
-      "url": "https://doi.org/10.1002/nbm.70438",
-      "source": "MED",
-      "doi": "10.1002/nbm.70438",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43052651",
-      "topic": "AI Embeddings",
-      "title": "Genome Sequencing and Analysis for Assessing Genetic Disease Risk: AI-Driven Frontiers and Breakthrough Directions.",
-      "authors": "Chen W, Hong Y, Zhang D.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Recent advances at the intersection of artificial intelligence (AI) and genomics are transforming approaches to assessing genetic disease risk. The scale and complexity of genomic, transcriptomic, and related datasets demand methods capable of integrating information across multiple modalities while preserving biological context. This review begins with the emerging concept of the \"genomic language paradigm,\" which frames DNA and RNA sequences as structured codes interpretable by large-scale machine learning models. We then examine the use of graph neural networks to map molecular interaction networks and attention-based methods for detecting functionally important noncoding elements. Approaches that bring together multi-omics resources and longitudinal data are discussed for their ability to reveal how diseases unfold over time. Interpretability is considered in relation to the shift from observing statistical patterns to uncovering causal mechanisms, alongside privacy-preserving strategies such as federated learning that make it possible for institutions to work with sensitive genomic data without exchanging raw files. We also look at developments that could extend AI-enabled genomics into everyday clinical practice, such as on-site analysis through edge computing, and experimental computing architectures that may accelerate large-scale modeling. Finally, we outline factors that will shape clinical adoption-not only regulatory approval, but also the practical challenge of embedding these tools into established healthcare systems. The trajectory of these innovations suggests a move toward genomic medicine that is more predictive, personally relevant, and available to a wider range of patients.",
-      "url": "https://doi.org/10.1007/978-1-0716-5695-2_7",
-      "source": "MED",
-      "doi": "10.1007/978-1-0716-5695-2_7",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43018163",
-      "topic": "AI Embeddings",
-      "title": "The Influence of \"Background Theories\": Karl S. Lashley's Epistemology.",
-      "authors": "Liggieri K.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "In this article, my aim is to explore the little-known epistemology of Karl S. Lashley in the context of the discussions and dynamics between Gestalt psychology and Behaviorism. I will demonstrate how Lashley's position shifted between behaviorism (John B. Watson) and Gestalt and holistic psychology (Wolfgang Köhler, Kurt Goldstein), both in his collaborations and his theories. The article argues that, Lashley did not seek to reconcile behaviorism and Gestalt psychology. Instead, he rejected the need for a unified psychological theory.",
-      "url": "https://doi.org/10.1002/jhbs.70080",
-      "source": "MED",
-      "doi": "10.1002/jhbs.70080",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43004853",
-      "topic": "AI Embeddings",
-      "title": "Beyond Words: Making Space for Creative and Relational Approaches With Young Aboriginal Mothers in Central Australia.",
-      "authors": "Reissenberger G, Abala S.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Young Aboriginal mothers in Central Australia experience both significant strengths and complex challenges in relation to social and emotional wellbeing, shaped through cultural identity, kinship, family responsibilities and broader social contexts. This commentary reflects on a small community pilot involving four creative and yarning-based sessions with two young Aboriginal mothers in Alice Springs. Guided by Yarning and Dadirri-informed deep listening, the programme created a culturally responsive, non-clinical space for artmaking, storytelling and shared reflection. Drawing on this experience, we reflect on making space for creative expression, relational connection and women's own understandings of wellbeing. We consider the opportunities and challenges of incorporating these approaches into maternal and family wellbeing initiatives, including the need for trust, flexible participation and culturally responsive facilitation. Meaningful integration requires attention to these conditions, alongside centring Aboriginal women's voices, cultural knowledge and relational understandings of wellbeing in health promotion practice.",
-      "url": "https://doi.org/10.1002/hpja.70275",
-      "source": "MED",
-      "doi": "10.1002/hpja.70275",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42985767",
-      "topic": "AI Embeddings",
-      "title": "Learning lattice parameters from powder X-ray diffraction data using invariants.",
-      "authors": "Hofgard E, Min K, Segal N, Mittan-Moreau DW, Tehrani AM, Oklejas V, Gómez-Bombarelli R, Nigam J, Paley DW, Brewster AS, Smidt T.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "We present a machine learning (ML) method to determine unit-cell parameters from powder X-ray diffraction (XRD) data using a novel invariant lattice representation. In ML, the data representation used can have a substantial impact on the prediction quality. Previous approaches have directly predicted lattice parameters (a, b, c, α, β, γ) from XRD inputs. However, these parameters depend strongly on the unit-cell reduction or convention used. In this work, we construct an invariant representation of the reciprocal lattice that is independent of primitive-cell convention, based on the bispectrum - a descriptor built from spherical harmonic projections of lattice points. The calculation of the lattice bispectrum is differentiable, and we demonstrate how to invert it using gradient-based optimization initialized from a nearest-neighbor lookup. We show that, with a fixed ML model architecture, using the lattice bispectrum as the ML target rather than the unit-cell parameters leads to more accurate lattice parameter predictions. For example, using the MP-20 dataset, a subset of the Materials Project database, the bispectrum reduces length mean absolute percentage error (MAPE) from 11.08% to 2.43% and angle MAPE from 12.15% to 2.45% compared with direct prediction with the same model architecture. We additionally benchmark our approach against pre-existing XRD data to crystal structure models such as Crystalyze and assess its performance on experimental data. Beyond unit-cell representation, we anticipate this invariant lattice representation could serve more broadly as a geometry-aware target for other crystallographic ML tasks such as structure generation.",
-      "url": "https://doi.org/10.1107/s2053273326010284",
-      "source": "MED",
-      "doi": "10.1107/s2053273326010284",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42982052",
-      "topic": "AI Embeddings",
-      "title": "Acceptability of Teledentistry in Mobile Oral Health Applications for Australian Children: A Qualitative Study.",
-      "authors": "Groundwater J, Aiyar R, Jamieson L, Tiwari T, Kruger E, Tennant M, Nath S.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Issues addressed</h4>Access to timely dental care remains inequitable for children in rural, remote and disadvantaged communities. Teledentistry could narrow this gap, and mobile oral health apps offer a platform, yet user acceptance remains largely unexamined. This study explored how parents, public health professionals, software and design professionals and dental professionals perceive a teledentistry feature within a children's oral health app, and the equity and governance issues it raises.<h4>Methods</h4>Parents and caregivers, public health professionals, software and design professionals and dental professionals were recruited through purposive and snowball sampling via professional networks, social media and organisational contacts. Participants completed an online questionnaire capturing demographic characteristics and perceptions of mobile oral health technologies, followed by a semi-structured interview conducted in person, by telephone or via videoconference by one of four researchers. Interviews were audio-recorded and transcribed verbatim. Questionnaire data were summarised descriptively, and interviews were analysed using Braun and Clarke's six-phase reflexive thematic analysis. Two researchers coded the data and developed preliminary themes.<h4>Results</h4>A total of 59 participants (39 women, 20 men) were interviewed, and four themes were developed: (1) acceptance of a teledentistry feature within a mobile oral health application; (2) the potential for teledentistry to improve access and equity; (3) preferences for in-person care, reflecting concerns about diagnostic accuracy, communication and clinician-patient relationships; and (4) perceived logistical and governance challenges to implementation. Participants viewed teledentistry as an acceptable, complementary feature for screening, triage, follow-up and continuity of care, recognising its potential to reduce geographical, social and systemic barriers, particularly for rural and isolated paediatric populations. However, concerns persisted that diagnostic accuracy, communication, trust and cultural safety are difficult to replicate remotely, alongside logistical and governance challenges including cost, funding, workforce capacity, oversight and safeguarding.<h4>Conclusions</h4>Teledentistry has the potential to improve equitable access to oral healthcare for children and families. However, its effectiveness depends on careful design and on its recognition as a trusted supplement to, rather than a replacement for, in-person care. This approach requires strong governance, sustainable funding and child-safe consent. SO WHAT?: Teledentistry is likely to be accepted by families and professionals only when it is positioned as an adjunct that extends, rather than substitutes for, in-person paediatric dental care. Developers and policymakers should therefore prioritise triage, follow-up and continuity functions, with clear pathways to a clinician and attention to cultural safety.",
-      "url": "https://doi.org/10.1002/hpja.70280",
-      "source": "MED",
-      "doi": "10.1002/hpja.70280",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42978152",
-      "topic": "AI Embeddings",
-      "title": "A multi-guideline clinical agent for vascular surgery: architecture, implementation, and benchmark evaluation.",
-      "authors": "Alexiou VG, Vassiliou A, Sumpio BE, Geroulakos G, Kakkos SK.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>The clinical practice guidelines (CPGs) published by the European Society for Vascular Surgery (ESVS) span approximately 1100 pages whose simultaneous cross-referencing is impractical at the point of care. Unguarded large language models (LLMs) carry hallucination risk, motivating a guideline-locked design.<h4>Methods</h4>We describe the architecture and development of a context-aware clinical agent encompassing the full ESVS corpus of 14 CPGs. The system extends a validated single-guideline GraphRAG prototype with an LLM-driven Guideline Router, an embedded Context Gate that withholds retrieval when decision-critical parameters are absent, dual-channel retrieval, and GPT-5 synthesis under a mandatory citation template. An automated benchmark assessed the final system on 55 vignettes, scored by 2 blinded LLM judges over 3 runs (330 judgments), with clinician adjudication of every flagged claim.<h4>Results</h4>The system stayed within its locked corpus, declined all out-of-scope queries, and achieved 98.4% guideline-routing recall. The Context Gate showed 91.9% specificity and 78.6% sensitivity for underspecified queries, and all 259 cited recommendations were verifiable within the locked corpus. Automated judges flagged an unsupported claim in 18.2% of items under a sensitive screening definition; on adjudication by 2 vascular surgeons, 7.3% of items contained a clinically consequential error, none graded capable of causing harm. Clinical acceptability of complete answers was not scored and is reserved for prospective expert evaluation.<h4>Conclusion</h4>These results support the feasibility of a multi-guideline context-aware clinical agent for vascular surgery; citation traceability and locked-corpus provenance facilitate future auditability.",
-      "url": "https://doi.org/10.1093/jamia/ocag178",
-      "source": "MED",
-      "doi": "10.1093/jamia/ocag178",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42971543",
-      "topic": "AI Embeddings",
-      "title": "Mental Health Staff Capability and Practice for Promoting Physical Activity: Evidence From a Mental Health Community-Managed Organisation.",
-      "authors": "Lamble R, Wirtu G, Watkins A, Orr M, Curtis J, Gagnon L, Ryall J, Fibbins H, Haywood D, Caperchione CM, Simmons D, Fletcher T, Hart NH, Rosenbaum S, Lederman O.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Issue addressed</h4>People with complex mental health conditions experience substantial reductions in life expectancy, largely due to preventable chronic disease. Mental health community-managed organisations (CMOs) are well placed to support physical health, yet little is known about staff capability to promote physical activity (PA).<h4>Methods</h4>A cross-sectional survey was administered to staff at a CMO in Sydney. Staff barriers, attitudes, confidence and knowledge relating to PA and physical health were assessed using the Physical Activity Attitudes Confidence Knowledge (PACK) and modified Metabolic Barriers Attitudes Confidence Knowledge (mM-BACK) questionnaires. PA promotional practices and personal PA behaviours were also assessed and relationships between these factors explored.<h4>Results</h4>Fifty-six of 78 eligible staff (72%) completed the survey. Mean scores were 34.8/45 (SD = 3.6) on PACK and 43.8/65 (SD = 6.7) on mM-BACK. Perceived barriers were generally low; workload was among those most commonly identified. Across both tools, attitudes scored highest, while confidence and knowledge scored lower. Only 23% reported familiarity with PA guidelines. Although 82% discussed PA with clients in the previous five workdays, 63% made no formal referrals. In correlation analyses, PA conversations were associated with mM-BACK attitudes (ρ = 0.43, p < 0.001) and PACK confidence (ρ = 0.34, p = 0.011), while capability was not associated with referrals.<h4>Conclusions</h4>CMO staff held positive attitudes towards PA promotion and commonly discussed PA with clients, but gaps remain in confidence, knowledge and referral practices. SO WHAT?: Building workforce capability, clarifying referral pathways and embedding organisational support for PA promotion within mental health CMOs may help reduce preventable health inequities in this population.",
-      "url": "https://doi.org/10.1002/hpja.70274",
-      "source": "MED",
-      "doi": "10.1002/hpja.70274",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42963140",
-      "topic": "AI Embeddings",
-      "title": "Unhealthy Digital Marketing Among Aboriginal People in Australia: Findings From the #DigitalMob Pilot Study.",
-      "authors": "Browne J, Lister Wonnarua N, Backholer K, Hill K, Crocetti A, Walker Yorta Yorta T, Atkinson-Briggs Yorta Yorta S, Pathirana NL, Cubillo Larrakia/Wadjigan B, Martino F, Sherriff Wotjobaluk S, Yeomans Gamilaroi L, Mitchell Mununjali F, Thow Pennemuker/Ngati Porou S, Nguyen P, Ananthapavan J, Allender S, Paradies Wakaya Y.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Issue addressed</h4>This study aimed to quantify Aboriginal adults' exposure to digital marketing of unhealthy food and beverages, alcohol, gambling, tobacco and e-cigarettes; analyse demographic differences in marketing exposure; and describe the nature of digital marketing reaching Aboriginal audiences, including brands, platforms and marketing tactics.<h4>Methods</h4>Thirty-one Aboriginal adults were asked to record their screens, capturing approximately one-third of their usual daily screen time (maximum 60 min). Recordings were analysed using SCANNER, an automated system trained to detect unhealthy commodity marketing. Demographic data and usual online behaviours were collected via an online survey. Descriptive statistics, a post hoc Mann-Whitney U test and a Fisher-Freeman-Halton extension of Fisher's Exact test were used to analyse differences in marketing detections.<h4>Results</h4>Most participants (n = 29/31, 94%) were exposed to unhealthy digital marketing. Of the 587 marketing instances detected, unhealthy food brands were most common (47%), followed by gambling (28%), alcohol (15%), sweetened beverages (9%) and tobacco (1%). No e-cigarette marketing was detected. Estimated daily exposure to unhealthy digital marketing was 40.4 (IQR: 11-92) instances per day. Male participants, aged 30 years and under, recorded significantly more marketing detections overall and for unhealthy food, alcohol and gambling brands.<h4>Conclusion</h4>Findings highlight the pervasiveness of unhealthy food and beverage, gambling and alcohol marketing in the everyday digital lives of Aboriginal participants. SO WHAT?: Comprehensive regulation of unhealthy digital marketing is urgently required to advance Aboriginal health.",
-      "url": "https://doi.org/10.1002/hpja.70270",
-      "source": "MED",
-      "doi": "10.1002/hpja.70270",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42958688",
-      "topic": "AI Embeddings",
-      "title": "The social origins of identity and bias: Language models, accumulated meaning and positioning.",
-      "authors": "Durrheim K.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "This paper develops a social psychological interpretation of distributional language models, algorithmically learned representations of natural language. Within these models, words are positioned according to patterns of usage, and the resulting embeddings can be interpreted as maps of cultural associations available for learning. This cultural-learning account explains how patterned meanings become available to individual cognition but leaves open how those meanings are socially produced. Drawing on social identity theory, discursive psychology and a stigmergic-dialogical model of communication, the paper argues that identity and bias emerge through social interaction and the accumulation of linguistic traces. As people take positions, respond to others and circulate formulations, they produce patterns of meaning that locate actors relationally and make alignments and differences recognizable. Bias emerges when this accumulation is uneven, making associations, evaluations and distinctions differentially available across communities. From this perspective, embeddings map patterns accumulated through social activity. Their geometry captures relations through which identities become recognizable and groups distinguishable. The paper extends this approach with speaker landscapes, which locate speakers by their language use and show how groups become differentiated. The result is a framework for studying how meaning, identity, bias and group differentiation are socially produced at scale.",
-      "url": "https://doi.org/10.1111/bjso.70146",
-      "source": "MED",
-      "doi": "10.1111/bjso.70146",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42955692",
-      "topic": "AI Embeddings",
-      "title": "Large Language Models in RNA-RNA Interaction Prediction.",
-      "authors": "Verma PK, Ganesh S, Varadarajan S.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "This chapter explores the transformative role of large language models (LLMs) in predicting RNA-RNA interactions (RRIs). By leveraging the sequence-based learning capabilities of LLMs, this chapter illustrates how these models can capture complex patterns in nucleotide sequences, structural motifs, and functional dependencies without explicit feature engineering. We discuss state-of-the-art architectures adapted for RNA data, including Transformer-based models and protein-inspired sequence embeddings, highlighting their performance in both supervised and self-supervised settings. Practical considerations for training, fine-tuning, and evaluating LLMs on RRI datasets are provided, alongside strategies to interpret model predictions using explainable AI approaches. Case studies demonstrate how LLMs can accelerate discovery in non-coding RNA regulation, RNA therapeutics design, and the broader transcriptomic landscape. Finally, challenges such as data sparsity, generalization to novel RNA families, and computational efficiency are examined, offering guidance for future research at the intersection of natural language processing and RNA biology.",
-      "url": "https://doi.org/10.1007/978-1-0716-5567-2_25",
-      "source": "MED",
-      "doi": "10.1007/978-1-0716-5567-2_25",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42935305",
-      "topic": "AI Embeddings",
-      "title": "Interventions to Enhance Organisational Health Literacy Responsiveness in Institutional and Community-Based Settings for Children: A Systematic Scoping Review.",
-      "authors": "Wijeratne D, Amoah R, Kelly R, Elmer S, Nash R.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Issue addressed</h4>Organisational health literacy responsiveness (OHLR) reflects the capacity of healthcare, educational, and community organisations to respond and offer equitable access to health information and services. Evidence on interventions addressing children's health literacy needs across these settings remains fragmented. This review aimed to identify and characterise OHLR-related interventions and map their reported outcomes.<h4>Methods</h4>A scoping review was conducted following Joanna Briggs Institute methodology. Six electronic databases and grey literature sources were searched for literature published from 2005 to October 2025. Of 1494 records, 33 studies met the inclusion criteria. Data were analysed using qualitative content analysis and reported intervention outcomes were mapped against the seven-dimension Organisational Health Literacy Responsiveness (Org-HLR) framework.<h4>Results</h4>The 33 studies were conducted in 14 countries and across hospital, school, and community-based settings. Few interventions addressed all seven Org-HLR dimensions. Communication practices were addressed in all studies, followed by workforce development (n = 23) and access to services (n = 21). Fewer studies addressed system processes (n = 16), community engagement (n = 16), and leadership and culture (n = 15). Several interventions used participatory or co-design approaches. Reported outcomes included improved communication, workforce capacity, service accessibility, and user engagement. Long-term and system-level outcomes were rarely assessed.<h4>Conclusions</h4>To reduce inequity in service provision, services need to consider their OHLR. Interventions identified in this review show potential to strengthen organisational capacity to respond to carer and children's health literacy needs, but approaches remain heterogeneous, fragmented, and evidence on sustained organisational and system-level outcomes was limited. More research is warranted. SO WHAT?: OHLR could guide equitable health promotion across schools, child and family health services, and services supporting culturally and linguistically diverse communities. Cross-sector policies, workforce development, leadership, and meaningful participation can support the integration of OHLR into routine practice.",
-      "url": "https://doi.org/10.1002/hpja.70255",
-      "source": "MED",
-      "doi": "10.1002/hpja.70255",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42878765",
-      "topic": "AI Embeddings",
-      "title": "Annotating Tandem Mass Spectra in Metabolomics with DreaMS and MassSpecGym.",
-      "authors": "Jozefov F, Bushuiev R, Bushuiev A, Hebra T, Damiani T, Šivic J, Pluskal T.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "We present a simple, practical workflow for annotating tandem mass spectrometry (MS/MS) data of small molecules using advanced machine learning and a reference library. The discovery and structural characterization of small molecules is central to biology, chemistry, and medicine. MS/MS has become the leading technology for this task, yet the majority of spectra from untargeted metabolomics remain unannotated, limiting our understanding of the underlying chemical diversity. Artificial intelligence (AI) is rapidly reshaping many areas of science, and mass spectrometry is no exception. In this chapter, we introduce a practical workflow for annotating MS/MS data using two complementary resources: DreaMS, a foundation model for mass spectrometry, and MassSpecGym, a large reference library and benchmarking platform. DreaMS embeds mass spectra into a representation space where structural similarity is preserved, and MassSpecGym provides anchor points for retrieving identical or related molecules. Together, they form an ecosystem that enables efficient annotation of experimental MS/MS data. We demonstrate this approach on alkaloid data from Piper fimbriulatum, showing how DreaMS can retrieve exact matches or place unannotated spectra alongside structurally related compounds. All steps are provided as easy-to-follow protocols, designed to run on standard hardware and requiring no modifications to existing metabolomics pipelines. Readers will learn how to integrate AI tools into their own workflows for compound annotation, molecular networking, and discovery. Overall, this chapter aims to empower biologists and chemists to harness machine learning for metabolomics, transforming unannotated spectra into interpretable chemical knowledge.",
-      "url": "https://doi.org/10.1007/978-1-0716-5519-1_14",
-      "source": "MED",
-      "doi": "10.1007/978-1-0716-5519-1_14",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42820348",
-      "topic": "AI Embeddings",
-      "title": "Guideline-grounded large language models for extracting genome-informed clinical recommendations from electronic health records.",
-      "authors": "Xin Y, Davis KW, Su WC, Yan C, Derr T, Wagholikar KB, Maripuri DP, Weng C, Ta C, Kullo IJ, Kiryluk K, Rosenthal EA, Cimino JJ, Murphy S, Wei WQ.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>Precision medicine requires delivery and tracking of genome-informed risk assessments (GIRAs), often documented in unstructured electronic health record (EHR) notes, making large-scale evaluation reliant on labor-intensive manual chart review. Large language models (LLMs) offer a promising approach to automated extraction, but their performance in genome-informed clinical contexts remains incompletely characterized.<h4>Objectives</h4>To evaluate guideline-grounded LLM approaches for extracting genome-informed clinical recommendations from EHR notes in the eMERGE study.<h4>Materials and methods</h4>We developed an LLM-based pipeline to identify clinical recommendations associated with GIRA reports. Three LLMs (GPT-4o, LLaMA-3.3-70B, and LLaMA-3.1-8B) were evaluated using baseline prompting, guideline-aware prompting, and retrieval-augmented generation (RAG), validated against manual chart review (N = 18 participants; N = 34 documents).<h4>Results</h4>Baseline prompting showed limited performance (F1 = 0.50-0.54). Incorporating guideline knowledge improved F1 by 0.14-0.31 across models, with LLaMA-3.1-8B using RAG achieving the highest performance (F1 = 0.81).<h4>Conclusion</h4>Domain-grounded LLM approaches can support scalable extraction of genome-informed clinical recommendations from EHR data. Larger studies are needed to assess generalizability in real-world workflows.",
-      "url": "https://doi.org/10.1093/jamia/ocag171",
-      "source": "MED",
-      "doi": "10.1093/jamia/ocag171",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42734762",
-      "topic": "AI Embeddings",
-      "title": "Automated Quantification and Morphometric Analysis of Pluripotent Stem Cell Colonies Using ColonyQuant.",
-      "authors": "Kidder BL.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Alkaline phosphatase staining is routinely used to evaluate the undifferentiated state of embryonic stem cells, yet quantitative interpretation of colony assays frequently depends on manual inspection and categorical scoring that introduce subjectivity and limit scalability. ColonyQuant provides a standardized, automated framework for objective analysis of alkaline phosphatase-stained colonies from conventional bright-field images. The software performs adaptive colony detection, per-colony intensity measurement, and extraction of eight geometric descriptors that collectively characterize colony size, compactness, symmetry, and boundary complexity. Feature tables generated by the workflow are structured to support statistical comparison across replicates and experimental conditions. Integrated analysis modules enable dimensionality reduction, supervised classification, and feature ranking, facilitating interpretation of phenotypic differences without requiring custom scripting. Visualization routines generate distribution plots, contour-density maps, multivariate embeddings, and representative shape mosaics to summarize population heterogeneity and morphological organization. Applied to pluripotent stem cell cultures subjected to chromatin perturbation, the platform detects coordinated changes in colony growth behavior and structural architecture that may not be evident through visual scoring alone. The protocol describes installation, configuration, batch image processing, quality control, hierarchical data aggregation, and downstream statistical analysis, providing a reproducible approach for transforming qualitative colony assays into quantitative, high-content phenotypic datasets suitable for stem cell research and screening applications.",
-      "url": "https://doi.org/10.1007/978-1-0716-5539-9_22",
-      "source": "MED",
-      "doi": "10.1007/978-1-0716-5539-9_22",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42478875",
-      "topic": "AI Embeddings",
-      "title": "Diabetes Care in 2050: A Human-Centered Road Map From Time in Range to Time in Happiness.",
-      "authors": "Fagherazzi G, Cosson E, Mathieu C, Mathieu C, Scibilia R, Rose KJ, Armacky K, Hood K, Torbeyns B, Bismuth E, Besancon S, Choudhary P, Mallone R, Benhamou PY, Magliano DJ, de Beaufort C, Riveline JP, Joubert M.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "By 2050, diabetes care should transform into a human-centered, technology-augmented ecosystem focused on well-being. In this work, we first present a deliberately idealistic, forward-looking scenario in which advanced treatments, artificial intelligence, and integrated care delivery significantly reduce the burden on individuals with diabetes and enable person-centered health care. In this utopian vision, success in diabetes care is measured not only by glycemic metrics such as time in range but also by time in happiness, i.e., the quality time people spend unencumbered by their condition. Second, while such idealistic progress may be unlikely by 2050 due to socioeconomic and public health constraints, we build on existing gaps to outline a road map of co-designed solutions, health system reforms, and ethical innovations to move closer to it. This work serves as a \"North Star\" document that articulates the key values and next steps for achieving an ideal diabetes prevention and care ecosystem.",
-      "url": "https://doi.org/10.2337/dci26-0059",
-      "source": "MED",
-      "doi": "10.2337/dci26-0059",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42274101",
-      "topic": "AI Embeddings",
-      "title": "Learning From Successful Hospital Discharge: A Realist Evaluation in a Dutch Hospital to Gain Insight Into Its Underlying Working Mechanisms.",
-      "authors": "Steenbergen M, Vervoort SC, de Groot E, Vermond D, de Vries B, Ten Berg M, Schoonhoven L, Zwart DL.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Objective</h4>To understand the underlying working mechanisms and the influencing context of successful discharge.<h4>Methods</h4>We conducted a realist evaluation using observations, individual interviews, and focus group interviews with both patients and different types of health care professionals involved in the discharge process on a ward where discharge was perceived to be successful. Using framework analysis, we developed an initial program theory to capture the working mechanisms that contribute to a successful hospital discharge.<h4>Results</h4>We found 3 underlying working mechanisms that were triggered and influenced by context, contributing to successful hospital discharges in daily practice: to anticipate, to connect, and to simplify.<h4>Conclusions</h4>We illustrate how successful discharge is achieved through the underlying working mechanisms-to anticipate, to connect, and to simplify-that are triggered by the context encountered. Our findings show that to ensure successful discharges, policies and protocols for health care professionals should be flexible and adaptable to daily variations in context.",
-      "url": "https://doi.org/10.1097/pts.0000000000001539",
-      "source": "MED",
-      "doi": "10.1097/pts.0000000000001539",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:42274082",
-      "topic": "AI Embeddings",
-      "title": "Assessing Organizational Readiness for Just Culture in Health Care.",
-      "authors": "Mira JJ, Mira JJ, Gil-Hernández E, Pérez-Esteve C, Moreno Campoy EE, Trillo-López P, Corpas-Nogales E, Navarro C, Macias-Maroto M, Pérez-Pérez P, Jiménez-Estrada MDC, Lorenzo S, Cobos-Vargas Á, de Castro MTGV, Ribera JM, Lozano-Gago P, San José-Saras D, Aranaz-Andrés JM, Carrillo I.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>A Just Culture promotes fairness, accountability, and psychological safety in response to adverse events. Despite growing interest in its implementation, Spanish-speaking health care systems lack validated tools to assess organizational readiness.<h4>Objective</h4>To develop and validate a Spanish-language instrument [Organizational Readiness for Just Accountability Scale (ORJA-S)] to assess health care professionals' attitudes that reflect organizational readiness to adopt Just Culture principles.<h4>Methods</h4>A cross-sectional study was conducted among 603 health care professionals from various care settings. The ORJA-S scale was developed through expert input, cognitive interviews, and pilot testing. Content validity, structural validity (via EFA and CFA), internal consistency (Cronbach α, McDonald ω), reliability (split-half), construct validity, criterion validity, interpretability, and feasibility were evaluated according to the COSMIN guidelines.<h4>Results</h4>The final 16-item ORJA-S demonstrated a unidimensional structure (CFA: CFI=0.95, TLI=0.94, RMSEA=0.05, SRMR=0.04) and adequate internal consistency (α=0.93, ω=0.93). Criterion validity was supported by significant correlations with fear of punishment, reluctance to report, and unsafe risk-taking. Significant score differences were found by professional profile. Interpretability analysis indicated a left-skewed distribution, reflecting overall positive attitudes. Feasibility was confirmed via high response rates and favorable feedback.<h4>Conclusions</h4>The ORJA-S is a psychometrically sound, feasible, and culturally appropriate tool for assessing organizational readiness for Just Culture in Spanish-speaking health care settings.",
-      "url": "https://doi.org/10.1097/pts.0000000000001532",
-      "source": "MED",
-      "doi": "10.1097/pts.0000000000001532",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:41989905",
-      "topic": "AI Embeddings",
-      "title": "Zero-Calibration MI Decoding via Self-Supervised Representation and Ensemble Learning.",
-      "authors": "Li Y, Su D, Wang X, Wei F, Zhao H, Zhang J.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Objective</h4>Motor Imagery (MI) is a core task in brain-computer interface (BCI) research. Zero-calibration MI decoding, which eliminates the need for training subject-specific models, significantly reduces data annotation and training time, thus attracting widespread attention. However, this paradigm demands a higher level of precision in extracting invariant features.<h4>Methods</h4>This study proposes an efficient strategy that combines self-supervised representation learning with supervised classification learning to accurately extract intrinsic invariant features from EEG signals. Specifically, through random masking and feature reconstruction mechanisms, the encoder performs self-supervised learning to uncover universal EEG signal features. Additionally, an ensemble learning classifier is used to further compress features and significantly enhance model performance through multi-branch comprehensive decision-making.<h4>Results</h4>Our method employs a pure convolutional neural network (CNN) architecture, achieves excellent performance in three MI tasks: in the complex four-class classification task, it is the only method to achieve an accuracy exceeding 60%; in the two binary classification tasks, accuracies of 85.50% and 82.98% were achieved. In the comparison, the p-values of almost all methods were less than 0.05, demonstrating significant statistical significance.<h4>Conclusion</h4>The proposed method can robustly extract invariant features from EEG signals. This study provides an innovative and efficient solution for cross-subject zero-calibration MI decoding.",
-      "url": "https://doi.org/10.1109/tbme.2026.3681334",
-      "source": "MED",
-      "doi": "10.1109/tbme.2026.3681334",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:40971394",
-      "topic": "AI Embeddings",
-      "title": "Considering PH WINS Findings Within the Context of the Overall US Labor Market.",
-      "authors": "Prakken K, Mui P, Resnick BA.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://doi.org/10.1097/phh.0000000000002227",
-      "source": "MED",
-      "doi": "10.1097/phh.0000000000002227",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "MED:43259621",
       "topic": "Long-acting PrEP",
       "title": "Advancing HIV Implementation Science at NIH: Broadening the Lens, Accelerating Impact and Leveraging Reciprocal Learning.",
@@ -1148,6 +1148,22 @@
       "url": "https://doi.org/10.1111/jcmm.71486",
       "source": "MED",
       "doi": "10.1111/jcmm.71486",
+      "is_preprint": false,
+      "topics": [
+        "Long-acting PrEP"
+      ]
+    },
+    {
+      "id": "PMC:PMC13930828",
+      "topic": "Long-acting PrEP",
+      "title": "Association of Chemsex and Risk of Hepatitis‐C Infections: A Systematic Review and Meta‐Analysis",
+      "authors": "Ullah A, Patil S, Kumar S, Babaresh W.",
+      "journal": "",
+      "date": "2026-12-31",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13930828",
+      "source": "PMC",
+      "doi": "",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1346,16 +1362,16 @@
       ]
     },
     {
-      "id": "PMC:PMC13925825",
+      "id": "MED:43261205",
       "topic": "Long-acting PrEP",
-      "title": "Reached but underserved: intersectional and structural inequities across the HIV testing and PrEP cascades among migrants in ten European countries — a community-led cross-sectional study",
-      "authors": "Wang H, Majdoub H, Flaherty-Gupta A, Isip K, Sanchez P, Nigro L, Charilaou Y, Krasidis C, M'Bayo R, Amoah S, Kouadio T, Kibet Ouko Babu R, Piercy A, Ajomale A, Yapha M, Gbedo L, Jonas K, Onyango D, Zimmermann H.",
+      "title": "Reached but underserved: intersectional and structural inequities across the HIV testing and PrEP cascades among migrants in ten European countries - a community-led cross-sectional study.",
+      "authors": "Wang H, Majdoub H, Flaherty-Gupta A, Isip K, Sanchez PB, Nigro L, Charilaou Y, Krasidis C, M'Bayo R, Amoah S, Kouadio T, Kibet Ouko Babu RI, Piercy A, Ajomale A, Yapha M, Gbedo LH, Jonas KJ, Onyango D, Zimmermann HML, Mi-Health HIV Partnership.",
       "journal": "",
       "date": "2026-12-18",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13925825",
-      "source": "PMC",
-      "doi": "",
+      "abstract": "<h4>Background</h4>Migrants in Europe face inequities across the HIV prevention continuum, yet how these vary across intersecting social positions and national policy environments remains poorly understood. We characterised self-reported prior HIV testing and pre-exposure prophylaxis (PrEP) cascade engagement among migrants in a European community-led HIV testing outreach initiative, using Multilevel Analysis of Individual Heterogeneity and Discriminatory Accuracy (MAIHDA).<h4>Methods</h4>We analysed cross-sectional data collected alongside community-based HIV testing outreach from ten European countries (September 2024-October 2025). In the outreach events, 37 reactive HIV tests were identified, of which 32 (87%) were referred to confirmatory testing. Based on the behavioural survey, we compared migrants with non-migrants descriptively and, among 2176 migrants, fitted MAIHDA models for prior HIV testing and five PrEP cascade indicators across 56 intersectional strata (legal status, gender and sexual orientation, sex work, injection drug use), adjusting for duration of residence, region of origin, and national HIV testing or PrEP reimbursement policy.<h4>Findings</h4>Of 2464 participants, 2176 (88.3%) were migrants; 990 (45.5%) had insecure legal status. Migrants were less likely than non-migrants to report prior HIV testing (52.2% [1135/2175] vs. 66.7% [192/288]) and PrEP seeking (8.5% [173/2024] vs. 14.9% [43/288]), but reported higher intention (32.6% [655/2010] vs. 20.5% [59/288]), giving a PrEP intention-to-use gap almost twice as large (28.9% [580/2008] vs. 14.9% [43/288]). Undocumented migrants reported the lowest awareness (20.1% [63/314]) yet highest intention (39.5% [126/319]) and the largest gap (34.6% [110/318]). Across the six outcome-specific models, intersectional strata accounted for 24.7-61.8% of outcome variance (AUC-ROC 0.71-0.90). Additive effects explained most of this; for prior HIV testing and PrEP use, the adjusted between-stratum variance was estimated at the boundary of the parameter space, so no confidence interval is available. The intention-to-use gap retained substantial residual variance (adjusted VPC 16.2%, PCV 41.1%; 56 strata, 580 events). Country-level contrasts in HIV testing policies and non-reimbursement of PrEP were associated with lower engagement.<h4>Interpretation</h4>High prevention demand among migrants is not translating into access, especially for those with insecure legal status. These inequities are associated with social position and with the context in which services are delivered rather than with low demand from migrants.<h4>Funding</h4>This study was partly funded by Gilead Sciences (ref: 22321).",
+      "url": "https://doi.org/10.1016/j.eclinm.2026.104418",
+      "source": "MED",
+      "doi": "10.1016/j.eclinm.2026.104418",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1586,16 +1602,16 @@
       ]
     },
     {
-      "id": "PMC:PMC13919300",
+      "id": "MED:43248713",
       "topic": "Long-acting PrEP",
-      "title": "Rapid and Minimally Instrumented Enzymatic Assay for Measuring Cumulative and Recent HIV Drug Exposure",
-      "authors": "",
+      "title": "The Safety of Cosmetic Procedures in Pediatric Dermatology: &lt;i&gt;A Systematic Review&lt;/i&gt;.",
+      "authors": "Alsuwailem O, Almulhim N, Almulla S, Almebayadh M.",
       "journal": "",
       "date": "2026-12-11",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13919300",
-      "source": "PMC",
-      "doi": "",
+      "abstract": "<h4>Objective</h4>To evaluate safety data, pain management strategies, and ethical frameworks to establish safer practices in pediatric cosmetic dermatology, where cosmetic dermatological procedures in children are raising yet safety, ethical, and developmental concerns remain underexplored.<h4>Methods</h4>This systematic review followed the Preferred Reporting Items for Systematic Reviews andMeta-Analyses 2020 guidelines and the population, intervention, comparison, and outcome framework, searching PubMed, Cochrane Library, and Google Scholar for studies published between 2005 and 2024.<h4>Results</h4>Ten studies comprising 2,360 pediatric patients were included. Laser and chemical peels showed improvement in scar appearance and pigmentation; cosmetic camouflage improved psychosocial outcomes and quality of life; botulinum toxin was effective for hyperhidrosis. Adverse events (AEs) were reported in 7 of 10 studies, most being mild (erythema, edema, or itching). The highest AE rate was 100% with cosmetic product use (n = 589); other procedures had rates of 2.6 or deaths were reported. Patient satisfaction was high, with significant Children's Dermatology Life Quality Index improvement (5.1 to 2.1, p < 0.001).<h4>Conclusion</h4>For the specific procedures and indications studied, overall patient satisfaction was high and severe complications were rare; however, the certainty of this evidence is low given the retrospective, heterogeneous nature of the included studies. More prospective, procedure-specific research is needed.",
+      "url": "https://doi.org/10.15537/1658-3175.8892",
+      "source": "MED",
+      "doi": "10.15537/1658-3175.8892",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
@@ -1740,22 +1756,6 @@
       "url": "https://doi.org/10.1097/qai.0000000000004017",
       "source": "MED",
       "doi": "10.1097/qai.0000000000004017",
-      "is_preprint": false,
-      "topics": [
-        "Long-acting PrEP"
-      ]
-    },
-    {
-      "id": "PMC:PMC13919338",
-      "topic": "Long-acting PrEP",
-      "title": "Toward implementation of broadly neutralizing antibodies for HIV prevention",
-      "authors": "",
-      "journal": "",
-      "date": "2026-12-09",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13919338",
-      "source": "PMC",
-      "doi": "",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
