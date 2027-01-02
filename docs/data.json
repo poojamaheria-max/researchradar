@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:13:57.389676+00:00",
+  "updated": "2027-01-02T04:46:32.274787+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -850,6 +850,54 @@
       ]
     },
     {
+      "id": "PPR:PPR1407368",
+      "topic": "AI Embeddings",
+      "title": "Severe Cases or Severe Days: A Longitudinal Open-Vocabulary Analysis of PTSD Severity",
+      "authors": "Ganesan AV, Boyd R, Kjell O, Ringwald W, Feltman S, Giorgi S, Umrania D, Ruggero C, Luft B, Kotov R, Schwartz H.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<title>Abstract</title>  <p>Post-traumatic stress disorder (PTSD) symptoms fluctuate daily, yet the daily experiences accompanying them go unmeasured between sparse clinical visits. Here we use an open-vocabulary analysis of daily spoken diaries to identify which everyday experiences mark people with higher average severity (severe cases) and which mark a person’s more symptomatic days (severe days). Over 90 days, 721 adults from two independent cohorts — 373 World Trade Center responders and 348 from a general trauma cohort — recorded more than 46k daily diaries alongside symptom ratings, and we derived 400 topics summarizing their experiences from the diaries. The experiences most strongly marking severe cases and severe days were largely distinct, with two of the top ten topics shared in each cohort. Among responders and the general trauma cohort, respectively, gastrointestinal discomfort and substance use marked severe cases without rising on severe days, mixed emotions and interpersonal conflict marked severe days without distinguishing severe cases, and worry about the future and trauma memories marked both. The four PTSD symptom groups converged on shared topics between people but separated within people, where hyperarousal rose with mentions of public transit through New York City among responders. All topics combined predicted severity in held-out people and held-out days, approaching large language model embeddings while remaining interpretable. Measures validated between people may therefore miss daily variation, whereas daily spoken diaries could support both screening and between-visit monitoring, showing clinicians when a patient’s symptoms rise and which life experiences accompany them as potential intervention targets.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-11723264/v1",
+      "source": "PPR",
+      "doi": "10.21203/rs.3.rs-11723264/v1",
+      "is_preprint": true,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43265412",
+      "topic": "AI Embeddings",
+      "title": "Integrating 3D Cardiac Motion and Surface for Holistic Cardiac Modeling.",
+      "authors": "Peng J, Qu J, Qiu J, Banerjee A, Beetz M, Chen M, Grau V.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Precise heart modeling is essential for understanding the complex functional interplay among cardiac substructures, facilitating cardiovascular disease classification and novel biomarker discovery. Previous work leverages cine cardiac magnetic resonance (CMR) images to build 2D/3D heart representations, which fails to simultaneously capture the crucial dynamic and geometrical details of the heart within a cardiac cycle. In this work, we propose a novel learning-based pipeline to first extract the 3D volumetric motion and point surfaces across multiple cardiac phases from the CMR images. The dual-stream architecture separately encodes the extracted multi-modal data using modality-specific learning objectives. Their resulting embeddings are subsequently concatenated through late feature fusion to form a unified representation for downstream cardiac analysis. The resulting embedding therefore captures the longitudinal views of 3D anatomy while explicitly perceiving the deformation details between cardiac phases. Experiments are conducted on large cohorts from the UK Biobank study. Our approach demonstrates strong performance on multiple heart analysis and phenotype prediction tasks. Furthermore, we show that our model learns interpretable motion and geometric patterns, and that its derived risk scores are associated with clinical metrics.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3770224",
+      "source": "MED",
+      "doi": "10.1109/jbhi.2026.3770224",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43265353",
+      "topic": "AI Embeddings",
+      "title": "A Hierarchical Latent Architecture of the Chemical Bond Revealed by Machine Learning.",
+      "authors": "Liu S.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "The chemical bond has no unique quantum-mechanical observable, and energetic, orbital/wave function, and electron-density analyses can therefore agree, specialize, or apparently conflict. In this work, we ask whether unsupervised machine learning can reveal a simpler physicochemical organization beneath this multiplicity. Sixty bonding descriptors were evaluated along bond-stretching scans of 35 closed-shell diatomics using linear and nonlinear representation-learning models. The descriptor space forms a curved low-dimensional manifold with four robust two-center coordinates corresponding to (i) two-center bonding, (ii) covalent-ionic character, (iii) bond polarity, and (iv) π-bonding character. Two-center bonding is encoded nearly equally by energy, orbitals, and density descriptors, whereas bond polarity is density-led and π-bonding character is orbital-led. The physicochemical signature of a latent variable changes substantially during stretching, explaining why conventional bond descriptors can disagree. A manifold frozen on diatomics transfers prospectively to 12 of 15 polyatomic bonds, with the molecular environment producing only a small displacement. In contrast, σ static correlation is not recoverable from the single-determinant core, nor are multicenter bonding, aromaticity, and state-specific reactivity. These results establish a hierarchical architecture in which transferable local two-center variables form the core, molecular context perturbs it modestly, and qualitatively new electronic properties can emerge as higher-level variables.",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02184",
+      "source": "MED",
+      "doi": "10.1021/acs.jctc.6c02184",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43262109",
       "topic": "AI Embeddings",
       "title": "Polysaccharides From Armillariella tabescens Mycelia Ameliorate Myocardial Injury in Type 2 Diabetic Mice Possibly via Regulating Gut Microbiota-Myocardial Inflammation Axis.",
@@ -1068,54 +1116,6 @@
       "url": "https://doi.org/10.1002/hbm.70689",
       "source": "MED",
       "doi": "10.1002/hbm.70689",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43251892",
-      "topic": "AI Embeddings",
-      "title": "Gap Analysis of Quality of Care and Caregiver Burden in Critically Ill Patients Through the Donabedian Model: A Structural Equation Modelling Approach.",
-      "authors": "Abdelrahman SMFA, Abdallah HMM, Abdelgawad ME.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>Caregiver burden and quality of care are interconnected determinants of patient outcomes in critical care. Despite the Donabedian model's established utility for evaluating healthcare quality, few studies have used structural equation modelling (SEM) to examine how caregiver burden dimensions affect quality of care, particularly in Egyptian intensive care units (ICUs).<h4>Aim</h4>The objective of the study was to determine the connection between quality of care and caregiver burden in the ICU nurse population, based on the Donabedian model.<h4>Methods</h4>A descriptive correlational cross-sectional study was carried out in 108 registered ICU nurses of the Alexandria Main University Hospital in Egypt. Two instruments that have demonstrated validity were used to collect data in the period between April and June 2024: the Donabedian Quality of Care Scale (35 items; 0.896) and the Burden Scale for Family Caregivers-Short Version (BSFC-s; 10 items; 0.844). Translation, content validation, exploratory factor analysis (EFA) and confirmatory factor analysis (CFA) of the two tools were done with the help of AMOS 23. Pearson correlation, hierarchical linear regression and SEM were used as statistical analyses.<h4>Results</h4>Gap analysis demonstrated that the structure domain was the least rated in terms of quality (mean = 2.80 ± 0.61), which was the most severe deficiency, whereas the outcome domain was a bit more stable (mean = 3.42 ± 0.92). Caregiver burden was moderate in general (mean = 3.45 ± 0.42) and the subjective burden was the highest (mean = 3.69 ± 0.63). There was a strong negative relationship between the overall caregiver burden and overall quality of care (r = -0.685, p < 0.001). The strongest negative predictor was structural burden (-0.428, p < 0.001) with 47% variance (R<sup>2</sup> = 0.470). SEM fit the data (CFI = 0.934; IFI = 0.937; RMSEA = 0.063), and the direct negative effect of caregiver burden on the quality of care was established.<h4>Conclusion</h4>Structural caregiver burden is the main contributor to substantial gaps in the quality of care in ICU. Organizational factors, leadership practices and resource allocation are critical issues that need to be addressed to improve the level of nursing performance and patient care outcomes.<h4>Relevance to clinical practice</h4>Nurse managers and healthcare administrators should routinely screen ICU nurses for caregiver burden and prioritize structural improvements, including safe nurse-to-patient ratios, adequate resources and supportive supervision, alongside peer support, post-incident debriefing and leadership training. Embedding burden surveillance and quality-gap indices in ICU quality management systems can help close care gaps and improve outcomes for critically ill patients.",
-      "url": "https://doi.org/10.1111/nicc.70821",
-      "source": "MED",
-      "doi": "10.1111/nicc.70821",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43251710",
-      "topic": "AI Embeddings",
-      "title": "LAM/TREM2&lt;sup&gt;+&lt;/sup&gt; Macrophages Manage Lipid Overload by Exporting Lipid Droplets Through the Generation of Pores in the Plasma Membrane.",
-      "authors": "Tacconi S, Giudetti AM, Dinarelli S, Karimova M, Vardanyan D, Blangero F, Meugnier E, Eljaafari A, Lanuti P, d'Ascanio F, Longo S, Angilé F, Fanizzi FP, Binetti N, Repellin M, Canaple L, Jalabert A, Vasan SB, Manganelli V, Garofalo T, Errazuriz-Cerda E, Cassin C, Pichon J, Kereselidze D, Zuccotti M, Alfieri A, Lollo G, Juban G, Rouger K, Vidal H, Dini L, Rome S.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "Macrophages are central to tissue homeostasis and repair, in part through the release of extracellular vesicles (EVs) that shape immune responses. Among macrophage subpopulations, TREM2-expressing lipid-associated macrophages (LAMs) act as metabolic sinks to buffer excess lipids in tissues. However, because EVs are lipid-rich, their release may paradoxically re-expose neighbouring cells to lipid stress, highlighting a conceptual tension between lipid sequestration and dissemination for LAM/TREM2<sup>+</sup> macrophages. Here we show that FFA exposure induced lipid droplet (LD) accumulation beneath the plasma membrane of LAM/TREM2<sup>+</sup> macrophages, spatially segregated from mitochondria. This lipid storage-oriented state was associated with a reduction of EV diversity. Ultrastructural and biophysical analyses revealed that LDs exert localized mechanical pressure, particularly at interfaces between lipid-rafts and CD81-enriched tetraspanin domains, where membrane cholesterol composition and curvature differ. Pharmacological inhibition of lipid-rafts or CD81 silencing suggested that CD81 plays a role in the subplasmalemmal positioning of LDs. This positioning may help buffer plasma membrane lipid fluctuations and limit free FFA-induced lipotoxicity. However, this protective metabolic adaptation comes at a cost: LD pressure induced local plasma membrane rupture accompanied by LD extrusion in the macrophage extracellular microenvironment. LD export induced macrophage swelling, but not death, and the release of IL-10 and HMGB1. Lipid tracing with <sup>14</sup>C-palmitate demonstrated that only FFA-20K vesicles contained LDs, conversely to the 100K vesicles, which were incorporated and metabolized by recipient macrophages, promoting a reparative TREM2<sup>+</sup> M2-like phenotype. In vivo, FFA-20K vesicles containing LDs increased the M2/M1 macrophage ratio during the early phase of muscle regeneration and reduced the proportion of pro-inflammatory macrophages, compared with the LD-depleted 20K vesicles. In myotubes, FFA-20K vesicles modulated the expression of genes encoding extracellular matrix components, versus the LD-depleted 20K vesicles. These findings uncover a metabolic mechanism by which LAM/TREM2<sup>+</sup> macrophages may couple lipid buffering to intercellular communication in lipid-rich environments.",
-      "url": "https://doi.org/10.1002/jev2.70445",
-      "source": "MED",
-      "doi": "10.1002/jev2.70445",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "MED:43251713",
-      "topic": "AI Embeddings",
-      "title": "ENO2 promotes pancreatic cancer metastasis through neutrophil recruitment and NET formation.",
-      "authors": "Chen X, Gao Z, Song Y, Feng Z, Han L, Ma Q, Wu Z, Wang Z, Qian W.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "<h4>Background</h4>Pancreatic cancer is highly metastatic, and neutrophil extracellular traps (NETs) contribute to disease progression. This study investigated the role and mechanism of enolase 2 (ENO2) in regulating NET formation and pancreatic cancer metastasis.<h4>Methods</h4>Single-cell RNA sequencing, spatial transcriptomics, immunohistochemistry, and immunofluorescence were used to characterise ENO2 expression and neutrophil infiltration/NET formation. ENO2 was knocked out using CRISPR-Cas9 in pancreatic cancer cells, and its effects were evaluated by in vitro assays and orthotopic pancreatic tumour models. Glycolysis, macrophage migration inhibitory factor (MIF) secretion, and downstream signalling pathways were investigated through molecular analyses and rescue experiments.<h4>Results</h4>Eno2 deficiency reduced cancer-cell migration, NET formation, tumour growth, liver metastasis, and neutrophil infiltration. Mechanistically, Eno2 deficiency reduced the expression of WNT/c-Myc-HIF-1α and MIF. ChIP-qPCR further supported HIF-1α occupancy at the Mif promoter, which was reduced after Eno2 depletion. Together with the pharmacological inhibition and recombinant-MIF rescue experiments, these findings support an ENO2-associated WNT/c-Myc-HIF-1α/MIF regulatory axis that contributes to neutrophil recruitment and NET formation.<h4>Conclusions</h4>ENO2 is associated with pancreatic cancer metastasis and may promote neutrophil recruitment and NET formation through a WNT/c-Myc-HIF-1α/MIF regulatory program. These findings identify ENO2 as a potential biomarker and therapeutic target, although the direct causal relationships within this pathway require further validation.",
-      "url": "https://doi.org/10.1002/ctm2.70915",
-      "source": "MED",
-      "doi": "10.1002/ctm2.70915",
       "is_preprint": false,
       "topics": [
         "AI Embeddings"

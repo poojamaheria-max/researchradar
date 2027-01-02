@@ -363,6 +363,8 @@
     "AI Embeddings|MED:43262088",
     "AI Embeddings|MED:43262104",
     "AI Embeddings|MED:43262109",
+    "AI Embeddings|MED:43265353",
+    "AI Embeddings|MED:43265412",
     "AI Embeddings|PMC:PMC13748885",
     "AI Embeddings|PMC:PMC13751358",
     "AI Embeddings|PMC:PMC13751363",
@@ -995,6 +997,7 @@
     "AI Embeddings|PPR:PPR1402618",
     "AI Embeddings|PPR:PPR1402656",
     "AI Embeddings|PPR:PPR1404254",
+    "AI Embeddings|PPR:PPR1407368",
     "Long-acting PrEP|MED:41672775",
     "Long-acting PrEP|MED:41876220",
     "Long-acting PrEP|MED:42664952",
@@ -1236,5 +1239,5 @@
     "Long-acting PrEP|PPR:PPR1391356",
     "Long-acting PrEP|PPR:PPR1391708"
   ],
-  "updated": "2027-01-01T23:13:57.389676+00:00"
+  "updated": "2027-01-02T04:46:32.274787+00:00"
 }
