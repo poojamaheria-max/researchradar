@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:46:32.274787+00:00",
+  "updated": "2027-01-02T12:58:51.479859+00:00",
   "items": [
     {
       "id": "MED:43041051",
@@ -114,14 +114,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13928374",
+      "id": "PMC:PMC13932690",
       "topic": "AI Embeddings",
-      "title": "From synthesis to diagnosis: class-conditional generative augmentation and architecture-matched explainability for oesophageal endoscopy",
-      "authors": "Anwar Ibrahim H, Balachandran W, Huda M.",
+      "title": "Developing a competency-based curriculum framework for undergraduate preventive medicine education in China: a three-stage mixed-methods study",
+      "authors": "Li X, Han X, Tan F, Luan M, Liu Y, Wang Q, Li W.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13928374",
+      "url": "https://europepmc.org/article/PMC/PMC13932690",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -130,14 +130,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13931495",
+      "id": "PMC:PMC13932729",
       "topic": "AI Embeddings",
-      "title": "Understanding antimicrobial use and the implementation of a multicomponent early-life prevention protocol on Colombian pig farms: a qualitative study",
-      "authors": "Ospina Deaza J, Hernández G, Mendoza C, Naranjo Rativa J, Osbjer K, Ortiz De Leo M, Soraci A, Dalsgaard A, Pineda Ortiz M.",
+      "title": "Longitudinal single-cell analysis of interferon-stimulated gene expression during hyperacute HIV-1 infection",
+      "authors": "Zhu L, Ji J, Sun J, Wang R, Cao A, Su B, Jiang T, Song Q, Lu X, Zhang T.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931495",
+      "url": "https://europepmc.org/article/PMC/PMC13932729",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -146,14 +146,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13931386",
+      "id": "PMC:PMC13932749",
       "topic": "AI Embeddings",
-      "title": "Half-Metallicity in Transition-Metal-Embedded g‑C6N6 Monolayers: A Combined Effect of Ferromagnetic and Synergetic Interactions",
-      "authors": "Alghoul I, Othman W, Jabri A, Albalooshi H, Alnaamani A, Tit N.",
+      "title": "Building a national travel medicine ecosystem in Malaysia: insights from a multi-stakeholder policy dialogue",
+      "authors": "Lai P, Sulaiman L, Flaherty G.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931386",
+      "url": "https://europepmc.org/article/PMC/PMC13932749",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -162,14 +162,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13931490",
+      "id": "PMC:PMC13933001",
       "topic": "AI Embeddings",
-      "title": "Artificial intelligence for biomedical hydrogels from material design to clinical translation",
-      "authors": "Xu J.",
+      "title": "Regulatory roles of miR156 and miR858 in Yellow-Seededness of Brassica napus L",
+      "authors": "Ju J, Yang L, Kang L, Chen H, Xia Q, Xia S, Liu Z.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931490",
+      "url": "https://europepmc.org/article/PMC/PMC13933001",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -178,14 +178,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13931431",
+      "id": "PMC:PMC13932974",
       "topic": "AI Embeddings",
-      "title": "Nanoengineered Graphene–PVDF Composites for High-Efficiency EMI Shielding and Energy Storage",
-      "authors": "Orasugh J, Temane L, Ray S.",
+      "title": "Multimodal federated learning with privacy-preserving mechanisms in healthcare: a mini review of convergence, challenges, and future directions",
+      "authors": "Chakma A, Jahan F, Moon F, Morol M, Liew T, Nandi D, Rahman M.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931431",
+      "url": "https://europepmc.org/article/PMC/PMC13932974",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -194,14 +194,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13931412",
+      "id": "PMC:PMC13932576",
       "topic": "AI Embeddings",
-      "title": "Toward Multiscale Molecular Representation Learning through Geometry-Based Fragmentation for Polymer Property Prediction",
-      "authors": "Takamoto M, Sampara C, Zaverkin V, Oñoro-Rubio D, Niepert M.",
+      "title": "Non-Newtonian integral conservation physics-informed neural networks with adaptive importance sampling for cardiovascular flow",
+      "authors": "Liu Y, Liu Q, Li J.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931412",
+      "url": "https://europepmc.org/article/PMC/PMC13932576",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -210,14 +210,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13931415",
+      "id": "PMC:PMC13932702",
       "topic": "AI Embeddings",
-      "title": "Electroacupuncture Coupled with Conductive Hydrogel Promotes Angiogenesis by Activating Piezo1 for Traumatic Brain Injury Treatment",
-      "authors": "Shan J, Chi W, Sun D, Zhou Y, Gu Y, Li C, Zhuang Y, Chi X.",
+      "title": "TriNet-EP for single-field Drosophila suzukii trap-activity forecasting: a negative test of epidemiological-triangle closure and a measurement-aware evaluation framework",
+      "authors": "Zhang X, Wan X, Zou Y, Li S, Jin R.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931415",
+      "url": "https://europepmc.org/article/PMC/PMC13932702",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -226,14 +226,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13931411",
+      "id": "PMC:PMC13932680",
       "topic": "AI Embeddings",
-      "title": "Current advances in therapeutic development in Sjögren’s disease",
-      "authors": "Berry J, Ng W.",
+      "title": "Quantum Spatio-Temporal Variational Attention (QSTVA) framework for CCTV-based anomaly detection using hybrid classicsal–quantum learning",
+      "authors": "Meena P, Vidhyapathi C.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931411",
+      "url": "https://europepmc.org/article/PMC/PMC13932680",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -242,14 +242,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13931382",
+      "id": "PMC:PMC13932533",
       "topic": "AI Embeddings",
-      "title": "An Injectable Microgel Composite Electronic Skin for Proactive Management of Early-Stage Pressure Ulcers: Combining Antibacterial and Anti-Inflammatory Functions with Real-Time Sensing",
-      "authors": "Chang S, Zhang S, Huang X, Wang P, Wu X, Yu Y, Li Q.",
+      "title": "A multimodal dysgraphia detection device using a CMOS camera to monitor hand pressure and handwriting kinematics through temporal video imaging",
+      "authors": "Priyasri G, Uma Devi M.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931382",
+      "url": "https://europepmc.org/article/PMC/PMC13932533",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -258,14 +258,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13931391",
+      "id": "PMC:PMC13932427",
       "topic": "AI Embeddings",
-      "title": "Caspase-1-associated mucosal-associated invariant T-cell pyroptosis shapes interleukin-18-T-bet-Granzyme B cytotoxic reprogramming in acute drug-induced liver injury",
-      "authors": "Liu Z, Deng Z, Zhai X, Li S, Zhu Y, Xie H, Chang B, Zhao X, Huang X, Wang D, Zhang M, Liang Q, Chen S, Ma H, Huang A, Lu Y, Sun Y, Bai Z, Aithal G, Zou Z.",
+      "title": "Ptchd1 localization implicates ER/PM junctions in neuronal function",
+      "authors": "Krol A, Hartley N, McCabe K, Kang J, Corey T, Sancho L, Fu Z, Feng G.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931391",
+      "url": "https://europepmc.org/article/PMC/PMC13932427",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -274,14 +274,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13931429",
+      "id": "PMC:PMC13932458",
       "topic": "AI Embeddings",
-      "title": "Mass Cytometry-Compatible Chemical Probes for Single-Cell Metalloprotease Activity Profiling",
-      "authors": "Al Mamun A, Majchrzak M, Nguyen J, Ćwilichowska-Puślecka N, Matkowski R, Poręba M.",
+      "title": "Parity-interleaved RWKV-guided lifting-wavelet reconstruction for liver tumor segmentation in CT scans",
+      "authors": "Fang J, Ge Y, Fu Y, Zhang S, Jin J, Liu H, Yang D.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931429",
+      "url": "https://europepmc.org/article/PMC/PMC13932458",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -290,14 +290,78 @@
       ]
     },
     {
-      "id": "PMC:PMC13931396",
+      "id": "PMC:PMC13932566",
       "topic": "AI Embeddings",
-      "title": "Mutational profiles and outcomes in acute myeloid leukemia patients with myelodysplasia-related gene mutations undergoing allogeneic hematopoietic cell transplantation",
-      "authors": "Guo L, Chang Y, Zhao X, Mo X, Sun Y, Cheng Y, Lyu M, Xu L, Zhang X, Huang X, Wang Y.",
+      "title": "Compact clusters, wrong biology: internal cluster-validity indices anti-predict functional alignment in protein-annotation embeddings",
+      "authors": "Lv P, Xu M, Bo X.",
       "journal": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931396",
+      "url": "https://europepmc.org/article/PMC/PMC13932566",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13932518",
+      "topic": "AI Embeddings",
+      "title": "Development of an explainable machine-learning framework for obesity treatment decision support",
+      "authors": "Galanov M, Abramian L, Matveev G, Golikova T, Zasypkin G, Boukhanovsky A, Babenko A, Shlyakhto E.",
+      "journal": "",
+      "date": "2027-01-02",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13932518",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13932922",
+      "topic": "AI Embeddings",
+      "title": "Vocal analysis based on explainable machine learning and transfer learning approaches for early and ubiquitous Alzheimer’s disease identification",
+      "authors": "Sacripante D, Cardone D, Merla A, Perpetuini D.",
+      "journal": "",
+      "date": "2027-01-02",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13932922",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13933077",
+      "topic": "AI Embeddings",
+      "title": "Deep learning models for rib fracture detection, segmentation and classification in CT images: a systematic review",
+      "authors": "William R, Viriri S.",
+      "journal": "",
+      "date": "2027-01-02",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13933077",
+      "source": "PMC",
+      "doi": "",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "PMC:PMC13932537",
+      "topic": "AI Embeddings",
+      "title": "Predicting dynamic music emotion from acoustic features and group-aggregated electrodermal activity: a bounded comparison using PMEmo",
+      "authors": "Liu S, Tian W.",
+      "journal": "",
+      "date": "2027-01-02",
+      "abstract": "",
+      "url": "https://europepmc.org/article/PMC/PMC13932537",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -346,22 +410,6 @@
       "date": "2027-01-01",
       "abstract": "",
       "url": "https://europepmc.org/article/PMC/PMC13928116",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13931617",
-      "topic": "AI Embeddings",
-      "title": "The role of Sema3A in traumatic brain injury: Mechanisms, therapeutic targets, and future directions",
-      "authors": "Zhou L, Wang B, Lyu C, Zhao J, Zhang C.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931617",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -498,22 +546,6 @@
       ]
     },
     {
-      "id": "PMC:PMC13931494",
-      "topic": "AI Embeddings",
-      "title": "A Bacillus-based direct-fed microbial matches the growth benefits of bacitracin and lowers stress indicators in heat-stressed Pekin ducks",
-      "authors": "Jiral E, Allensworth C, Villarreal I, Leyva-Jimenez H, Dirks B, Delago F, Simmons J, Archer G.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931494",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
       "id": "PMC:PMC13927107",
       "topic": "AI Embeddings",
       "title": "Eye Hear You: an Aboriginal-led rural eye-care study protocol integrating workplace-based research training",
@@ -594,14 +626,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13928388",
+      "id": "PMC:PMC13933043",
       "topic": "AI Embeddings",
-      "title": "Otsu Gaussian Weight Wild Horse Optimization (OTSU-GWWHO) segmentation and deep learning framework for Alzheimer's disease diagnosis using MRI images",
-      "authors": "Amuthan S, Senthilkumar N.",
+      "title": "Organelle‐Aware Representation Learning Enables Label‐Free Detection of Mitochondrial Perturbation in Live Human Neurons",
+      "authors": "Yoo S, Yang E, Kim J, Kim M, Park H, Kim D, Yoon K, Choi M.",
       "journal": "",
       "date": "2027-01-01",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13928388",
+      "url": "https://europepmc.org/article/PMC/PMC13933043",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -610,14 +642,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13928274",
+      "id": "PMC:PMC13932909",
       "topic": "AI Embeddings",
-      "title": "Acceptability of a domain-specific AI Chatbot for thyroid eye disease education among junior doctors: a TAME-ChatGPT technology acceptance study",
-      "authors": "Yip C, Xie J, Lee S, Chow M, Khoo O, Koh T, Ye J.",
+      "title": "Severity Associations and Inflammatory Specificity of an Interleukin 22 Transcriptional Program in Adult Ulcerative Colitis",
+      "authors": "Chen B, Ma B, Hu H, Liu X, Wang F.",
       "journal": "",
       "date": "2027-01-01",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13928274",
+      "url": "https://europepmc.org/article/PMC/PMC13932909",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -626,222 +658,14 @@
       ]
     },
     {
-      "id": "PMC:PMC13928858",
+      "id": "PMC:PMC13933292",
       "topic": "AI Embeddings",
-      "title": "A pathway toward language equity: reimagining the science of early language promotion through community and cultural engagement",
-      "authors": "Payne T, Carta J, Darcy Mahoney A, Stapel-Wax J, Bigelow K, Goldstein H, Kaiser A, Brasher S.",
+      "title": "Physics-prior fusion learning empowers super-resolution tactile sensing with a spider-inspired array-free architecture",
+      "authors": "Wu H, Shen Z, Yang G, Li Y, Sheng Q, Ye Y, Xie C, Ma J, Lu Y, Tang J, Niu S, You W, Xiao Y, Zou J, Yang H, Xu K.",
       "journal": "",
       "date": "2027-01-01",
       "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13928858",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13930765",
-      "topic": "AI Embeddings",
-      "title": "Integrated application of non-invasive brain stimulation (rTMS/tDCS) in Parkinson’s disease rehabilitation: mechanisms and clinical evidence",
-      "authors": "Chen P, Gao M, An Y, Li X, Shi Q, Liang Y.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13930765",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13930916",
-      "topic": "AI Embeddings",
-      "title": "A Comparative Histomorphological Evaluation of Human Anterior Lens Capsules Fixed in Different Formalin Preparations: A Pilot Study",
-      "authors": "Laskar S, Bag S, Gupta C.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13930916",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13930566",
-      "topic": "AI Embeddings",
-      "title": "A quantitative experimental–computational pipeline for evaluating anticancer treatments in glioblastoma spheroids",
-      "authors": "Aiello L, Ceccarelli G, Benedetti L, Fantinato A, Fiorentino G, Zuccotti M, Rossino G, Collina S, Magni P, Tosca E.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13930566",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13931138",
-      "topic": "AI Embeddings",
-      "title": "Exploring barriers and facilitators for value-based healthcare implementation: a qualitative study within the OECD breast cancer PROMs working group",
-      "authors": "Gorostiza A, Kendir C, Sandelin K, Svenson C, Leon S, Fougo J, Skandarajah A, Saunders C, Massa I, Balzi W, Maltoni R, Dominici L, Ferrè F, Koppert L, Morales-Pancorbo D, Rigabert A, García-Garrido S, Alonso Martínez M, Ismael J, de la Fuente E, Worcel J, Viniegra M, Fabiano V, Rubio I, de Bienassis K, Barrenho E, Fullaondo A.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13931138",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13930849",
-      "topic": "AI Embeddings",
-      "title": "Rethinking evidence generation for pediatric very rare tumors: a diagnostic uncertainty framework applied to differentiated thyroid carcinoma and adrenocortical carcinoma",
-      "authors": "Kuhlen M, Bisogno G, Lopez-Almaraz R, Bien E, Ben-Ami T, Abele M, Reguerre Y, Cesen Mazic M, Krawczyk M, Ferrari A, Schneider D, Brecht I, Virgone C, Orbach D.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13930849",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13930772",
-      "topic": "AI Embeddings",
-      "title": "Recent advances in multimodal deep learning and machine learning fusion for prostate cancer classification",
-      "authors": "Sumathi N, Pradeepa M.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13930772",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13930547",
-      "topic": "AI Embeddings",
-      "title": "+AGIL Barcelona: Integrated Care for Community-Dwelling Older Adults with Reduced Intrinsic Capacity – a Protocol for Implementation-Research",
-      "authors": "Mazzarone T, Farré L, Soto-Bagaria L, Baró S, Cristina Ferrara M, Ribera A, Sitjà-Rabert M, Espí P, Gómez A, Falo A, Mónica Pérez L, Inzitari M.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13930547",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13928454",
-      "topic": "AI Embeddings",
-      "title": "SKConv channel-attentive fusion of triple-layer graph convolutional networks for drug-disease association prediction",
-      "authors": "Li Z, Yuan H, Hong S, Lyu Y, Hu Y, Liu H.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13928454",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13928280",
-      "topic": "AI Embeddings",
-      "title": "Diagnosis-consistent sign reporting for multi-task assessment of fetal neural tube defects in ultrasound",
-      "authors": "Liang B, Li Y, Jiang Y, Wang L, Zheng M, Peng G, Liu X, Wei Y, Zhu Q, Tan Y, Qin Y, Ma W, Li S.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13928280",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13930771",
-      "topic": "AI Embeddings",
-      "title": "Machine learning-driven strategies for untargeted screening and prevention of fentanyl-related substance abuse: a critical review",
-      "authors": "Du K, Hou C, Fan J, Ma R, Su H, Cong B, Yun K, Zhao Z.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13930771",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13930859",
-      "topic": "AI Embeddings",
-      "title": "Comparative evaluation of pretrained large language models for veterinary question answering: model-specific fine-tuning and a shared evaluation benchmark",
-      "authors": "Ozturk T, Yuksel M, Sevgen S, Kayar A.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13930859",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13928477",
-      "topic": "AI Embeddings",
-      "title": "Artificial intelligence-based analysis of FDA warning letters issued to Chinese manufacturers of gastrointestinal and hepatic pharmaceuticals",
-      "authors": "Wang Y, Liu X, Yang L, Yang Y.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13928477",
-      "source": "PMC",
-      "doi": "",
-      "is_preprint": false,
-      "topics": [
-        "AI Embeddings"
-      ]
-    },
-    {
-      "id": "PMC:PMC13928469",
-      "topic": "AI Embeddings",
-      "title": "The predictive effect of psychological capital on EFL learners’ learning engagement in AI-enabled environments: the role of emotion regulation as a second-stage mediator",
-      "authors": "Liang H, Wang H.",
-      "journal": "",
-      "date": "2027-01-01",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13928469",
+      "url": "https://europepmc.org/article/PMC/PMC13933292",
       "source": "PMC",
       "doi": "",
       "is_preprint": false,
@@ -1122,6 +946,182 @@
       ]
     },
     {
+      "id": "MED:43251892",
+      "topic": "AI Embeddings",
+      "title": "Gap Analysis of Quality of Care and Caregiver Burden in Critically Ill Patients Through the Donabedian Model: A Structural Equation Modelling Approach.",
+      "authors": "Abdelrahman SMFA, Abdallah HMM, Abdelgawad ME.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>Caregiver burden and quality of care are interconnected determinants of patient outcomes in critical care. Despite the Donabedian model's established utility for evaluating healthcare quality, few studies have used structural equation modelling (SEM) to examine how caregiver burden dimensions affect quality of care, particularly in Egyptian intensive care units (ICUs).<h4>Aim</h4>The objective of the study was to determine the connection between quality of care and caregiver burden in the ICU nurse population, based on the Donabedian model.<h4>Methods</h4>A descriptive correlational cross-sectional study was carried out in 108 registered ICU nurses of the Alexandria Main University Hospital in Egypt. Two instruments that have demonstrated validity were used to collect data in the period between April and June 2024: the Donabedian Quality of Care Scale (35 items; 0.896) and the Burden Scale for Family Caregivers-Short Version (BSFC-s; 10 items; 0.844). Translation, content validation, exploratory factor analysis (EFA) and confirmatory factor analysis (CFA) of the two tools were done with the help of AMOS 23. Pearson correlation, hierarchical linear regression and SEM were used as statistical analyses.<h4>Results</h4>Gap analysis demonstrated that the structure domain was the least rated in terms of quality (mean = 2.80 ± 0.61), which was the most severe deficiency, whereas the outcome domain was a bit more stable (mean = 3.42 ± 0.92). Caregiver burden was moderate in general (mean = 3.45 ± 0.42) and the subjective burden was the highest (mean = 3.69 ± 0.63). There was a strong negative relationship between the overall caregiver burden and overall quality of care (r = -0.685, p < 0.001). The strongest negative predictor was structural burden (-0.428, p < 0.001) with 47% variance (R<sup>2</sup> = 0.470). SEM fit the data (CFI = 0.934; IFI = 0.937; RMSEA = 0.063), and the direct negative effect of caregiver burden on the quality of care was established.<h4>Conclusion</h4>Structural caregiver burden is the main contributor to substantial gaps in the quality of care in ICU. Organizational factors, leadership practices and resource allocation are critical issues that need to be addressed to improve the level of nursing performance and patient care outcomes.<h4>Relevance to clinical practice</h4>Nurse managers and healthcare administrators should routinely screen ICU nurses for caregiver burden and prioritize structural improvements, including safe nurse-to-patient ratios, adequate resources and supportive supervision, alongside peer support, post-incident debriefing and leadership training. Embedding burden surveillance and quality-gap indices in ICU quality management systems can help close care gaps and improve outcomes for critically ill patients.",
+      "url": "https://doi.org/10.1111/nicc.70821",
+      "source": "MED",
+      "doi": "10.1111/nicc.70821",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43251710",
+      "topic": "AI Embeddings",
+      "title": "LAM/TREM2&lt;sup&gt;+&lt;/sup&gt; Macrophages Manage Lipid Overload by Exporting Lipid Droplets Through the Generation of Pores in the Plasma Membrane.",
+      "authors": "Tacconi S, Giudetti AM, Dinarelli S, Karimova M, Vardanyan D, Blangero F, Meugnier E, Eljaafari A, Lanuti P, d'Ascanio F, Longo S, Angilé F, Fanizzi FP, Binetti N, Repellin M, Canaple L, Jalabert A, Vasan SB, Manganelli V, Garofalo T, Errazuriz-Cerda E, Cassin C, Pichon J, Kereselidze D, Zuccotti M, Alfieri A, Lollo G, Juban G, Rouger K, Vidal H, Dini L, Rome S.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Macrophages are central to tissue homeostasis and repair, in part through the release of extracellular vesicles (EVs) that shape immune responses. Among macrophage subpopulations, TREM2-expressing lipid-associated macrophages (LAMs) act as metabolic sinks to buffer excess lipids in tissues. However, because EVs are lipid-rich, their release may paradoxically re-expose neighbouring cells to lipid stress, highlighting a conceptual tension between lipid sequestration and dissemination for LAM/TREM2<sup>+</sup> macrophages. Here we show that FFA exposure induced lipid droplet (LD) accumulation beneath the plasma membrane of LAM/TREM2<sup>+</sup> macrophages, spatially segregated from mitochondria. This lipid storage-oriented state was associated with a reduction of EV diversity. Ultrastructural and biophysical analyses revealed that LDs exert localized mechanical pressure, particularly at interfaces between lipid-rafts and CD81-enriched tetraspanin domains, where membrane cholesterol composition and curvature differ. Pharmacological inhibition of lipid-rafts or CD81 silencing suggested that CD81 plays a role in the subplasmalemmal positioning of LDs. This positioning may help buffer plasma membrane lipid fluctuations and limit free FFA-induced lipotoxicity. However, this protective metabolic adaptation comes at a cost: LD pressure induced local plasma membrane rupture accompanied by LD extrusion in the macrophage extracellular microenvironment. LD export induced macrophage swelling, but not death, and the release of IL-10 and HMGB1. Lipid tracing with <sup>14</sup>C-palmitate demonstrated that only FFA-20K vesicles contained LDs, conversely to the 100K vesicles, which were incorporated and metabolized by recipient macrophages, promoting a reparative TREM2<sup>+</sup> M2-like phenotype. In vivo, FFA-20K vesicles containing LDs increased the M2/M1 macrophage ratio during the early phase of muscle regeneration and reduced the proportion of pro-inflammatory macrophages, compared with the LD-depleted 20K vesicles. In myotubes, FFA-20K vesicles modulated the expression of genes encoding extracellular matrix components, versus the LD-depleted 20K vesicles. These findings uncover a metabolic mechanism by which LAM/TREM2<sup>+</sup> macrophages may couple lipid buffering to intercellular communication in lipid-rich environments.",
+      "url": "https://doi.org/10.1002/jev2.70445",
+      "source": "MED",
+      "doi": "10.1002/jev2.70445",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43251713",
+      "topic": "AI Embeddings",
+      "title": "ENO2 promotes pancreatic cancer metastasis through neutrophil recruitment and NET formation.",
+      "authors": "Chen X, Gao Z, Song Y, Feng Z, Han L, Ma Q, Wu Z, Wang Z, Qian W.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Background</h4>Pancreatic cancer is highly metastatic, and neutrophil extracellular traps (NETs) contribute to disease progression. This study investigated the role and mechanism of enolase 2 (ENO2) in regulating NET formation and pancreatic cancer metastasis.<h4>Methods</h4>Single-cell RNA sequencing, spatial transcriptomics, immunohistochemistry, and immunofluorescence were used to characterise ENO2 expression and neutrophil infiltration/NET formation. ENO2 was knocked out using CRISPR-Cas9 in pancreatic cancer cells, and its effects were evaluated by in vitro assays and orthotopic pancreatic tumour models. Glycolysis, macrophage migration inhibitory factor (MIF) secretion, and downstream signalling pathways were investigated through molecular analyses and rescue experiments.<h4>Results</h4>Eno2 deficiency reduced cancer-cell migration, NET formation, tumour growth, liver metastasis, and neutrophil infiltration. Mechanistically, Eno2 deficiency reduced the expression of WNT/c-Myc-HIF-1α and MIF. ChIP-qPCR further supported HIF-1α occupancy at the Mif promoter, which was reduced after Eno2 depletion. Together with the pharmacological inhibition and recombinant-MIF rescue experiments, these findings support an ENO2-associated WNT/c-Myc-HIF-1α/MIF regulatory axis that contributes to neutrophil recruitment and NET formation.<h4>Conclusions</h4>ENO2 is associated with pancreatic cancer metastasis and may promote neutrophil recruitment and NET formation through a WNT/c-Myc-HIF-1α/MIF regulatory program. These findings identify ENO2 as a potential biomarker and therapeutic target, although the direct causal relationships within this pathway require further validation.",
+      "url": "https://doi.org/10.1002/ctm2.70915",
+      "source": "MED",
+      "doi": "10.1002/ctm2.70915",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43251530",
+      "topic": "AI Embeddings",
+      "title": "Integrated pan-cancer single-cell and spatial transcriptomics uncover TPI1&lt;sup&gt;+&lt;/sup&gt; cancer-associated fibroblasts contribute to CD8&lt;sup&gt;+&lt;/sup&gt; T exhaustion via PIAS3-JAK2-STAT3 axis to dampen anti-PD-1 efficacy in lung adenocarcinoma.",
+      "authors": "Li S, Yang B, Song H, Chen L, Lu Y, Yue J, Liu K, Li W.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Introduction</h4>The diverse phenotypic and functional states of cancer-associated fibroblasts (CAFs) are shown to shape responses to immune checkpoint inhibitor (ICI) therapy. However, the role of inflammatory CAFs (iCAFs) in modulating immunotherapeutic efficacy remains unexplored.<h4>Methods</h4>Leveraging 11 pan-cancer scRNA-seq and spatial transcriptomics datasets, we characterize significant function and spatial context of iCAF in ICI treatment. The 16 pan-cancer RNA-seq cohorts enable development of iCAF-Immunotherapy Signature (ICIS), predicting ICI response with machine learning. Mechanistic investigation was elucidated through primary tumour-CAF-CD8<sup>+</sup> T-cell co-culture systems, with CCK-8, EdU, colony formation, wound healing and Transwell assays in tumour-CAF co-culture systems. We performed qRT-PCR, Western blotting, co-immunoprecipitation, ubiquitination and protein stability assays to clarify TPI1-PIAS3-JAK2-STAT3 axis. We used murine syngeneic model to validate in vivo antitumour efficacy of CAF-expressing triosephosphate isomerase 1 (TPI1) silencing with anti-PD-1 immunotherapy, analysing tumour growth, survival and immune infiltration. Flow cytometry and enzyme-linked immunosorbent assay were applied to quantify CD8<sup>+</sup> T effector cytokines and exhaustion markers.<h4>Results</h4>The scRNA-seq analysis revealed significantly higher iCAF proportions in non-responders, with ICIS exhibited robust predictive capacity for ICI efficacy. Spatial transcriptomics revealed spatial proximity and cell-cell interactions between iCAFs and exhausted CD8<sup>+</sup> T cells were correlated with ICI outcomes. In vitro co-culture assays confirmed TPI1 knockdown in CAFs markedly restored effector function of CD8<sup>+</sup> T cells, upregulating GZMB, IFN-γ, perforin and TNF-α while downregulating exhaustion markers. Mechanistically, TPI1 interacts with PIAS3 and mediates PIAS3 deubiquitination to stabilize PIAS3 protein, thereby suppressing JAK2-STAT3 signalling cascade. In LUAD mouse models, combined CAF-expressing TPI1 silencing and anti-PD-1 treatment profoundly suppressed tumour progression, prolonged survival and increased proportion of functional CD8<sup>+</sup> GZMB<sup>+</sup>/IFN-γ<sup>+</sup> T while alleviating immune exhaustion.<h4>Conclusion</h4>Our study established a high-performance ICIS for ICI patient stratification. Collectively, we expand fundamental understanding of iCAF-mediated immunotherapy resistance and propose CAF-TPI1 inhibition as a promising combinatorial strategy to potentiate anti-PD-1 immunotherapy in LUAD.",
+      "url": "https://doi.org/10.1002/ctm2.70956",
+      "source": "MED",
+      "doi": "10.1002/ctm2.70956",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43251515",
+      "topic": "AI Embeddings",
+      "title": "Targeting the C1QBP-FOXM1-PLK1-LDHB axis with exosome-coated siRNA nanocarriers sensitises breast cancer to PD-1/PD-L1 blockade.",
+      "authors": "Chu Y, Zhao L, Fu Z, Liu Y, Tian HD, Zhang Y, Ma X, Gong Y, Jin S, Fan Q, Zhang X, Zhang Y, Wang N, Yang Z, Li J, Li H, Yu Y, Hou J, Jin M, Wang Y, Sun W, Zhang X, Pang D, Huang Q, Wu H.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Breast cancer (BC) responds poorly to immune checkpoint blockade (ICB) owing to an immunosuppressive tumour microenvironment (TME), and effective strategies to overcome this resistance remain an urgent clinical need. Through integrative analyses of public datasets, syngeneic mouse models, and multi-omics profiling, we identified complement component 1q-binding protein (C1QBP) as an important regulator associated with immunosuppressive remodelling and reduced responsiveness to ICB. Mechanistically, C1QBP sustains a FOXM1‑PLK1‑LDHB axis that upregulates lactate production, suppressing antitumour immunity. Genetic or pharmacological inhibition of C1QBP reduced tumour growth, enhanced CD4<sup>+</sup> and CD8<sup>+</sup> cell infiltration, and sensitised BC to PD-1/PD-L1 inhibitor (BMS-1) in mouse models. We further developed an exosome membrane‑coated ZIF‑8 metal‑organic framework nanoparticle for tumour‑targeted co‑delivery of C1QBP siRNA and BMS-1. The engineered nanoparticles exhibited pH‑responsive release, preferentially accumulated in tumours, effectively silenced C1QBP expression, and remodelled the TME towards an immune‑inflamed phenotype. The nanoformulation exhibited potent antitumour activity with favourable biosafety. Our findings identify C1QBP as a potential regulator of metabolic-immune interactions and provide preclinical evidence supporting nanoparticle-mediated C1QBP targeting as a strategy to improve immunotherapy responses in BC. KEY POINTS: C1QBP drives immunosuppression in BC via a FOXM1-PLK1-LDHB-lactate axis. Genetic or pharmacological targeting of C1QBP remodels the TME towards an immune-inflamed phenotype and enhances the antitumour effects of BMS-1. Exosome-coated biomimetic nanoparticles achieve tumour-targeted co-delivery of C1QBP siRNA and BMS-1, enhancing antitumour immunity with favourable tolerability.",
+      "url": "https://doi.org/10.1002/ctm2.70965",
+      "source": "MED",
+      "doi": "10.1002/ctm2.70965",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43245055",
+      "topic": "AI Embeddings",
+      "title": "Altered Symptom-Specific Coupling of Structural and Functional Connectivity in Autism.",
+      "authors": "Qing P, Liu Q, Wang Z, Le J, Ma X, Jiang X, Li F, Kendrick K, Feng T, Zhao W.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Objective</h4>Autism spectrum disorder (ASD) is a neurodevelopmental condition characterized by impaired social communication and restricted, repetitive behaviors (RRB), accompanied with atypical brain connectivity patterns whose underlying neurobiological mechanisms remain incompletely understood. While previous neuroimaging studies of brain connectivity have primarily relied on single-modality analyzes, potentially neglecting structure-function interactions.<h4>Method</h4>We employed a novel multimodal approach integrating diffusion tensor imaging (DTI) and resting-state fMRI data to examine differences in the structure and functional connectivity (SC-FC) coupling between individuals with ASD (N = 82) and typically developing controls (N = 60) from the Autism Brain Imaging Data Exchange-II (ABIDE-II) dataset (discovery cohort). By combining principal component analysis of structural connectivity matrices with functional connectivity regression modeling, we identified distinct network-specific coupling abnormalities in ASD. To assess clinical relevance, we evaluated correlations between SC-FC coupling patterns and Autism Diagnostic Observation Schedule-2 (ADOS-2) subscale scores using Spearman rank correlations. Cortical enrichment was evaluated across seven cortical networks using 5000 spherical rotations, excluding the subcortical (SUB) network. Finally, we validated these associations in an independent test cohort (N = 22) using supervised machine learning.<h4>Results</h4>Our results demonstrated distinct, network-specific alterations in SC-FC coupling in ASD compared to neurotypical controls: enhanced SC-FC coupling in visual (VIS) and subcortical (SUB) networks, while reduced SC-FC coupling in the default mode network (DMN). Crucially, among these networks, regional associations linked social affect symptoms to SUB areas, whereas RRB severity correlated with the VIS network. Symptom-prediction models showed significant performance in the independent ASD cohort.<h4>Conclusion</h4>Our findings not only provide novel insights into the neurobiological underpinnings of ASD heterogeneity but also suggest SC-FC coupling as a potential biomarker for guiding targeted neuromodulation of symptom-specific neural circuits.",
+      "url": "https://doi.org/10.1002/cns.71355",
+      "source": "MED",
+      "doi": "10.1002/cns.71355",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43244847",
+      "topic": "AI Embeddings",
+      "title": "Large-Sample Case-Control Multimodal Integration of Structural-Functional Connectivity and Cortical Functional Gradients in Primary Dystonia.",
+      "authors": "Xu J, Zhang H, Gong S, Lin J, Lu Y, Zhang J, Shen H, Zhong L, Liu H, Ou Z, Yan Z, Zhang W, Peng K, Liu G.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Dystonia (DYT) is a heterogeneous movement disorder involving widespread network dysfunction across basal ganglia-cerebellum-thalamus-cortex circuits. Structural-functional coupling (SFC) may serve as a marker of such dysfunction, but its spatial distribution and relation to cortical hierarchy remain unclear. To characterize regional SFC abnormalities and assess their alignment with cortical gradients, aiming to clarify network-level pathophysiology in DYT. We enrolled 208 patients with primary DYT, including 101 blepharospasm (BSP), 41 blepharospasm-oromandibular dystonia (BOM), 53 cervical dystonia (CD), and 13 other subtypes of dystonia, as well as 150 matched healthy controls (HCs). All underwent multimodal MRI. Connectomes were constructed using the Schaefer 400-parcel atlas. SFC was quantified via Spearman correlations between structural and functional connectivity. Cortical gradients were derived using diffusion map embedding. Group differences were assessed with general linear models (FDR-corrected). Compared to HCs, DYT patients showed significant altered SFC in 11 cortical regions spanning salience, attention, limbic, visual, and default mode networks. Functional gradients revealed reduced values in visual and default networks, but increased values in attention and control networks in the DYT patients. Structural gradients were not significantly altered in the DYT but altered in several brain regions in the BSP. We also found significant associations between SFC and functional gradients one/functional gradients two/structural gradients one in HCs, DYT, and its subtypes. DYT involves widespread altered SFC and cortical hierarchy, indicating impaired integrative processing across distributed networks. These findings support a hierarchical dysfunction model of DYT and highlight gradient-informed SFC mapping as a potential framework for network-based classification and therapeutic targeting.",
+      "url": "https://doi.org/10.1002/hbm.70712",
+      "source": "MED",
+      "doi": "10.1002/hbm.70712",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43244323",
+      "topic": "AI Embeddings",
+      "title": "ChemSpace Copilot: Agentic AI for Interactive Visualization and Exploration of Chemical Space.",
+      "authors": "Orlov AA, Volkov M, Milova ES, Horvath D, Varnek A.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Chemography provides a foundational approach to exploring chemical space by compressing high-dimensional representations of chemical structures into two-dimensional maps, enabling clearer interpretation of similarity, diversity, and activity. Such maps support core chemoinformatics tasks-structure-activity relationship analysis, library design, virtual screening, and de novo design. In practice, effective use of chemography relies on manual application of data analysis tools and expert-driven interpretation of the resulting landscapes for hypothesis generation. To support chemography-guided exploration, we introduce ChemSpace Copilot-an agentic AI application that encapsulates standard chemographic workflows based on the nonlinear dimensionality reduction technique generative topographic mapping (GTM). ChemSpace Copilot enables researchers to perform chemographic tasks end-to-end through an intuitive, chatbot-style interface. Its modular toolkit integrates chemical data retrieval from ChEMBL, GTM parameter optimization, chemotype analysis, and report generation. We further demonstrate the extensibility of the framework by integrating generative deep learning models with synthesis planning, enabling illustrative end-to-end molecular discovery from design to synthetic feasibility. We demonstrate its utility across four tasks: exploration of ChEMBL's chemical space, chemography-guided compound generation, synthesis prediction, and peptide design.",
+      "url": "https://doi.org/10.1002/minf.70070",
+      "source": "MED",
+      "doi": "10.1002/minf.70070",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43244147",
+      "topic": "AI Embeddings",
+      "title": "Reduced Multiscale Entropy of Glucose Fluctuations Is Associated With Remission After Intensive Insulin Therapy: A Window Into the Dynamics of Metabolic Recovery.",
+      "authors": "Ye W, Xu C, Tang S, Zheng Z, Liu J, Li Y, Liu L.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "<h4>Aims</h4>Glucose complexity reflects the dynamic properties of glucose fluctuations. This study evaluated whether glucose complexity was associated with diabetes remission independently of conventional glycemic metrics in patients receiving short-term intensive insulin therapy (SIIT).<h4>Methods</h4>We included 93 patients with newly diagnosed type 2 diabetes mellitus (T2DM) who received SIIT and continuous glucose monitoring during SIIT, with posttreatment follow-up for at least 1 year. Glucose complexity was quantified using multiscale entropy (MSE) across four time scales (15, 30, 45, and 60 min; MSE<sub>1</sub>-MSE<sub>4</sub>).<h4>Results</h4>The 1-year diabetes remission rate was 54.8% (51/93). Patients who achieved remission exhibited lower glucose complexity during SIIT despite comparable overall glycemic exposure. Lower MSE was also associated with greater improvements in glycemic control and β-cell function. Logistic regression analyses demonstrated graded inverse associations independent of conventional CGM metrics. Taking MSE<sub>2</sub> as an example, compared with the lowest tertile, the remission odds were significantly lower in the intermediate (OR 0.19, 95% CI 0.05-0.69) and highest tertiles (OR 0.13, 95% CI 0.04-0.47). Restricted cubic spline analyses showed L-shaped associations between MSE<sub>1-4</sub> and diabetes remission (all nonlinear p < 0.05), with inflection points at 0.43, 0.67, 0.83 and 0.96, respectively.<h4>Conclusions</h4>Reduced glucose complexity was associated with a higher likelihood of diabetes remission after SIIT. These findings suggest that glucose complexity may provide a dynamic window into metabolic recovery, offering complementary insights beyond conventional glycemic metrics.",
+      "url": "https://doi.org/10.1111/1753-0407.70328",
+      "source": "MED",
+      "doi": "10.1111/1753-0407.70328",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43237221",
+      "topic": "AI Embeddings",
+      "title": "Exploring microbial terra incognita: cryo-EM and AI-enabled visual proteomics of uncultured microbes.",
+      "authors": "Troman L, Kundapura SS, Ghosal D.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "Recent advances in metagenomics have revealed that large portions of microbial diversity are represented by uncultured and consequently poorly characterised microorganisms. Their genomes are often heavily unannotated, and they are largely refractory to genetic manipulation, posing fundamental challenges for conventional molecular and structural characterisation. Here, we use visual proteomics to describe an approach whereby protein-level structural information is mapped directly from native biological material, bypassing the identification and purification steps required by conventional structural biology. Recent advances in cryo-electron microscopy (cryo-EM), deep-learning-based model building, and structural databases increasingly allow candidate protein identities to be inferred from cryo-EM density without prior knowledge of the target. We review the potential of this approach for characterising unexplored microorganisms, the microbial terra incognita, with reference to three examples spanning ribosome-based organism identification in Asgard archaeal co-culture, discovery of a novel pilus system in candidate phyla radiation bacteria, and structural discovery from mixed environmental samples. We outline how combining cryo-EM with metagenomic surveys of the same samples could reconnect structural discoveries to their genomic background, making it possible to map biological function across the vast unexplored reaches of microbial diversity.",
+      "url": "https://doi.org/10.1042/bst20260483",
+      "source": "MED",
+      "doi": "10.1042/bst20260483",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
+      "id": "MED:43230930",
+      "topic": "AI Embeddings",
+      "title": "Neutralizing Antibody Dynamics of SARS-CoV-2 3 Years After Vaccination and Breakthrough Infection in People Living With HIV.",
+      "authors": "Ma YM, Wang MF, Xia YH, Kong M, Yang GJ, Chen RR, Wang XJ, Wang GQ, Cheng YM, Zhu XL, Li LL, Xi J, Jiang MD, Ma MJ.",
+      "journal": "",
+      "date": "2027-01-01",
+      "abstract": "To investigate the long-term durability and evolution of SARS-CoV-2 neutralizing antibodies in people with HIV. In this 3-year longitudinal study, we enrolled 22 adults with well-controlled HIV who received a homologous CoronaVac inactivated vaccine booster, and who subsequently experienced Omicron BA.5/BF.7 breakthrough infection in late 2022. Serum samples collected at 11 time points were tested by a pseudovirus neutralization assay against the ancestral D614G strain and 16 variants from Alpha to XEC. Principal component analysis and t-distributed stochastic neighbor embedding and unsupervised clustering were used to identify antibody-response phenotypes. The coefficient-of-variation analysis quantified inter-individual variability and temporal convergence. Neutralizing titers against most tested variants were low or undetectable after booster vaccination. BA.5/BF.7 breakthrough infection induced strong but kinetically distinct responses. Neutralization against early Alpha, Beta, Gamma, Delta, BA.1 variant enhanced post-infection, then slowly declined, whereas titers against later Omicron sublineages BA.5, XBB.1.5, JN.1, and KP.3 increased more gradually and were sustained. Notably, neutralizing activity against the recent KP.3.1.1 and XEC variants continued to increase throughout the follow-up period, albeit with delayed onset and lower peak titers. Unsupervised clustering revealed four distinct immunophenotypes (minimal, high-recall, robust-sustained, and intermediate responders). Despite this initial heterogeneity, antibody profiles showed progressive convergence over time after infection. Repeated antigen exposure through vaccination and subsequent infection drives broad, durable, increasingly convergent neutralizing antibody responses in people with HIV. These findings support extended booster intervals in this population while highlighting the need to identify minimal responders who may benefit from tailored immunization strategies.",
+      "url": "https://doi.org/10.1002/jmv.71242",
+      "source": "MED",
+      "doi": "10.1002/jmv.71242",
+      "is_preprint": false,
+      "topics": [
+        "AI Embeddings"
+      ]
+    },
+    {
       "id": "MED:43259621",
       "topic": "Long-acting PrEP",
       "title": "Advancing HIV Implementation Science at NIH: Broadening the Lens, Accelerating Impact and Leveraging Reciprocal Learning.",
@@ -1154,16 +1154,16 @@
       ]
     },
     {
-      "id": "PMC:PMC13930828",
+      "id": "MED:43264568",
       "topic": "Long-acting PrEP",
-      "title": "Association of Chemsex and Risk of Hepatitis‐C Infections: A Systematic Review and Meta‐Analysis",
-      "authors": "Ullah A, Patil S, Kumar S, Babaresh W.",
+      "title": "Association of Chemsex and Risk of Hepatitis-C Infections: A Systematic Review and Meta-Analysis.",
+      "authors": "Ullah A, Patil SJ, Kumar S, Babaresh WM.",
       "journal": "",
       "date": "2026-12-31",
-      "abstract": "",
-      "url": "https://europepmc.org/article/PMC/PMC13930828",
-      "source": "PMC",
-      "doi": "",
+      "abstract": "<h4>Background</h4>Hepatitis C virus (HCV) infection remains an important public health concern, particularly among populations exposed to sexual and drug-related risk factors. Chemsex, defined as the intentional use of psychoactive substances in a sexual context, may increase HCV transmission risk. This systematic review and meta-analysis assessed the association between chemsex and HCV infection among men who have sex with men (MSM) and related populations.<h4>Methods</h4>PubMed, Embase, and Web of Science were searched up to March 10, 2025, following PRISMA guidelines. Observational studies evaluating chemsex and HCV infection were included. Odds ratios (ORs) with 95% confidence intervals (CIs) were pooled using a random-effects model in R version 4.4. Heterogeneity was assessed using <i>I</i> <sup>2</sup>. Leave-one-out sensitivity analysis and Egger's regression test were performed.<h4>Results</h4>Of 5153 records screened, 16 studies involving 30,207 participants were included, of which 12 contributed to the meta-analysis. Chemsex was associated with significantly increased odds of HCV infection (OR = 3.49, 95% CI: 2.30-5.30; <i>I</i> <sup>2</sup> = 69.3%). Subgroup analyses showed pooled ORs of 3.37 (95% CI: 1.95-5.84) among HIV-positive populations and 5.09 (95% CI: 2.17-11.94) among mixed HIV-status populations. Laboratory-confirmed HCV yielded an OR of 2.96 (95% CI: 1.91-4.58), compared with 10.48 (95% CI: 3.20-34.29) for clinical/diagnostic-record-based ascertainment. Egger's test showed no significant small-study effects (<i>p</i> = 0.229).<h4>Conclusion</h4>Chemsex was associated with substantially increased odds of HCV infection among MSM and related populations. Despite substantial heterogeneity, the association remained robust in sensitivity analyses. Targeted harm-reduction strategies, HCV screening, and integrated sexual health services are warranted.",
+      "url": "https://doi.org/10.1002/hsr2.73742",
+      "source": "MED",
+      "doi": "10.1002/hsr2.73742",
       "is_preprint": false,
       "topics": [
         "Long-acting PrEP"
